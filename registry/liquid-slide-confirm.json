@@ -1,0 +1,15 @@
+{
+  "name": "liquid-slide-confirm",
+  "category": "liquid-glass",
+  "npmDependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LiquidSlideConfirm.jsx",
+      "target": "LiquidSlideConfirm.jsx"
+    }
+  ]
+}

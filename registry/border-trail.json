@@ -1,0 +1,12 @@
+{
+  "name": "border-trail",
+  "category": "cards",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/BorderTrail.jsx",
+      "target": "BorderTrail.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "glass-radio",
+  "category": "liquid-glass",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/GlassRadio.jsx",
+      "target": "GlassRadio.jsx"
+    }
+  ]
+}

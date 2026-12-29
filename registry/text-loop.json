@@ -1,0 +1,14 @@
+{
+  "name": "text-loop",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/TextLoop.jsx",
+      "target": "TextLoop.jsx"
+    }
+  ]
+}

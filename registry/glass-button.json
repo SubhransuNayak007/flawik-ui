@@ -1,0 +1,14 @@
+{
+  "name": "glass-button",
+  "category": "liquid-glass",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/GlassButton.jsx",
+      "target": "GlassButton.jsx"
+    }
+  ]
+}

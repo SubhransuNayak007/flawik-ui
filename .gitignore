@@ -30,6 +30,10 @@ dist-ssr
 # Staged upstream open-source repositories (shallow clones for local indexing/integration)
 /vendor-sources/
 
+# Generated MCP data bundle (rebuilt with `npm run mcp:build`)
+/mcp/data/
+/mcp/dist/
+
 # Editor and tool directories
 .vscode/*
 !.vscode/extensions.json

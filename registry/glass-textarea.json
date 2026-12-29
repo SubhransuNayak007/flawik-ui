@@ -1,0 +1,12 @@
+{
+  "name": "glass-textarea",
+  "category": "liquid-glass",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/GlassTextarea.jsx",
+      "target": "GlassTextarea.jsx"
+    }
+  ]
+}

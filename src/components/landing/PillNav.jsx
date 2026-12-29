@@ -5,6 +5,7 @@ import { Menu, X } from 'lucide-react';
 import { ICON_COUNT } from './galleryData';
 import { FlawikMark } from '../brand/FlawikMark';
 import { prefetchComponentsWorkspace, prefetchIconsWorkspace } from '../icons/iconCache';
+import { prefetchStylesWorkspace } from '../styles/stylesCache';
 
 /* ═══════════════════════════════════════════════════════════════════
    Floating pill nav - sticky macOS frosted liquid-glass capsule with
@@ -25,6 +26,12 @@ const LINKS = [
     to: '/icons',
     hint: `${ICON_COUNT.toLocaleString()} multi-platform icons`,
     prefetch: prefetchIconsWorkspace,
+  },
+  {
+    label: 'Styles',
+    to: '/styles',
+    hint: '409 measured DESIGN.md styles',
+    prefetch: prefetchStylesWorkspace,
   },
   {
     label: 'Docs',

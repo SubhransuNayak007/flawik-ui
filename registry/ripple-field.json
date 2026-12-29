@@ -1,0 +1,12 @@
+{
+  "name": "ripple-field",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RippleField.jsx",
+      "target": "RippleField.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "undo-button",
+  "category": "buttons",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/UndoButton.jsx",
+      "target": "UndoButton.jsx"
+    }
+  ]
+}

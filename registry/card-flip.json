@@ -1,0 +1,14 @@
+{
+  "name": "card-flip",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CardFlip.jsx",
+      "target": "CardFlip.jsx"
+    }
+  ]
+}

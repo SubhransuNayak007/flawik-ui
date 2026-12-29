@@ -1,0 +1,14 @@
+{
+  "name": "glass-badge",
+  "category": "liquid-glass",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/GlassBadge.jsx",
+      "target": "GlassBadge.jsx"
+    }
+  ]
+}

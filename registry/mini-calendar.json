@@ -1,0 +1,14 @@
+{
+  "name": "mini-calendar",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/MiniCalendar.jsx",
+      "target": "MiniCalendar.jsx"
+    }
+  ]
+}

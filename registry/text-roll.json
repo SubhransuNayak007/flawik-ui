@@ -1,0 +1,14 @@
+{
+  "name": "text-roll",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/TextRoll.jsx",
+      "target": "TextRoll.jsx"
+    }
+  ]
+}

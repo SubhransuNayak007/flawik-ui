@@ -1,0 +1,15 @@
+{
+  "name": "dynamic-island",
+  "category": "navbars",
+  "npmDependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/DynamicIsland.jsx",
+      "target": "DynamicIsland.jsx"
+    }
+  ]
+}

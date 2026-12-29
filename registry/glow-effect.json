@@ -1,0 +1,12 @@
+{
+  "name": "glow-effect",
+  "category": "cards",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/GlowEffect.jsx",
+      "target": "GlowEffect.jsx"
+    }
+  ]
+}

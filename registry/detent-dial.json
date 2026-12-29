@@ -1,0 +1,12 @@
+{
+  "name": "detent-dial",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/DetentDial.jsx",
+      "target": "DetentDial.jsx"
+    }
+  ]
+}

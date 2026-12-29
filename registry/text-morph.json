@@ -1,0 +1,14 @@
+{
+  "name": "text-morph",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/TextMorph.jsx",
+      "target": "TextMorph.jsx"
+    }
+  ]
+}

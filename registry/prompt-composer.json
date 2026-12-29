@@ -1,0 +1,14 @@
+{
+  "name": "prompt-composer",
+  "category": "ai-ui",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/PromptComposer.jsx",
+      "target": "PromptComposer.jsx"
+    }
+  ]
+}

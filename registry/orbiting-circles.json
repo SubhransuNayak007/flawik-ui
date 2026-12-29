@@ -1,0 +1,12 @@
+{
+  "name": "orbiting-circles",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/OrbitingCircles.jsx",
+      "target": "OrbitingCircles.jsx"
+    }
+  ]
+}

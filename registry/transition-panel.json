@@ -1,0 +1,14 @@
+{
+  "name": "transition-panel",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/TransitionPanel.jsx",
+      "target": "TransitionPanel.jsx"
+    }
+  ]
+}

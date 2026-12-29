@@ -1,0 +1,14 @@
+{
+  "name": "glass-counter",
+  "category": "liquid-glass",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/GlassCounter.jsx",
+      "target": "GlassCounter.jsx"
+    }
+  ]
+}

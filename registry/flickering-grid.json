@@ -1,0 +1,12 @@
+{
+  "name": "flickering-grid",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/FlickeringGrid.jsx",
+      "target": "FlickeringGrid.jsx"
+    }
+  ]
+}

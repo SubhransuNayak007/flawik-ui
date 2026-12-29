@@ -1,0 +1,12 @@
+{
+  "name": "qr-code-card",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/QrCodeCard.jsx",
+      "target": "QrCodeCard.jsx"
+    }
+  ]
+}

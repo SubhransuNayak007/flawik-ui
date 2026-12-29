@@ -1,0 +1,14 @@
+{
+  "name": "shader-mesh-gradient",
+  "category": "bgs",
+  "npmDependencies": [
+    "three"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ShaderMeshGradient.jsx",
+      "target": "ShaderMeshGradient.jsx"
+    }
+  ]
+}

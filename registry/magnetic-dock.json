@@ -1,0 +1,14 @@
+{
+  "name": "magnetic-dock",
+  "category": "navbars",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/MagneticDock.jsx",
+      "target": "MagneticDock.jsx"
+    }
+  ]
+}

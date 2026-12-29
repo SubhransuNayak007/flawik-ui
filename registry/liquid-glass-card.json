@@ -1,0 +1,14 @@
+{
+  "name": "liquid-glass-card",
+  "category": "liquid-glass",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LiquidGlassCard.jsx",
+      "target": "LiquidGlassCard.jsx"
+    }
+  ]
+}

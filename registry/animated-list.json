@@ -1,0 +1,14 @@
+{
+  "name": "animated-list",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimatedList.jsx",
+      "target": "AnimatedList.jsx"
+    }
+  ]
+}

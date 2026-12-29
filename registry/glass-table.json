@@ -1,0 +1,12 @@
+{
+  "name": "glass-table",
+  "category": "liquid-glass",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/GlassTable.jsx",
+      "target": "GlassTable.jsx"
+    }
+  ]
+}

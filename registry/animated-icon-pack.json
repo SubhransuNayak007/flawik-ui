@@ -1,0 +1,14 @@
+{
+  "name": "animated-icon-pack",
+  "category": "buttons",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimatedIconPack.jsx",
+      "target": "AnimatedIconPack.jsx"
+    }
+  ]
+}

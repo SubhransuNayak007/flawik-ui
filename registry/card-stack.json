@@ -1,0 +1,14 @@
+{
+  "name": "card-stack",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CardStack.jsx",
+      "target": "CardStack.jsx"
+    }
+  ]
+}

@@ -55,6 +55,26 @@ const REPOS = [
     notes:
       '3,144 curated pure self-contained HTML & CSS interactive UI elements (Buttons, Loaders, Cards, Toggle Switches, Inputs, Checkboxes, Forms, Patterns, Radio Buttons, Tooltips, Notifications) served live inside /components with sandboxed zero-JS previews.',
   },
+  {
+    name: 'Liquid Glass, Motion UI, Shaders, App Widgets & Animated Icons',
+    role: '166 live interactive React & WebGL components',
+    author: 'StarKnightt, rdev, bilalgursen, liquefy-ui, enabled404, ruucm, ibelick, magicuidesign, nolly-studio, kokonut-labs, shadcnblocks, codse, educlopez, michellesijiama, fuma-nama, serafimcloud, pqoqubbw & Avijit07x',
+    license: 'MIT License',
+    url: 'https://github.com/ibelick/motion-primitives',
+    licenseUrl: 'https://opensource.org/licenses/MIT',
+    notes:
+      'Complete 38-widget Liquid Glass suite plus live React components adapted from Magic UI, Motion Primitives, Cult UI, Kokonut UI, Kibo UI, Animata, SmoothUI, Atomic Motion UI, Fumadocs UI, 21st, startercn, Shader Gradient, pqoqubbw/icons, and AnimateIcons into Flawik’s monochrome + blue token system.',
+  },
+  {
+    name: 'Sitepeel DESIGN.md Library',
+    role: '409 measured design systems, color tokens & DESIGN.md files (/styles)',
+    author: 'Sitepeel (sitepeel.dev)',
+    license: 'CC BY 4.0',
+    url: 'https://github.com/Josephbadigar/design-md',
+    licenseUrl: 'https://creativecommons.org/licenses/by/4.0/',
+    notes:
+      '409 live-measured DESIGN.md style guides powering Flawik’s /styles page with live previews, color/typography/radius/spacing tokens, CSS variables, and downloadable DESIGN.md files. Brand names and trademarks belong to their respective owners.',
+  },
 ];
 
 const ICON_SETS = [

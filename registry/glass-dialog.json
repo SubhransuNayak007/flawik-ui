@@ -1,0 +1,15 @@
+{
+  "name": "glass-dialog",
+  "category": "liquid-glass",
+  "npmDependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/GlassDialog.jsx",
+      "target": "GlassDialog.jsx"
+    }
+  ]
+}

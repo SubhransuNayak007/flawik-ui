@@ -1,0 +1,14 @@
+{
+  "name": "glass-breadcrumbs",
+  "category": "liquid-glass",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/GlassBreadcrumbs.jsx",
+      "target": "GlassBreadcrumbs.jsx"
+    }
+  ]
+}

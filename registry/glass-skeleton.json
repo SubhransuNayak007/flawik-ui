@@ -1,0 +1,12 @@
+{
+  "name": "glass-skeleton",
+  "category": "liquid-glass",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/GlassSkeleton.jsx",
+      "target": "GlassSkeleton.jsx"
+    }
+  ]
+}

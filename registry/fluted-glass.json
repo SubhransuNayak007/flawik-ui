@@ -1,0 +1,12 @@
+{
+  "name": "fluted-glass",
+  "category": "liquid-glass",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/FlutedGlass.jsx",
+      "target": "FlutedGlass.jsx"
+    }
+  ]
+}

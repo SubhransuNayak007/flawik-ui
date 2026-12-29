@@ -1,0 +1,12 @@
+{
+  "name": "glass-avatar",
+  "category": "liquid-glass",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/GlassAvatar.jsx",
+      "target": "GlassAvatar.jsx"
+    }
+  ]
+}

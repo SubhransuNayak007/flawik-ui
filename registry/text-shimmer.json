@@ -1,0 +1,12 @@
+{
+  "name": "text-shimmer",
+  "category": "text-effects",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/TextShimmer.jsx",
+      "target": "TextShimmer.jsx"
+    }
+  ]
+}

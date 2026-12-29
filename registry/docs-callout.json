@@ -1,0 +1,14 @@
+{
+  "name": "docs-callout",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/DocsCallout.jsx",
+      "target": "DocsCallout.jsx"
+    }
+  ]
+}

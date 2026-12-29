@@ -563,6 +563,7 @@ export default function ComponentGallery({
               {[
                 { label: 'Home', to: '/' },
                 { label: 'Icons', to: '/icons' },
+                { label: 'Styles', to: '/styles' },
                 { label: 'Documentation', to: '/components/documentation' },
                 { label: 'Attributions', to: '/attributions' },
               ].map((item) => (

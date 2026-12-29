@@ -1,0 +1,12 @@
+{
+  "name": "docs-type-table",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/DocsTypeTable.jsx",
+      "target": "DocsTypeTable.jsx"
+    }
+  ]
+}

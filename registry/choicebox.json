@@ -1,0 +1,14 @@
+{
+  "name": "choicebox",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/Choicebox.jsx",
+      "target": "Choicebox.jsx"
+    }
+  ]
+}

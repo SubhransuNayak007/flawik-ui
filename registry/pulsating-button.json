@@ -1,0 +1,12 @@
+{
+  "name": "pulsating-button",
+  "category": "buttons",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/PulsatingButton.jsx",
+      "target": "PulsatingButton.jsx"
+    }
+  ]
+}

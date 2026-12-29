@@ -91,6 +91,17 @@ export const iconsMeta = (setLabel, count = 53448, setSlug = undefined, setDetai
   };
 };
 
+export const stylesMeta = (brandName = null, host = null, count = 409) => ({
+  path: host ? `/styles/${host}` : '/styles',
+  ogType: 'website',
+  title: brandName
+    ? `${brandName} DESIGN.md & Style Tokens | Flawik`
+    : `${count} Design Styles & DESIGN.md Library | Flawik`,
+  description: brandName
+    ? `Live style guide, measured color tokens, typography scale, radii, CSS variables, and downloadable DESIGN.md for ${brandName} (${host}).`
+    : `Explore ${count} measured design systems with live previews, color tokens, typography scales, CSS variables, and downloadable DESIGN.md files.`,
+});
+
 export const attributionsMeta = () => ({
   path: '/attributions',
   ogType: 'website',

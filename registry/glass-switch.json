@@ -1,0 +1,14 @@
+{
+  "name": "glass-switch",
+  "category": "liquid-glass",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/GlassSwitch.jsx",
+      "target": "GlassSwitch.jsx"
+    }
+  ]
+}

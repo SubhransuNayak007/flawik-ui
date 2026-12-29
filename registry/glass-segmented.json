@@ -1,0 +1,14 @@
+{
+  "name": "glass-segmented",
+  "category": "liquid-glass",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/GlassSegmented.jsx",
+      "target": "GlassSegmented.jsx"
+    }
+  ]
+}

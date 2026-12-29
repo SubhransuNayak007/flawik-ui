@@ -9,6 +9,7 @@ import { PackageManagerProvider } from './components/ui/InstallSection'
 const LandingPage = lazy(() => import('./pages/LandingPage').then((m) => ({ default: m.LandingPage })))
 const ComponentsPage = lazy(() => import('./pages/ComponentsPage').then((m) => ({ default: m.ComponentsPage })))
 const IconsPage = lazy(() => import('./pages/IconsPage').then((m) => ({ default: m.IconsPage })))
+const StylesPage = lazy(() => import('./pages/StylesPage').then((m) => ({ default: m.StylesPage })))
 const AttributionsPage = lazy(() => import('./pages/AttributionsPage').then((m) => ({ default: m.AttributionsPage })))
 
 const ENABLE_ANALYTICS =
@@ -36,6 +37,8 @@ function App() {
           <Route path="/icons" element={<IconsPage />} />
           <Route path="/icons/solar" element={<Navigate to="/icons" replace />} />
           <Route path="/icons/:set" element={<IconsPage />} />
+          <Route path="/styles" element={<StylesPage />} />
+          <Route path="/styles/:host" element={<StylesPage />} />
           <Route path="/attributions" element={<AttributionsPage />} />
           <Route path="/components/attributions" element={<Navigate to="/attributions" replace />} />
           <Route path="/documentation" element={<Navigate to="/components/documentation" replace />} />

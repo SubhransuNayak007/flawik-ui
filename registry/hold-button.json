@@ -1,0 +1,14 @@
+{
+  "name": "hold-button",
+  "category": "buttons",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HoldButton.jsx",
+      "target": "HoldButton.jsx"
+    }
+  ]
+}

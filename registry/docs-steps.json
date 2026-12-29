@@ -1,0 +1,12 @@
+{
+  "name": "docs-steps",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/DocsSteps.jsx",
+      "target": "DocsSteps.jsx"
+    }
+  ]
+}

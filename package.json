@@ -23,11 +23,14 @@
     "preview": "vite preview",
     "lint": "eslint .",
     "registry": "node scripts/generate-registry.mjs",
+    "styles": "node scripts/generate-styles-data.mjs",
     "icons": "node scripts/generate-web-icons.mjs",
     "check:colour": "node scripts/check-monochrome.mjs",
     "share-images": "node scripts/share-images.mjs",
     "clips": "node scripts/record-clips.mjs",
-    "clips:upload": "node --env-file-if-exists=.env.local scripts/upload-clips.mjs"
+    "clips:upload": "node --env-file-if-exists=.env.local scripts/upload-clips.mjs",
+    "mcp:build": "npm --prefix mcp run build",
+    "mcp:test": "npm --prefix mcp run smoke"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.2.1",

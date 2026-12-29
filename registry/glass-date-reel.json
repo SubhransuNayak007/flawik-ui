@@ -1,0 +1,12 @@
+{
+  "name": "glass-date-reel",
+  "category": "liquid-glass",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/GlassDateReel.jsx",
+      "target": "GlassDateReel.jsx"
+    }
+  ]
+}

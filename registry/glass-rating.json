@@ -1,0 +1,15 @@
+{
+  "name": "glass-rating",
+  "category": "liquid-glass",
+  "npmDependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/GlassRating.jsx",
+      "target": "GlassRating.jsx"
+    }
+  ]
+}

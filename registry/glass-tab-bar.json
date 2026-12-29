@@ -1,0 +1,14 @@
+{
+  "name": "glass-tab-bar",
+  "category": "liquid-glass",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/GlassTabBar.jsx",
+      "target": "GlassTabBar.jsx"
+    }
+  ]
+}

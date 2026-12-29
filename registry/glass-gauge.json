@@ -1,0 +1,12 @@
+{
+  "name": "glass-gauge",
+  "category": "liquid-glass",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/GlassGauge.jsx",
+      "target": "GlassGauge.jsx"
+    }
+  ]
+}

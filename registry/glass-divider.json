@@ -1,0 +1,12 @@
+{
+  "name": "glass-divider",
+  "category": "liquid-glass",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/GlassDivider.jsx",
+      "target": "GlassDivider.jsx"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "spinning-text",
+  "category": "text-effects",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SpinningText.jsx",
+      "target": "SpinningText.jsx"
+    }
+  ]
+}

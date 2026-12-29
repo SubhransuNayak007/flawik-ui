@@ -6,7 +6,7 @@ import reactRefresh from 'eslint-plugin-react-refresh'
 import { defineConfig, globalIgnores } from 'eslint/config'
 
 export default defineConfig([
-  globalIgnores(['dist', 'registry', 'icons-d2', 'public/icons-data', 'public/elements-data', 'vendor-sources']),
+  globalIgnores(['dist', 'registry', 'icons-d2', 'mcp', 'public/icons-data', 'public/elements-data', 'vendor-sources']),
 
   // Browser app: src/
   {

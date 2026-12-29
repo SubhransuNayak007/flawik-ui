@@ -1,0 +1,14 @@
+{
+  "name": "glass-checkbox",
+  "category": "liquid-glass",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/GlassCheckbox.jsx",
+      "target": "GlassCheckbox.jsx"
+    }
+  ]
+}

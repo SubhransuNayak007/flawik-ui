@@ -1,0 +1,14 @@
+{
+  "name": "ai-citations",
+  "category": "ai-ui",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AiCitations.jsx",
+      "target": "AiCitations.jsx"
+    }
+  ]
+}

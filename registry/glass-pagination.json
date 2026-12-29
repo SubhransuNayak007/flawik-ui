@@ -1,0 +1,15 @@
+{
+  "name": "glass-pagination",
+  "category": "liquid-glass",
+  "npmDependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/GlassPagination.jsx",
+      "target": "GlassPagination.jsx"
+    }
+  ]
+}

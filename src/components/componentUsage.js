@@ -675,6 +675,303 @@ export default function Example() {
     </BlurVignette>
   );
 }`,
+  'webgl2-glass-lens': `import Webgl2GlassLens from "@/components/ui/Webgl2GlassLens";
+
+export default function Example() {
+  return (
+    <div className="h-[380px] w-full max-w-[680px]">
+      <Webgl2GlassLens theme="dark" radius={86} refraction={0.62} frost={0.14} />
+    </div>
+  );
+}`,
+  'liquid-glass-card': `import LiquidGlassCard from "@/components/ui/LiquidGlassCard";
+
+export default function Example() {
+  return (
+    <LiquidGlassCard displacement={28} blur={8} className="w-72">
+      <h3 className="font-semibold">Refraction card</h3>
+      <p className="text-sm opacity-80">Drag across the surface behind it.</p>
+    </LiquidGlassCard>
+  );
+}`,
+  'liquid-slide-confirm': `import LiquidSlideConfirm from "@/components/ui/LiquidSlideConfirm";
+
+export default function Example() {
+  return (
+    <LiquidSlideConfirm
+      label="Slide to feed the cat"
+      confirmedLabel="Bowl refilled"
+      onConfirm={() => console.log("confirmed")}
+    />
+  );
+}`,
+  'shader-mesh-gradient': `import ShaderMeshGradient from "@/components/ui/ShaderMeshGradient";
+
+export default function Example() {
+  return (
+    <div className="h-[380px] w-full max-w-[680px]">
+      <ShaderMeshGradient theme="dark" speed={0.8} strength={0.75} density={1.6} />
+    </div>
+  );
+}`,
+  'morphing-dialog': `import MorphingDialog from "@/components/ui/MorphingDialog";
+
+export default function Example() {
+  return (
+    <MorphingDialog
+      eyebrow="Library note"
+      title="Whisker Motion Guide"
+      subtitle="Spring curves tuned for calm UI"
+      summary="Shared layout transitions keep elements anchored as they expand."
+      details={[{ label: "Stiffness", value: "360" }, { label: "Damping", value: "32" }]}
+    />
+  );
+}`,
+  'image-comparison': `import ImageComparison from "@/components/ui/ImageComparison";
+
+export default function Example() {
+  return (
+    <div className="h-[340px] w-full max-w-[600px]">
+      <ImageComparison left={<div className="h-full bg-white" />} right={<div className="h-full bg-black" />} />
+    </div>
+  );
+}`,
+  'magnetic-dock': `import { Cat, Home, Search } from "lucide-react";
+import MagneticDock from "@/components/ui/MagneticDock";
+
+export default function Example() {
+  return (
+    <MagneticDock
+      activeId="cats"
+      items={[
+        { id: "home", label: "Home", icon: Home },
+        { id: "cats", label: "Cats", icon: Cat },
+        { id: "search", label: "Search", icon: Search },
+      ]}
+      onSelect={(id) => console.log(id)}
+    />
+  );
+}`,
+  'animated-icon-pack': `import AnimatedIconPack from "@/components/ui/AnimatedIconPack";
+
+export default function Example() {
+  return <AnimatedIconPack />;
+}`,
+  'glass-button': `import GlassButton from "@/components/ui/GlassButton";
+export default () => <GlassButton variant="accent">Pet cat</GlassButton>;`,
+  'glass-button-group': `import GlassButtonGroup from "@/components/ui/GlassButtonGroup";
+export default () => <GlassButtonGroup items={[{ id: "save", label: "Save" }]} activeId="save" onSelect={() => {}} />;`,
+  'glass-action-button': `import GlassActionButton from "@/components/ui/GlassActionButton";
+export default () => <GlassActionButton label="Publish cat notes" />;`,
+  'glass-switch': `import GlassSwitch from "@/components/ui/GlassSwitch";
+export default () => <GlassSwitch checked={true} onChange={() => {}} label="Purr engine" />;`,
+  'glass-checkbox': `import GlassCheckbox from "@/components/ui/GlassCheckbox";
+export default () => <GlassCheckbox checked={true} onChange={() => {}} label="Refill water" />;`,
+  'glass-slider': `import GlassSlider from "@/components/ui/GlassSlider";
+export default () => <GlassSlider label="Warmth" value={68} onChange={() => {}} />;`,
+  'glass-input': `import GlassInput from "@/components/ui/GlassInput";
+export default () => <GlassInput label="Cat name" value="Miso" onChange={() => {}} />;`,
+  'glass-search': `import GlassSearch from "@/components/ui/GlassSearch";
+export default () => <GlassSearch items={["Miso", "Nori", "Mochi"]} />;`,
+  'glass-select': `import GlassSelect from "@/components/ui/GlassSelect";
+export default () => <GlassSelect options={[{ value: "rug", label: "Sunny rug" }]} value="rug" onChange={() => {}} />;`,
+  'glass-segmented': `import GlassSegmented from "@/components/ui/GlassSegmented";
+export default () => <GlassSegmented options={[{ value: "day", label: "Day" }, { value: "night", label: "Night" }]} value="day" onChange={() => {}} />;`,
+  'glass-rating': `import GlassRating from "@/components/ui/GlassRating";
+export default () => <GlassRating value={4} onChange={() => {}} />;`,
+  'glass-tabs': `import GlassTabs from "@/components/ui/GlassTabs";
+export default () => <GlassTabs tabs={[{ id: "a", label: "A", content: "Content" }]} activeId="a" onChange={() => {}} />;`,
+  'glass-tab-bar': `import { Cat } from "lucide-react";
+import GlassTabBar from "@/components/ui/GlassTabBar";
+export default () => <GlassTabBar items={[{ id: "feed", label: "Feed", icon: Cat }]} activeId="feed" onChange={() => {}} />;`,
+  'glass-accordion': `import GlassAccordion from "@/components/ui/GlassAccordion";
+export default () => <GlassAccordion items={[{ title: "Nap time", body: "Afternoon sunbeam." }]} />;`,
+  'glass-breadcrumbs': `import GlassBreadcrumbs from "@/components/ui/GlassBreadcrumbs";
+export default () => <GlassBreadcrumbs items={["Library", "Cats", "Miso"]} />;`,
+  'glass-pagination': `import GlassPagination from "@/components/ui/GlassPagination";
+export default () => <GlassPagination page={2} total={5} onChange={() => {}} />;`,
+  'glass-dialog': `import GlassDialog from "@/components/ui/GlassDialog";
+export default () => <GlassDialog open={false} onClose={() => {}} title="Reserve spot" />;`,
+  'glass-toast': `import GlassToast from "@/components/ui/GlassToast";
+export default () => <GlassToast toasts={[{ id: 1, title: "Bowl refilled" }]} onDismiss={() => {}} />;`,
+  'glass-tooltip': `import GlassTooltip from "@/components/ui/GlassTooltip";
+export default () => <GlassTooltip label="Sunny chair"><button>Hover</button></GlassTooltip>;`,
+  'glass-counter': `import GlassCounter from "@/components/ui/GlassCounter";
+export default () => <GlassCounter value={42} label="Naps logged" />;`,
+  'glass-carousel': `import GlassCarousel from "@/components/ui/GlassCarousel";
+export default () => <GlassCarousel slides={[{ tag: "01", title: "Miso", subtitle: "Tabby" }]} />;`,
+  'glass-badge': `import GlassBadge from "@/components/ui/GlassBadge";
+export default () => <GlassBadge label="Tabby" active />;`,
+  'glass-gauge': `import GlassGauge from "@/components/ui/GlassGauge";
+export default () => <GlassGauge value={74} label="Nap charge" />;`,
+  'glass-date-reel': `import GlassDateReel from "@/components/ui/GlassDateReel";
+export default () => <GlassDateReel month="Dec" day={30} year={2026} onChange={() => {}} />;`,
+  'glass-popover': `import GlassPopover from "@/components/ui/GlassPopover";
+export default () => <GlassPopover triggerLabel="Actions" items={[{ id: "save", label: "Save" }]} onSelect={() => {}} />;`,
+  'glass-alert': `import GlassAlert from "@/components/ui/GlassAlert";
+export default () => <GlassAlert title="Treats stocked" description="Jar refilled." />;`,
+  'glass-avatar': `import GlassAvatar from "@/components/ui/GlassAvatar";
+export default () => <GlassAvatar initials="MI" name="Miso" status="Napping" />;`,
+  'glass-drawer': `import GlassDrawer from "@/components/ui/GlassDrawer";
+export default () => <GlassDrawer open={false} onClose={() => {}} title="Details" />;`,
+  'glass-list': `import GlassList from "@/components/ui/GlassList";
+export default () => <GlassList items={[{ id: "1", title: "Miso", meta: "Asleep" }]} />;`,
+  'glass-progress': `import GlassProgress from "@/components/ui/GlassProgress";
+export default () => <GlassProgress value={64} label="Sync" />;`,
+  'glass-radio': `import GlassRadio from "@/components/ui/GlassRadio";
+export default () => <GlassRadio options={[{ value: "a", label: "Salmon" }]} value="a" onChange={() => {}} />;`,
+  'glass-skeleton': `import GlassSkeleton from "@/components/ui/GlassSkeleton";
+export default () => <GlassSkeleton />;`,
+  'glass-table': `import GlassTable from "@/components/ui/GlassTable";
+export default () => <GlassTable columns={[{ key: "c", label: "Cat" }]} rows={[{ id: 1, c: "Miso" }]} />;`,
+  'glass-divider': `import GlassDivider from "@/components/ui/GlassDivider";
+export default () => <GlassDivider label="Afternoon" />;`,
+  'glass-textarea': `import GlassTextarea from "@/components/ui/GlassTextarea";
+export default () => <GlassTextarea label="Notes" value="Quiet day." onChange={() => {}} />;`,
+  'fluted-glass': `import FlutedGlass from "@/components/ui/FlutedGlass";
+export default () => <FlutedGlass />;`,
+  'text-loop': `import TextLoop from "@/components/ui/TextLoop";
+export default () => <TextLoop items={["napping", "purring"]} />;`,
+  'text-morph': `import TextMorph from "@/components/ui/TextMorph";
+export default () => <TextMorph>Confirmed</TextMorph>;`,
+  'text-roll': `import TextRoll from "@/components/ui/TextRoll";
+export default () => <TextRoll text="Quiet craft" />;`,
+  'text-shimmer': `import TextShimmer from "@/components/ui/TextShimmer";
+export default () => <TextShimmer>Loading…</TextShimmer>;`,
+  'spinning-text': `import SpinningText from "@/components/ui/SpinningText";
+export default () => <SpinningText text="FLAWIK LIBRARY — " />;`,
+  'border-trail': `import BorderTrail from "@/components/ui/BorderTrail";
+export default () => <BorderTrail>Card content</BorderTrail>;`,
+  'glow-effect': `import GlowEffect from "@/components/ui/GlowEffect";
+export default () => <GlowEffect>Card content</GlowEffect>;`,
+  'animated-group': `import AnimatedGroup from "@/components/ui/AnimatedGroup";
+export default () => <AnimatedGroup preset="slide"><div>A</div><div>B</div></AnimatedGroup>;`,
+  'transition-panel': `import TransitionPanel from "@/components/ui/TransitionPanel";
+export default () => <TransitionPanel activeIndex={0} panels={[<div>One</div>, <div>Two</div>]} />;`,
+  'dynamic-toolbar': `import DynamicToolbar from "@/components/ui/DynamicToolbar";
+export default () => <DynamicToolbar />;`,
+  'orbiting-circles': `import OrbitingCircles from "@/components/ui/OrbitingCircles";
+export default () => <OrbitingCircles center={<span>●</span>} inner={[<span>A</span>]} />;`,
+  'meteors': `import Meteors from "@/components/ui/Meteors";
+export default () => <div className="relative h-48 overflow-hidden"><Meteors count={12} /></div>;`,
+  'flickering-grid': `import FlickeringGrid from "@/components/ui/FlickeringGrid";
+export default () => <div className="h-48"><FlickeringGrid /></div>;`,
+  'retro-grid': `import RetroGrid from "@/components/ui/RetroGrid";
+export default () => <div className="relative h-48 overflow-hidden"><RetroGrid /></div>;`,
+  'ripple-field': `import RippleField from "@/components/ui/RippleField";
+export default () => <div className="relative h-48 overflow-hidden"><RippleField /></div>;`,
+  'typing-animation': `import TypingAnimation from "@/components/ui/TypingAnimation";
+export default () => <TypingAnimation text="Hello world." />;`,
+  'word-rotate': `import WordRotate from "@/components/ui/WordRotate";
+export default () => <WordRotate words={["Nap", "Play", "Sleep"]} />;`,
+  'avatar-circles': `import AvatarCircles from "@/components/ui/AvatarCircles";
+export default () => <AvatarCircles items={[{ name: "Miso", initials: "MI" }]} extraCount={4} />;`,
+  'bento-grid': `import BentoGrid from "@/components/ui/BentoGrid";
+export default () => <BentoGrid items={[{ title: "Notes", body: "Quiet.", wide: true }]} />;`,
+  'file-tree': `import FileTree from "@/components/ui/FileTree";
+export default () => <FileTree nodes={[{ name: "cats", children: [{ name: "Miso.md" }] }]} />;`,
+  'dynamic-island': `import DynamicIsland from "@/components/ui/DynamicIsland";
+export default () => <DynamicIsland />;`,
+  'choice-poll': `import ChoicePoll from "@/components/ui/ChoicePoll";
+export default () => <ChoicePoll options={[{ label: "Box", votes: 12 }, { label: "Rug", votes: 8 }]} />;`,
+  'sortable-list': `import SortableList from "@/components/ui/SortableList";
+export default () => <SortableList initialItems={[{ id: "1", label: "Feed cat" }]} />;`,
+  'lightboard': `import Lightboard from "@/components/ui/Lightboard";
+export default () => <Lightboard />;`,
+  'prompt-composer': `import PromptComposer from "@/components/ui/PromptComposer";
+export default () => <PromptComposer />;`,
+  'pulsating-button': `import PulsatingButton from "@/components/ui/PulsatingButton";
+export default () => <PulsatingButton>Start</PulsatingButton>;`,
+  'animated-list': `import AnimatedList from "@/components/ui/AnimatedList";
+export default () => <AnimatedList items={[{ id: 1, title: "Alert", meta: "Now", time: "14:00" }]} />;`,
+  'hold-button': `import HoldButton from "@/components/ui/HoldButton";
+export default () => <HoldButton />;`,
+  'undo-button': `import UndoButton from "@/components/ui/UndoButton";
+export default () => <UndoButton />;`,
+  'save-button': `import SaveButton from "@/components/ui/SaveButton";
+export default () => <SaveButton />;`,
+  'signature-pad': `import SignaturePad from "@/components/ui/SignaturePad";
+export default () => <SignaturePad />;`,
+  'detent-dial': `import DetentDial from "@/components/ui/DetentDial";
+export default () => <DetentDial />;`,
+  'spoiler-text': `import SpoilerText from "@/components/ui/SpoilerText";
+export default () => <SpoilerText>Hidden text.</SpoilerText>;`,
+  'card-stack': `import CardStack from "@/components/ui/CardStack";
+export default () => <CardStack initialCards={[{ id: 1, tag: "01", title: "Miso", body: "Tabby" }]} />;`,
+  'card-flip': `import CardFlip from "@/components/ui/CardFlip";
+export default () => <CardFlip front={<span>Front</span>} back={<span>Back</span>} />;`,
+  'kanban-board': `import KanbanBoard from "@/components/ui/KanbanBoard";
+export default () => <KanbanBoard initialTasks={[{ id: 1, title: "Feed cat", col: 0 }]} />;`,
+  'contribution-graph': `import ContributionGraph from "@/components/ui/ContributionGraph";
+export default () => <ContributionGraph weeks={12} />;`,
+  'mini-calendar': `import MiniCalendar from "@/components/ui/MiniCalendar";
+export default () => <MiniCalendar />;`,
+  'qr-code-card': `import QrCodeCard from "@/components/ui/QrCodeCard";
+export default () => <QrCodeCard seed="flawik" label="flawik.ui" />;`,
+  'dropzone': `import Dropzone from "@/components/ui/Dropzone";
+export default () => <Dropzone />;`,
+  'choicebox': `import Choicebox from "@/components/ui/Choicebox";
+export default () => <Choicebox options={[{ id: "a", title: "Morning", desc: "Windowsill" }]} />;`,
+  'tag-picker': `import TagPicker from "@/components/ui/TagPicker";
+export default () => <TagPicker available={["Tabby", "Calm"]} />;`,
+  'shooting-stars': `import ShootingStars from "@/components/ui/ShootingStars";
+export default () => <div className="relative h-48 overflow-hidden"><ShootingStars /></div>;`,
+  'ai-tool-approval': `import AiToolApproval from "@/components/ui/AiToolApproval";
+export default () => <AiToolApproval />;`,
+  'agent-ring': `import AgentRing from "@/components/ui/AgentRing";
+export default () => <AgentRing />;`,
+  'voice-bloom': `import VoiceBloom from "@/components/ui/VoiceBloom";
+export default () => <VoiceBloom />;`,
+  'ai-citations': `import AiCitations from "@/components/ui/AiCitations";
+export default () => <AiCitations answer="Calm rest." sources={[{ id: 1, title: "Guide", note: "Note." }]} />;`,
+  'docs-callout': `import DocsCallout from "@/components/ui/DocsCallout";
+export default () => <DocsCallout>Tip text.</DocsCallout>;`,
+  'docs-steps': `import DocsSteps from "@/components/ui/DocsSteps";
+export default () => <DocsSteps steps={[{ title: "Step 1", body: "Start." }]} />;`,
+  'docs-type-table': `import DocsTypeTable from "@/components/ui/DocsTypeTable";
+export default () => <DocsTypeTable rows={[{ name: "size", type: "string", defaultVal: "'md'" }]} />;`,
+  'pricing-toggle': `import PricingToggle from "@/components/ui/PricingToggle";
+export default () => <PricingToggle />;`,
+  'motion-accordion': `import MotionAccordion from "@/components/ui/MotionAccordion";
+export default () => <MotionAccordion items={[{ id: "a", title: "Question", body: "Answer." }]} />;`,
+  'animated-background': `import AnimatedBackground from "@/components/ui/AnimatedBackground";
+export default () => <AnimatedBackground items={[{ id: "a", label: "Overview" }, { id: "b", label: "Naps" }]} />;`,
+  'animated-number': `import AnimatedNumber from "@/components/ui/AnimatedNumber";
+export default () => <AnimatedNumber value={1248} />;`,
+  'motion-carousel': `import MotionCarousel from "@/components/ui/MotionCarousel";
+export default () => <MotionCarousel slides={[{ id: "1", kicker: "01", title: "Slide", body: "Details." }]} />;`,
+  'custom-cursor': `import CustomCursor from "@/components/ui/CustomCursor";
+export default () => <CustomCursor label="Miso"><div className="p-10">Hover here</div></CustomCursor>;`,
+  'motion-dialog': `import MotionDialog from "@/components/ui/MotionDialog";
+export default () => <MotionDialog triggerLabel="Open" title="Report" description="Summary." />;`,
+  'motion-disclosure': `import MotionDisclosure from "@/components/ui/MotionDisclosure";
+export default () => <MotionDisclosure label="Details">Checklist copy.</MotionDisclosure>;`,
+  'in-view-reveal': `import InViewReveal from "@/components/ui/InViewReveal";
+export default () => <InViewReveal><div>Revealed card</div></InViewReveal>;`,
+  'infinite-slider': `import InfiniteSlider from "@/components/ui/InfiniteSlider";
+export default () => <InfiniteSlider items={["Miso", "Nori", "Biscuit"]} />;`,
+  'magnetic-wrap': `import MagneticWrap from "@/components/ui/MagneticWrap";
+export default () => <MagneticWrap><button>Hover me</button></MagneticWrap>;`,
+  'morphing-popover': `import MorphingPopover from "@/components/ui/MorphingPopover";
+export default () => <MorphingPopover triggerLabel="Add note" />;`,
+  'progressive-blur': `import ProgressiveBlur from "@/components/ui/ProgressiveBlur";
+export default () => <div className="relative h-24"><ProgressiveBlur className="h-full w-full" /></div>;`,
+  'scroll-progress-bar': `import ScrollProgressBar from "@/components/ui/ScrollProgressBar";
+export default () => <ScrollProgressBar containerRef={ref} />;`,
+  'sliding-number': `import SlidingNumber from "@/components/ui/SlidingNumber";
+export default () => <SlidingNumber value={42} />;`,
+  'spotlight-lens': `import SpotlightLens from "@/components/ui/SpotlightLens";
+export default () => <SpotlightLens className="p-6">Move pointer</SpotlightLens>;`,
+  'text-effect': `import TextEffect from "@/components/ui/TextEffect";
+export default () => <TextEffect text="Quiet paws across the floor" />;`,
+  'text-scramble': `import TextScramble from "@/components/ui/TextScramble";
+export default () => <TextScramble text="FLAWIK SYSTEM" />;`,
+  'text-shimmer-wave': `import TextShimmerWave from "@/components/ui/TextShimmerWave";
+export default () => <TextShimmerWave>Indexing...</TextShimmerWave>;`,
+  'tilt-panel': `import TiltPanel from "@/components/ui/TiltPanel";
+export default () => <TiltPanel className="p-6 rounded-2xl border">Tilt card</TiltPanel>;`,
+  'expandable-toolbar': `import ExpandableToolbar from "@/components/ui/ExpandableToolbar";
+export default () => <ExpandableToolbar />;`,
 };
 
 export function getComponentUsage(slug) {

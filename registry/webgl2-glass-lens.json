@@ -1,0 +1,12 @@
+{
+  "name": "webgl2-glass-lens",
+  "category": "liquid-glass",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/Webgl2GlassLens.jsx",
+      "target": "Webgl2GlassLens.jsx"
+    }
+  ]
+}

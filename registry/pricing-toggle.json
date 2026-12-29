@@ -1,0 +1,14 @@
+{
+  "name": "pricing-toggle",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/PricingToggle.jsx",
+      "target": "PricingToggle.jsx"
+    }
+  ]
+}

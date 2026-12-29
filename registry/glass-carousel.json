@@ -1,0 +1,15 @@
+{
+  "name": "glass-carousel",
+  "category": "liquid-glass",
+  "npmDependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/GlassCarousel.jsx",
+      "target": "GlassCarousel.jsx"
+    }
+  ]
+}

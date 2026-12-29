@@ -1,6 +1,7 @@
 # Exclude huge local-only root directories from Vercel CLI uploads
 /vendor-sources
 /icons-d2
+/mcp
 /node_modules
 /dist
 /dist-ssr

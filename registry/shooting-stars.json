@@ -1,0 +1,14 @@
+{
+  "name": "shooting-stars",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ShootingStars.jsx",
+      "target": "ShootingStars.jsx"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "retro-grid",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RetroGrid.jsx",
+      "target": "RetroGrid.jsx"
+    }
+  ]
+}

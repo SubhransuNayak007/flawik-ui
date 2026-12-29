@@ -1,0 +1,12 @@
+{
+  "name": "spoiler-text",
+  "category": "text-effects",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SpoilerText.jsx",
+      "target": "SpoilerText.jsx"
+    }
+  ]
+}

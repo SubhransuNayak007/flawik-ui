@@ -1,0 +1,14 @@
+{
+  "name": "animated-group",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimatedGroup.jsx",
+      "target": "AnimatedGroup.jsx"
+    }
+  ]
+}

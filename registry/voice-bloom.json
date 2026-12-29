@@ -1,0 +1,14 @@
+{
+  "name": "voice-bloom",
+  "category": "ai-ui",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/VoiceBloom.jsx",
+      "target": "VoiceBloom.jsx"
+    }
+  ]
+}

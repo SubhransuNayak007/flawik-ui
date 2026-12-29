@@ -1,0 +1,14 @@
+{
+  "name": "kanban-board",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KanbanBoard.jsx",
+      "target": "KanbanBoard.jsx"
+    }
+  ]
+}

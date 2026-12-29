@@ -1,0 +1,14 @@
+{
+  "name": "glass-tooltip",
+  "category": "liquid-glass",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/GlassTooltip.jsx",
+      "target": "GlassTooltip.jsx"
+    }
+  ]
+}

@@ -10,11 +10,11 @@ import {
   Github,
   Layers,
   LayoutGrid,
-  MousePointerClick,
+  Moon,
   Search,
   Shapes,
   Sparkles,
-  Terminal,
+  Sun,
 } from 'lucide-react';
 
 import '../styles/flawik-home.css';
@@ -22,6 +22,12 @@ import '../styles/flawik-home.css';
 import { categories } from '../components/docsRegistry';
 import { COMPONENT_COUNT, ICON_COUNT, ICON_SET_COUNT, ICON_STYLE_COUNT, REPO_URL } from '../components/landing/galleryData';
 import { loadManifest, loadShard, prefetchComponentsWorkspace, prefetchIconsWorkspace } from '../components/icons/iconCache';
+import MacCursor from '../components/landing/MacCursor';
+import MobileGlassNav from '../components/landing/MobileGlassNav';
+import HeroUiShowcase from '../components/landing/HeroUiShowcase';
+import AgentDemo from '../components/landing/AgentDemo';
+import { DitherFooter } from '../components/landing/DitherFooter';
+import { getSiteTheme, setSiteTheme, SITE_THEME_EVENT } from '../lib/siteTheme';
 import { applyMeta, homeMeta } from '../lib/pageMeta';
 
 const HTML_ELEMENT_COUNT = 3144;
@@ -125,112 +131,6 @@ const FEATURES = [
   },
 ];
 
-const AGENT_PLATFORMS = [
-  'React 19', 'Next.js', 'Vite', 'Tailwind v4', 'Vue', 'Svelte', 'Angular', 'SwiftUI', 'Flutter', 'Android',
-];
-
-const AGENT_DEMOS = [
-  {
-    id: 'segmented',
-    label: 'Segmented control',
-    prompt: 'Add a spring-animated segmented control to switch workspace views.',
-    cmd: 'npx flawik add segmented-control',
-    file: 'SegmentedControl.tsx',
-    note: 'Copied to src/components/ui/SegmentedControl.tsx with framer-motion spring indicator.',
-    code: [
-      { kind: 'kw', text: 'import ' },
-      { kind: 'plain', text: 'SegmentedControl ' },
-      { kind: 'kw', text: 'from ' },
-      { kind: 'str', text: '"@/components/ui/SegmentedControl"' },
-      { kind: 'plain', text: '\n\n' },
-      { kind: 'kw', text: 'export function ' },
-      { kind: 'fn', text: 'ViewToggle' },
-      { kind: 'plain', text: '() {\n  ' },
-      { kind: 'kw', text: 'return ' },
-      { kind: 'plain', text: '<SegmentedControl ' },
-      { kind: 'pk', text: 'options' },
-      { kind: 'plain', text: '={[ ' },
-      { kind: 'str', text: '"Elements"' },
-      { kind: 'plain', text: ', ' },
-      { kind: 'str', text: '"Icons"' },
-      { kind: 'plain', text: ' ]} />\n}' },
-    ],
-  },
-  {
-    id: 'beam',
-    label: 'Border beam button',
-    prompt: 'Add a monochrome pill CTA button with an orbiting blue beam rim.',
-    cmd: 'npx flawik add border-beam-button',
-    file: 'BorderBeamButton.tsx',
-    note: 'Uses a pure CSS conic-gradient ring animated on the GPU compositor.',
-    code: [
-      { kind: 'kw', text: 'import ' },
-      { kind: 'plain', text: 'BorderBeamButton ' },
-      { kind: 'kw', text: 'from ' },
-      { kind: 'str', text: '"@/components/ui/BorderBeamButton"' },
-      { kind: 'plain', text: '\n\n' },
-      { kind: 'kw', text: 'export function ' },
-      { kind: 'fn', text: 'HeroCTA' },
-      { kind: 'plain', text: '() {\n  ' },
-      { kind: 'kw', text: 'return ' },
-      { kind: 'plain', text: '<BorderBeamButton>' },
-      { kind: 'str', text: 'Inspect component' },
-      { kind: 'plain', text: '</BorderBeamButton>\n}' },
-    ],
-  },
-  {
-    id: 'switch',
-    label: '3D power switch',
-    prompt: 'Give me the pure HTML & CSS 3D power toggle with zero JavaScript.',
-    cmd: 'Open /components/u-toggles-3d-power-switch',
-    file: 'power-switch.html',
-    note: 'Runs natively with :checked and smooth cubic-bezier transitions.',
-    code: [
-      { kind: 'plain', text: '<label ' },
-      { kind: 'pk', text: 'class' },
-      { kind: 'plain', text: '=' },
-      { kind: 'str', text: '"switch"' },
-      { kind: 'plain', text: '>\n  <input ' },
-      { kind: 'pk', text: 'role' },
-      { kind: 'plain', text: '=' },
-      { kind: 'str', text: '"switch"' },
-      { kind: 'plain', text: ' ' },
-      { kind: 'pk', text: 'type' },
-      { kind: 'plain', text: '=' },
-      { kind: 'str', text: '"checkbox"' },
-      { kind: 'plain', text: ' />\n  <span ' },
-      { kind: 'pk', text: 'class' },
-      { kind: 'plain', text: '=' },
-      { kind: 'str', text: '"switch__bg"' },
-      { kind: 'plain', text: ' />\n</label>' },
-    ],
-  },
-  {
-    id: 'icon',
-    label: 'Solar bell icon',
-    prompt: 'Copy a Solar Linear bell icon as React TSX at 24px with stroke 1.5.',
-    cmd: 'Open /icons → Solar → Linear → bell',
-    file: 'Bell.tsx',
-    note: 'Includes SVG, React, Vue, Svelte, Angular, SwiftUI, Flutter, Android & Markdown.',
-    code: [
-      { kind: 'kw', text: 'import ' },
-      { kind: 'plain', text: '{ Bell } ' },
-      { kind: 'kw', text: 'from ' },
-      { kind: 'str', text: '"@flawik/icons-react"' },
-      { kind: 'plain', text: '\n\n' },
-      { kind: 'kw', text: 'export function ' },
-      { kind: 'fn', text: 'Notice' },
-      { kind: 'plain', text: '() {\n  ' },
-      { kind: 'kw', text: 'return ' },
-      { kind: 'plain', text: '<Bell ' },
-      { kind: 'pk', text: 'size' },
-      { kind: 'plain', text: '={24} ' },
-      { kind: 'pk', text: 'strokeWidth' },
-      { kind: 'plain', text: '={1.5} />\n}' },
-    ],
-  },
-];
-
 const CLI_TABS = [
   { id: 'npx', label: 'npx', cmd: 'npx flawik add segmented-control', note: 'Copies the component file, sibling CSS, and prints required packages.' },
   { id: 'pnpm', label: 'pnpm', cmd: 'pnpm dlx flawik add liquid-todo', note: 'Works seamlessly in pnpm workspaces with zero global install.' },
@@ -249,17 +149,35 @@ const SOLAR_STYLES_ORDER = [
   { id: 'bold-duotone', label: 'Bold Dual' },
 ];
 
+const FOOTER_LINKS = [
+  { label: 'UI Elements', to: '/components' },
+  { label: 'Icons', to: '/icons' },
+  { label: 'Docs', to: '/components/documentation' },
+  { label: 'Attributions', to: '/attributions' },
+  { label: 'GitHub', href: REPO_URL },
+];
+
 function CopyBtn({ text, label = 'Copy code' }) {
   const [ok, setOk] = useState(false);
   const onCopy = () => {
     navigator.clipboard?.writeText(text).then(() => {
       setOk(true);
-      setTimeout(() => setOk(false), 1400);
+      window.setTimeout(() => setOk(false), 1400);
     }).catch(() => {});
   };
   return (
-    <button type="button" onClick={onCopy} aria-label={label} title={label} className="flw-copy-icon">
-      {ok ? <Check size={15} color="#75ffd3" /> : <Copy size={15} />}
+    <button
+      type="button"
+      onClick={onCopy}
+      aria-label={ok ? 'Copied' : label}
+      title={ok ? 'Copied' : label}
+      className="flw-copy-icon"
+      data-copied={ok ? 'true' : 'false'}
+    >
+      <span className="flw-copy-swap">
+        <Copy size={15} className="flw-copy-glyph flw-copy-glyph--a" aria-hidden="true" />
+        <Check size={15} className="flw-copy-glyph flw-copy-glyph--b" aria-hidden="true" />
+      </span>
     </button>
   );
 }
@@ -300,7 +218,7 @@ function LiveSolarShowcase() {
     const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">${icon.body}</svg>`;
     navigator.clipboard?.writeText(svg).then(() => {
       setCopiedIcon(icon.name);
-      setTimeout(() => setCopiedIcon(''), 1200);
+      window.setTimeout(() => setCopiedIcon(''), 1200);
     }).catch(() => {});
   };
 
@@ -357,24 +275,56 @@ function LiveSolarShowcase() {
 }
 
 export function LandingPage() {
-  const [demoId, setDemoId] = useState(AGENT_DEMOS[0].id);
+  const [theme, setTheme] = useState(() => {
+    if (typeof window === 'undefined') return 'dark';
+    try {
+      const stored = localStorage.getItem('flawik-theme');
+      if (stored === 'light' || stored === 'dark') return stored;
+    } catch {
+      // ignore
+    }
+    return 'dark';
+  });
   const [cliId, setCliId] = useState(CLI_TABS[0].id);
 
   useEffect(() => applyMeta(homeMeta(COMPONENT_COUNT, ICON_COUNT)), []);
 
-  const demo = AGENT_DEMOS.find((d) => d.id === demoId) || AGENT_DEMOS[0];
-  const cli = CLI_TABS.find((t) => t.id === cliId) || CLI_TABS[0];
+  useEffect(() => {
+    const onTheme = (e) => {
+      if (e.detail?.theme === 'light' || e.detail?.theme === 'dark') {
+        setTheme(e.detail.theme);
+      }
+    };
+    window.addEventListener(SITE_THEME_EVENT, onTheme);
+    return () => window.removeEventListener(SITE_THEME_EVENT, onTheme);
+  }, []);
 
+  const handleToggleTheme = () => {
+    const current = theme === 'light' || theme === 'dark' ? theme : getSiteTheme();
+    const next = current === 'dark' ? 'light' : 'dark';
+    setTheme(next);
+    setSiteTheme(next);
+  };
+
+  const isLight = theme === 'light';
+  const logoSrc = isLight ? '/logos/flawik-mark.svg' : '/logos/flawik-mark-light.svg';
+  const cli = CLI_TABS.find((t) => t.id === cliId) || CLI_TABS[0];
   const categoryCount = categories.length;
 
   return (
-    <div className="flw-home">
-      {/* ── Top Header ── */}
+    <div className="flw-home" data-theme={isLight ? 'light' : 'dark'}>
+      {/* Desktop-only spring physics cursor (strictly absent on mobile & touch) */}
+      <MacCursor light={isLight} />
+
+      {/* Mobile-only floating frosted-glass pill navigation (< 768px) */}
+      <MobileGlassNav isLight={isLight} logoSrc={logoSrc} onToggleTheme={handleToggleTheme} />
+
+      {/* Desktop Top Header (>= 768px) */}
       <header className="flw-nav">
         <div className="flw-home-shell flw-nav-inner">
           <Link to="/" className="flw-brand" aria-label="Flawik home">
-            <img src="/logos/White-Butterfly.svg" alt="" className="flw-brand-mark" />
-            <span className="flw-brand-text">flawik</span>
+            <img src={logoSrc} alt="" className="flw-brand-mark" />
+            <span className="flw-brand-text">Flawik</span>
           </Link>
 
           <nav aria-label="Primary" className="flw-nav-links">
@@ -387,15 +337,24 @@ export function LandingPage() {
             <Link to="/icons/animated" onPointerEnter={prefetchIconsWorkspace} className="flw-nav-link">
               Animated
             </Link>
-            <Link to="/components/documentation" className="flw-nav-link flw-nav-link--sm-up">
+            <Link to="/components/documentation" className="flw-nav-link">
               Docs
             </Link>
-            <Link to="/attributions" className="flw-nav-link hidden sm:inline">
+            <Link to="/attributions" className="flw-nav-link">
               License
             </Link>
           </nav>
 
           <div className="flw-nav-right">
+            <button
+              type="button"
+              onClick={handleToggleTheme}
+              aria-label={`Switch to ${isLight ? 'dark' : 'light'} theme`}
+              title={`Switch to ${isLight ? 'dark' : 'light'} theme`}
+              className="flw-theme-btn"
+            >
+              {isLight ? <Moon size={15} /> : <Sun size={15} />}
+            </button>
             <a
               href={REPO_URL}
               target="_blank"
@@ -414,7 +373,7 @@ export function LandingPage() {
       </header>
 
       <main className="flw-home-shell flw-main">
-        {/* ── 1. Hero ── */}
+        {/* ── 1. Hero + Live Interactive UI Elements Showcase ── */}
         <section className="flw-hero">
           <span className="flw-announce">
             {ICON_SET_COUNT} icon sets, {ICON_COUNT.toLocaleString()} icons, {TOTAL_UI_ELEMENTS.toLocaleString()} UI elements
@@ -445,6 +404,8 @@ export function LandingPage() {
               Browse icons
             </Link>
           </div>
+
+          <HeroUiShowcase isLight={isLight} onToggleTheme={handleToggleTheme} />
         </section>
 
         {/* ── 2. Four Tall Sidebar Mockups ── */}
@@ -457,24 +418,22 @@ export function LandingPage() {
                   <span className="flw-mockup-badge" aria-hidden="true">
                     <BadgeIcon size={15} />
                   </span>
-                  <span style={{ fontSize: 13.5, fontWeight: 600 }}>{sb.name}</span>
+                  <span className="flw-mockup-name">{sb.name}</span>
                 </div>
                 <div className="flw-mockup-search">
-                  <span style={{ display: 'inline-flex', alignItems: 'center', gap: 6 }}>
+                  <span className="flw-mockup-search-label">
                     <Search size={12} aria-hidden="true" />
                     {sb.search}
                   </span>
-                  <span style={{ fontFamily: 'var(--fh-mono)', fontSize: 10 }}>⌘K</span>
+                  <span className="flw-mockup-kbd">⌘K</span>
                 </div>
-                <div style={{ display: 'flex', flexDirection: 'column', gap: 2 }}>
+                <div className="flw-mockup-list">
                   {sb.items.map((it) => (
                     <div
                       key={it.label}
                       className={`flw-mockup-item ${it.active ? 'flw-mockup-item--active' : ''}`}
                     >
-                      <span style={{ overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
-                        {it.label}
-                      </span>
+                      <span className="flw-mockup-item-label">{it.label}</span>
                       {it.count !== undefined && (
                         <span className="flw-mockup-count">{it.count}</span>
                       )}
@@ -524,105 +483,11 @@ export function LandingPage() {
           ))}
         </section>
 
-        {/* ── 6. Interactive Coding Agent Demo ── */}
-        <section aria-label="Works with your stack and coding agent" style={{ display: 'flex', flexDirection: 'column', gap: 28 }}>
-          <div className="flw-section-head">
-            <h2 className="flw-h2">Works with your coding agent</h2>
-            <p className="flw-section-sub">
-              Pick a prompt, inspect the CLI command or source snippet, and drop it straight into your project.
-            </p>
-          </div>
-
-          <ul aria-label="Supported frameworks" className="flw-stack-row">
-            {AGENT_PLATFORMS.map((name) => (
-              <li key={name} className="flw-stack-chip">{name}</li>
-            ))}
-          </ul>
-
-          <div className="flw-agent-box">
-            <div className="flw-agent-inner">
-              <p style={{ margin: 0, fontSize: 13.5, color: 'var(--fh-ink-80)' }}>
-                {demo.prompt}
-              </p>
-
-              <div className="flw-card" style={{ marginTop: 14, overflow: 'hidden', background: '#111114' }}>
-                <div className="flw-term-head">
-                  <span style={{ display: 'inline-flex', alignItems: 'center', gap: 7 }}>
-                    <Terminal size={13} aria-hidden="true" />
-                    terminal
-                  </span>
-                  <CopyBtn text={demo.cmd} label="Copy command" />
-                </div>
-                <div className="flw-etched-rule" />
-                <pre className="flw-term-pre">
-                  <span className="flw-syn-mint">$ </span>
-                  {demo.cmd}
-                </pre>
-              </div>
-
-              <p style={{ margin: '12px 0 10px', fontSize: 12.5, color: 'var(--fh-ink-50)' }}>
-                {demo.note}
-              </p>
-
-              <div className="flw-card" style={{ overflow: 'hidden', background: '#111114' }}>
-                <div className="flw-term-head">
-                  <span>{demo.file}</span>
-                  <CopyBtn text={demo.code.map((p) => p.text).join('')} label="Copy snippet" />
-                </div>
-                <div className="flw-etched-rule" />
-                <pre className="flw-term-pre">
-                  {demo.code.map((tok, i) => (
-                    <span
-                      key={i}
-                      className={
-                        tok.kind === 'kw'
-                          ? 'flw-syn-violet'
-                          : tok.kind === 'str'
-                            ? 'flw-syn-mint'
-                            : tok.kind === 'pk'
-                              ? 'flw-syn-pink'
-                              : undefined
-                      }
-                    >
-                      {tok.text}
-                    </span>
-                  ))}
-                </pre>
-              </div>
-            </div>
-
-            <div className="flw-prompt-frame">
-              <div className="flw-prompt-surface">
-                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 12 }}>
-                  <span style={{ fontSize: 14, color: 'var(--fh-ink-35)' }}>Ask your agent</span>
-                  <span
-                    aria-hidden="true"
-                    className="flw-btn-primary"
-                    style={{ width: 28, height: 28, borderRadius: 7, display: 'grid', placeItems: 'center' }}
-                  >
-                    <MousePointerClick size={14} />
-                  </span>
-                </div>
-                <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
-                  {AGENT_DEMOS.map((item) => (
-                    <button
-                      key={item.id}
-                      type="button"
-                      aria-pressed={item.id === demoId}
-                      onClick={() => setDemoId(item.id)}
-                      className="flw-chip"
-                    >
-                      {item.label}
-                    </button>
-                  ))}
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
+        {/* ── 6. Premium Interactive Coding Agent Demo ── */}
+        <AgentDemo />
 
         {/* ── 7. Add With One Command ── */}
-        <section aria-label="Install via CLI" style={{ display: 'flex', flexDirection: 'column', gap: 24 }}>
+        <section aria-label="Install via CLI" className="flw-cli-section">
           <div className="flw-section-head">
             <h2 className="flw-h2">Add components in one command</h2>
             <p className="flw-section-sub">
@@ -630,9 +495,9 @@ export function LandingPage() {
             </p>
           </div>
 
-          <div className="flw-card" style={{ paddingTop: 14, overflow: 'hidden' }}>
-            <div style={{ paddingInline: 20, paddingBottom: 14, overflowX: 'auto' }}>
-              <div role="tablist" aria-label="Package runner" className="flw-tab-well" style={{ width: 'fit-content' }}>
+          <div className="flw-card flw-cli-card">
+            <div className="flw-cli-tabs">
+              <div role="tablist" aria-label="Package runner" className="flw-tab-well">
                 {CLI_TABS.map((t) => (
                   <button
                     key={t.id}
@@ -650,7 +515,7 @@ export function LandingPage() {
 
             <div className="flw-term">
               <div className="flw-term-head">
-                <span>terminal</span>
+                <span className="flw-term-title">Terminal</span>
                 <CopyBtn text={cli.cmd} label="Copy install command" />
               </div>
               <div className="flw-etched-rule" />
@@ -660,7 +525,7 @@ export function LandingPage() {
               </pre>
             </div>
 
-            <p style={{ margin: 0, padding: '14px 20px', fontSize: 13, lineHeight: 1.5, color: 'var(--fh-ink-50)' }}>
+            <p className="flw-cli-note">
               {cli.note} Browse slugs at <code className="flw-inline-code">/components</code>.
             </p>
           </div>
@@ -676,7 +541,7 @@ export function LandingPage() {
         </section>
 
         {/* ── 8. Flanked Divider + 2-Up Workspace Cards ── */}
-        <section aria-label="Explore Flawik workspaces" style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
+        <section aria-label="Explore Flawik workspaces" className="flw-promo-section">
           <div className="flw-flanked">
             <span className="flw-flanked-line" aria-hidden="true" />
             <span className="flw-flanked-label">Two focused workspaces</span>
@@ -685,35 +550,31 @@ export function LandingPage() {
 
           <div className="flw-promo-grid">
             <Link to="/components" onPointerEnter={prefetchComponentsWorkspace} className="flw-promo-card">
-              <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
+              <div className="flw-promo-head">
                 <span className="flw-gloss-badge" aria-hidden="true">
                   <Boxes size={18} />
                 </span>
-                <h3 style={{ margin: 0, fontSize: 20, fontWeight: 600, letterSpacing: '-0.02em' }}>
-                  UI Elements
-                </h3>
+                <h3>UI Elements</h3>
               </div>
-              <p style={{ margin: 0, fontSize: 14, lineHeight: 1.6, color: 'var(--fh-ink-55)' }}>
+              <p>
                 {COMPONENT_COUNT} animated React components across {categoryCount} categories, plus {HTML_ELEMENT_COUNT.toLocaleString()} pure HTML &amp; CSS buttons, loaders, cards, and switches.
               </p>
-              <span style={{ display: 'inline-flex', alignItems: 'center', gap: 6, fontSize: 14, fontWeight: 600, color: 'var(--fh-ink)' }}>
+              <span className="flw-promo-cta">
                 Explore /components <ArrowRight size={14} aria-hidden="true" />
               </span>
             </Link>
 
             <Link to="/icons" onPointerEnter={prefetchIconsWorkspace} className="flw-promo-card">
-              <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
+              <div className="flw-promo-head">
                 <span className="flw-gloss-badge" aria-hidden="true">
                   <Shapes size={18} />
                 </span>
-                <h3 style={{ margin: 0, fontSize: 20, fontWeight: 600, letterSpacing: '-0.02em' }}>
-                  Icons
-                </h3>
+                <h3>Icons</h3>
               </div>
-              <p style={{ margin: 0, fontSize: 14, lineHeight: 1.6, color: 'var(--fh-ink-55)' }}>
+              <p>
                 {ICON_COUNT.toLocaleString()} icons across {ICON_SET_COUNT} open-source sets and {ICON_STYLE_COUNT} styles, with live size, stroke, color controls, and 11-platform snippets.
               </p>
-              <span style={{ display: 'inline-flex', alignItems: 'center', gap: 6, fontSize: 14, fontWeight: 600, color: 'var(--fh-ink)' }}>
+              <span className="flw-promo-cta">
                 Explore /icons <ArrowRight size={14} aria-hidden="true" />
               </span>
             </Link>
@@ -721,82 +582,14 @@ export function LandingPage() {
         </section>
       </main>
 
-      {/* ── Footer ── */}
-      <footer className="flw-home-shell flw-footer">
-        <div className="flw-etched-rule" />
-
-        <div className="flw-footer-grid">
-          <div className="flw-footer-col">
-            <h3>UI Elements</h3>
-            <ul>
-              <li><Link to="/components">All elements</Link></li>
-              <li><Link to="/components/marbled-fluid-orb">UI for AI</Link></li>
-              <li><Link to="/components/soft-aurora">Backgrounds</Link></li>
-              <li><Link to="/components/border-beam-button">Buttons</Link></li>
-              <li><Link to="/components/liquid-todo">Cards</Link></li>
-            </ul>
-          </div>
-
-          <div className="flw-footer-col">
-            <h3>HTML &amp; CSS</h3>
-            <ul>
-              <li><Link to="/components?set=u-buttons">Buttons</Link></li>
-              <li><Link to="/components?set=u-loaders">Loaders</Link></li>
-              <li><Link to="/components?set=u-cards">Cards</Link></li>
-              <li><Link to="/components?set=u-toggles">Toggle Switches</Link></li>
-              <li><Link to="/components?set=u-inputs">Inputs</Link></li>
-            </ul>
-          </div>
-
-          <div className="flw-footer-col">
-            <h3>Icon Sets</h3>
-            <ul>
-              <li><Link to="/icons">Solar (10,157)</Link></li>
-              <li><Link to="/icons/phosphor">Phosphor (9,072)</Link></li>
-              <li><Link to="/icons/tabler">Tabler (7,096)</Link></li>
-              <li><Link to="/icons/hugeicons">Hugeicons (6,143)</Link></li>
-              <li><Link to="/icons/lucide">Lucide (2,215)</Link></li>
-            </ul>
-          </div>
-
-          <div className="flw-footer-col">
-            <h3>Reference</h3>
-            <ul>
-              <li><Link to="/components/documentation">Documentation</Link></li>
-              <li><Link to="/icons/animated">Animated icons</Link></li>
-              <li><Link to="/icons/svgl">SVGL Brands</Link></li>
-              <li><Link to="/icons/flag-icons">Flag Icons</Link></li>
-            </ul>
-          </div>
-
-          <div className="flw-footer-col">
-            <h3>Project</h3>
-            <ul>
-              <li><Link to="/attributions">Attributions</Link></li>
-              <li><Link to="/attributions">MIT License</Link></li>
-              <li><a href={REPO_URL} target="_blank" rel="noopener noreferrer">GitHub</a></li>
-            </ul>
-          </div>
-        </div>
-
-        <div className="flw-etched-rule" />
-
-        <div className="flw-footer-meta">
-          <span>© 2026 Flawik — MIT License</span>
-          <span style={{ color: 'var(--fh-ink-50)', fontVariantNumeric: 'tabular-nums' }}>
-            {(TOTAL_UI_ELEMENTS + ICON_COUNT).toLocaleString()} open-source assets
-          </span>
-          <span>Copy source, own it.</span>
-        </div>
-      </footer>
-
-      {/* ── Architectural Dashed Grid Watermark with Flawik Butterfly ── */}
-      <div aria-hidden="true" className="flw-watermark-wrap">
-        <div className="flw-watermark-grid" />
-        <img src="/logos/White-Butterfly.svg" alt="" className="flw-watermark-mark" />
-      </div>
+      {/* ── Rewamp-UI Bayer-Dithered Valley Footer ── */}
+      <DitherFooter
+        word="flawik"
+        legal={`© ${new Date().getFullYear()} Flawik. MIT licensed.`}
+        links={FOOTER_LINKS}
+      />
     </div>
   );
 }
 
-expo
+export default LandingPage;

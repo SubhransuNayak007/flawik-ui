@@ -1,0 +1,14 @@
+{
+  "name": "agent-ring",
+  "category": "ai-ui",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AgentRing.jsx",
+      "target": "AgentRing.jsx"
+    }
+  ]
+}

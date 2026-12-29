@@ -1,0 +1,14 @@
+{
+  "name": "signature-pad",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SignaturePad.jsx",
+      "target": "SignaturePad.jsx"
+    }
+  ]
+}

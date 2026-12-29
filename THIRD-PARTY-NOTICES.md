@@ -62,6 +62,27 @@ SOFTWARE.
 ```
 
 
+## Design Styles & DESIGN.md (`/styles`)
+
+- **Sitepeel DESIGN.md Library** (`https://github.com/Josephbadigar/design-md`, `https://sitepeel.dev`) — **CC BY 4.0** (409 measured `DESIGN.md` style guides across 14 categories; credit required: "Sitepeel (sitepeel.dev)"). Brand names and trademarks belong to their respective owners.
+
+## Liquid Glass, Shaders, Motion Primitives & Animated Icons (Live React Components)
+
+Adapted into Flawik's standalone monochrome + blue token system (`src/components/ui/` — 166 live components total):
+- **Liquid Glass (38 live widgets)**: `bilalgursen/liquid-glass` (MIT), `liquefy-ui/liquefy-ui` (MIT), `rdev/liquid-glass-react` (MIT), `enabled404/prism-liquid-glass` (MIT), `StarKnightt/liquid-glass` (MIT)
+- **3D Shaders**: `ruucm/shadergradient` (`@shadergradient/react`, MIT) — Shader Mesh Gradient
+- **Motion Primitives**: `ibelick/motion-primitives` (MIT) — Morphing Dialog, Image Comparison, Magnetic Dock, Text Loop, Text Morph, Text Roll, Text Shimmer, Spinning Text, Border Trail, Glow Effect, Animated Group, Transition Panel, Dynamic Toolbar
+- **Magic UI**: `magicuidesign/magicui` (MIT) — Orbiting Circles, Meteors, Flickering Grid, Retro Grid, Ripple Field, Typing Animation, Word Rotate, Avatar Circles, Bento Grid, File Tree, Pulsating Button, Animated List
+- **Cult UI**: `nolly-studio/cult-ui` (MIT) — Dynamic Island, Choice Poll, Sortable List, Lightboard, Prompt Composer, Fluted Glass
+- **Kokonut UI**: `kokonut-labs/kokonutui` (MIT) — Hold Button, Undo Button, Save Button, Signature Pad, Detent Dial, Spoiler Text, Card Stack, Card Flip
+- **Kibo UI**: `shadcnblocks/kibo` (MIT) — Kanban Board, Contribution Graph, Mini Calendar, QR Code Card, Dropzone, Choicebox, Tag Picker
+- **Animata**: `codse/animata` (MIT) — Shooting Stars, Card Flip
+- **SmoothUI**: `educlopez/smoothui` (MIT) — AI Tool Approval, AI Citations
+- **Atomic Motion UI**: `michellesijiama/atomicmotion-ui` (MIT) — Agent Ring, Voice Bloom
+- **Fumadocs UI**: `fuma-nama/fumadocs` (MIT) — Docs Callout, Docs Steps, Docs Type Table
+- **21st & startercn**: `serafimcloud/21st` (MIT), `shadcn-labs/startercn` (MIT) — Pricing Toggle
+- **Animated React Icons**: `pqoqubbw/icons` (MIT), `Avijit07x/animateicons` (MIT) — Animated Icon Pack
+
 ## Live Open-Source HTML & CSS Elements (`/components`)
 
 - **Uiverse Galaxy** (`https://github.com/uiverse-io/galaxy`) — MIT License (3,132 quality-filtered pure self-contained HTML & CSS elements across Buttons, Loaders, Cards, Toggle Switches, Inputs, Checkboxes, Forms, Patterns, Radio Buttons, Tooltips, Notifications)

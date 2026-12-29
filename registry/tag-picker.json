@@ -1,0 +1,14 @@
+{
+  "name": "tag-picker",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/TagPicker.jsx",
+      "target": "TagPicker.jsx"
+    }
+  ]
+}

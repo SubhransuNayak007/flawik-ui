@@ -1,0 +1,14 @@
+{
+  "name": "file-tree",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/FileTree.jsx",
+      "target": "FileTree.jsx"
+    }
+  ]
+}
