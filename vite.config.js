@@ -1,32 +1,53 @@
 // perf: vendor chunk splitting for three.js and framer-motion to eliminate blocking main thread
+import { existsSync } from 'node:fs'
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 import { seo } from './scripts/vite-seo.mjs'
 import { clips } from './scripts/vite-clips.mjs'
 
+const hasR2 = Boolean(
+  process.env.R2_ACCOUNT_ID &&
+  process.env.R2_ACCESS_KEY_ID &&
+  process.env.R2_SECRET_ACCESS_KEY &&
+  process.env.R2_BUCKET
+)
+
 // https://vite.dev/config/
-export default defineConfig({
-  plugins: [
-    react(),
-    tailwindcss(),
-    seo(),
-    clips(),
-  ],
-  server: {
-    watch: {
-      ignored: ['**/icons-d2/**', '**/public/icons-data/**', '**/dist/**'],
+export default defineConfig(({ command }) => {
+  // Only request /clips/gallery/* when R2 is configured for production or
+  // local recorded clips exist on disk. Prevents 503/404 console floods when
+  // deploying without R2 credentials while keeping live-component fallbacks.
+  const hasGalleryClips =
+    command === 'serve'
+      ? existsSync('clips/gallery')
+      : hasR2 || existsSync('public/clips/gallery')
+
+  return {
+    define: {
+      __FLAWIK_GALLERY_CLIPS__: JSON.stringify(hasGalleryClips),
     },
-  },
-  build: {
-    rollupOptions: {
-      output: {
-        manualChunks: {
-          'vendor-three': ['three'],
-          'vendor-motion': ['framer-motion'],
-        },
+    plugins: [
+      react(),
+      tailwindcss(),
+      seo(),
+      clips(),
+    ],
+    server: {
+      watch: {
+        ignored: ['**/icons-d2/**', '**/public/icons-data/**', '**/dist/**'],
       },
     },
-    chunkSizeWarningLimit: 650,
-  },
+    build: {
+      rollupOptions: {
+        output: {
+          manualChunks: {
+            'vendor-three': ['three'],
+            'vendor-motion': ['framer-motion'],
+          },
+        },
+      },
+      chunkSizeWarningLimit: 650,
+    },
+  }
 })

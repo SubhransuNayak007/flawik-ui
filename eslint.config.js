@@ -18,7 +18,10 @@ export default defineConfig([
     ],
     plugins: { react },
     languageOptions: {
-      globals: globals.browser,
+      globals: {
+        ...globals.browser,
+        __FLAWIK_GALLERY_CLIPS__: 'readonly',
+      },
       parserOptions: {
         ecmaVersion: 'latest',
         ecmaFeatures: { jsx: true },

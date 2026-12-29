@@ -21,6 +21,8 @@ const GALLERY = {
   light: new Set(manifest.gallery.light),
   dark: new Set(manifest.gallery.dark),
 };
+const GALLERY_CLIPS_AVAILABLE =
+  typeof __FLAWIK_GALLERY_CLIPS__ === 'boolean' ? __FLAWIK_GALLERY_CLIPS__ : false;
 
 /** The landing bento's clip for a component, or null. */
 export function bentoClip(slug) {
@@ -28,8 +30,11 @@ export function bentoClip(slug) {
   return { src: `/clips/bento/${slug}.mp4`, poster: `/clips/bento/${slug}.jpg` };
 }
 
-/** The /components gallery's clip for a component in a theme, or null. */
+/** The /components gallery's clip for a component in a theme, or null.
+ *  Returns null immediately when R2/local gallery clips are absent so cards
+ *  render live instead of firing 503/404 requests. */
 export function galleryClip(slug, theme) {
+  if (!GALLERY_CLIPS_AVAILABLE) return null;
   const t = theme === 'light' ? 'light' : 'dark';
   if (!GALLERY[t].has(slug)) return null;
   return { src: `/clips/gallery/${t}/${slug}.mp4`, poster: `/clips/gallery/${t}/${slug}.jpg` };
