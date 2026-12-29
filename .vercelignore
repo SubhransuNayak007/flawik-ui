@@ -1,0 +1,15 @@
+# Exclude huge local-only root directories from Vercel CLI uploads
+/vendor-sources
+/icons-d2
+/node_modules
+/dist
+/dist-ssr
+/clips
+/.git
+/.vscode
+/.idea
+/.claude
+/.edge_profile
+.env
+.env.*
+!.env.example
