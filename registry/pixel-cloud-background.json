@@ -1,0 +1,22 @@
+{
+  "name": "pixel-cloud-background",
+  "category": "bgs",
+  "npmDependencies": [
+    "three"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/PixelCloudBackgroundShowcase.jsx",
+      "target": "PixelCloudBackgroundShowcase.jsx"
+    },
+    {
+      "source": "src/components/ui/backgrounds/PixelCloud.jsx",
+      "target": "backgrounds/PixelCloud.jsx"
+    },
+    {
+      "source": "src/components/ui/backgrounds/PixelCloud.css",
+      "target": "backgrounds/PixelCloud.css"
+    }
+  ]
+}

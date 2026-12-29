@@ -1,0 +1,12 @@
+{
+  "name": "duration-book-call-button",
+  "category": "buttons",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/DurationBookCallButton.tsx",
+      "target": "DurationBookCallButton.tsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "timeline-reveal",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/TimelineReveal.jsx",
+      "target": "TimelineReveal.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "rolling-counter",
+  "category": "charts",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RollingCounter.jsx",
+      "target": "RollingCounter.jsx"
+    }
+  ]
+}

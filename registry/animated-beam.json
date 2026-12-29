@@ -1,0 +1,14 @@
+{
+  "name": "animated-beam",
+  "category": "ai-ui",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimatedBeam.jsx",
+      "target": "AnimatedBeam.jsx"
+    }
+  ]
+}

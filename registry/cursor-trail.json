@@ -1,0 +1,14 @@
+{
+  "name": "cursor-trail",
+  "category": "ai-ui",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CursorTrail.jsx",
+      "target": "CursorTrail.jsx"
+    }
+  ]
+}

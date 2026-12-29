@@ -1,0 +1,12 @@
+{
+  "name": "segmented-control",
+  "category": "toggles",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SegmentedControl.jsx",
+      "target": "SegmentedControl.jsx"
+    }
+  ]
+}

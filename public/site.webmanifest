@@ -1,0 +1,30 @@
+{
+  "id": "/",
+  "name": "Flawik",
+  "short_name": "Flawik",
+  "description": "71 animated React components, 3,144 pure-MIT HTML & CSS elements, and 53,448 icons across 21 open-source sets.",
+  "categories": ["developer tools", "design", "utilities"],
+  "start_url": "/components",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "/logos/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/logos/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/logos/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

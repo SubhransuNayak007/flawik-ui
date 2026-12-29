@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <!-- Adaptive tab icon switches ink cleanly between light and dark browser chrome.
+       The touch icon is rendered solid onto a #0a0a0a rounded square tile. -->
+  <link rel="icon" type="image/svg+xml" href="/logos/flawik-favicon.svg" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/logos/icon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/logos/icon-180.png" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="application-name" content="Flawik" />
+  <meta name="format-detection" content="telephone=no" />
+  <!-- Every %RW_...% below is filled by scripts/vite-seo.mjs, which also writes
+       a page like this one for each component, icon set, docs, and attributions,
+       with its own title, text and structured data. Titles live in src/lib/pageMeta.js. -->
+  <title>%RW_TITLE%</title>
+  <meta name="description" content="%RW_DESCRIPTION%" />
+  <meta name="author" content="Flawik" />
+  <meta name="robots" content="%RW_ROBOTS%" />
+  <link rel="canonical" href="%RW_URL%" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="alternate" type="text/markdown" title="Plain text for AI tools" href="%RW_MARKDOWN%" />
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)" />
+
+  <meta property="og:type" content="%RW_OG_TYPE%" />
+  <meta property="og:site_name" content="Flawik" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:url" content="%RW_URL%" />
+  <meta property="og:title" content="%RW_TITLE%" />
+  <meta property="og:description" content="%RW_DESCRIPTION%" />
+  <meta property="og:image" content="%RW_IMAGE%" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="%RW_IMAGE_ALT%" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="%RW_TITLE%" />
+  <meta name="twitter:description" content="%RW_DESCRIPTION%" />
+  <meta name="twitter:image" content="%RW_IMAGE%" />
+  <meta name="twitter:image:alt" content="%RW_IMAGE_ALT%" />
+  %RW_JSONLD%
+
+  <!-- Brand typeface is SF Pro (see AGENTS.md). SF Pro is an Apple system
+       font and is not distributable via Google Fonts/CDN, so it cannot be
+       webfont-loaded here — flagging per Agent.md's enforcement note. It is
+       picked up automatically via -apple-system on Mac/iOS/Safari; other
+       platforms fall through to the documented fallback stack only
+       (no Inter or other typefaces mixed in, per Agent.md). -->
+  <!-- Loaded without blocking the first paint: a print stylesheet is fetched
+       at low priority, then switched on. Text shows in the system font until
+       it arrives. Geist Mono is the app-wide code face
+       (--font-mono); Outfit is the landing page's display face - its
+       headings, the wordmark and the footer's giant mark - and part of
+       the documented .rw-gallery exception in AGENTS.md. Body text on
+       that page stays Satoshi, below.
+
+       Playfair Display used to be requested here, in six cuts with
+       italics, for a --font-serif token that no component ever used.
+       It was removed; the token now falls back to a system serif, so
+       nothing on screen changed and a whole family stopped loading. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    rel="stylesheet" media="print" onload="this.media='all'"
+    href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Outfit:wght@400;500;600;700;800;900&display=swap"
+  />
+  <noscript>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Outfit:wght@400;500;600;700;800;900&display=swap"
+    />
+  </noscript>
+
+  <!-- Satoshi, used only by the landing page (.rw-gallery scope) - see the
+       documented exception in AGENTS.md. Served by Fontshare, the
+       foundry's own free CDN (Indian Type Foundry), with display=swap. -->
+  <link rel="preconnect" href="https://api.fontshare.com" />
+  <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin />
+  <link
+    rel="stylesheet" media="print" onload="this.media='all'"
+    href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap"
+  />
+  <noscript>
+    <link
+      rel="stylesheet"
+      href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap"
+    />
+  </noscript>
+  <!-- What a crawler reads: hidden as soon as scripts run, since the app
+       draws the same thing itself. -->
+  <script>document.documentElement.classList.add('js')</script>
+  <style>
+    .js .rw-static { display: none }
+    .rw-static { max-width: 720px; margin: 0 auto; padding: 32px 20px; font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif }
+    .rw-static pre { overflow: auto; padding: 16px; background: #f5f5f5; white-space: pre-wrap }
+  </style>
+</head>
+
+<body>
+  <script>
+    // Apply the persisted theme before first paint so a fresh load/navigation
+    // never flashes light mode (or renders dark-mode components against
+    // light CSS variables) while React is still hydrating. Kept in sync with
+    // the logic in src/lib/siteTheme.js — same storage key, same attribute.
+    (function () {
+      try {
+        var stored = localStorage.getItem('flawik-theme');
+        if (stored === 'dark' || stored === 'light') {
+          document.documentElement.setAttribute('data-theme', stored);
+          document.documentElement.classList.toggle('dark', stored === 'dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <div id="root">%RW_CONTENT%</div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+
+</html>

@@ -1,0 +1,65 @@
+{
+  "name": "flawik",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A copy-paste React component library: interactive, physics-driven components you own the source of.",
+  "license": "MIT",
+  "author": "Flawik",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/your-org/flawik.git"
+  },
+  "homepage": "https://github.com/your-org/flawik#readme",
+  "bugs": {
+    "url": "https://github.com/your-org/flawik/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint .",
+    "registry": "node scripts/generate-registry.mjs",
+    "icons": "node scripts/generate-web-icons.mjs",
+    "check:colour": "node scripts/check-monochrome.mjs",
+    "share-images": "node scripts/share-images.mjs",
+    "clips": "node scripts/record-clips.mjs",
+    "clips:upload": "node --env-file-if-exists=.env.local scripts/upload-clips.mjs"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.2.1",
+    "@vercel/analytics": "^2.0.1",
+    "aws4fetch": "^1.0.20",
+    "framer-motion": "^12.43.0",
+    "lucide-react": "^0.577.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-router-dom": "^7.14.2",
+    "three": "^0.186.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "@iconify-json/pixelarticons": "1.2.10",
+    "@iconify-json/solar": "1.2.14",
+    "@iconify-json/vadivam": "1.2.10",
+    "@iconify-json/withicons-sticker": "1.2.0",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "@types/three": "^0.187.0",
+    "@vitejs/plugin-react": "^5.1.1",
+    "autoprefixer": "^10.4.27",
+    "eslint": "^9.39.1",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "eslint-plugin-react-refresh": "^0.4.24",
+    "globals": "^16.5.0",
+    "playwright-core": "^1.66.1",
+    "postcss": "^8.5.8",
+    "tailwindcss": "^4.2.1",
+    "vite": "^7.3.1",
+    "wrangler": "^4.147.0"
+  }
+}

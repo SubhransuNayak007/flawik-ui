@@ -1,0 +1,14 @@
+{
+  "name": "border-beam-button",
+  "category": "buttons",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/BorderBeamButton.jsx",
+      "target": "BorderBeamButton.jsx"
+    }
+  ]
+}

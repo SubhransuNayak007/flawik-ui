@@ -1,0 +1,12 @@
+{
+  "name": "refracted-beams",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RefractedBeamsShowcase.jsx",
+      "target": "RefractedBeamsShowcase.jsx"
+    }
+  ]
+}

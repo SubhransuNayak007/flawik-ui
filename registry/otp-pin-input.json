@@ -1,0 +1,14 @@
+{
+  "name": "otp-pin-input",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/OtpPinInput.jsx",
+      "target": "OtpPinInput.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "clip-path-reveal",
+  "category": "loaders",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ClipPathReveal.jsx",
+      "target": "ClipPathReveal.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "magnetic-button",
+  "category": "buttons",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/MagneticButton.jsx",
+      "target": "MagneticButton.jsx"
+    }
+  ]
+}

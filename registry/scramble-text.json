@@ -1,0 +1,12 @@
+{
+  "name": "scramble-text",
+  "category": "ai-ui",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ScrambleText.jsx",
+      "target": "ScrambleText.jsx"
+    }
+  ]
+}

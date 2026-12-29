@@ -1,0 +1,12 @@
+{
+  "name": "agent-thinking",
+  "category": "ai-ui",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AgentThinking.jsx",
+      "target": "AgentThinking.jsx"
+    }
+  ]
+}

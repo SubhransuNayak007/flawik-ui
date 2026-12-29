@@ -1,0 +1,464 @@
+/* Fonts: loaded via a single combined <link> + preconnect in index.html
+   (see comment there) instead of 5 serial render-blocking @import calls. */
+@import "tailwindcss" source("./");
+@source "../index.html";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Monochrome is the entire palette - see AGENTS.md.
+     Greys come from Tailwind's built-in neutral-* scale (pure R=G=B);
+     the only extra utility colors are pure black and pure white.
+     No hue is defined anywhere in this project on purpose. */
+  --color-white: #FFFFFF;
+  --color-black: #000000;
+}
+
+@layer base {
+  :root {
+    color-scheme: light;
+
+    /* ── Grey ramp: the one and only palette (see AGENTS.md) ──────────
+       Every step is a pure neutral (R=G=B) so nothing in the UI can carry
+       a hue. There is no brand color: the accent is black in light mode and
+       white in dark mode. Never introduce a saturated value here. */
+    --neutral-1000: #000000;
+    --neutral-950: #0A0A0A;
+    --neutral-900: #171717;
+    --neutral-800: #262626;
+    --neutral-700: #404040;
+    --neutral-600: #525252;
+    --neutral-500: #737373;
+    --neutral-400: #A3A3A3;
+    --neutral-300: #D4D4D4;
+    --neutral-200: #E5E5E5;
+    --neutral-100: #F5F5F5;
+    --neutral-50:  #FAFAFA;
+    --neutral-0:   #FFFFFF;
+
+    /* Surfaces */
+    --bg: var(--neutral-0);
+    --surface: var(--neutral-0);
+    --elevated: var(--neutral-50);
+    --sunken: var(--neutral-100);
+    --shell-bg: #FAFAFA;
+    --stage-bg: #EAEAEA;
+
+    /* Lines: hairline for dividers, strong for interactive/focus edges */
+    --border: var(--neutral-200);
+    --border-strong: var(--neutral-300);
+
+    /* Text: three steps only - primary, secondary, subtle */
+    --text-primary: var(--neutral-950);
+    --text-secondary: var(--neutral-600);
+    --text-subtle: var(--neutral-500);
+    --text-inverse: var(--neutral-0);
+
+    /* Accent = ink. --accent-contrast is what sits ON the accent. */
+    --accent: var(--neutral-950);
+    --accent-strong: var(--neutral-1000);
+    --accent-soft: var(--neutral-100);
+    --accent-contrast: var(--neutral-0);
+
+
+    /* Component accent (2026-12-18, owner's instruction): the blue a
+       component uses when its accent carries meaning - a level on a
+       slider, the tick on a task, the open row of an accordion. It is
+       deliberately NOT --accent: the chrome around the components, its
+       pills, its nav and its focus rings, stays monochrome ink. Only the
+       components listed in scripts/check-monochrome.mjs reach for it. */
+    --component-accent: #007aff;
+    /* The same blue as a fill under white text: a shade deeper, so the
+       label clears 4.5:1. Constant in both themes. */
+    --component-accent-fill: #0071eb;
+    /* Hover glow color for the liquid-metal chrome (ink at low alpha, never
+       a colored halo). Was previously referenced but never defined, so those
+       hover shadows silently did nothing. */
+    --glow: rgba(0, 0, 0, 0.16);
+
+    /* Deprecated brand aliases, kept so no call site breaks mid-migration.
+       Use --accent* in new code; these resolve to the same monochrome ink. */
+    --brand: var(--accent);
+    --brand-strong: var(--accent-strong);
+    --brand-soft: var(--accent-soft);
+
+    --text: var(--text-primary);
+    --text-2: var(--text-secondary);
+    --text-3: var(--text-subtle);
+
+    /* Brand typeface: SF Pro (AGENTS.md). SF Pro is an Apple system font
+       and cannot be webfont-loaded via CDN/@font-face in this environment  - 
+       it resolves via -apple-system on Mac/iOS/Safari. Per Agent.md, no other
+       typeface (Inter, Geist, etc.) is mixed into the fallback stack. */
+    --font-display: 'SF Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --font-heading: 'SF Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    /* No webfont behind this one. Nothing in the app uses .font-serif,
+       so requesting Playfair Display in six cuts on every page load was
+       a family downloaded for nobody; the token stays, on system
+       serifs, so a future use has somewhere to point. */
+    --font-serif: ui-serif, Georgia, 'Times New Roman', serif;
+    --font-sans: 'SF Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --font-mono: 'Geist Mono', monospace;
+
+    --shadow-sm: 0 1px 3px rgba(0,0,0,0.04), 0 2px 8px rgba(0,0,0,0.03);
+    --shadow-md: 0 4px 16px rgba(0,0,0,0.06), 0 2px 6px rgba(0,0,0,0.04);
+    --shadow-lg: 0 10px 40px rgba(0,0,0,0.08), 0 4px 14px rgba(0,0,0,0.05);
+    --shadow-xl: 0 20px 60px rgba(0,0,0,0.1), 0 8px 24px rgba(0,0,0,0.06);
+  }
+
+  [data-theme="dark"] {
+    color-scheme: dark;
+
+    /* Dark mode is the same ramp read from the other end - still no hue. */
+    --bg: #0A0A0A;
+    --surface: #121212;
+    --elevated: #1A1A1A;
+    --sunken: #000000;
+    --shell-bg: #121212;
+    --stage-bg: #181818;
+
+    --border: #262626;
+    --border-strong: #3A3A3A;
+
+    --text-primary: #FAFAFA;
+    --text-secondary: #A3A3A3;
+    --text-subtle: #737373;
+    --text-inverse: #0A0A0A;
+
+    --accent: #FAFAFA;
+    --accent-strong: #FFFFFF;
+    --accent-soft: #1F1F1F;
+    --accent-contrast: #0A0A0A;
+
+    --glow: rgba(255, 255, 255, 0.18);
+
+    --component-accent: #4da3ff;
+    --brand: var(--accent);
+    --brand-strong: var(--accent-strong);
+    --brand-soft: var(--accent-soft);
+
+    --text: var(--text-primary);
+    --text-2: var(--text-secondary);
+    --text-3: var(--text-subtle);
+  }
+
+  * {
+    border-color: var(--border);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: var(--font-sans);
+    font-weight: 400;
+    -webkit-font-smoothing: antialiased;
+    overscroll-behavior: none;
+    overflow-x: clip;
+    line-height: 1.7;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--border-strong);
+    border-radius: 5px;
+    border: 2px solid var(--bg);
+  }
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--border-strong) transparent;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    line-height: 1.15;
+    text-transform: uppercase;
+  }
+}
+
+@layer utilities {
+  /* Dashboard showcase embeds: each ui/*Showcase.jsx renders its own inline
+     "prompt" footer (label + <code> + copy button). The dashboard shows the
+     prompt in the card's Prompt tab instead, so hide the component's own
+     footer wherever it's embedded there. */
+  .prompt-embed div:has(> div > code):has(> button),
+  .prompt-embed p:has(> code),
+  .prompt-embed p.select-none {
+    display: none !important;
+  }
+
+  /* Every showcase sets its own root background/shadow (dark canvases,
+     device-mockup chrome, etc). Force just the outermost wrapper to a plain
+     white canvas so the docs shell reads as one consistent surface - inner
+     decorative elements (glows, gradients that are the actual demo) are
+     nested deeper and stay untouched. Animated Backgrounds are exempt
+     (.preserve-bg) since their own background IS the component being shown. */
+  .prompt-embed:not(.preserve-bg) > div:first-child {
+    background: var(--surface) !important;
+    background-image: none !important;
+    box-shadow: none !important;
+  }
+
+  .font-display {
+    font-family: var(--font-display);
+  }
+  .font-sans {
+    font-family: var(--font-sans);
+  }
+  .font-heading {
+    font-family: var(--font-heading);
+  }
+
+  /* Fully hidden scrollbar - still scrollable, just no visible track/thumb */
+  .no-scrollbar {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+  .font-serif {
+    font-family: var(--font-serif);
+  }
+
+  /* Rotating hairline border - pure silver/ink sweep, no hue.
+     The host's own rounded-* utility wins over the fallback radius because
+     :where() contributes zero specificity. */
+  :where(.liquid-metal) {
+    border-radius: 6px;
+  }
+
+  .liquid-metal {
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+  }
+
+  .liquid-metal::before {
+    content: "";
+    position: absolute;
+    inset: -1px;
+    border-radius: inherit;
+    z-index: -1;
+    background: conic-gradient(
+      from var(--angle, 0deg),
+      var(--neutral-300),
+      var(--neutral-500),
+      var(--neutral-200),
+      var(--neutral-700),
+      var(--neutral-200),
+      var(--neutral-500),
+      var(--neutral-300)
+    );
+    animation: rotate-border 4s linear infinite;
+  }
+
+  .liquid-metal::after {
+    content: "";
+    position: absolute;
+    inset: 1px;
+    border-radius: inherit;
+    background: var(--surface);
+    z-index: -1;
+  }
+
+  /* ── The reading layout ───────────────────────────────────────────
+   The docs page is set like a long read rather than a reference wall:
+   one narrow column of 16px type at 1.75, headings in sentence case
+   that trail off into a hairline, and a quiet contents rail beside it.
+
+   The shell sets every heading uppercase with wide tracking, which
+   suits a one-word panel title and not a sentence, so this opts out -
+   the same exemption the gallery takes, for the same reason.
+   ═══════════════════════════════════════════════════════════════ */
+.rw-read :is(h1, h2, h3, h4) {
+  text-transform: none !important;
+  font-weight: 600;
+}
+
+.rw-read h1 {
+  font-size: 28px;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+@media (min-width: 640px) {
+  .rw-read h1 { font-size: 34px; }
+}
+
+/* A small heading that trails off into a hairline. */
+.rw-read h2 {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 64px 0 16px;
+  font-size: 19px;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  color: var(--text);
+}
+
+.rw-read h2::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+
+.rw-read h3 {
+  margin: 40px 0 8px;
+  font-size: 16px;
+  line-height: 1.4;
+  letter-spacing: -0.005em;
+  color: var(--text);
+}
+
+/* The reading voice: one size, generous leading, a shade off full ink. */
+.rw-read p {
+  margin-top: 20px;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.75;
+  color: color-mix(in srgb, var(--text) 85%, transparent);
+}
+
+/* Prose lists only: the contents rail is a nav, not something being read. */
+.rw-read :is(ul, ol):not(nav ul, nav ol) {
+  margin-top: 20px;
+  padding-left: 20px;
+  font-size: 16px;
+  line-height: 1.75;
+  color: color-mix(in srgb, var(--text) 85%, transparent);
+}
+
+.rw-read ul:not(nav ul) { list-style: disc; }
+.rw-read ol:not(nav ol) { list-style: decimal; }
+.rw-read li:not(nav li) { margin-top: 10px; }
+
+.rw-read strong {
+  font-weight: 600;
+  color: var(--text);
+}
+
+/* Inline code, not the code cards: those bring their own surface. */
+.rw-read :not(pre) > code {
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: var(--surface);
+  font-size: 14px;
+}
+
+/* The first paragraph after a heading closes up: the heading's own
+   margin has already opened the gap. */
+.rw-read :is(h1, h2, h3) + p {
+  margin-top: 12px;
+}
+
+  /* ── The components gallery ───────────────────────────────────────
+   The docs shell sets every heading in uppercase with wide tracking,
+   which suits a one-word panel title and not a sentence or a
+   component's name, so the gallery opts out. (The stage scale is set
+   on the element itself, measured per card - see ComponentGallery.)
+   ═══════════════════════════════════════════════════════════════ */
+.g-gal-name {
+  text-transform: none !important;
+  letter-spacing: -0.01em;
+}
+
+h2.g-gal-name {
+  text-transform: uppercase !important;
+  letter-spacing: 0.1em;
+}
+
+/* Shared sentence-case SF Pro headings for both UI Elements and Icons workspaces. */
+:is(.rw-icons, .rw-shell) :is(h1, h2, h3, h4, h5, h6) {
+  text-transform: none;
+  letter-spacing: -0.02em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .liquid-metal::before {
+      animation: none;
+    }
+  }
+
+  /* Noise overlay */
+  .noise-overlay {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 50;
+    opacity: 0.15;
+    mix-blend-mode: multiply;
+  }
+}
+
+@property --angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+
+@keyframes rotate-border {
+  to {
+    --angle: 360deg;
+  }
+}
+
+@keyframes text-shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+.animate-text-shimmer {
+  background-size: 200% auto;
+  animation: text-shimmer 3s linear infinite;
+}
+
+/* On-Brand Lilac Shimmer Sweep for Skeletons (Prompt spec: ~1.5s loop, ease-in-out, infinite) */
+@keyframes shimmer-sweep {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+.animate-shimmer {
+  animation: shimmer-sweep 1.5s ease-in-out infinite;
+}
+
+/* Fast 200ms smooth fade-in for resolved components */
+@keyframes fadeInComponent {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-component-fade-in {
+  animation: fadeInComponent 200ms ease-out forwards;
+}

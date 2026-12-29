@@ -1,0 +1,12 @@
+{
+  "name": "noise-effect",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/NoiseEffect.jsx",
+      "target": "NoiseEffect.jsx"
+    }
+  ]
+}

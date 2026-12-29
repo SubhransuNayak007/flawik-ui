@@ -1,0 +1,213 @@
+// perf: code-split all showcase components via React.lazy, tree-shaken named imports, on-demand chunking
+import { lazy } from 'react';
+import {
+    Image as ImageIcon,
+    MousePointerClick,
+    ToggleLeft,
+    PanelTop,
+    Search as SearchIcon,
+    CreditCard,
+    Bot,
+    LoaderCircle,
+    ChartSpline,
+} from 'lucide-react';
+
+// perf: the full prompt/code text for every component (readyDetails, ~500KB of
+// template-literal strings) used to be imported here at the top level, which
+// meant every page that imports `categories` from this file - including the
+// main dashboard - paid for downloading and parsing all of it upfront, even
+// though only the docs detail page ever renders that text. It now lives in
+// ./docsRegistryDetails.js, which DocsShell.jsx loads with a dynamic import()
+// only when a detail page actually renders. See that file for the data.
+
+/**
+ * Helper to register a code-split component with explicit title, slug, and lazy import
+ */
+function makeLazy(title, slug, importFn, fileName) {
+    const Component = lazy(importFn);
+    Component.displayName = title;
+    return { Component, title, slug, importFn, fileName };
+}
+
+export function titleFromComponent(Comp) {
+    const name = (Comp.displayName || Comp.name || 'Component').replace(/Showcase$/, '');
+    return name
+        .replace(/([a-z0-9])([A-Z])/g, '$1 $2')
+        .replace(/([A-Z]+)([A-Z][a-z])/g, '$1 $2')
+        .trim();
+}
+
+export function slugify(title) {
+    return title
+        .toLowerCase()
+        .trim()
+        .replace(/[^a-z0-9]+/g, '-')
+        .replace(/(^-|-$)/g, '');
+}
+
+// ---------------------------------------------------------------------------
+// Component registry - data-driven, code-split with React.lazy
+// ---------------------------------------------------------------------------
+export const categories = [
+    {
+        id: 'ai-ui',
+        name: 'UI for AI',
+        icon: Bot,
+        size: 'md',
+        description: 'Interactive AI interfaces, Claude-style reasoning streams, thinking indicators, and 3D assistant companions.',
+        components: [
+            makeLazy('Marbled Fluid Orb', 'marbled-fluid-orb', () => import('./ui/MarbledFluidOrbShowcase'), 'MarbledFluidOrbShowcase'),
+            makeLazy('Particle Morph Orb', 'particle-morph-orb', () => import('./ui/ParticleMorphOrbShowcase'), 'ParticleMorphOrbShowcase'),
+            { ...makeLazy('Dither Effort', 'dither-effort', () => import('./ui/DitherEffortShowcase'), 'DitherEffortShowcase'), isNew: true },
+            { ...makeLazy('Liquid Effort', 'liquid-effort', () => import('./ui/LiquidEffortShowcase'), 'LiquidEffortShowcase'), isNew: true },
+            { ...makeLazy('Long Press React', 'long-press-react', () => import('./ui/LongPressReactShowcase'), 'LongPressReactShowcase'), isNew: true },
+            { ...makeLazy('Liquid Message', 'liquid-message', () => import('./ui/LiquidMessageShowcase'), 'LiquidMessageShowcase'), isNew: true },
+            { ...makeLazy('Glass Status', 'glass-status', () => import('./ui/GlassStatusShowcase'), 'GlassStatusShowcase'), isNew: true },
+            { ...makeLazy('Dither Status', 'dither-status', () => import('./ui/DitherStatusShowcase'), 'DitherStatusShowcase'), isNew: true },
+            { ...makeLazy('Cat Badge', 'cat-badge', () => import('./ui/CatBadgeShowcase'), 'CatBadgeShowcase'), isNew: true },
+            { ...makeLazy('Agent Thinking', 'agent-thinking', () => import('./ui/AgentThinkingShowcase'), 'AgentThinkingShowcase'), isNew: true },
+            { ...makeLazy('Composer Loader', 'composer-loader', () => import('./ui/ComposerLoaderShowcase'), 'ComposerLoaderShowcase'), isNew: true },
+            { ...makeLazy('Agent Stream Log', 'agent-stream-log', () => import('./ui/AgentStreamLogShowcase'), 'AgentStreamLogShowcase'), isNew: true },
+            { ...makeLazy('Animated Beam', 'animated-beam', () => import('./ui/AnimatedBeamShowcase'), 'AnimatedBeamShowcase'), isNew: true },
+            { ...makeLazy('Scramble Text', 'scramble-text', () => import('./ui/ScrambleTextShowcase'), 'ScrambleTextShowcase'), isNew: true },
+            { ...makeLazy('Cursor Trail', 'cursor-trail', () => import('./ui/CursorTrailShowcase'), 'CursorTrailShowcase'), isNew: true },
+        ],
+    },
+    {
+        id: 'bgs',
+        name: 'Animated Backgrounds',
+        icon: ImageIcon,
+        size: 'lg',
+        description: 'Full-bleed animated backdrops - particles, gradients, grids, and warp effects.',
+        components: [
+            makeLazy('Soft Aurora', 'soft-aurora', () => import('./ui/SoftAuroraShowcase'), 'SoftAuroraShowcase'),
+            makeLazy('Particle Wave', 'particle-wave', () => import('./ui/ParticleWaveShowcase'), 'ParticleWaveShowcase'),
+            makeLazy('Hyperspeed Warp', 'hyperspeed-warp', () => import('./ui/HyperspeedWarpShowcase'), 'HyperspeedWarpShowcase'),
+            makeLazy('Refracted Beams', 'refracted-beams', () => import('./ui/RefractedBeamsShowcase'), 'RefractedBeamsShowcase'),
+            makeLazy('Real Snow Background', 'pixel-snow-background', () => import('./ui/PixelSnowBackgroundShowcase'), 'PixelSnowBackgroundShowcase'),
+            makeLazy('Gradient Wave Background', 'gradient-wave-background', () => import('./ui/GradientWaveBackgroundShowcase'), 'GradientWaveBackgroundShowcase'),
+            { ...makeLazy('Pixel Cloud Background', 'pixel-cloud-background', () => import('./ui/PixelCloudBackgroundShowcase'), 'PixelCloudBackgroundShowcase'), isNew: true },
+            { ...makeLazy('Noise Effect', 'noise-effect', () => import('./ui/NoiseEffectShowcase'), 'NoiseEffectShowcase'), isNew: true },
+            { ...makeLazy('Dot Grid Blocks', 'dot-grid-blocks', () => import('./ui/DotGridBlocksShowcase'), 'DotGridBlocksShowcase'), isNew: true },
+        ],
+    },
+    {
+        id: 'buttons',
+        name: 'Buttons',
+        icon: MousePointerClick,
+        size: 'sm',
+        description: 'Tactile, physically-animated buttons - press states, glows, and material effects.',
+        components: [
+            makeLazy('Gloss Button', 'gloss-button', () => import('./ui/GlossButtonShowcase'), 'GlossButtonShowcase'),
+            makeLazy('Book A Call Button', 'book-a-call-button', () => import('./ui/BookACallButtonShowcase'), 'BookACallButtonShowcase'),
+            { ...makeLazy('Copy Code Button', 'copy-code-button', () => import('./ui/CopyCodeButtonShowcase'), 'CopyCodeButtonShowcase'), isNew: true },
+            { ...makeLazy('Duration Book Call Button', 'duration-book-call-button', () => import('./ui/DurationBookCallButtonShowcase'), 'DurationBookCallButtonShowcase'), isNew: true },
+            { ...makeLazy('Pill Hover', 'pill-hover', () => import('./ui/PillHoverShowcase'), 'PillHoverShowcase'), isNew: true },
+            { ...makeLazy('Shimmer Button', 'shimmer-button', () => import('./ui/ShimmerButtonShowcase'), 'ShimmerButtonShowcase'), isNew: true },
+            { ...makeLazy('Magnetic Button', 'magnetic-button', () => import('./ui/MagneticButtonShowcase'), 'MagneticButtonShowcase'), isNew: true },
+            { ...makeLazy('Border Beam Button', 'border-beam-button', () => import('./ui/BorderBeamButtonShowcase'), 'BorderBeamButtonShowcase'), isNew: true },
+        ],
+    },
+    {
+        id: 'toggles',
+        name: 'Toggles',
+        icon: ToggleLeft,
+        size: 'sm',
+        description: 'Switches and toggles with elastic, skeuomorphic, and ambient motion.',
+        components: [
+            { ...makeLazy('Emoji Board', 'emoji-board', () => import('./ui/EmojiBoardShowcase'), 'EmojiBoardShowcase'), isNew: true },
+            { ...makeLazy('Liquid Color Picker', 'liquid-color-picker', () => import('./ui/LiquidColorPickerShowcase'), 'LiquidColorPickerShowcase'), isNew: true },
+            { ...makeLazy('Theme Sweep Toggle', 'theme-sweep-toggle', () => import('./ui/ThemeSweepToggleShowcase'), 'ThemeSweepToggleShowcase'), isNew: true },
+            { ...makeLazy('Dither Theme Toggle', 'dither-theme-toggle', () => import('./ui/DitherThemeToggleShowcase'), 'DitherThemeToggleShowcase'), isNew: true },
+            { ...makeLazy('Liquid Boost', 'liquid-boost', () => import('./ui/LiquidBoostShowcase'), 'LiquidBoostShowcase'), isNew: true },
+            { ...makeLazy('Dither Toggle', 'dither-toggle', () => import('./ui/DitherToggleShowcase'), 'DitherToggleShowcase'), isNew: true },
+            { ...makeLazy('Segmented Control', 'segmented-control', () => import('./ui/SegmentedControlShowcase'), 'SegmentedControlShowcase'), isNew: true },
+        ],
+    },
+    {
+        id: 'charts',
+        name: 'Charts',
+        icon: ChartSpline,
+        size: 'md',
+        description: 'Inspectable chart cards and a dotted globe, all sized in container query units off one width.',
+        components: [
+            { ...makeLazy('Dot Plan Chart', 'dot-plan-chart', () => import('./ui/DotPlanChartShowcase'), 'DotPlanChartShowcase'), isNew: true },
+            { ...makeLazy('Area Chart', 'area-chart', () => import('./ui/AreaChartShowcase'), 'AreaChartShowcase'), isNew: true },
+            { ...makeLazy('Growth Chart', 'growth-chart', () => import('./ui/GrowthChartShowcase'), 'GrowthChartShowcase'), isNew: true },
+            { ...makeLazy('Glow Cash Chart', 'glow-cash-chart', () => import('./ui/GlowCashChartShowcase'), 'GlowCashChartShowcase'), isNew: true },
+            { ...makeLazy('Traffic Globe', 'traffic-globe', () => import('./ui/TrafficGlobeShowcase'), 'TrafficGlobeShowcase'), isNew: true },
+            { ...makeLazy('Rolling Counter', 'rolling-counter', () => import('./ui/RollingCounterShowcase'), 'RollingCounterShowcase'), isNew: true },
+        ],
+    },
+    {
+        id: 'loaders',
+        name: 'Loaders',
+        icon: LoaderCircle,
+        size: 'sm',
+        description: 'Canvas-painted spinners that carry their own light and their own pixels.',
+        components: [
+            { ...makeLazy('Dither Reveal', 'dither-reveal', () => import('./ui/DitherRevealShowcase'), 'DitherRevealShowcase'), isNew: true },
+            { ...makeLazy('Glass Loader', 'glass-loader', () => import('./ui/GlassLoaderShowcase'), 'GlassLoaderShowcase'), isNew: true },
+            { ...makeLazy('Dither Loader', 'dither-loader', () => import('./ui/DitherLoaderShowcase'), 'DitherLoaderShowcase'), isNew: true },
+            { ...makeLazy('Clip-Path Reveal', 'clip-path-reveal', () => import('./ui/ClipPathRevealShowcase'), 'ClipPathRevealShowcase'), isNew: true },
+        ],
+    },
+    {
+        id: 'navbars',
+        name: 'Navbars',
+        icon: PanelTop,
+        size: 'lg',
+        description: 'Floating, sticky, and responsive navigation bars with spring physics.',
+        components: [
+            makeLazy('Pill Expand Navbar', 'pill-expand-navbar', () => import('./ui/PillExpandNavbarShowcase'), 'PillExpandNavbarShowcase'),
+            makeLazy('Dark Mode Mobile Navbar', 'dark-mode-mobile-navbar', () => import('./ui/DarkModeMobileNavbarShowcase'), 'DarkModeMobileNavbarShowcase'),
+            { ...makeLazy('Glass Action Dock', 'glass-action-dock', () => import('./ui/GlassActionDockShowcase'), 'GlassActionDockShowcase'), isNew: true },
+            { ...makeLazy('Skeleton Nav Reveal', 'skeleton-nav-reveal', () => import('./ui/SkeletonNavRevealShowcase'), 'SkeletonNavRevealShowcase'), isNew: true },
+            { ...makeLazy('Glass Stretch Nav', 'glass-stretch-nav', () => import('./ui/GlassStretchNavShowcase'), 'GlassStretchNavShowcase'), isNew: true },
+            { ...makeLazy('Expanding Nav', 'expanding-nav', () => import('./ui/ExpandingNavShowcase'), 'ExpandingNavShowcase'), isNew: true },
+            { ...makeLazy('Share Sheet Toolbar', 'share-sheet-toolbar', () => import('./ui/ShareSheetToolbarShowcase'), 'ShareSheetToolbarShowcase'), isNew: true },
+            { ...makeLazy('Liquid Glass Nav', 'liquid-glass-nav', () => import('./ui/LiquidGlassNavShowcase'), 'LiquidGlassNavShowcase'), isNew: true },
+            { ...makeLazy('Reading Progress Pill', 'reading-progress-pill', () => import('./ui/ReadingProgressPillShowcase'), 'ReadingProgressPillShowcase'), isNew: true },
+        ],
+    },
+    {
+        id: 'search-bars',
+        name: 'Search Bars',
+        icon: SearchIcon,
+        size: 'sm',
+        description: 'Search inputs that animate between states: an animated search demo showing live-typing suggestion states, and a command palette that starts as a 50px pill and expands into a full keyboard-driven list with debounced async results.',
+        components: [
+            makeLazy('Animated Search Demo', 'animated-search-demo', () => import('./ui/AnimatedSearchDemo'), 'AnimatedSearchDemo'),
+            { ...makeLazy('Command Search', 'command-search', () => import('./ui/CommandSearchShowcase'), 'CommandSearchShowcase'), isNew: true },
+        ],
+    },
+    {
+        id: 'cards',
+        name: 'Cards',
+        icon: CreditCard,
+        size: 'md',
+        description: 'Layered, interactive, and tactile card components with physical animations.',
+        components: [
+            { ...makeLazy('Health Stack', 'health-stack', () => import('./ui/HealthStackV2Showcase'), 'HealthStackV2Showcase'), isNew: true },
+            { ...makeLazy('Liquid FAQ', 'liquid-faq', () => import('./ui/LiquidFAQShowcase'), 'LiquidFAQShowcase'), isNew: true },
+            { ...makeLazy('Liquid Todo', 'liquid-todo', () => import('./ui/LiquidTodoShowcase'), 'LiquidTodoShowcase'), isNew: true },
+            { ...makeLazy('Receipt Printer', 'receipt-printer', () => import('./ui/ReceiptPrinterShowcase'), 'ReceiptPrinterShowcase'), isNew: true },
+            { ...makeLazy('OTP Pin Input', 'otp-pin-input', () => import('./ui/OtpPinInputShowcase'), 'OtpPinInputShowcase'), isNew: true },
+            { ...makeLazy('Spotlight Cards', 'spotlight-cards', () => import('./ui/SpotlightCardsShowcase'), 'SpotlightCardsShowcase'), isNew: true },
+            { ...makeLazy('Infinite Marquee', 'infinite-marquee', () => import('./ui/InfiniteMarqueeShowcase'), 'InfiniteMarqueeShowcase'), isNew: true },
+            { ...makeLazy('Flip Countdown', 'flip-countdown', () => import('./ui/FlipCountdownShowcase'), 'FlipCountdownShowcase'), isNew: true },
+            { ...makeLazy('3D Tilt Card', 'tilt-card', () => import('./ui/TiltCardShowcase'), 'TiltCardShowcase'), isNew: true },
+            { ...makeLazy('Timeline Reveal', 'timeline-reveal', () => import('./ui/TimelineRevealShowcase'), 'TimelineRevealShowcase'), isNew: true },
+            { ...makeLazy('Blur Vignette', 'blur-vignette', () => import('./ui/BlurVignetteShowcase'), 'BlurVignetteShowcase'), isNew: true },
+        ],
+    },
+];
+
+
+export function findComponentBySlug(slug) {
+    for (const category of categories) {
+        const entry = category.components.find((c) => c.slug === slug || (slug === 'claude-thinking-orb' && c.slug === 'fluid-morph-orb'));
+        if (entry) return { category, entry };
+    }
+    return null;
+}

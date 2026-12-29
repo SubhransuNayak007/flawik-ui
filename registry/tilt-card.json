@@ -1,0 +1,14 @@
+{
+  "name": "tilt-card",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/TiltCard.jsx",
+      "target": "TiltCard.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "flip-countdown",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/FlipCountdown.jsx",
+      "target": "FlipCountdown.jsx"
+    }
+  ]
+}

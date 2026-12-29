@@ -1,0 +1,12 @@
+{
+  "name": "composer-loader",
+  "category": "ai-ui",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ComposerLoader.jsx",
+      "target": "ComposerLoader.jsx"
+    }
+  ]
+}

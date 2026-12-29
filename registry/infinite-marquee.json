@@ -1,0 +1,12 @@
+{
+  "name": "infinite-marquee",
+  "category": "cards",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/InfiniteMarquee.jsx",
+      "target": "InfiniteMarquee.jsx"
+    }
+  ]
+}

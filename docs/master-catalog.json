@@ -1,0 +1,3858 @@
+{
+  "generatedAt": "2026-12-29T15:38:05.366Z",
+  "stagedCount": 67,
+  "excludedCount": 8,
+  "repos": [
+    {
+      "group": "blueprint",
+      "repo": "fuma-nama/fumadocs",
+      "localPath": "vendor-sources/blueprint/fuma-nama__fumadocs",
+      "stars": 13910,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "https://fumadocs.dev",
+      "totalFiles": 3704,
+      "tsxCount": 805,
+      "jsxCount": 1,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 6,
+      "cssCount": 93,
+      "svgCount": 4,
+      "mdCount": 793,
+      "registries": [],
+      "publicRJsonCount": 0,
+      "designMdCount": 2,
+      "skills": [
+        "skills/fumadocs/SKILL.md"
+      ],
+      "llms": [],
+      "mcpHits": 1,
+      "iconInfo": null,
+      "extra": {}
+    },
+    {
+      "group": "blueprint",
+      "repo": "serafimcloud/21st",
+      "localPath": "vendor-sources/blueprint/serafimcloud__21st",
+      "stars": 5724,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "https://21st.dev",
+      "totalFiles": 669,
+      "tsxCount": 326,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 0,
+      "cssCount": 2,
+      "svgCount": 28,
+      "mdCount": 3,
+      "registries": [],
+      "publicRJsonCount": 0,
+      "designMdCount": 0,
+      "skills": [],
+      "llms": [],
+      "mcpHits": 1,
+      "iconInfo": null,
+      "extra": {}
+    },
+    {
+      "group": "blueprint",
+      "repo": "shadcn-labs/startercn",
+      "localPath": "vendor-sources/blueprint/shadcn-labs__startercn",
+      "stars": 52,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "https://startercn.vercel.app",
+      "totalFiles": 195,
+      "tsxCount": 82,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 0,
+      "cssCount": 2,
+      "svgCount": 2,
+      "mdCount": 16,
+      "registries": [
+        {
+          "file": "registry.json",
+          "name": "startercn",
+          "itemCount": 1,
+          "types": [
+            [
+              "registry:ui",
+              1
+            ]
+          ],
+          "sample": [
+            "your-component"
+          ]
+        },
+        {
+          "file": "public/r/registry.json",
+          "name": "startercn",
+          "itemCount": 1,
+          "types": [
+            [
+              "registry:ui",
+              1
+            ]
+          ],
+          "sample": [
+            "your-component"
+          ]
+        }
+      ],
+      "publicRJsonCount": 1,
+      "designMdCount": 0,
+      "skills": [
+        ".agents/skills/launch-shadcn-registry/SKILL.md"
+      ],
+      "llms": [],
+      "mcpHits": 0,
+      "iconInfo": null,
+      "extra": {}
+    },
+    {
+      "group": "blueprint",
+      "repo": "shadcn-ui/registry-template-v3",
+      "localPath": "vendor-sources/blueprint/shadcn-ui__registry-template-v3",
+      "stars": 304,
+      "license": "MIT",
+      "archived": false,
+      "homepage": null,
+      "totalFiles": 43,
+      "tsxCount": 17,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 0,
+      "cssCount": 1,
+      "svgCount": 5,
+      "mdCount": 1,
+      "registries": [
+        {
+          "file": "registry.json",
+          "name": "acme",
+          "itemCount": 3,
+          "types": [
+            [
+              "registry:component",
+              3
+            ]
+          ],
+          "sample": [
+            "hello-world",
+            "example-form",
+            "complex-component"
+          ]
+        }
+      ],
+      "publicRJsonCount": 3,
+      "designMdCount": 0,
+      "skills": [],
+      "llms": [],
+      "mcpHits": 0,
+      "iconInfo": null,
+      "extra": {}
+    },
+    {
+      "group": "blueprint",
+      "repo": "withastro/starlight",
+      "localPath": "vendor-sources/blueprint/withastro__starlight",
+      "stars": 9812,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "https://starlight.astro.build",
+      "totalFiles": 1162,
+      "tsxCount": 0,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 31,
+      "cssCount": 13,
+      "svgCount": 28,
+      "mdCount": 405,
+      "registries": [],
+      "publicRJsonCount": 0,
+      "designMdCount": 0,
+      "skills": [],
+      "llms": [],
+      "mcpHits": 0,
+      "iconInfo": null,
+      "extra": {}
+    },
+    {
+      "group": "core-ui",
+      "repo": "chakra-ui/ark",
+      "localPath": "vendor-sources/core-ui/chakra-ui__ark",
+      "stars": 5523,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "https://ark-ui.com",
+      "totalFiles": 8182,
+      "tsxCount": 3104,
+      "jsxCount": 0,
+      "vueCount": 1303,
+      "svelteCount": 1269,
+      "htmlCount": 2,
+      "cssCount": 76,
+      "svgCount": 13,
+      "mdCount": 131,
+      "registries": [],
+      "publicRJsonCount": 0,
+      "designMdCount": 0,
+      "skills": [],
+      "llms": [],
+      "mcpHits": 8,
+      "iconInfo": null,
+      "extra": {}
+    },
+    {
+      "group": "core-ui",
+      "repo": "chakra-ui/chakra-ui",
+      "localPath": "vendor-sources/core-ui/chakra-ui__chakra-ui",
+      "stars": 40847,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "https://chakra-ui.com",
+      "totalFiles": 4035,
+      "tsxCount": 2083,
+      "jsxCount": 16,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 7,
+      "cssCount": 3,
+      "svgCount": 16,
+      "mdCount": 369,
+      "registries": [],
+      "publicRJsonCount": 0,
+      "designMdCount": 0,
+      "skills": [
+        "skills/chakra-ui-refactor/SKILL.md",
+        "skills/chakra-ui-migrate/SKILL.md",
+        "skills/chakra-ui-builder/SKILL.md"
+      ],
+      "llms": [],
+      "mcpHits": 8,
+      "iconInfo": null,
+      "extra": {}
+    },
+    {
+      "group": "core-ui",
+      "repo": "mantinedev/mantine",
+      "localPath": "vendor-sources/core-ui/mantinedev__mantine",
+      "stars": 32154,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "https://mantine.dev",
+      "totalFiles": 7533,
+      "tsxCount": 4079,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 1,
+      "cssCount": 373,
+      "svgCount": 5,
+      "mdCount": 604,
+      "registries": [],
+      "publicRJsonCount": 0,
+      "designMdCount": 0,
+      "skills": [
+        "skills/mantine-ui/SKILL.md",
+        "skills/mantine-theming/SKILL.md",
+        "skills/mantine-testing/SKILL.md",
+        "skills/mantine-schedule/SKILL.md",
+        "skills/mantine-form/SKILL.md",
+        "skills/mantine-data-grid/SKILL.md",
+        "skills/mantine-custom-components/SKILL.md",
+        "skills/mantine-combobox/SKILL.md",
+        "skills/mantine-calendar/SKILL.md",
+        ".agents/skills/write-skill/SKILL.md",
+        ".agents/skills/write-documentation/SKILL.md",
+        ".agents/skills/worktree/SKILL.md",
+        ".agents/skills/verify/SKILL.md",
+        ".agents/skills/update-dependencies/SKILL.md",
+        ".agents/skills/trello/SKILL.md",
+        ".agents/skills/sync-versions/SKILL.md",
+        ".agents/skills/screen-reader-validation/SKILL.md",
+        ".agents/skills/resolve-issue/SKILL.md",
+        ".agents/skills/release-review/SKILL.md",
+        ".agents/skills/prs-review/SKILL.md",
+        ".agents/skills/parallel-review/SKILL.md",
+        ".agents/skills/new-release/SKILL.md",
+        ".agents/skills/merge-verified/SKILL.md",
+        ".agents/skills/cycle-review/SKILL.md",
+        ".agents/skills/contribute/SKILL.md",
+        ".agents/skills/commit/SKILL.md"
+      ],
+      "llms": [],
+      "mcpHits": 8,
+      "iconInfo": null,
+      "extra": {}
+    },
+    {
+      "group": "core-ui",
+      "repo": "mui/base-ui",
+      "localPath": "vendor-sources/core-ui/mui__base-ui",
+      "stars": 11778,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "https://base-ui.com",
+      "totalFiles": 3069,
+      "tsxCount": 1340,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 4,
+      "cssCount": 321,
+      "svgCount": 8,
+      "mdCount": 169,
+      "registries": [],
+      "publicRJsonCount": 0,
+      "designMdCount": 0,
+      "skills": [
+        ".claude/skills/base-ui-review/SKILL.md",
+        ".agents/skills/mui-release/SKILL.md",
+        ".agents/skills/base-ui-review/SKILL.md"
+      ],
+      "llms": [],
+      "mcpHits": 0,
+      "iconInfo": null,
+      "extra": {}
+    },
+    {
+      "group": "core-ui",
+      "repo": "radix-ui/primitives",
+      "localPath": "vendor-sources/core-ui/radix-ui__primitives",
+      "stars": 19925,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "https://radix-ui.com/primitives",
+      "totalFiles": 857,
+      "tsxCount": 209,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 1,
+      "cssCount": 34,
+      "svgCount": 1,
+      "mdCount": 152,
+      "registries": [],
+      "publicRJsonCount": 0,
+      "designMdCount": 0,
+      "skills": [],
+      "llms": [],
+      "mcpHits": 0,
+      "iconInfo": null,
+      "extra": {}
+    },
+    {
+      "group": "core-ui",
+      "repo": "saadeghi/daisyui",
+      "localPath": "vendor-sources/core-ui/saadeghi__daisyui",
+      "stars": 43303,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "https://daisyui.com",
+      "totalFiles": 1048,
+      "tsxCount": 0,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 84,
+      "htmlCount": 12,
+      "cssCount": 112,
+      "svgCount": 0,
+      "mdCount": 415,
+      "registries": [],
+      "publicRJsonCount": 0,
+      "designMdCount": 0,
+      "skills": [
+        "skills/daisyui/SKILL.md",
+        "skills/daisyui/usage/SKILL.md",
+        "skills/daisyui/install/SKILL.md",
+        "skills/daisyui/config/SKILL.md",
+        "skills/daisyui/colors/SKILL.md",
+        ".agents/skills/pr-review/SKILL.md",
+        ".agents/skills/find-bugs/SKILL.md"
+      ],
+      "llms": [],
+      "mcpHits": 8,
+      "iconInfo": null,
+      "extra": {}
+    },
+    {
+      "group": "core-ui",
+      "repo": "shadcn-ui/ui",
+      "localPath": "vendor-sources/core-ui/shadcn-ui__ui",
+      "stars": 131954,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "https://ui.shadcn.com",
+      "totalFiles": 6580,
+      "tsxCount": 3831,
+      "jsxCount": 1,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 5,
+      "cssCount": 71,
+      "svgCount": 15,
+      "mdCount": 458,
+      "registries": [
+        {
+          "file": "apps/v4/registry.json",
+          "name": "shadcn/ui",
+          "itemCount": 411,
+          "types": [
+            [
+              "registry:style",
+              2
+            ],
+            [
+              "registry:ui",
+              54
+            ],
+            [
+              "registry:block",
+              97
+            ],
+            [
+              "registry:lib",
+              1
+            ],
+            [
+              "registry:hook",
+              1
+            ],
+            [
+              "registry:theme",
+              5
+            ],
+            [
+              "registry:example",
+              238
+            ],
+            [
+              "registry:internal",
+              13
+            ]
+          ],
+          "sample": [
+            "index",
+            "style",
+            "accordion",
+            "alert",
+            "alert-dialog",
+            "aspect-ratio",
+            "avatar",
+            "badge",
+            "breadcrumb",
+            "button",
+            "button-group",
+            "calendar"
+          ]
+        },
+        {
+          "file": "apps/v4/public/r/styles/new-york/registry.json",
+          "name": "shadcn/ui",
+          "itemCount": 363,
+          "types": [
+            [
+              "registry:style",
+              2
+            ],
+            [
+              "registry:ui",
+              54
+            ],
+            [
+              "registry:block",
+              124
+            ],
+            [
+              "registry:lib",
+              1
+            ],
+            [
+              "registry:hook",
+              2
+            ],
+            [
+              "registry:theme",
+              3
+            ],
+            [
+              "registry:internal",
+              29
+            ],
+            [
+              "registry:example",
+              148
+            ]
+          ],
+          "sample": [
+            "index",
+            "style",
+            "accordion",
+            "alert",
+            "alert-dialog",
+            "aspect-ratio",
+            "avatar",
+            "badge",
+            "breadcrumb",
+            "button",
+            "button-group",
+            "calendar"
+          ]
+        },
+        {
+          "file": "apps/v4/public/r/styles/default/registry.json",
+          "name": "shadcn/ui",
+          "itemCount": 363,
+          "types": [
+            [
+              "registry:style",
+              2
+            ],
+            [
+              "registry:ui",
+              54
+            ],
+            [
+              "registry:block",
+              124
+            ],
+            [
+              "registry:lib",
+              1
+            ],
+            [
+              "registry:hook",
+              2
+            ],
+            [
+              "registry:theme",
+              3
+            ],
+            [
+              "registry:internal",
+              29
+            ],
+            [
+              "registry:example",
+              148
+            ]
+          ],
+          "sample": [
+            "index",
+            "style",
+            "accordion",
+            "alert",
+            "alert-dialog",
+            "aspect-ratio",
+            "avatar",
+            "badge",
+            "breadcrumb",
+            "button",
+            "button-group",
+            "calendar"
+          ]
+        }
+      ],
+      "publicRJsonCount": 3,
+      "designMdCount": 0,
+      "skills": [
+        "skills/shadcn/SKILL.md",
+        "skills/migrate-radix-to-base/SKILL.md"
+      ],
+      "llms": [
+        "apps/v4/public/llms.txt"
+      ],
+      "mcpHits": 3,
+      "iconInfo": null,
+      "extra": {}
+    },
+    {
+      "group": "core-ui",
+      "repo": "themesberg/flowbite",
+      "localPath": "vendor-sources/core-ui/themesberg__flowbite",
+      "stars": 9435,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "https://flowbite.com",
+      "totalFiles": 1549,
+      "tsxCount": 0,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 731,
+      "cssCount": 14,
+      "svgCount": 78,
+      "mdCount": 120,
+      "registries": [],
+      "publicRJsonCount": 0,
+      "designMdCount": 0,
+      "skills": [],
+      "llms": [
+        "llms-full.txt",
+        "llms.txt"
+      ],
+      "mcpHits": 0,
+      "iconInfo": null,
+      "extra": {}
+    },
+    {
+      "group": "fonts",
+      "repo": "JetBrains/JetBrainsMono",
+      "localPath": "vendor-sources/fonts/JetBrains__JetBrainsMono",
+      "stars": 13313,
+      "license": "OFL-1.1",
+      "archived": false,
+      "homepage": "https://jetbrains.com/mono",
+      "totalFiles": 160,
+      "tsxCount": 0,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 0,
+      "cssCount": 0,
+      "svgCount": 0,
+      "mdCount": 3,
+      "registries": [],
+      "publicRJsonCount": 0,
+      "designMdCount": 0,
+      "skills": [],
+      "llms": [],
+      "mcpHits": 0,
+      "iconInfo": null,
+      "extra": {}
+    },
+    {
+      "group": "fonts",
+      "repo": "fontsource/fontsource",
+      "localPath": "vendor-sources/fonts/fontsource__fontsource",
+      "stars": 6385,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "https://fontsource.org",
+      "totalFiles": 15011,
+      "tsxCount": 203,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 1,
+      "cssCount": 119,
+      "svgCount": 38,
+      "mdCount": 3715,
+      "registries": [],
+      "publicRJsonCount": 0,
+      "designMdCount": 1,
+      "skills": [
+        ".agents/skills/posthog-triage/SKILL.md"
+      ],
+      "llms": [],
+      "mcpHits": 0,
+      "iconInfo": null,
+      "extra": {
+        "fontPackages": 0
+      }
+    },
+    {
+      "group": "fonts",
+      "repo": "rsms/inter",
+      "localPath": "vendor-sources/fonts/rsms__inter",
+      "stars": 20245,
+      "license": "OFL-1.1",
+      "archived": false,
+      "homepage": "https://rsms.me/inter/",
+      "totalFiles": 6232,
+      "tsxCount": 0,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 10,
+      "cssCount": 4,
+      "svgCount": 8,
+      "mdCount": 11,
+      "registries": [],
+      "publicRJsonCount": 0,
+      "designMdCount": 0,
+      "skills": [],
+      "llms": [],
+      "mcpHits": 0,
+      "iconInfo": null,
+      "extra": {}
+    },
+    {
+      "group": "fonts",
+      "repo": "vercel/geist-font",
+      "localPath": "vendor-sources/fonts/vercel__geist-font",
+      "stars": 3876,
+      "license": "OFL-1.1",
+      "archived": false,
+      "homepage": "https://vercel.com/font",
+      "totalFiles": 0,
+      "tsxCount": 0,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 0,
+      "cssCount": 0,
+      "svgCount": 0,
+      "mdCount": 0,
+      "registries": [],
+      "publicRJsonCount": 0,
+      "designMdCount": 0,
+      "skills": [],
+      "llms": [],
+      "mcpHits": 0,
+      "iconInfo": null,
+      "extra": {}
+    },
+    {
+      "group": "icons",
+      "repo": "Avijit07x/animateicons",
+      "localPath": "vendor-sources/icons/Avijit07x__animateicons",
+      "stars": 1614,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "https://animateicons.in",
+      "totalFiles": 3523,
+      "tsxCount": 1664,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 1,
+      "cssCount": 2,
+      "svgCount": 6,
+      "mdCount": 61,
+      "registries": [
+        {
+          "file": "registry.json",
+          "name": "animateicons",
+          "itemCount": 1500,
+          "types": [
+            [
+              "registry:ui",
+              1500
+            ]
+          ],
+          "sample": [
+            "hu-activity",
+            "hu-add-0-1",
+            "hu-add-circle",
+            "hu-add-square",
+            "hu-alert-0-2",
+            "hu-alert-circle",
+            "hu-alert-diamond",
+            "hu-alert-square",
+            "hu-analytics-0-1",
+            "hu-analytics-down",
+            "hu-analytics-up",
+            "hu-angry"
+          ]
+        },
+        {
+          "file": "public/r/registry.json",
+          "name": "animateicons",
+          "itemCount": 1500,
+          "types": [
+            [
+              "registry:ui",
+              1500
+            ]
+          ],
+          "sample": [
+            "hu-activity",
+            "hu-add-0-1",
+            "hu-add-circle",
+            "hu-add-square",
+            "hu-alert-0-2",
+            "hu-alert-circle",
+            "hu-alert-diamond",
+            "hu-alert-square",
+            "hu-analytics-0-1",
+            "hu-analytics-down",
+            "hu-analytics-up",
+            "hu-angry"
+          ]
+        }
+      ],
+      "publicRJsonCount": 1502,
+      "designMdCount": 0,
+      "skills": [
+        "public/skill.md"
+      ],
+      "llms": [
+        "public/llms-full.txt",
+        "public/llms.txt"
+      ],
+      "mcpHits": 8,
+      "iconInfo": {
+        "kind": "animated-multi",
+        "svgCount": 6,
+        "tsxCount": 1566
+      },
+      "extra": {}
+    },
+    {
+      "group": "icons",
+      "repo": "SeeYangZhi/lucide-icons-mcp",
+      "localPath": "vendor-sources/icons/SeeYangZhi__lucide-icons-mcp",
+      "stars": 43,
+      "license": "MIT",
+      "archived": false,
+      "homepage": null,
+      "totalFiles": 28,
+      "tsxCount": 0,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 0,
+      "cssCount": 0,
+      "svgCount": 0,
+      "mdCount": 2,
+      "registries": [],
+      "publicRJsonCount": 0,
+      "designMdCount": 0,
+      "skills": [],
+      "llms": [],
+      "mcpHits": 0,
+      "iconInfo": {
+        "kind": "other",
+        "svgCount": 0
+      },
+      "extra": {}
+    },
+    {
+      "group": "icons",
+      "repo": "hugeicons/hugeicons",
+      "localPath": "vendor-sources/icons/hugeicons__hugeicons",
+      "stars": 1264,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "https://hugeicons.com/icons",
+      "totalFiles": 12580,
+      "tsxCount": 5,
+      "jsxCount": 0,
+      "vueCount": 1,
+      "svelteCount": 1,
+      "htmlCount": 1,
+      "cssCount": 4,
+      "svgCount": 6148,
+      "mdCount": 58,
+      "registries": [],
+      "publicRJsonCount": 0,
+      "designMdCount": 0,
+      "skills": [
+        "skills/hugeicons-migrate/SKILL.md",
+        "skills/hugeicons/SKILL.md",
+        "plugins/openai/skills/get-started/SKILL.md",
+        "plugins/grok/skills/hugeicons-migrate/SKILL.md",
+        "plugins/grok/skills/hugeicons/SKILL.md",
+        "plugins/claude/skills/hugeicons-migrate/SKILL.md",
+        "plugins/claude/skills/hugeicons/SKILL.md"
+      ],
+      "llms": [],
+      "mcpHits": 0,
+      "iconInfo": {
+        "kind": "hugeicons",
+        "svgCount": 6148,
+        "tsFiles": 6159,
+        "registryFiles": 0
+      },
+      "extra": {}
+    },
+    {
+      "group": "icons",
+      "repo": "iconify/iconify",
+      "localPath": "vendor-sources/icons/iconify__iconify",
+      "stars": 6469,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "https://iconify.design/",
+      "totalFiles": 1051,
+      "tsxCount": 36,
+      "jsxCount": 4,
+      "vueCount": 41,
+      "svelteCount": 32,
+      "htmlCount": 13,
+      "cssCount": 139,
+      "svgCount": 15,
+      "mdCount": 29,
+      "registries": [],
+      "publicRJsonCount": 0,
+      "designMdCount": 0,
+      "skills": [],
+      "llms": [],
+      "mcpHits": 0,
+      "iconInfo": {
+        "kind": "other",
+        "svgCount": 15
+      },
+      "extra": {}
+    },
+    {
+      "group": "icons",
+      "repo": "lucide-icons/lucide",
+      "localPath": "vendor-sources/icons/lucide-icons__lucide",
+      "stars": 26843,
+      "license": "NOASSERTION",
+      "archived": false,
+      "homepage": "https://lucide.dev",
+      "totalFiles": 6648,
+      "tsxCount": 92,
+      "jsxCount": 0,
+      "vueCount": 120,
+      "svelteCount": 11,
+      "htmlCount": 7,
+      "cssCount": 5,
+      "svgCount": 2772,
+      "mdCount": 207,
+      "registries": [],
+      "publicRJsonCount": 0,
+      "designMdCount": 0,
+      "skills": [],
+      "llms": [],
+      "mcpHits": 0,
+      "iconInfo": {
+        "kind": "static-svg",
+        "count": 2215
+      },
+      "extra": {}
+    },
+    {
+      "group": "icons",
+      "repo": "pheralb/svgl",
+      "localPath": "vendor-sources/icons/pheralb__svgl",
+      "stars": 6466,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "https://svgl.app",
+      "totalFiles": 1391,
+      "tsxCount": 0,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 113,
+      "htmlCount": 1,
+      "cssCount": 2,
+      "svgCount": 1146,
+      "mdCount": 7,
+      "registries": [],
+      "publicRJsonCount": 0,
+      "designMdCount": 0,
+      "skills": [
+        ".agents/skills/svelte-code-writer/SKILL.md"
+      ],
+      "llms": [],
+      "mcpHits": 0,
+      "iconInfo": {
+        "kind": "brand-svg",
+        "count": 1145
+      },
+      "extra": {}
+    },
+    {
+      "group": "icons",
+      "repo": "phosphor-icons/core",
+      "localPath": "vendor-sources/icons/phosphor-icons__core",
+      "stars": 439,
+      "license": "MIT",
+      "archived": false,
+      "homepage": null,
+      "totalFiles": 18163,
+      "tsxCount": 0,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 0,
+      "cssCount": 0,
+      "svgCount": 18144,
+      "mdCount": 3,
+      "registries": [],
+      "publicRJsonCount": 0,
+      "designMdCount": 0,
+      "skills": [],
+      "llms": [],
+      "mcpHits": 0,
+      "iconInfo": {
+        "kind": "static-svg",
+        "styles": [
+          {
+            "style": "thin",
+            "count": 1512
+          },
+          {
+            "style": "light",
+            "count": 1512
+          },
+          {
+            "style": "regular",
+            "count": 1512
+          },
+          {
+            "style": "bold",
+            "count": 1512
+          },
+          {
+            "style": "fill",
+            "count": 1512
+          },
+          {
+            "style": "duotone",
+            "count": 1512
+          }
+        ]
+      },
+      "extra": {}
+    },
+    {
+      "group": "icons",
+      "repo": "phosphor-icons/homepage",
+      "localPath": "vendor-sources/icons/phosphor-icons__homepage",
+      "stars": 8003,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "https://phosphoricons.com",
+      "totalFiles": 9233,
+      "tsxCount": 27,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 1,
+      "cssCount": 15,
+      "svgCount": 9110,
+      "mdCount": 5,
+      "registries": [],
+      "publicRJsonCount": 0,
+      "designMdCount": 0,
+      "skills": [],
+      "llms": [],
+      "mcpHits": 0,
+      "iconInfo": {
+        "kind": "other",
+        "svgCount": 9110
+      },
+      "extra": {}
+    },
+    {
+      "group": "icons",
+      "repo": "pqoqubbw/icons",
+      "localPath": "vendor-sources/icons/pqoqubbw__icons",
+      "stars": 8465,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "https://lucide-animated.com",
+      "totalFiles": 1026,
+      "tsxCount": 503,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 0,
+      "cssCount": 1,
+      "svgCount": 2,
+      "mdCount": 4,
+      "registries": [
+        {
+          "file": "registry.json",
+          "name": "lucide-animated",
+          "itemCount": 469,
+          "types": [
+            [
+              "registry:ui",
+              469
+            ]
+          ],
+          "sample": [
+            "a-arrow-down",
+            "a-arrow-up",
+            "accessibility",
+            "activity",
+            "air-vent",
+            "airplane",
+            "airplay",
+            "alarm-clock",
+            "alarm-clock-check",
+            "alarm-clock-minus",
+            "alarm-clock-plus",
+            "alarm-smoke"
+          ]
+        },
+        {
+          "file": "public/r/registry.json",
+          "name": "lucide-animated",
+          "itemCount": 469,
+          "types": [
+            [
+              "registry:ui",
+              469
+            ]
+          ],
+          "sample": [
+            "a-arrow-down",
+            "a-arrow-up",
+            "accessibility",
+            "activity",
+            "air-vent",
+            "airplane",
+            "airplay",
+            "alarm-clock",
+            "alarm-clock-check",
+            "alarm-clock-minus",
+            "alarm-clock-plus",
+            "alarm-smoke"
+          ]
+        }
+      ],
+      "publicRJsonCount": 469,
+      "designMdCount": 0,
+      "skills": [],
+      "llms": [],
+      "mcpHits": 0,
+      "iconInfo": {
+        "kind": "animated-react",
+        "count": 469
+      },
+      "extra": {}
+    },
+    {
+      "group": "icons",
+      "repo": "simple-icons/simple-icons",
+      "localPath": "vendor-sources/icons/simple-icons__simple-icons",
+      "stars": 26438,
+      "license": "CC0-1.0",
+      "archived": false,
+      "homepage": "https://simpleicons.org",
+      "totalFiles": 3562,
+      "tsxCount": 0,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 0,
+      "cssCount": 0,
+      "svgCount": 3480,
+      "mdCount": 8,
+      "registries": [],
+      "publicRJsonCount": 0,
+      "designMdCount": 0,
+      "skills": [],
+      "llms": [],
+      "mcpHits": 0,
+      "iconInfo": {
+        "kind": "brand-svg",
+        "count": 3480
+      },
+      "extra": {}
+    },
+    {
+      "group": "icons",
+      "repo": "tabler/tabler-icons",
+      "localPath": "vendor-sources/icons/tabler__tabler-icons",
+      "stars": 23159,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "https://tabler.io/icons",
+      "totalFiles": 8274,
+      "tsxCount": 15,
+      "jsxCount": 1,
+      "vueCount": 1,
+      "svelteCount": 3,
+      "htmlCount": 10,
+      "cssCount": 13,
+      "svgCount": 7343,
+      "mdCount": 63,
+      "registries": [],
+      "publicRJsonCount": 0,
+      "designMdCount": 0,
+      "skills": [
+        ".agents/skills/mr-description/SKILL.md",
+        ".agents/skills/generate-changeset/SKILL.md"
+      ],
+      "llms": [],
+      "mcpHits": 0,
+      "iconInfo": {
+        "kind": "static-svg",
+        "outline": 5721,
+        "filled": 1375
+      },
+      "extra": {}
+    },
+    {
+      "group": "icons",
+      "repo": "tailwindlabs/heroicons",
+      "localPath": "vendor-sources/icons/tailwindlabs__heroicons",
+      "stars": 23983,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "https://heroicons.com",
+      "totalFiles": 2617,
+      "tsxCount": 0,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 0,
+      "cssCount": 0,
+      "svgCount": 2580,
+      "mdCount": 5,
+      "registries": [],
+      "publicRJsonCount": 0,
+      "designMdCount": 0,
+      "skills": [],
+      "llms": [],
+      "mcpHits": 0,
+      "iconInfo": {
+        "kind": "static-svg",
+        "count": 324,
+        "styles": [
+          {
+            "style": "24/outline",
+            "count": 324
+          },
+          {
+            "style": "24/solid",
+            "count": 324
+          },
+          {
+            "style": "20/solid",
+            "count": 324
+          },
+          {
+            "style": "16/solid",
+            "count": 316
+          }
+        ]
+      },
+      "extra": {}
+    },
+    {
+      "group": "liquid-glass",
+      "repo": "bilalgursen/liquid-glass",
+      "localPath": "vendor-sources/liquid-glass/bilalgursen__liquid-glass",
+      "stars": 8375,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "https://liquidglass.onemorethink.dev",
+      "totalFiles": 258,
+      "tsxCount": 146,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 2,
+      "cssCount": 2,
+      "svgCount": 3,
+      "mdCount": 7,
+      "registries": [],
+      "publicRJsonCount": 0,
+      "designMdCount": 0,
+      "skills": [
+        "skills/liquid-glass/SKILL.md"
+      ],
+      "llms": [],
+      "mcpHits": 0,
+      "iconInfo": null,
+      "extra": {}
+    },
+    {
+      "group": "liquid-glass",
+      "repo": "glincker/glinui",
+      "localPath": "vendor-sources/liquid-glass/glincker__glinui",
+      "stars": 50,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "https://www.glinui.com",
+      "totalFiles": 1008,
+      "tsxCount": 504,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 1,
+      "cssCount": 10,
+      "svgCount": 0,
+      "mdCount": 56,
+      "registries": [],
+      "publicRJsonCount": 0,
+      "designMdCount": 0,
+      "skills": [],
+      "llms": [],
+      "mcpHits": 0,
+      "iconInfo": null,
+      "extra": {}
+    },
+    {
+      "group": "liquid-glass",
+      "repo": "itsjavi/glasscn-ui",
+      "localPath": "vendor-sources/liquid-glass/itsjavi__glasscn-ui",
+      "stars": 98,
+      "license": "MIT",
+      "archived": true,
+      "homepage": "http://itsjavi.com/glasscn-ui/",
+      "totalFiles": 145,
+      "tsxCount": 94,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 0,
+      "cssCount": 2,
+      "svgCount": 0,
+      "mdCount": 4,
+      "registries": [],
+      "publicRJsonCount": 0,
+      "designMdCount": 0,
+      "skills": [],
+      "llms": [],
+      "mcpHits": 0,
+      "iconInfo": null,
+      "extra": {}
+    },
+    {
+      "group": "liquid-glass",
+      "repo": "liquefy-ui/liquefy-ui",
+      "localPath": "vendor-sources/liquid-glass/liquefy-ui__liquefy-ui",
+      "stars": 8,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "https://liquefy-ui.com",
+      "totalFiles": 340,
+      "tsxCount": 144,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 1,
+      "cssCount": 5,
+      "svgCount": 4,
+      "mdCount": 16,
+      "registries": [],
+      "publicRJsonCount": 0,
+      "designMdCount": 0,
+      "skills": [],
+      "llms": [],
+      "mcpHits": 8,
+      "iconInfo": null,
+      "extra": {}
+    },
+    {
+      "group": "liquid-glass",
+      "repo": "rdev/liquid-glass-react",
+      "localPath": "vendor-sources/liquid-glass/rdev__liquid-glass-react",
+      "stars": 7147,
+      "license": "MIT",
+      "archived": false,
+      "homepage": null,
+      "totalFiles": 29,
+      "tsxCount": 4,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 0,
+      "cssCount": 1,
+      "svgCount": 0,
+      "mdCount": 2,
+      "registries": [],
+      "publicRJsonCount": 0,
+      "designMdCount": 0,
+      "skills": [],
+      "llms": [],
+      "mcpHits": 0,
+      "iconInfo": null,
+      "extra": {}
+    },
+    {
+      "group": "mobile",
+      "repo": "founded-labs/react-native-reusables",
+      "localPath": "vendor-sources/mobile/founded-labs__react-native-reusables",
+      "stars": 8775,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "https://reactnativereusables.com",
+      "totalFiles": 485,
+      "tsxCount": 201,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 0,
+      "cssCount": 2,
+      "svgCount": 1,
+      "mdCount": 68,
+      "registries": [],
+      "publicRJsonCount": 0,
+      "designMdCount": 0,
+      "skills": [],
+      "llms": [],
+      "mcpHits": 0,
+      "iconInfo": null,
+      "extra": {}
+    },
+    {
+      "group": "mobile",
+      "repo": "gluestack/gluestack-ui",
+      "localPath": "vendor-sources/mobile/gluestack__gluestack-ui",
+      "stars": 5402,
+      "license": "MIT (packages/gluestack-ui)",
+      "archived": false,
+      "homepage": "https://gluestack.io/",
+      "totalFiles": 3145,
+      "tsxCount": 1556,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 0,
+      "cssCount": 12,
+      "svgCount": 239,
+      "mdCount": 239,
+      "registries": [],
+      "publicRJsonCount": 0,
+      "designMdCount": 0,
+      "skills": [
+        ".claude/skills/test-component/SKILL.md",
+        ".claude/skills/review-pr/SKILL.md",
+        ".claude/skills/migrate-to-v5/SKILL.md",
+        ".claude/skills/enhance-component/SKILL.md",
+        ".claude/skills/create-package/SKILL.md",
+        ".claude/skills/create-docs/SKILL.md",
+        ".claude/skills/create-component/SKILL.md",
+        ".claude/skills/contribute/SKILL.md",
+        ".agents/skills/monorepo-management/SKILL.md",
+        ".agents/skills/gluestack-ui-v4/SKILL.md",
+        ".agents/skills/gluestack-ui-v4/variants/SKILL.md",
+        ".agents/skills/gluestack-ui-v4/validation/SKILL.md",
+        ".agents/skills/gluestack-ui-v4/styling/SKILL.md",
+        ".agents/skills/gluestack-ui-v4/setup/SKILL.md",
+        ".agents/skills/gluestack-ui-v4/performance/SKILL.md",
+        ".agents/skills/gluestack-ui-v4/creating-components/SKILL.md",
+        ".agents/skills/gluestack-ui-v4/components/SKILL.md",
+        ".agents/skills/creating-reanimated-animations/SKILL.md"
+      ],
+      "llms": [
+        "apps/website/public/llms-full.txt",
+        "apps/website/public/llms.txt"
+      ],
+      "mcpHits": 0,
+      "iconInfo": null,
+      "extra": {}
+    },
+    {
+      "group": "mobile",
+      "repo": "tamagui/tamagui",
+      "localPath": "vendor-sources/mobile/tamagui__tamagui",
+      "stars": 14351,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "https://tamagui.dev",
+      "totalFiles": 7752,
+      "tsxCount": 2252,
+      "jsxCount": 13,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 28,
+      "cssCount": 30,
+      "svgCount": 132,
+      "mdCount": 508,
+      "registries": [
+        {
+          "file": "registry/json/registry.json",
+          "name": "tamagui",
+          "itemCount": 22,
+          "types": [
+            [
+              "registry:ui",
+              21
+            ],
+            [
+              "registry:lib",
+              1
+            ]
+          ],
+          "sample": [
+            "accordion",
+            "alertdialog",
+            "button",
+            "card",
+            "checkbox",
+            "dialog",
+            "input",
+            "label",
+            "listitem",
+            "popover",
+            "progress",
+            "radiogroup"
+          ]
+        }
+      ],
+      "publicRJsonCount": 0,
+      "designMdCount": 0,
+      "skills": [
+        "skills/tamagui-v6-config/SKILL.md",
+        "skills/tamagui-upgrade-v3/SKILL.md",
+        "skills/tamagui-theme-generator/SKILL.md",
+        "skills/tamagui/SKILL.md",
+        ".claude/skills/release-safety/SKILL.md",
+        ".claude/skills/git-safety/SKILL.md"
+      ],
+      "llms": [],
+      "mcpHits": 0,
+      "iconInfo": null,
+      "extra": {}
+    },
+    {
+      "group": "multi-framework",
+      "repo": "huntabyte/bits-ui",
+      "localPath": "vendor-sources/multi-framework/huntabyte__bits-ui",
+      "stars": 3732,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "https://bits-ui.com",
+      "totalFiles": 1509,
+      "tsxCount": 0,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 704,
+      "htmlCount": 3,
+      "cssCount": 10,
+      "svgCount": 9,
+      "mdCount": 218,
+      "registries": [],
+      "publicRJsonCount": 0,
+      "designMdCount": 0,
+      "skills": [],
+      "llms": [],
+      "mcpHits": 0,
+      "iconInfo": null,
+      "extra": {}
+    },
+    {
+      "group": "multi-framework",
+      "repo": "huntabyte/shadcn-svelte",
+      "localPath": "vendor-sources/multi-framework/huntabyte__shadcn-svelte",
+      "stars": 9306,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "https://shadcn-svelte.com",
+      "totalFiles": 6202,
+      "tsxCount": 0,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 2192,
+      "htmlCount": 3,
+      "cssCount": 18,
+      "svgCount": 4,
+      "mdCount": 168,
+      "registries": [
+        {
+          "file": "sv-addons/registry/template/registry.json",
+          "name": "acme",
+          "itemCount": 6,
+          "types": [
+            [
+              "registry:component",
+              5
+            ],
+            [
+              "registry:ui",
+              1
+            ]
+          ],
+          "sample": [
+            "hello-world",
+            "example-form",
+            "complex-component",
+            "example-with-css",
+            "stepper",
+            "checkout-steps"
+          ]
+        }
+      ],
+      "publicRJsonCount": 0,
+      "designMdCount": 0,
+      "skills": [
+        "skills/shadcn-svelte/SKILL.md"
+      ],
+      "llms": [],
+      "mcpHits": 0,
+      "iconInfo": null,
+      "extra": {}
+    },
+    {
+      "group": "multi-framework",
+      "repo": "nuxt/ui",
+      "localPath": "vendor-sources/multi-framework/nuxt__ui",
+      "stars": 7175,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "https://ui.nuxt.com",
+      "totalFiles": 2433,
+      "tsxCount": 0,
+      "jsxCount": 0,
+      "vueCount": 823,
+      "svelteCount": 0,
+      "htmlCount": 4,
+      "cssCount": 13,
+      "svgCount": 24,
+      "mdCount": 222,
+      "registries": [],
+      "publicRJsonCount": 0,
+      "designMdCount": 0,
+      "skills": [
+        "skills/nuxt-ui/SKILL.md"
+      ],
+      "llms": [],
+      "mcpHits": 8,
+      "iconInfo": null,
+      "extra": {}
+    },
+    {
+      "group": "multi-framework",
+      "repo": "skeletonlabs/skeleton",
+      "localPath": "vendor-sources/multi-framework/skeletonlabs__skeleton",
+      "stars": 6105,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "https://skeleton.dev",
+      "totalFiles": 2422,
+      "tsxCount": 606,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 687,
+      "htmlCount": 3,
+      "cssCount": 85,
+      "svgCount": 14,
+      "mdCount": 109,
+      "registries": [],
+      "publicRJsonCount": 0,
+      "designMdCount": 0,
+      "skills": [
+        ".agents/skills/create-tailwind-utility/SKILL.md",
+        ".agents/skills/create-playground-entry/SKILL.md",
+        ".agents/skills/create-framework-component/SKILL.md",
+        ".agents/skills/create-example/SKILL.md",
+        ".agents/skills/create-doc/SKILL.md"
+      ],
+      "llms": [],
+      "mcpHits": 0,
+      "iconInfo": null,
+      "extra": {}
+    },
+    {
+      "group": "multi-framework",
+      "repo": "spartan-ng/spartan",
+      "localPath": "vendor-sources/multi-framework/spartan-ng__spartan",
+      "stars": 3039,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "https://spartan.ng",
+      "totalFiles": 3446,
+      "tsxCount": 0,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 2,
+      "cssCount": 13,
+      "svgCount": 5,
+      "mdCount": 134,
+      "registries": [],
+      "publicRJsonCount": 0,
+      "designMdCount": 0,
+      "skills": [
+        "skills/spartan/SKILL.md"
+      ],
+      "llms": [],
+      "mcpHits": 8,
+      "iconInfo": null,
+      "extra": {}
+    },
+    {
+      "group": "multi-framework",
+      "repo": "unovue/inspira-ui",
+      "localPath": "vendor-sources/multi-framework/unovue__inspira-ui",
+      "stars": 5163,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "https://inspira-ui.com",
+      "totalFiles": 1339,
+      "tsxCount": 0,
+      "jsxCount": 0,
+      "vueCount": 586,
+      "svelteCount": 0,
+      "htmlCount": 0,
+      "cssCount": 1,
+      "svgCount": 3,
+      "mdCount": 494,
+      "registries": [],
+      "publicRJsonCount": 0,
+      "designMdCount": 0,
+      "skills": [],
+      "llms": [],
+      "mcpHits": 0,
+      "iconInfo": null,
+      "extra": {}
+    },
+    {
+      "group": "multi-framework",
+      "repo": "unovue/shadcn-vue",
+      "localPath": "vendor-sources/multi-framework/unovue__shadcn-vue",
+      "stars": 10953,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "https://shadcn-vue.com",
+      "totalFiles": 16558,
+      "tsxCount": 0,
+      "jsxCount": 0,
+      "vueCount": 10947,
+      "svelteCount": 0,
+      "htmlCount": 3,
+      "cssCount": 29,
+      "svgCount": 11,
+      "mdCount": 275,
+      "registries": [
+        {
+          "file": "deprecated/www/src/public/r/styles/new-york-v4/registry.json",
+          "name": "shadcn-vue",
+          "itemCount": 82,
+          "types": [
+            [
+              "registry:style",
+              2
+            ],
+            [
+              "registry:ui",
+              50
+            ],
+            [
+              "registry:block",
+              24
+            ],
+            [
+              "registry:lib",
+              1
+            ],
+            [
+              "registry:theme",
+              5
+            ]
+          ],
+          "sample": [
+            "index",
+            "style",
+            "accordion",
+            "alert",
+            "alert-dialog",
+            "aspect-ratio",
+            "avatar",
+            "badge",
+            "breadcrumb",
+            "button",
+            "calendar",
+            "card"
+          ]
+        },
+        {
+          "file": "deprecated/www/src/public/r/styles/new-york/registry.json",
+          "name": "shadcn-vue",
+          "itemCount": 2950,
+          "types": [
+            [
+              "registry:style",
+              2
+            ],
+            [
+              "registry:ui",
+              512
+            ],
+            [
+              "registry:block",
+              344
+            ],
+            [
+              "registry:lib",
+              1
+            ],
+            [
+              "registry:theme",
+              3
+            ],
+            [
+              "registry:example",
+              2088
+            ]
+          ],
+          "sample": [
+            "index",
+            "style",
+            "accordion",
+            "alert",
+            "alert-dialog",
+            "aspect-ratio",
+            "auto-form",
+            "avatar",
+            "badge",
+            "breadcrumb",
+            "button",
+            "button-group"
+          ]
+        },
+        {
+          "file": "deprecated/www/src/public/r/styles/default/registry.json",
+          "name": "shadcn-vue",
+          "itemCount": 2950,
+          "types": [
+            [
+              "registry:style",
+              2
+            ],
+            [
+              "registry:ui",
+              512
+            ],
+            [
+              "registry:block",
+              344
+            ],
+            [
+              "registry:lib",
+              1
+            ],
+            [
+              "registry:theme",
+              3
+            ],
+            [
+              "registry:example",
+              2088
+            ]
+          ],
+          "sample": [
+            "index",
+            "style",
+            "accordion",
+            "alert",
+            "alert-dialog",
+            "aspect-ratio",
+            "auto-form",
+            "avatar",
+            "badge",
+            "breadcrumb",
+            "button",
+            "button-group"
+          ]
+        },
+        {
+          "file": "apps/v4/registry.json",
+          "name": "shadcn-vue",
+          "itemCount": 82,
+          "types": [
+            [
+              "registry:style",
+              2
+            ],
+            [
+              "registry:ui",
+              50
+            ],
+            [
+              "registry:block",
+              24
+            ],
+            [
+              "registry:lib",
+              1
+            ],
+            [
+              "registry:theme",
+              5
+            ]
+          ],
+          "sample": [
+            "index",
+            "style",
+            "accordion",
+            "alert",
+            "alert-dialog",
+            "aspect-ratio",
+            "avatar",
+            "badge",
+            "breadcrumb",
+            "button",
+            "calendar",
+            "card"
+          ]
+        },
+        {
+          "file": "apps/v4/public/r/styles/vase-vega/registry.json",
+          "name": "shadcn-vue",
+          "itemCount": 71,
+          "types": [
+            [
+              "registry:style",
+              1
+            ],
+            [
+              "registry:ui",
+              68
+            ],
+            [
+              "registry:lib",
+              2
+            ]
+          ],
+          "sample": [
+            "index",
+            "accordion",
+            "alert",
+            "alert-dialog",
+            "aspect-ratio",
+            "attachment",
+            "avatar",
+            "badge",
+            "breadcrumb",
+            "bubble",
+            "button",
+            "button-group"
+          ]
+        },
+        {
+          "file": "apps/v4/public/r/styles/vase-sera/registry.json",
+          "name": "shadcn-vue",
+          "itemCount": 71,
+          "types": [
+            [
+              "registry:style",
+              1
+            ],
+            [
+              "registry:ui",
+              68
+            ],
+            [
+              "registry:lib",
+              2
+            ]
+          ],
+          "sample": [
+            "index",
+            "accordion",
+            "alert",
+            "alert-dialog",
+            "aspect-ratio",
+            "attachment",
+            "avatar",
+            "badge",
+            "breadcrumb",
+            "bubble",
+            "button",
+            "button-group"
+          ]
+        },
+        {
+          "file": "apps/v4/public/r/styles/vase-rhea/registry.json",
+          "name": "shadcn-vue",
+          "itemCount": 71,
+          "types": [
+            [
+              "registry:style",
+              1
+            ],
+            [
+              "registry:ui",
+              68
+            ],
+            [
+              "registry:lib",
+              2
+            ]
+          ],
+          "sample": [
+            "index",
+            "accordion",
+            "alert",
+            "alert-dialog",
+            "aspect-ratio",
+            "attachment",
+            "avatar",
+            "badge",
+            "breadcrumb",
+            "bubble",
+            "button",
+            "button-group"
+          ]
+        },
+        {
+          "file": "apps/v4/public/r/styles/vase-nova/registry.json",
+          "name": "shadcn-vue",
+          "itemCount": 71,
+          "types": [
+            [
+              "registry:style",
+              1
+            ],
+            [
+              "registry:ui",
+              68
+            ],
+            [
+              "registry:lib",
+              2
+            ]
+          ],
+          "sample": [
+            "index",
+            "accordion",
+            "alert",
+            "alert-dialog",
+            "aspect-ratio",
+            "attachment",
+            "avatar",
+            "badge",
+            "breadcrumb",
+            "bubble",
+            "button",
+            "button-group"
+          ]
+        },
+        {
+          "file": "apps/v4/public/r/styles/vase-mira/registry.json",
+          "name": "shadcn-vue",
+          "itemCount": 71,
+          "types": [
+            [
+              "registry:style",
+              1
+            ],
+            [
+              "registry:ui",
+              68
+            ],
+            [
+              "registry:lib",
+              2
+            ]
+          ],
+          "sample": [
+            "index",
+            "accordion",
+            "alert",
+            "alert-dialog",
+            "aspect-ratio",
+            "attachment",
+            "avatar",
+            "badge",
+            "breadcrumb",
+            "bubble",
+            "button",
+            "button-group"
+          ]
+        },
+        {
+          "file": "apps/v4/public/r/styles/vase-maia/registry.json",
+          "name": "shadcn-vue",
+          "itemCount": 71,
+          "types": [
+            [
+              "registry:style",
+              1
+            ],
+            [
+              "registry:ui",
+              68
+            ],
+            [
+              "registry:lib",
+              2
+            ]
+          ],
+          "sample": [
+            "index",
+            "accordion",
+            "alert",
+            "alert-dialog",
+            "aspect-ratio",
+            "attachment",
+            "avatar",
+            "badge",
+            "breadcrumb",
+            "bubble",
+            "button",
+            "button-group"
+          ]
+        },
+        {
+          "file": "apps/v4/public/r/styles/vase-lyra/registry.json",
+          "name": "shadcn-vue",
+          "itemCount": 71,
+          "types": [
+            [
+              "registry:style",
+              1
+            ],
+            [
+              "registry:ui",
+              68
+            ],
+            [
+              "registry:lib",
+              2
+            ]
+          ],
+          "sample": [
+            "index",
+            "accordion",
+            "alert",
+            "alert-dialog",
+            "aspect-ratio",
+            "attachment",
+            "avatar",
+            "badge",
+            "breadcrumb",
+            "bubble",
+            "button",
+            "button-group"
+          ]
+        },
+        {
+          "file": "apps/v4/public/r/styles/vase-luma/registry.json",
+          "name": "shadcn-vue",
+          "itemCount": 71,
+          "types": [
+            [
+              "registry:style",
+              1
+            ],
+            [
+              "registry:ui",
+              68
+            ],
+            [
+              "registry:lib",
+              2
+            ]
+          ],
+          "sample": [
+            "index",
+            "accordion",
+            "alert",
+            "alert-dialog",
+            "aspect-ratio",
+            "attachment",
+            "avatar",
+            "badge",
+            "breadcrumb",
+            "bubble",
+            "button",
+            "button-group"
+          ]
+        },
+        {
+          "file": "apps/v4/public/r/styles/reka-vega/registry.json",
+          "name": "shadcn-vue",
+          "itemCount": 70,
+          "types": [
+            [
+              "registry:style",
+              1
+            ],
+            [
+              "registry:ui",
+              68
+            ],
+            [
+              "registry:lib",
+              1
+            ]
+          ],
+          "sample": [
+            "index",
+            "accordion",
+            "alert",
+            "alert-dialog",
+            "aspect-ratio",
+            "attachment",
+            "avatar",
+            "badge",
+            "breadcrumb",
+            "bubble",
+            "button",
+            "button-group"
+          ]
+        },
+        {
+          "file": "apps/v4/public/r/styles/reka-sera/registry.json",
+          "name": "shadcn-vue",
+          "itemCount": 70,
+          "types": [
+            [
+              "registry:style",
+              1
+            ],
+            [
+              "registry:ui",
+              68
+            ],
+            [
+              "registry:lib",
+              1
+            ]
+          ],
+          "sample": [
+            "index",
+            "accordion",
+            "alert",
+            "alert-dialog",
+            "aspect-ratio",
+            "attachment",
+            "avatar",
+            "badge",
+            "breadcrumb",
+            "bubble",
+            "button",
+            "button-group"
+          ]
+        },
+        {
+          "file": "apps/v4/public/r/styles/reka-rhea/registry.json",
+          "name": "shadcn-vue",
+          "itemCount": 70,
+          "types": [
+            [
+              "registry:style",
+              1
+            ],
+            [
+              "registry:ui",
+              68
+            ],
+            [
+              "registry:lib",
+              1
+            ]
+          ],
+          "sample": [
+            "index",
+            "accordion",
+            "alert",
+            "alert-dialog",
+            "aspect-ratio",
+            "attachment",
+            "avatar",
+            "badge",
+            "breadcrumb",
+            "bubble",
+            "button",
+            "button-group"
+          ]
+        },
+        {
+          "file": "apps/v4/public/r/styles/reka-nova/registry.json",
+          "name": "shadcn-vue",
+          "itemCount": 70,
+          "types": [
+            [
+              "registry:style",
+              1
+            ],
+            [
+              "registry:ui",
+              68
+            ],
+            [
+              "registry:lib",
+              1
+            ]
+          ],
+          "sample": [
+            "index",
+            "accordion",
+            "alert",
+            "alert-dialog",
+            "aspect-ratio",
+            "attachment",
+            "avatar",
+            "badge",
+            "breadcrumb",
+            "bubble",
+            "button",
+            "button-group"
+          ]
+        },
+        {
+          "file": "apps/v4/public/r/styles/reka-mira/registry.json",
+          "name": "shadcn-vue",
+          "itemCount": 70,
+          "types": [
+            [
+              "registry:style",
+              1
+            ],
+            [
+              "registry:ui",
+              68
+            ],
+            [
+              "registry:lib",
+              1
+            ]
+          ],
+          "sample": [
+            "index",
+            "accordion",
+            "alert",
+            "alert-dialog",
+            "aspect-ratio",
+            "attachment",
+            "avatar",
+            "badge",
+            "breadcrumb",
+            "bubble",
+            "button",
+            "button-group"
+          ]
+        },
+        {
+          "file": "apps/v4/public/r/styles/reka-maia/registry.json",
+          "name": "shadcn-vue",
+          "itemCount": 70,
+          "types": [
+            [
+              "registry:style",
+              1
+            ],
+            [
+              "registry:ui",
+              68
+            ],
+            [
+              "registry:lib",
+              1
+            ]
+          ],
+          "sample": [
+            "index",
+            "accordion",
+            "alert",
+            "alert-dialog",
+            "aspect-ratio",
+            "attachment",
+            "avatar",
+            "badge",
+            "breadcrumb",
+            "bubble",
+            "button",
+            "button-group"
+          ]
+        },
+        {
+          "file": "apps/v4/public/r/styles/reka-lyra/registry.json",
+          "name": "shadcn-vue",
+          "itemCount": 70,
+          "types": [
+            [
+              "registry:style",
+              1
+            ],
+            [
+              "registry:ui",
+              68
+            ],
+            [
+              "registry:lib",
+              1
+            ]
+          ],
+          "sample": [
+            "index",
+            "accordion",
+            "alert",
+            "alert-dialog",
+            "aspect-ratio",
+            "attachment",
+            "avatar",
+            "badge",
+            "breadcrumb",
+            "bubble",
+            "button",
+            "button-group"
+          ]
+        },
+        {
+          "file": "apps/v4/public/r/styles/reka-luma/registry.json",
+          "name": "shadcn-vue",
+          "itemCount": 70,
+          "types": [
+            [
+              "registry:style",
+              1
+            ],
+            [
+              "registry:ui",
+              68
+            ],
+            [
+              "registry:lib",
+              1
+            ]
+          ],
+          "sample": [
+            "index",
+            "accordion",
+            "alert",
+            "alert-dialog",
+            "aspect-ratio",
+            "attachment",
+            "avatar",
+            "badge",
+            "breadcrumb",
+            "bubble",
+            "button",
+            "button-group"
+          ]
+        },
+        {
+          "file": "apps/v4/public/r/styles/new-york-v4/registry.json",
+          "name": "shadcn-vue",
+          "itemCount": 133,
+          "types": [
+            [
+              "registry:style",
+              2
+            ],
+            [
+              "registry:ui",
+              68
+            ],
+            [
+              "registry:block",
+              57
+            ],
+            [
+              "registry:lib",
+              1
+            ],
+            [
+              "registry:theme",
+              5
+            ]
+          ],
+          "sample": [
+            "index",
+            "style",
+            "accordion",
+            "alert",
+            "alert-dialog",
+            "aspect-ratio",
+            "attachment",
+            "avatar",
+            "badge",
+            "breadcrumb",
+            "bubble",
+            "button"
+          ]
+        },
+        {
+          "file": "apps/v4/public/r/styles/new-york/registry.json",
+          "name": "shadcn-vue",
+          "itemCount": 2950,
+          "types": [
+            [
+              "registry:style",
+              2
+            ],
+            [
+              "registry:ui",
+              512
+            ],
+            [
+              "registry:block",
+              344
+            ],
+            [
+              "registry:lib",
+              1
+            ],
+            [
+              "registry:theme",
+              3
+            ],
+            [
+              "registry:example",
+              2088
+            ]
+          ],
+          "sample": [
+            "index",
+            "style",
+            "accordion",
+            "alert",
+            "alert-dialog",
+            "aspect-ratio",
+            "auto-form",
+            "avatar",
+            "badge",
+            "breadcrumb",
+            "button",
+            "button-group"
+          ]
+        },
+        {
+          "file": "apps/v4/public/r/styles/default/registry.json",
+          "name": "shadcn-vue",
+          "itemCount": 2950,
+          "types": [
+            [
+              "registry:style",
+              2
+            ],
+            [
+              "registry:ui",
+              512
+            ],
+            [
+              "registry:block",
+              344
+            ],
+            [
+              "registry:lib",
+              1
+            ],
+            [
+              "registry:theme",
+              3
+            ],
+            [
+              "registry:example",
+              2088
+            ]
+          ],
+          "sample": [
+            "index",
+            "style",
+            "accordion",
+            "alert",
+            "alert-dialog",
+            "aspect-ratio",
+            "auto-form",
+            "avatar",
+            "badge",
+            "breadcrumb",
+            "button",
+            "button-group"
+          ]
+        }
+      ],
+      "publicRJsonCount": 3,
+      "designMdCount": 0,
+      "skills": [
+        "skills/shadcn-vue/SKILL.md"
+      ],
+      "llms": [
+        "apps/v4/public/llms.txt"
+      ],
+      "mcpHits": 3,
+      "iconInfo": null,
+      "extra": {}
+    },
+    {
+      "group": "prompts",
+      "repo": "VoltAgent/awesome-design-md",
+      "localPath": "vendor-sources/prompts/VoltAgent__awesome-design-md",
+      "stars": 148559,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "https://getdesign.md/design-md-pro",
+      "totalFiles": 224,
+      "tsxCount": 0,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 0,
+      "cssCount": 0,
+      "svgCount": 1,
+      "mdCount": 219,
+      "registries": [],
+      "publicRJsonCount": 0,
+      "designMdCount": 134,
+      "skills": [],
+      "llms": [],
+      "mcpHits": 0,
+      "iconInfo": null,
+      "extra": {}
+    },
+    {
+      "group": "prompts",
+      "repo": "birobirobiro/awesome-shadcn-ui",
+      "localPath": "vendor-sources/prompts/birobirobiro__awesome-shadcn-ui",
+      "stars": 21008,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "https://awesomeshadcn.dev/",
+      "totalFiles": 284,
+      "tsxCount": 114,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 0,
+      "cssCount": 2,
+      "svgCount": 20,
+      "mdCount": 4,
+      "registries": [],
+      "publicRJsonCount": 0,
+      "designMdCount": 0,
+      "skills": [],
+      "llms": [],
+      "mcpHits": 0,
+      "iconInfo": null,
+      "extra": {}
+    },
+    {
+      "group": "prompts",
+      "repo": "carmahhawwari/ui-design-brain",
+      "localPath": "vendor-sources/prompts/carmahhawwari__ui-design-brain",
+      "stars": 922,
+      "license": "NOASSERTION",
+      "archived": false,
+      "homepage": null,
+      "totalFiles": 4,
+      "tsxCount": 0,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 0,
+      "cssCount": 0,
+      "svgCount": 0,
+      "mdCount": 3,
+      "registries": [],
+      "publicRJsonCount": 0,
+      "designMdCount": 0,
+      "skills": [
+        "SKILL.md"
+      ],
+      "llms": [],
+      "mcpHits": 0,
+      "iconInfo": null,
+      "extra": {}
+    },
+    {
+      "group": "prompts",
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "localPath": "vendor-sources/prompts/nextlevelbuilder__ui-ux-pro-max-skill",
+      "stars": 175543,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "https://www.uupm.cc/",
+      "totalFiles": 824,
+      "tsxCount": 21,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 4,
+      "cssCount": 4,
+      "svgCount": 0,
+      "mdCount": 157,
+      "registries": [],
+      "publicRJsonCount": 0,
+      "designMdCount": 0,
+      "skills": [
+        "cli/assets/skills/ui-styling/SKILL.md",
+        "cli/assets/skills/slides/SKILL.md",
+        "cli/assets/skills/design-system/SKILL.md",
+        "cli/assets/skills/design/SKILL.md",
+        "cli/assets/skills/brand/SKILL.md",
+        "cli/assets/skills/banner-design/SKILL.md",
+        ".claude/skills/ui-ux-pro-max/SKILL.md",
+        ".claude/skills/ui-styling/SKILL.md",
+        ".claude/skills/slides/SKILL.md",
+        ".claude/skills/design-system/SKILL.md",
+        ".claude/skills/design/SKILL.md",
+        ".claude/skills/brand/SKILL.md",
+        ".claude/skills/banner-design/SKILL.md"
+      ],
+      "llms": [],
+      "mcpHits": 0,
+      "iconInfo": null,
+      "extra": {}
+    },
+    {
+      "group": "prompts",
+      "repo": "oil-oil/oil-ui",
+      "localPath": "vendor-sources/prompts/oil-oil__oil-ui",
+      "stars": 4950,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "https://ui.oiloil.org",
+      "totalFiles": 94,
+      "tsxCount": 0,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 1,
+      "cssCount": 0,
+      "svgCount": 0,
+      "mdCount": 53,
+      "registries": [],
+      "publicRJsonCount": 0,
+      "designMdCount": 0,
+      "skills": [
+        "SKILL.md",
+        "skills/oil-ux/SKILL.md",
+        "skills/oil-motion-effect/SKILL.md"
+      ],
+      "llms": [],
+      "mcpHits": 0,
+      "iconInfo": null,
+      "extra": {}
+    },
+    {
+      "group": "prompts",
+      "repo": "superdesigndev/superdesign-prompts",
+      "localPath": "vendor-sources/prompts/superdesigndev__superdesign-prompts",
+      "stars": 122,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "https://superdesign.dev/library",
+      "totalFiles": 625,
+      "tsxCount": 0,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 0,
+      "cssCount": 0,
+      "svgCount": 0,
+      "mdCount": 321,
+      "registries": [],
+      "publicRJsonCount": 0,
+      "designMdCount": 140,
+      "skills": [
+        "page-types/waitlist-coming-soon/SKILL.md",
+        "page-types/pricing-pages/SKILL.md",
+        "page-types/portfolios/SKILL.md",
+        "page-types/onboarding/SKILL.md",
+        "page-types/mobile-apps/SKILL.md",
+        "page-types/landing-pages/SKILL.md",
+        "page-types/forms-contact/SKILL.md",
+        "page-types/email-newsletter/SKILL.md",
+        "page-types/e-commerce/SKILL.md",
+        "page-types/dashboards/SKILL.md",
+        "page-types/components/SKILL.md",
+        "page-types/calendar/SKILL.md",
+        "page-types/blog-editorial/SKILL.md",
+        "page-types/auth-login/SKILL.md",
+        "page-types/ai-chat/SKILL.md"
+      ],
+      "llms": [],
+      "mcpHits": 0,
+      "iconInfo": null,
+      "extra": {}
+    },
+    {
+      "group": "styling",
+      "repo": "argyleink/open-props",
+      "localPath": "vendor-sources/styling/argyleink__open-props",
+      "stars": 5641,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "https://open-props.style",
+      "totalFiles": 159,
+      "tsxCount": 0,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 1,
+      "cssCount": 84,
+      "svgCount": 1,
+      "mdCount": 2,
+      "registries": [],
+      "publicRJsonCount": 0,
+      "designMdCount": 0,
+      "skills": [],
+      "llms": [],
+      "mcpHits": 0,
+      "iconInfo": null,
+      "extra": {}
+    },
+    {
+      "group": "styling",
+      "repo": "megh-bari/pattern-craft",
+      "localPath": "vendor-sources/styling/megh-bari__pattern-craft",
+      "stars": 3135,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "https://patterncraft.store",
+      "totalFiles": 79,
+      "tsxCount": 25,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 0,
+      "cssCount": 1,
+      "svgCount": 3,
+      "mdCount": 1,
+      "registries": [],
+      "publicRJsonCount": 0,
+      "designMdCount": 0,
+      "skills": [],
+      "llms": [],
+      "mcpHits": 0,
+      "iconInfo": null,
+      "extra": {}
+    },
+    {
+      "group": "styling",
+      "repo": "shadcnstudio/shadcn-studio",
+      "localPath": "vendor-sources/styling/shadcnstudio__shadcn-studio",
+      "stars": 2039,
+      "license": "NOASSERTION",
+      "archived": false,
+      "homepage": "https://shadcnstudio.com",
+      "totalFiles": 1645,
+      "tsxCount": 936,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 0,
+      "cssCount": 2,
+      "svgCount": 0,
+      "mdCount": 4,
+      "registries": [
+        {
+          "file": "registry.json",
+          "name": "shadcn/studio",
+          "itemCount": 659,
+          "types": [
+            [
+              "registry:component",
+              600
+            ],
+            [
+              "registry:block",
+              37
+            ],
+            [
+              "registry:style",
+              22
+            ]
+          ],
+          "sample": [
+            "accordion-01",
+            "accordion-02",
+            "accordion-03",
+            "accordion-04",
+            "accordion-05",
+            "accordion-06",
+            "accordion-07",
+            "accordion-08",
+            "accordion-09",
+            "accordion-10",
+            "accordion-11",
+            "accordion-12"
+          ]
+        },
+        {
+          "file": "public/r/registry.json",
+          "name": "shadcn/studio",
+          "itemCount": 659,
+          "types": [
+            [
+              "registry:component",
+              600
+            ],
+            [
+              "registry:block",
+              37
+            ],
+            [
+              "registry:style",
+              22
+            ]
+          ],
+          "sample": [
+            "accordion-01",
+            "accordion-02",
+            "accordion-03",
+            "accordion-04",
+            "accordion-05",
+            "accordion-06",
+            "accordion-07",
+            "accordion-08",
+            "accordion-09",
+            "accordion-10",
+            "accordion-11",
+            "accordion-12"
+          ]
+        }
+      ],
+      "publicRJsonCount": 659,
+      "designMdCount": 0,
+      "skills": [],
+      "llms": [],
+      "mcpHits": 0,
+      "iconInfo": null,
+      "extra": {}
+    },
+    {
+      "group": "ui-gallery",
+      "repo": "agentgeex/shardkit",
+      "localPath": "vendor-sources/ui-gallery/agentgeex__shardkit",
+      "stars": 31,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "https://agentgeex.github.io/shardkit/",
+      "totalFiles": 301,
+      "tsxCount": 127,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 1,
+      "cssCount": 1,
+      "svgCount": 1,
+      "mdCount": 19,
+      "registries": [
+        {
+          "file": "public/registry.json",
+          "name": null,
+          "itemCount": 40,
+          "types": [
+            [
+              "unknown",
+              40
+            ]
+          ],
+          "sample": [
+            "提示条",
+            "头像",
+            "徽标",
+            "主按钮",
+            "日历",
+            "基础卡片",
+            "级联选择",
+            "复选框",
+            "颜色选择",
+            "自动完成",
+            "内容白框（页面排版基元）",
+            "日期选择"
+          ]
+        }
+      ],
+      "publicRJsonCount": 0,
+      "designMdCount": 0,
+      "skills": [],
+      "llms": [],
+      "mcpHits": 0,
+      "iconInfo": null,
+      "extra": {}
+    },
+    {
+      "group": "ui-gallery",
+      "repo": "codse/animata",
+      "localPath": "vendor-sources/ui-gallery/codse__animata",
+      "stars": 3103,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "https://animata.design",
+      "totalFiles": 1284,
+      "tsxCount": 687,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 0,
+      "cssCount": 44,
+      "svgCount": 4,
+      "mdCount": 284,
+      "registries": [],
+      "publicRJsonCount": 0,
+      "designMdCount": 0,
+      "skills": [],
+      "llms": [],
+      "mcpHits": 0,
+      "iconInfo": null,
+      "extra": {}
+    },
+    {
+      "group": "ui-gallery",
+      "repo": "cosscom/ui",
+      "localPath": "vendor-sources/ui-gallery/cosscom__ui",
+      "stars": 11405,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "https://coss.com",
+      "totalFiles": 3329,
+      "tsxCount": 1641,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 0,
+      "cssCount": 6,
+      "svgCount": 2,
+      "mdCount": 143,
+      "registries": [
+        {
+          "file": "apps/ui/registry.json",
+          "name": "coss ui",
+          "itemCount": 608,
+          "types": [
+            [
+              "registry:ui",
+              59
+            ],
+            [
+              "registry:block",
+              532
+            ],
+            [
+              "registry:style",
+              2
+            ],
+            [
+              "registry:font",
+              3
+            ],
+            [
+              "registry:lib",
+              9
+            ],
+            [
+              "registry:hook",
+              3
+            ]
+          ],
+          "sample": [
+            "ui",
+            "accordion",
+            "alert",
+            "alert-dialog",
+            "autocomplete",
+            "avatar",
+            "badge",
+            "breadcrumb",
+            "button",
+            "calendar",
+            "card",
+            "checkbox"
+          ]
+        },
+        {
+          "file": "apps/ui/public/r/registry.json",
+          "name": "coss ui",
+          "itemCount": 608,
+          "types": [
+            [
+              "registry:ui",
+              59
+            ],
+            [
+              "registry:block",
+              532
+            ],
+            [
+              "registry:style",
+              2
+            ],
+            [
+              "registry:font",
+              3
+            ],
+            [
+              "registry:lib",
+              9
+            ],
+            [
+              "registry:hook",
+              3
+            ]
+          ],
+          "sample": [
+            "ui",
+            "accordion",
+            "alert",
+            "alert-dialog",
+            "autocomplete",
+            "avatar",
+            "badge",
+            "breadcrumb",
+            "button",
+            "calendar",
+            "card",
+            "checkbox"
+          ]
+        },
+        {
+          "file": "apps/origin/registry.json",
+          "name": "originui",
+          "itemCount": 646,
+          "types": [
+            [
+              "registry:ui",
+              40
+            ],
+            [
+              "registry:component",
+              600
+            ],
+            [
+              "registry:hook",
+              5
+            ],
+            [
+              "registry:lib",
+              1
+            ]
+          ],
+          "sample": [
+            "accordion",
+            "alert-dialog",
+            "avatar",
+            "badge",
+            "breadcrumb",
+            "button",
+            "calendar",
+            "calendar-rac",
+            "checkbox",
+            "checkbox-tree",
+            "collapsible",
+            "command"
+          ]
+        }
+      ],
+      "publicRJsonCount": 1255,
+      "designMdCount": 0,
+      "skills": [
+        "apps/ui/skills/coss-particles/SKILL.md",
+        "apps/ui/skills/coss/SKILL.md"
+      ],
+      "llms": [
+        "apps/ui/public/llms.txt"
+      ],
+      "mcpHits": 0,
+      "iconInfo": null,
+      "extra": {}
+    },
+    {
+      "group": "ui-gallery",
+      "repo": "educlopez/smoothui",
+      "localPath": "vendor-sources/ui-gallery/educlopez__smoothui",
+      "stars": 1199,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "https://smoothui.dev",
+      "totalFiles": 5851,
+      "tsxCount": 1891,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 0,
+      "cssCount": 14,
+      "svgCount": 29,
+      "mdCount": 618,
+      "registries": [],
+      "publicRJsonCount": 0,
+      "designMdCount": 1,
+      "skills": [
+        "apps/docs/registry-assets/SKILL.md",
+        ".cursor/skills/friction-log/SKILL.md",
+        ".claude/skills/web-design-guidelines/SKILL.md",
+        ".claude/skills/vercel-react-best-practices/SKILL.md",
+        ".claude/skills/smoothui-component-craft/SKILL.md",
+        ".claude/skills/friction-log/SKILL.md",
+        ".agents/skills/smoothui-visual-parity/SKILL.md",
+        ".agents/skills/smoothui-transition-craft/SKILL.md",
+        ".agents/skills/smoothui-tactile-geometry/SKILL.md",
+        ".agents/skills/smoothui-shader-craft/SKILL.md",
+        ".agents/skills/smoothui-motion-illustrations/SKILL.md",
+        ".agents/skills/smoothui-microinteractions/SKILL.md",
+        ".agents/skills/smoothui-material-lab/SKILL.md",
+        ".agents/skills/smoothui-mascot-wardrobe/SKILL.md",
+        ".agents/skills/smoothui-html-in-canvas/SKILL.md",
+        ".agents/skills/smoothui-effect-craft/SKILL.md",
+        ".agents/skills/smoothui-design-system/SKILL.md",
+        ".agents/skills/smoothui-demo-craft/SKILL.md",
+        ".agents/skills/smoothui-catalogue-release/SKILL.md",
+        ".agents/skills/smoothui-canvas-warp/SKILL.md",
+        ".agents/skills/capture-component-posters/SKILL.md"
+      ],
+      "llms": [],
+      "mcpHits": 0,
+      "iconInfo": null,
+      "extra": {}
+    },
+    {
+      "group": "ui-gallery",
+      "repo": "ibelick/motion-primitives",
+      "localPath": "vendor-sources/ui-gallery/ibelick__motion-primitives",
+      "stars": 7363,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "https://motion-primitives.com",
+      "totalFiles": 371,
+      "tsxCount": 157,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 0,
+      "cssCount": 1,
+      "svgCount": 9,
+      "mdCount": 39,
+      "registries": [
+        {
+          "file": "public/c/registry.json",
+          "name": "motion-primitives",
+          "itemCount": 33,
+          "types": [
+            [
+              "registry:ui",
+              33
+            ]
+          ],
+          "sample": [
+            "accordion",
+            "animated-background",
+            "animated-group",
+            "animated-number",
+            "border-trail",
+            "carousel",
+            "cursor",
+            "dialog",
+            "disclosure",
+            "in-view",
+            "infinite-slider",
+            "transition-panel"
+          ]
+        }
+      ],
+      "publicRJsonCount": 0,
+      "designMdCount": 0,
+      "skills": [],
+      "llms": [],
+      "mcpHits": 0,
+      "iconInfo": null,
+      "extra": {}
+    },
+    {
+      "group": "ui-gallery",
+      "repo": "kokonut-labs/kokonutui",
+      "localPath": "vendor-sources/ui-gallery/kokonut-labs__kokonutui",
+      "stars": 2547,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "https://kokonutui.com",
+      "totalFiles": 833,
+      "tsxCount": 237,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 0,
+      "cssCount": 3,
+      "svgCount": 5,
+      "mdCount": 197,
+      "registries": [
+        {
+          "file": "registry.json",
+          "name": "kokonut-ui",
+          "itemCount": 148,
+          "types": [
+            [
+              "registry:component",
+              143
+            ],
+            [
+              "registry:hook",
+              4
+            ],
+            [
+              "registry:lib",
+              1
+            ]
+          ],
+          "sample": [
+            "ai-prompt",
+            "command-button",
+            "card-flip",
+            "smooth-drawer",
+            "halftone-background",
+            "shape-hero",
+            "ai-text-loading",
+            "carousel-cards",
+            "file-upload",
+            "action-search-bar",
+            "ai-input-search",
+            "cradle-text"
+          ]
+        },
+        {
+          "file": "public/r/registry.json",
+          "name": "kokonut-ui",
+          "itemCount": 148,
+          "types": [
+            [
+              "registry:component",
+              143
+            ],
+            [
+              "registry:hook",
+              4
+            ],
+            [
+              "registry:lib",
+              1
+            ]
+          ],
+          "sample": [
+            "ai-prompt",
+            "command-button",
+            "card-flip",
+            "smooth-drawer",
+            "halftone-background",
+            "shape-hero",
+            "ai-text-loading",
+            "carousel-cards",
+            "file-upload",
+            "action-search-bar",
+            "ai-input-search",
+            "cradle-text"
+          ]
+        }
+      ],
+      "publicRJsonCount": 150,
+      "designMdCount": 0,
+      "skills": [
+        "public/.well-known/agent-skills/install-component/SKILL.md",
+        "plugins/kokonutui-pro/skills/kokonutui-pro/SKILL.md",
+        "plugins/kokonutui-hermes/skills/kokonutui/SKILL.md",
+        "plugins/kokonutui/skills/kokonutui/SKILL.md"
+      ],
+      "llms": [
+        "public/r/llms.txt"
+      ],
+      "mcpHits": 8,
+      "iconInfo": null,
+      "extra": {}
+    },
+    {
+      "group": "ui-gallery",
+      "repo": "magicuidesign/magicui",
+      "localPath": "vendor-sources/ui-gallery/magicuidesign__magicui",
+      "stars": 24739,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "https://magicui.design",
+      "totalFiles": 1092,
+      "tsxCount": 382,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 0,
+      "cssCount": 1,
+      "svgCount": 3,
+      "mdCount": 294,
+      "registries": [
+        {
+          "file": "registry.json",
+          "name": "magicui",
+          "itemCount": 298,
+          "types": [
+            [
+              "registry:style",
+              1
+            ],
+            [
+              "registry:ui",
+              80
+            ],
+            [
+              "registry:example",
+              216
+            ],
+            [
+              "registry:lib",
+              1
+            ]
+          ],
+          "sample": [
+            "index",
+            "magic-card",
+            "android",
+            "warp-background",
+            "line-shadow-text",
+            "aurora-text",
+            "morphing-text",
+            "scroll-progress",
+            "lens",
+            "pointer",
+            "smooth-cursor",
+            "progressive-blur"
+          ]
+        },
+        {
+          "file": "apps/www/registry.json",
+          "name": "magicui",
+          "itemCount": 298,
+          "types": [
+            [
+              "registry:style",
+              1
+            ],
+            [
+              "registry:ui",
+              80
+            ],
+            [
+              "registry:example",
+              216
+            ],
+            [
+              "registry:lib",
+              1
+            ]
+          ],
+          "sample": [
+            "index",
+            "magic-card",
+            "android",
+            "warp-background",
+            "line-shadow-text",
+            "aurora-text",
+            "morphing-text",
+            "scroll-progress",
+            "lens",
+            "pointer",
+            "smooth-cursor",
+            "progressive-blur"
+          ]
+        },
+        {
+          "file": "apps/www/public/registry.json",
+          "name": "magicui",
+          "itemCount": 298,
+          "types": [
+            [
+              "registry:style",
+              1
+            ],
+            [
+              "registry:ui",
+              80
+            ],
+            [
+              "registry:example",
+              216
+            ],
+            [
+              "registry:lib",
+              1
+            ]
+          ],
+          "sample": [
+            "index",
+            "magic-card",
+            "android",
+            "warp-background",
+            "line-shadow-text",
+            "aurora-text",
+            "morphing-text",
+            "scroll-progress",
+            "lens",
+            "pointer",
+            "smooth-cursor",
+            "progressive-blur"
+          ]
+        },
+        {
+          "file": "apps/www/public/r/registry.json",
+          "name": "magicui",
+          "itemCount": 298,
+          "types": [
+            [
+              "registry:style",
+              1
+            ],
+            [
+              "registry:ui",
+              80
+            ],
+            [
+              "registry:example",
+              216
+            ],
+            [
+              "registry:lib",
+              1
+            ]
+          ],
+          "sample": [
+            "index",
+            "magic-card",
+            "android",
+            "warp-background",
+            "line-shadow-text",
+            "aurora-text",
+            "morphing-text",
+            "scroll-progress",
+            "lens",
+            "pointer",
+            "smooth-cursor",
+            "progressive-blur"
+          ]
+        }
+      ],
+      "publicRJsonCount": 298,
+      "designMdCount": 0,
+      "skills": [
+        "skills/magic-ui/SKILL.md",
+        ".claude/skills/registry-component/SKILL.md",
+        ".agents/skills/registry-component/SKILL.md"
+      ],
+      "llms": [
+        "apps/www/public/llms-full.txt",
+        "apps/www/public/llms.txt"
+      ],
+      "mcpHits": 0,
+      "iconInfo": null,
+      "extra": {}
+    },
+    {
+      "group": "ui-gallery",
+      "repo": "markmead/hyperui",
+      "localPath": "vendor-sources/ui-gallery/markmead__hyperui",
+      "stars": 12300,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "https://hyperui.dev",
+      "totalFiles": 808,
+      "tsxCount": 0,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 594,
+      "cssCount": 3,
+      "svgCount": 0,
+      "mdCount": 79,
+      "registries": [],
+      "publicRJsonCount": 0,
+      "designMdCount": 0,
+      "skills": [
+        "skills/hyperui/SKILL.md",
+        ".agents/skills/frontend-design/SKILL.md",
+        ".agents/skills/agent-browser/SKILL.md",
+        ".agents/skills/accessibility-review/SKILL.md"
+      ],
+      "llms": [],
+      "mcpHits": 0,
+      "iconInfo": null,
+      "extra": {
+        "htmlCount": 0
+      }
+    },
+    {
+      "group": "ui-gallery",
+      "repo": "michellesijiama/atomicmotion-ui",
+      "localPath": "vendor-sources/ui-gallery/michellesijiama__atomicmotion-ui",
+      "stars": 4,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "https://atomicmotion.dev",
+      "totalFiles": 610,
+      "tsxCount": 59,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 0,
+      "cssCount": 2,
+      "svgCount": 43,
+      "mdCount": 54,
+      "registries": [],
+      "publicRJsonCount": 0,
+      "designMdCount": 0,
+      "skills": [],
+      "llms": [],
+      "mcpHits": 0,
+      "iconInfo": null,
+      "extra": {}
+    },
+    {
+      "group": "ui-gallery",
+      "repo": "nolly-studio/cult-ui",
+      "localPath": "vendor-sources/ui-gallery/nolly-studio__cult-ui",
+      "stars": 8287,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "https://www.cult-ui.com",
+      "totalFiles": 1764,
+      "tsxCount": 497,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 0,
+      "cssCount": 3,
+      "svgCount": 3,
+      "mdCount": 174,
+      "registries": [
+        {
+          "file": "apps/www/registry.json",
+          "name": "cult/ui",
+          "itemCount": 307,
+          "types": [
+            [
+              "registry:ui",
+              154
+            ],
+            [
+              "registry:component",
+              153
+            ]
+          ],
+          "sample": [
+            "text-animate",
+            "cosmic-button",
+            "texture-button",
+            "texture-card",
+            "timer",
+            "shift-card",
+            "minimal-card",
+            "cutout-card",
+            "dynamic-island",
+            "direction-aware-tabs",
+            "bg-animate-button",
+            "border-beam-button"
+          ]
+        },
+        {
+          "file": "apps/www/public/r/registry.json",
+          "name": "cult/ui",
+          "itemCount": 307,
+          "types": [
+            [
+              "registry:ui",
+              154
+            ],
+            [
+              "registry:component",
+              153
+            ]
+          ],
+          "sample": [
+            "text-animate",
+            "cosmic-button",
+            "texture-button",
+            "texture-card",
+            "timer",
+            "shift-card",
+            "minimal-card",
+            "cutout-card",
+            "dynamic-island",
+            "direction-aware-tabs",
+            "bg-animate-button",
+            "border-beam-button"
+          ]
+        },
+        {
+          "file": "apps/www/public/r/styles/default/registry.json",
+          "name": "cult/ui",
+          "itemCount": 307,
+          "types": [
+            [
+              "registry:ui",
+              154
+            ],
+            [
+              "registry:component",
+              153
+            ]
+          ],
+          "sample": [
+            "text-animate",
+            "cosmic-button",
+            "texture-button",
+            "texture-card",
+            "timer",
+            "shift-card",
+            "minimal-card",
+            "cutout-card",
+            "dynamic-island",
+            "direction-aware-tabs",
+            "bg-animate-button",
+            "border-beam-button"
+          ]
+        }
+      ],
+      "publicRJsonCount": 307,
+      "designMdCount": 1,
+      "skills": [
+        ".cursor/skills/fixing-motion-performance/SKILL.md",
+        ".claude/skills/fixing-motion-performance/SKILL.md",
+        ".agents/skills/frontend-design/SKILL.md",
+        ".agents/skills/components-build/SKILL.md"
+      ],
+      "llms": [],
+      "mcpHits": 0,
+      "iconInfo": null,
+      "extra": {}
+    },
+    {
+      "group": "ui-gallery",
+      "repo": "shadcnblocks/kibo",
+      "localPath": "vendor-sources/ui-gallery/shadcnblocks__kibo",
+      "stars": 4016,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "https://www.kibo-ui.com/",
+      "totalFiles": 1644,
+      "tsxCount": 1413,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 0,
+      "cssCount": 2,
+      "svgCount": 4,
+      "mdCount": 88,
+      "registries": [],
+      "publicRJsonCount": 0,
+      "designMdCount": 0,
+      "skills": [],
+      "llms": [],
+      "mcpHits": 1,
+      "iconInfo": null,
+      "extra": {}
+    },
+    {
+      "group": "ui-gallery",
+      "repo": "thedevdojo/pines",
+      "localPath": "vendor-sources/ui-gallery/thedevdojo__pines",
+      "stars": 3435,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "https://devdojo.com/pines",
+      "totalFiles": 141,
+      "tsxCount": 0,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 104,
+      "cssCount": 0,
+      "svgCount": 0,
+      "mdCount": 2,
+      "registries": [],
+      "publicRJsonCount": 0,
+      "designMdCount": 0,
+      "skills": [],
+      "llms": [],
+      "mcpHits": 0,
+      "iconInfo": null,
+      "extra": {}
+    },
+    {
+      "group": "ui-gallery",
+      "repo": "tobiasahlin/SpinKit",
+      "localPath": "vendor-sources/ui-gallery/tobiasahlin__SpinKit",
+      "stars": 19328,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "http://tobiasahlin.com/spinkit/",
+      "totalFiles": 9,
+      "tsxCount": 0,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 1,
+      "cssCount": 2,
+      "svgCount": 0,
+      "mdCount": 2,
+      "registries": [],
+      "publicRJsonCount": 0,
+      "designMdCount": 0,
+      "skills": [],
+      "llms": [],
+      "mcpHits": 0,
+      "iconInfo": null,
+      "extra": {
+        "cssFiles": [
+          "spinkit.css",
+          "spinkit.min.css"
+        ]
+      }
+    },
+    {
+      "group": "ui-gallery",
+      "repo": "uiverse-io/galaxy",
+      "localPath": "vendor-sources/ui-gallery/uiverse-io__galaxy",
+      "stars": 15810,
+      "license": "MIT",
+      "archived": false,
+      "homepage": "https://Uiverse.io",
+      "totalFiles": 3804,
+      "tsxCount": 0,
+      "jsxCount": 0,
+      "vueCount": 0,
+      "svelteCount": 0,
+      "htmlCount": 3802,
+      "cssCount": 0,
+      "svgCount": 0,
+      "mdCount": 1,
+      "registries": [],
+      "publicRJsonCount": 0,
+      "designMdCount": 0,
+      "skills": [],
+      "llms": [],
+      "mcpHits": 0,
+      "iconInfo": null,
+      "extra": {
+        "htmlByCategory": {
+          "Tooltips": 62,
+          "Toggle-switches": 260,
+          "Radio-buttons": 102,
+          "Patterns": 103,
+          "Notifications": 23,
+          "loaders": 718,
+          "Inputs": 226,
+          "Forms": 180,
+          "Checkboxes": 171,
+          "Cards": 726,
+          "Buttons": 1231
+        },
+        "totalHtml": 3802
+      }
+    }
+  ],
+  "excluded": [
+    {
+      "repo": "LeonardSEO/liquid-glass-react",
+      "reason": "LicenseRef-MITNC-1.0 (\"MIT + NO CLAUDE License\") — not pure MIT"
+    },
+    {
+      "repo": "aryankholqi/liquid-glass-showcase",
+      "reason": "No LICENSE file or package.json license"
+    },
+    {
+      "repo": "Fabi-SPL/uiverse-mcp",
+      "reason": "Apache-2.0 — excluded under pure MIT/ISC/CC0/OFL policy"
+    },
+    {
+      "repo": "SalarHoushvand/penguinui-components",
+      "reason": "No LICENSE file or package.json license"
+    },
+    {
+      "repo": "pbakaus/impeccable",
+      "reason": "Apache-2.0 — excluded under pure MIT/ISC/CC0/OFL policy"
+    },
+    {
+      "repo": "jnsahaj/tweakcn",
+      "reason": "Apache-2.0 — excluded under pure MIT/ISC/CC0/OFL policy"
+    },
+    {
+      "repo": "shadcn-ui/registry-template",
+      "reason": "No root LICENSE file (v4 template; v3 IS MIT and staged)"
+    },
+    {
+      "repo": "google/fonts",
+      "reason": "3.3 GB monorepo with mixed OFL/Apache/UFL licenses — indexed cleanly via fontsource/fontsource"
+    }
+  ],
+  "reportNotPureMit": [
+    "React Bits (MIT + Commons Clause)",
+    "Animate UI (MIT + Commons Clause)",
+    "Aceternity UI / Hover.dev / Skiper UI / UI Colors / DesignPrompts (closed-source / proprietary)",
+    "Fontshare (64/100 families use restrictive ITF Free Font License; only 36 OFL)",
+    "VibeFather & Realtime Colors (CC BY-NC non-commercial)",
+    "Solar Icons (already vendored via icons-d2 under CC BY 4.0 with full attribution)",
+    "bg.ibelick (no license declared)",
+    "Float UI (conflicting GitHub MIT vs website terms)"
+  ],
+  "velvetyneOflCount": 13,
+  "velvetyneMit": [
+    "velvetyne/Velvetyne-Standard-Character-Set"
+  ]
+}

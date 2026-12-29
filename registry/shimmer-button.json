@@ -1,0 +1,14 @@
+{
+  "name": "shimmer-button",
+  "category": "buttons",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ShimmerButton.jsx",
+      "target": "ShimmerButton.jsx"
+    }
+  ]
+}

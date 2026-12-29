@@ -1,0 +1,12 @@
+{
+  "name": "blur-vignette",
+  "category": "cards",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/BlurVignette.jsx",
+      "target": "BlurVignette.jsx"
+    }
+  ]
+}
