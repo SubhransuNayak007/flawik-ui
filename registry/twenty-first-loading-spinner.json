@@ -1,0 +1,14 @@
+{
+  "name": "twenty-first-loading-spinner",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/TwentyFirstLoadingSpinner.jsx",
+      "target": "TwentyFirstLoadingSpinner.jsx"
+    }
+  ]
+}

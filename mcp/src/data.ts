@@ -34,115 +34,143 @@ function resolvePublicDir(...segments: string[]): string {
   return path.join(REPO_ROOT, 'public', ...segments);
 }
 
-function readJson<T>(filePath: string, hint: string): T {
+interface TimedEntry<T> {
+  mtimeMs: number;
+  value: T;
+}
+
+function readJson<T>(filePath: string, hint: string): { value: T; mtimeMs: number } {
   try {
-    return JSON.parse(fs.readFileSync(filePath, 'utf8')) as T;
+    const stat = fs.statSync(filePath);
+    const value = JSON.parse(fs.readFileSync(filePath, 'utf8')) as T;
+    return { value, mtimeMs: stat.mtimeMs };
   } catch (error) {
     throw new Error(`Flawik MCP cannot read ${filePath}. ${hint}`, { cause: error });
   }
 }
 
-let componentsCache: ComponentsBundle | null = null;
-let componentBySlugCache: Map<string, FlawikComponent> | null = null;
+function isFresh(filePath: string, cachedMtime: number): boolean {
+  try {
+    return fs.statSync(filePath).mtimeMs === cachedMtime;
+  } catch {
+    return false;
+  }
+}
+
+let componentsCache: TimedEntry<{ bundle: ComponentsBundle; bySlug: Map<string, FlawikComponent> }> | null = null;
 
 export function getComponentsBundle(): ComponentsBundle {
-  if (!componentsCache) {
-    componentsCache = readJson<ComponentsBundle>(
-      resolveDataFile('components.json'),
-      'Run `npm run build` in mcp/ (or `npm run mcp:build` at repo root) first.',
+  const filePath = resolveDataFile('components.json');
+  if (!componentsCache || !isFresh(filePath, componentsCache.mtimeMs)) {
+    const loaded = readJson<ComponentsBundle>(
+      filePath,
+      'Run `npm run mcp:build` at repo root first.',
     );
-    componentBySlugCache = new Map(componentsCache.components.map((c) => [c.slug, c]));
+    componentsCache = {
+      mtimeMs: loaded.mtimeMs,
+      value: {
+        bundle: loaded.value,
+        bySlug: new Map(loaded.value.components.map((c) => [c.slug, c])),
+      },
+    };
   }
-  return componentsCache;
+  return componentsCache.value.bundle;
 }
 
 export function findComponent(slug: string): FlawikComponent | undefined {
   getComponentsBundle();
   const normalized = slug.trim().toLowerCase();
-  return componentBySlugCache?.get(normalized);
+  return componentsCache?.value.bySlug.get(normalized);
 }
 
-let iconMetaCache: IconMetaBundle | null = null;
+let iconMetaCache: TimedEntry<IconMetaBundle> | null = null;
 
 export function getIconMeta(): IconMetaBundle {
-  if (!iconMetaCache) {
+  const filePath = resolveDataFile('icon-meta.json');
+  if (!iconMetaCache || !isFresh(filePath, iconMetaCache.mtimeMs)) {
     iconMetaCache = readJson<IconMetaBundle>(
-      resolveDataFile('icon-meta.json'),
-      'Run `npm run build` in mcp/ (or `npm run mcp:build` at repo root) first.',
+      filePath,
+      'Run `npm run mcp:build` at repo root first.',
     );
   }
-  return iconMetaCache;
+  return iconMetaCache.value;
 }
 
-let elementsManifestCache: ElementsManifest | null = null;
-const elementShardCache = new Map<string, CommunityElement[]>();
-let allElementsBySlug: Map<string, CommunityElement> | null = null;
+let elementsManifestCache: TimedEntry<ElementsManifest> | null = null;
+const elementShardCache = new Map<string, TimedEntry<CommunityElement[]>>();
 
 export function getElementsManifest(): ElementsManifest {
-  if (!elementsManifestCache) {
+  const filePath = resolvePublicDir('elements-data', 'manifest.json');
+  if (!elementsManifestCache || !isFresh(filePath, elementsManifestCache.mtimeMs)) {
     elementsManifestCache = readJson<ElementsManifest>(
-      resolvePublicDir('elements-data', 'manifest.json'),
+      filePath,
       'Set FLAWIK_DATA_ROOT or ensure public/elements-data/manifest.json exists.',
     );
+    elementShardCache.clear();
   }
-  return elementsManifestCache;
+  return elementsManifestCache.value;
 }
 
 export function getElementsForCategory(categoryId: string): CommunityElement[] {
   const manifest = getElementsManifest();
   const cat = manifest.categories.find((c) => c.id === categoryId);
   if (!cat) return [];
-  let cached = elementShardCache.get(cat.id);
-  if (!cached) {
-    cached = readJson<CommunityElement[]>(
-      resolvePublicDir('elements-data', cat.file),
+  const filePath = resolvePublicDir('elements-data', cat.file);
+  const cached = elementShardCache.get(cat.id);
+  if (!cached || !isFresh(filePath, cached.mtimeMs)) {
+    const loaded = readJson<CommunityElement[]>(
+      filePath,
       `Missing community element shard ${cat.file}.`,
     );
-    elementShardCache.set(cat.id, cached);
+    elementShardCache.set(cat.id, loaded);
+    return loaded.value;
   }
-  return cached;
+  return cached.value;
 }
 
 export function findElement(slug: string): CommunityElement | undefined {
   const normalized = slug.trim().toLowerCase();
-  // Fast path: infer category shard from slug prefix (e.g. "u-buttons-...")
   const manifest = getElementsManifest();
+  // Fast path: infer category shard from slug prefix (e.g. "u-buttons-...")
   for (const cat of manifest.categories) {
     if (normalized.startsWith(`${cat.id}-`)) {
       const match = getElementsForCategory(cat.id).find((el) => el.slug === normalized);
       if (match) return match;
     }
   }
-  if (!allElementsBySlug) {
-    allElementsBySlug = new Map();
-    for (const cat of manifest.categories) {
-      for (const el of getElementsForCategory(cat.id)) {
-        allElementsBySlug.set(el.slug, el);
-      }
-    }
+  for (const cat of manifest.categories) {
+    const match = getElementsForCategory(cat.id).find((el) => el.slug === normalized);
+    if (match) return match;
   }
-  return allElementsBySlug.get(normalized);
+  return undefined;
 }
 
-let iconsManifestCache: IconsManifest | null = null;
-let iconSetById: Map<string, IconSetMeta> | null = null;
-const iconShardCache = new Map<string, IconRecord[]>();
+let iconsManifestCache: TimedEntry<{ manifest: IconsManifest; byId: Map<string, IconSetMeta> }> | null = null;
+const iconShardCache = new Map<string, TimedEntry<IconRecord[]>>();
 
 export function getIconsManifest(): IconsManifest {
-  if (!iconsManifestCache) {
-    iconsManifestCache = readJson<IconsManifest>(
-      resolvePublicDir('icons-data', 'manifest.json'),
+  const filePath = resolvePublicDir('icons-data', 'manifest.json');
+  if (!iconsManifestCache || !isFresh(filePath, iconsManifestCache.mtimeMs)) {
+    const loaded = readJson<IconsManifest>(
+      filePath,
       'Run `npm run icons` at repo root or set FLAWIK_DATA_ROOT.',
     );
-    iconSetById = new Map(iconsManifestCache.sets.map((s) => [s.id, s]));
+    iconsManifestCache = {
+      mtimeMs: loaded.mtimeMs,
+      value: {
+        manifest: loaded.value,
+        byId: new Map(loaded.value.sets.map((s) => [s.id, s])),
+      },
+    };
+    iconShardCache.clear();
   }
-  return iconsManifestCache;
+  return iconsManifestCache.value.manifest;
 }
 
 export function resolveIconSet(query: string): IconSetMeta | undefined {
   const manifest = getIconsManifest();
   const q = query.trim().toLowerCase();
-  const direct = iconSetById?.get(q);
+  const direct = iconsManifestCache?.value.byId.get(q);
   if (direct) return direct;
   return manifest.sets.find(
     (s) => s.label.toLowerCase() === q || (s.subpath && s.subpath.toLowerCase() === q),
@@ -160,14 +188,15 @@ export function resolveIconStyle(sets: IconSetMeta[], styleQuery: string): strin
 
 export function getIconsForShard(set: IconSetMeta, style: IconStyleMeta): IconRecord[] {
   const key = `${set.id}:${style.id}`;
-  let cached = iconShardCache.get(key);
-  if (!cached) {
-    const raw = readJson<RawIconTuple[]>(
-      resolvePublicDir('icons-data', style.file),
+  const filePath = resolvePublicDir('icons-data', style.file);
+  const cached = iconShardCache.get(key);
+  if (!cached || !isFresh(filePath, cached.mtimeMs)) {
+    const loaded = readJson<RawIconTuple[]>(
+      filePath,
       `Missing icon shard ${style.file}. Run \`npm run icons\`.`,
     );
     const defaultVb = style.viewBox || set.viewBox || '0 0 24 24';
-    cached = raw.map(([name, base, category, aliases, body, viewBox]) => ({
+    const records = loaded.value.map(([name, base, category, aliases, body, viewBox]) => ({
       set,
       style,
       name,
@@ -177,26 +206,29 @@ export function getIconsForShard(set: IconSetMeta, style: IconStyleMeta): IconRe
       body,
       viewBox: viewBox || defaultVb,
     }));
-    iconShardCache.set(key, cached);
+    iconShardCache.set(key, { mtimeMs: loaded.mtimeMs, value: records });
+    return records;
   }
-  return cached;
+  return cached.value;
 }
 
 export function setLabelList(sets: IconSetMeta[]): string {
   return sets.map((s) => `${s.id} (${s.label})`).join(', ');
 }
 
-let stylesManifestCache: StylesManifest | null = null;
-const styleDetailCache = new Map<string, StyleDetail>();
+let stylesManifestCache: TimedEntry<StylesManifest> | null = null;
+const styleDetailCache = new Map<string, TimedEntry<StyleDetail>>();
 
 export function getStylesManifest(): StylesManifest {
-  if (!stylesManifestCache) {
+  const filePath = resolvePublicDir('styles-data', 'manifest.json');
+  if (!stylesManifestCache || !isFresh(filePath, stylesManifestCache.mtimeMs)) {
     stylesManifestCache = readJson<StylesManifest>(
-      resolvePublicDir('styles-data', 'manifest.json'),
+      filePath,
       'Run `node scripts/generate-styles-data.mjs` at repo root or set FLAWIK_DATA_ROOT.',
     );
+    styleDetailCache.clear();
   }
-  return stylesManifestCache;
+  return stylesManifestCache.value;
 }
 
 export function findStyleSummary(query: string): StyleSummary | undefined {
@@ -213,13 +245,15 @@ export function findStyleSummary(query: string): StyleSummary | undefined {
 export function getStyleDetail(query: string): StyleDetail | undefined {
   const summary = findStyleSummary(query);
   if (!summary) return undefined;
-  let cached = styleDetailCache.get(summary.host);
-  if (!cached) {
-    cached = readJson<StyleDetail>(
-      resolvePublicDir('styles-data', summary.file),
+  const filePath = resolvePublicDir('styles-data', summary.file);
+  const cached = styleDetailCache.get(summary.host);
+  if (!cached || !isFresh(filePath, cached.mtimeMs)) {
+    const loaded = readJson<StyleDetail>(
+      filePath,
       `Missing style detail shard ${summary.file}.`,
     );
-    styleDetailCache.set(summary.host, cached);
+    styleDetailCache.set(summary.host, loaded);
+    return loaded.value;
   }
-  return cached;
+  return cached.value;
 }

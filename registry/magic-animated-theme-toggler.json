@@ -1,0 +1,15 @@
+{
+  "name": "magic-animated-theme-toggler",
+  "category": "toggles",
+  "npmDependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/MagicAnimatedThemeToggler.jsx",
+      "target": "MagicAnimatedThemeToggler.jsx"
+    }
+  ]
+}

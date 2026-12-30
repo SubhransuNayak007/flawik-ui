@@ -18,7 +18,7 @@ export default function GlassAccordion({ items = [], defaultOpen = 0, className 
         return (
           <div
             key={item.title}
-            className={`overflow-hidden border backdrop-blur-xl transition-all duration-200 ${
+            className={`overflow-hidden border backdrop-blur-xl transition-[border-radius,border-color,background-color,box-shadow] duration-200 ${
               open
                 ? 'rounded-[24px] border-[var(--border-strong)] bg-[var(--surface)] shadow-[0_14px_34px_-18px_rgba(0,0,0,0.38)]'
                 : 'rounded-full border-[var(--border)] bg-[var(--surface)]/65 hover:border-[var(--border-strong)]'

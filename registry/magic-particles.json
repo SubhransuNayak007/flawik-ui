@@ -1,0 +1,14 @@
+{
+  "name": "magic-particles",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/MagicParticles.jsx",
+      "target": "MagicParticles.jsx"
+    }
+  ]
+}

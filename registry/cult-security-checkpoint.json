@@ -1,0 +1,15 @@
+{
+  "name": "cult-security-checkpoint",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultSecurityCheckpoint.jsx",
+      "target": "CultSecurityCheckpoint.jsx"
+    }
+  ]
+}

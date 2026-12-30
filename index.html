@@ -62,34 +62,19 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    rel="stylesheet" media="print" onload="this.media='all'"
-    href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Outfit:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet"
+    media="print"
+    data-async-style
+    href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Outfit:wght@900&display=swap"
   />
   <noscript>
     <link
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Outfit:wght@400;500;600;700;800;900&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Outfit:wght@900&display=swap"
     />
   </noscript>
-
-  <!-- Satoshi, used only by the landing page (.rw-gallery scope) - see the
-       documented exception in AGENTS.md. Served by Fontshare, the
-       foundry's own free CDN (Indian Type Foundry), with display=swap. -->
-  <link rel="preconnect" href="https://api.fontshare.com" />
-  <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin />
-  <link
-    rel="stylesheet" media="print" onload="this.media='all'"
-    href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap"
-  />
-  <noscript>
-    <link
-      rel="stylesheet"
-      href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap"
-    />
-  </noscript>
-  <!-- What a crawler reads: hidden as soon as scripts run, since the app
-       draws the same thing itself. -->
-  <script>document.documentElement.classList.add('js')</script>
+  <!-- Pre-paint bootstrap inlined with a matching SHA-256 hash in CSP script-src (zero blocking RTT). -->
+  <script>document.documentElement.classList.add('js');try{var s=localStorage.getItem('flawik-theme');if(s==='dark'||s==='light'){document.documentElement.setAttribute('data-theme',s);document.documentElement.classList.toggle('dark',s==='dark')}}catch(e){}</script>
   <style>
     .js .rw-static { display: none }
     .rw-static { max-width: 720px; margin: 0 auto; padding: 32px 20px; font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif }
@@ -98,21 +83,6 @@
 </head>
 
 <body>
-  <script>
-    // Apply the persisted theme before first paint so a fresh load/navigation
-    // never flashes light mode (or renders dark-mode components against
-    // light CSS variables) while React is still hydrating. Kept in sync with
-    // the logic in src/lib/siteTheme.js — same storage key, same attribute.
-    (function () {
-      try {
-        var stored = localStorage.getItem('flawik-theme');
-        if (stored === 'dark' || stored === 'light') {
-          document.documentElement.setAttribute('data-theme', stored);
-          document.documentElement.classList.toggle('dark', stored === 'dark');
-        }
-      } catch (e) {}
-    })();
-  </script>
   <div id="root">%RW_CONTENT%</div>
   <script type="module" src="/src/main.jsx"></script>
 </body>

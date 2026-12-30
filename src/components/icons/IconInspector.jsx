@@ -14,6 +14,7 @@ import {
 } from 'lucide-react';
 import { highlightCode } from '../../lib/highlightCode';
 import { bakeMotion, getMotion, playMotion } from './iconMotion';
+import { sanitizeSvg } from './sanitizeSvg';
 import {
   buildMarkdownDoc,
   buildSnippet,
@@ -322,7 +323,7 @@ export default React.memo(function IconInspector({
             role="img"
             onClick={motion ? handleReplay : undefined}
             className={`relative z-10 h-20 w-20 sm:h-28 sm:w-28 ${motion ? 'cursor-pointer' : ''}`}
-            dangerouslySetInnerHTML={{ __html: scaledBody }}
+            dangerouslySetInnerHTML={{ __html: sanitizeSvg(scaledBody) }}
           />
         </div>
 

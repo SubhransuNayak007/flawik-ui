@@ -1,0 +1,14 @@
+{
+  "name": "cult-canvas-fractal-grid",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultCanvasFractalGrid.jsx",
+      "target": "CultCanvasFractalGrid.jsx"
+    }
+  ]
+}

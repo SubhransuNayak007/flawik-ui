@@ -1,0 +1,12 @@
+{
+  "name": "magic-text-reveal",
+  "category": "text-effects",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/MagicTextReveal.jsx",
+      "target": "MagicTextReveal.jsx"
+    }
+  ]
+}

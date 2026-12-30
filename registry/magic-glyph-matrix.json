@@ -1,0 +1,14 @@
+{
+  "name": "magic-glyph-matrix",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/MagicGlyphMatrix.jsx",
+      "target": "MagicGlyphMatrix.jsx"
+    }
+  ]
+}

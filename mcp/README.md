@@ -2,12 +2,12 @@
 
 Unified [Model Context Protocol](https://modelcontextprotocol.io) server (TypeScript SDK **v2**, `@modelcontextprotocol/server` + `zod/v4`) exposing **everything in Flawik**:
 
-- **React UI Components (166)** — metadata, props, usage snippets, build-from-scratch AI prompts, dependency lists, and source code across 12 categories (from `registry/`, `docsRegistry.js`, `componentDocs.js`, `componentRecipes.js`, `componentPrompts.js`, `componentUsage.js`).
+- **React UI Components (518)** — metadata, props, usage snippets, build-from-scratch AI prompts, dependency lists, and source code across 12 categories (from `registry/`, `docsRegistry.js`, `componentDocs.js`, `componentRecipes.js`, `componentPrompts.js`, `componentUsage.js`).
 - **Community HTML/CSS Elements (3,144)** — standalone HTML + CSS widgets across 11 categories (buttons, loaders, cards, toggles, inputs, checkboxes, forms, patterns, radios, tooltips, notifications).
 - **Design Styles & `DESIGN.md` (409 brands)** — measured colors, typography, spacing, radii, component tokens, `:root` CSS variables, and raw `DESIGN.md` guides across 14 categories (CC BY 4.0, credit: Sitepeel / `sitepeel.dev`).
-- **Icons (53,448)** — 21 sets / 45 styles, with concept-expanded ranked search (`email` finds `letter`, `mail`, `inbox`), multi-platform code generation (11 platforms), and all 10 WAAPI micro-animations.
+- **Icons (55,417)** — 24 sets / 48 styles, with concept-expanded ranked search (`email` finds `letter`, `mail`, `inbox`), multi-platform code generation (11 platforms), and 1,979 animated icons (10 Solar WAAPI + 469 Lucide Animated + 999 AnimateIcons Lucide + 501 AnimateIcons Huge).
 
-All data is read locally with lazy per-shard caching — **no network, no account, fast cold start**.
+All data is read locally with mtime-based auto-reload caching — **no network, no account, fast cold start**. Edits to `public/*-data/` reload automatically on the next tool call; rebuild `mcp/data/components.json` after editing React components with `npm run mcp:build`.
 
 ## Build & Verify
 
@@ -70,7 +70,7 @@ Connect at `http://127.0.0.1:3100/mcp` (DNS rebinding Host/Origin checks enabled
 | `flawik_search_styles` | Search 409 brand design systems (Stripe, Linear, Vercel, etc.) by name, host, font, category, or theme. |
 | `flawik_get_style` | Fetch tokens, `:root` CSS variables, and raw `DESIGN.md` for one brand (`section`: `all`, `design_md`, `css_vars`, `tokens`). |
 | `flawik_list_icon_sets` | All 21 icon sets (45 styles), stroke defaults, multicolor flags, and license credits. |
-| `flawik_search_icons` | Concept-expanded ranked search across 53,448+ icons, grouped by shape. |
+| `flawik_search_icons` | Concept-expanded ranked search across 55,417+ icons, grouped by shape. |
 | `flawik_get_icon` | SVG + ready-to-paste code for `svg`, `react`, `react-native`, `vue`, `svelte`, `angular`, `astro`, `swift`, `flutter`, `android`, `html-sprite`, plus license credit. |
 | `flawik_list_icon_animations` | All 10 WAAPI micro-animations for Solar Linear icons + `playMotion`/`bakeMotion` usage. |
 

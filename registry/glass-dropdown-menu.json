@@ -1,0 +1,15 @@
+{
+  "name": "glass-dropdown-menu",
+  "category": "liquid-glass",
+  "npmDependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/GlassDropdownMenu.jsx",
+      "target": "GlassDropdownMenu.jsx"
+    }
+  ]
+}

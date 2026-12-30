@@ -1,0 +1,14 @@
+{
+  "name": "animata-card-spread",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataCardSpread.jsx",
+      "target": "AnimataCardSpread.jsx"
+    }
+  ]
+}

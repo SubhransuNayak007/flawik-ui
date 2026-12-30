@@ -1,0 +1,14 @@
+{
+  "name": "kokonut-caustics-background",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutCausticsBg.jsx",
+      "target": "KokonutCausticsBg.jsx"
+    }
+  ]
+}

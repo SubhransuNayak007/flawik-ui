@@ -8,24 +8,26 @@
   "author": "Flawik",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/your-org/flawik.git"
+    "url": "git+https://github.com/SubhransuNayak007/flawik-ui.git"
   },
-  "homepage": "https://github.com/your-org/flawik#readme",
+  "homepage": "https://github.com/SubhransuNayak007/flawik-ui#readme",
   "bugs": {
-    "url": "https://github.com/your-org/flawik/issues"
+    "url": "https://github.com/SubhransuNayak007/flawik-ui/issues"
   },
   "engines": {
     "node": ">=18"
   },
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "node scripts/generate-perf-assets.mjs && vite build",
     "preview": "vite preview",
     "lint": "eslint .",
     "registry": "node scripts/generate-registry.mjs",
     "styles": "node scripts/generate-styles-data.mjs",
     "icons": "node scripts/generate-web-icons.mjs",
     "check:colour": "node scripts/check-monochrome.mjs",
+    "test:security": "node scripts/test-security.mjs",
+    "sanitize:icons": "node scripts/sanitize-icons.mjs",
     "share-images": "node scripts/share-images.mjs",
     "clips": "node scripts/record-clips.mjs",
     "clips:upload": "node --env-file-if-exists=.env.local scripts/upload-clips.mjs",
@@ -34,6 +36,8 @@
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.2.1",
+    "@ui-sdk/core": "^0.1.0-beta.13",
+    "@ui-sdk/react": "^0.1.0-beta.13",
     "@vercel/analytics": "^2.0.1",
     "aws4fetch": "^1.0.20",
     "framer-motion": "^12.43.0",
@@ -51,7 +55,7 @@
     "@iconify-json/withicons-sticker": "1.2.0",
     "@types/react": "^19.2.7",
     "@types/react-dom": "^19.2.3",
-    "@types/three": "^0.187.0",
+    "@types/three": "^0.186.0",
     "@vitejs/plugin-react": "^5.1.1",
     "autoprefixer": "^10.4.27",
     "eslint": "^9.39.1",

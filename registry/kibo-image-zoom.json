@@ -1,0 +1,14 @@
+{
+  "name": "kibo-image-zoom",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KiboImageZoom.jsx",
+      "target": "KiboImageZoom.jsx"
+    }
+  ]
+}

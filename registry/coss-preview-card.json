@@ -1,0 +1,12 @@
+{
+  "name": "coss-preview-card",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CossPreviewCard.jsx",
+      "target": "CossPreviewCard.jsx"
+    }
+  ]
+}

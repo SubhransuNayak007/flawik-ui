@@ -1,0 +1,14 @@
+{
+  "name": "atomic-about-panel",
+  "category": "cards",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AtomicAboutPanel.jsx",
+      "target": "AtomicAboutPanel.jsx"
+    }
+  ]
+}

@@ -1,8 +1,7 @@
 import React, { useRef } from 'react';
 import { Plus } from 'lucide-react';
 
-import { COMPONENT_COUNT, ICON_COUNT, ICON_SET_COUNT, ICON_STYLE_COUNT } from './galleryData';
-import { categories } from '../docsRegistry';
+import { CATEGORY_NAMES, COMPONENT_COUNT, ICON_COUNT, ICON_SET_COUNT, ICON_STYLE_COUNT } from '../../lib/catalogStats';
 import { buildFaq } from './faqData';
 import { Reveal } from './galleryBits';
 
@@ -22,7 +21,7 @@ import { Reveal } from './galleryBits';
 
 const FAQ = buildFaq({
   count: COMPONENT_COUNT,
-  categories: categories.map((c) => c.name),
+  categories: CATEGORY_NAMES,
   iconCount: ICON_COUNT,
   iconSets: ICON_SET_COUNT,
   iconStyles: ICON_STYLE_COUNT,

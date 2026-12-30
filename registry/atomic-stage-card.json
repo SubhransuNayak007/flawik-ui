@@ -1,0 +1,12 @@
+{
+  "name": "atomic-stage-card",
+  "category": "cards",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AtomicStageCard.jsx",
+      "target": "AtomicStageCard.jsx"
+    }
+  ]
+}

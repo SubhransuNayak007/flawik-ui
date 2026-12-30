@@ -1,0 +1,14 @@
+{
+  "name": "magic-scroll-based-velocity",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/MagicScrollVelocity.jsx",
+      "target": "MagicScrollVelocity.jsx"
+    }
+  ]
+}

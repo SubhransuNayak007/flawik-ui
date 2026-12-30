@@ -1,0 +1,12 @@
+{
+  "name": "cult-apple-keyboard",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultAppleKeyboard.jsx",
+      "target": "CultAppleKeyboard.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "kokonut-slide-to-confirm",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutSlideToConfirm.jsx",
+      "target": "KokonutSlideToConfirm.jsx"
+    }
+  ]
+}

@@ -5,6 +5,13 @@ import { LayoutTemplate, Zap } from 'lucide-react';
 import { highlightCode } from '../../lib/highlightCode';
 import { CopyButton } from './InstallSection';
 import { getSiteTheme, SITE_THEME_EVENT } from '../../lib/siteTheme';
+import {
+  HTML_ELEMENT_COUNT,
+  ICON_ANIMATED_COUNT,
+  ICON_COUNT,
+  ICON_SET_COUNT,
+  ICON_STYLE_COUNT,
+} from '../../lib/catalogStats';
 
 /** Tracks the site-wide light/dark theme so this content's cards can match it. */
 function useSiteTheme() {
@@ -243,7 +250,7 @@ ${activeCliRunner} flawik add --all`, codeTheme)}</pre>
       <section id="more-libraries" >
         <h2>HTML &amp; CSS Elements &amp; Icons</h2>
         <p>
-          Alongside the React components, Flawik ships 3,144 curated pure HTML &amp; CSS elements (buttons, loaders,
+          Alongside the React components, Flawik ships {HTML_ELEMENT_COUNT.toLocaleString()} curated pure HTML &amp; CSS elements (buttons, loaders,
           cards, toggle switches, inputs, checkboxes, forms, patterns, radios, tooltips, and notifications) with
           sandboxed zero-JS previews in the{' '}
           <Link to="/components?set=u-buttons" className="font-semibold underline underline-offset-4 text-[var(--text)]">
@@ -256,7 +263,7 @@ ${activeCliRunner} flawik add --all`, codeTheme)}</pre>
           <Link to="/icons" className="font-semibold underline underline-offset-4 text-[var(--text)]">
             Icons workspace
           </Link>{' '}
-          to browse 53,448 icons across 21 open-source sets and 45 styles, plus 10 animated Solar motions. Copy snippets
+          to browse {ICON_COUNT.toLocaleString()} icons across {ICON_SET_COUNT} open-source sets and {ICON_STYLE_COUNT} styles, plus {ICON_ANIMATED_COUNT.toLocaleString()} animated icons. Copy snippets
           for SVG, React, Vue, Svelte, Angular, React Native, Astro, SwiftUI, Flutter, Android Compose, or HTML sprites.
         </p>
       </section>

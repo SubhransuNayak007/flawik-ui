@@ -1,0 +1,15 @@
+{
+  "name": "cult-expandable-screen",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultExpandableScreen.jsx",
+      "target": "CultExpandableScreen.jsx"
+    }
+  ]
+}

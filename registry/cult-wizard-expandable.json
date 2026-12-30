@@ -1,0 +1,14 @@
+{
+  "name": "cult-wizard-expandable",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultWizardExpandable.jsx",
+      "target": "CultWizardExpandable.jsx"
+    }
+  ]
+}

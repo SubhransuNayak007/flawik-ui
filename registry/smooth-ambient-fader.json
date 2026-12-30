@@ -1,0 +1,14 @@
+{
+  "name": "smooth-ambient-fader",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothAmbientFader.jsx",
+      "target": "SmoothAmbientFader.jsx"
+    }
+  ]
+}

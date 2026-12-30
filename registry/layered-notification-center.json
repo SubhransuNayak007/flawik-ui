@@ -1,0 +1,15 @@
+{
+  "name": "layered-notification-center",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LayeredNotificationCenter.jsx",
+      "target": "LayeredNotificationCenter.jsx"
+    }
+  ]
+}

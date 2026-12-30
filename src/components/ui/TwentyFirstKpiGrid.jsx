@@ -1,7 +1,7 @@
 import React from 'react';
 
 const STATS = [
-  { label: 'React UI', val: '340' },
+  { label: 'React UI', val: '518' },
   { label: 'HTML / CSS', val: '3,144' },
   { label: 'Site styles', val: '409' },
 ];

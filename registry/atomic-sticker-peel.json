@@ -1,0 +1,14 @@
+{
+  "name": "atomic-sticker-peel",
+  "category": "buttons",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AtomicStickerPeel.jsx",
+      "target": "AtomicStickerPeel.jsx"
+    }
+  ]
+}

@@ -50,13 +50,14 @@ try {
   const overview = await client.callTool({ name: 'flawik_overview', arguments: {} });
   assert.ok(!overview.isError, 'overview failed');
   const ovData = overview.structuredContent;
-  assert.ok(ovData.components.total >= 160, `unexpected component count: ${ovData.components.total}`);
+  assert.ok(ovData.components.total >= 500, `unexpected component count: ${ovData.components.total}`);
   assert.ok(ovData.elements.total >= 3000, `unexpected element count: ${ovData.elements.total}`);
   assert.ok(ovData.styles.total >= 400, `unexpected styles count: ${ovData.styles.total}`);
-  assert.ok(ovData.icons.total >= 50000, `unexpected icon count: ${ovData.icons.total}`);
-  assert.equal(ovData.iconAnimations.total, 10);
+  assert.ok(ovData.icons.total >= 55000, `unexpected icon count: ${ovData.icons.total}`);
+  assert.equal(ovData.iconAnimations.solarWaapiMotions, 10);
+  assert.ok(ovData.iconAnimations.total >= 1900, `unexpected animated total: ${ovData.iconAnimations.total}`);
   console.log(
-    `✓ flawik_overview (${ovData.components.total} components, ${ovData.elements.total} elements, ${ovData.styles.total} styles, ${ovData.icons.total} icons, ${ovData.iconAnimations.total} animations)`,
+    `✓ flawik_overview (${ovData.components.total} components, ${ovData.elements.total} elements, ${ovData.styles.total} styles, ${ovData.icons.total} icons, ${ovData.iconAnimations.total} animated)`,
   );
 
   // 3. List + paginate components
@@ -155,7 +156,7 @@ try {
     arguments: { response_format: 'json' },
   });
   assert.ok(!iconSets.isError);
-  assert.equal(iconSets.structuredContent.sets.length, 21);
+  assert.equal(iconSets.structuredContent.sets.length, 24);
 
   const emailSolar = await client.callTool({
     name: 'flawik_search_icons',
@@ -199,7 +200,17 @@ try {
     arguments: { query: '', animated_only: true, response_format: 'json' },
   });
   assert.ok(!animOnly.isError);
-  assert.equal(animOnly.structuredContent.total, 10);
+  assert.ok(animOnly.structuredContent.total >= 1900, `expected >=1900 animated icons, got ${animOnly.structuredContent.total}`);
+
+  const pqIcon = await client.callTool({
+    name: 'flawik_search_icons',
+    arguments: { query: 'bell', set: 'pqoqubbw', animated_only: true, response_format: 'json' },
+  });
+  assert.ok(!pqIcon.isError);
+  assert.ok(pqIcon.structuredContent.items.length >= 1, 'expected animated bell in pqoqubbw');
+
+  const pqSetMeta = iconSets.structuredContent.sets.find((s) => s.id === 'pqoqubbw');
+  assert.ok(pqSetMeta.license.credit.includes('MIT'), `expected MIT credit on pqoqubbw, got: ${pqSetMeta.license.credit}`);
 
   const sticker = await client.callTool({
     name: 'flawik_get_icon',
@@ -208,7 +219,7 @@ try {
   assert.ok(!sticker.isError);
   assert.ok(sticker.structuredContent.code.includes('Color.Unspecified'));
   assert.ok(sticker.structuredContent.notes.some((n) => n.includes('native colors')));
-  console.log('✓ icons (21 sets, 11 platforms, concept search, animated_only, sticker guard, Solar CC-BY credit, Lucide, 10 animations)');
+  console.log('✓ icons (24 sets, 11 platforms, concept search, animated_only across all 4 sets, sticker guard, Solar CC-BY & MIT credits, Lucide, 10 WAAPI motions)');
 
   const graphFile = await client.callTool({
     name: 'flawik_get_component',

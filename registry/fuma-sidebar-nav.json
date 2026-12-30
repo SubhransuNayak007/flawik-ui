@@ -1,0 +1,12 @@
+{
+  "name": "fuma-sidebar-nav",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/FumaSidebarNav.jsx",
+      "target": "FumaSidebarNav.jsx"
+    }
+  ]
+}

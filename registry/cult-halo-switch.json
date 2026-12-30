@@ -1,0 +1,14 @@
+{
+  "name": "cult-halo-switch",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultHaloSwitch.jsx",
+      "target": "CultHaloSwitch.jsx"
+    }
+  ]
+}

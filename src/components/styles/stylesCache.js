@@ -3,17 +3,30 @@
  * DESIGN.md library served from `public/styles-data/`.
  */
 
+const MAX_CACHED_BRANDS = 24;
 let manifestPromise = null;
 let manifestData = null;
 const brandPromises = new Map();
 const brandData = new Map();
+
+function touchLru(map, key, value, max) {
+  if (map.has(key)) map.delete(key);
+  map.set(key, value);
+  while (map.size > max) {
+    const oldest = map.keys().next().value;
+    map.delete(oldest);
+  }
+}
 
 export function getCachedStylesManifest() {
   return manifestData;
 }
 
 export function getCachedBrandStyle(host) {
-  return host ? brandData.get(host) || null : null;
+  if (!host || !brandData.has(host)) return null;
+  const val = brandData.get(host);
+  touchLru(brandData, host, val, MAX_CACHED_BRANDS);
+  return val;
 }
 
 export function loadStylesManifest() {
@@ -37,7 +50,11 @@ export function loadStylesManifest() {
 
 export function loadBrandStyle(host) {
   if (!host) return Promise.resolve(null);
-  if (brandData.has(host)) return Promise.resolve(brandData.get(host));
+  if (brandData.has(host)) {
+    const val = brandData.get(host);
+    touchLru(brandData, host, val, MAX_CACHED_BRANDS);
+    return Promise.resolve(val);
+  }
   if (brandPromises.has(host)) return brandPromises.get(host);
   const safeFile = host.replace(/[^a-z0-9.-]/gi, '_');
   const promise = fetch(`/styles-data/brands/${safeFile}.json`)
@@ -46,7 +63,8 @@ export function loadBrandStyle(host) {
       return res.json();
     })
     .then((data) => {
-      brandData.set(host, data);
+      brandPromises.delete(host);
+      touchLru(brandData, host, data, MAX_CACHED_BRANDS);
       return data;
     })
     .catch((err) => {
@@ -58,5 +76,6 @@ export function loadBrandStyle(host) {
 }
 
 export function prefetchStylesWorkspace() {
+  import('../../pages/StylesPage').catch(() => {});
   loadStylesManifest().catch(() => {});
 }

@@ -9,6 +9,7 @@ import { FlawikMark } from '../brand/FlawikMark';
 import IconsSidebar from './IconsSidebar';
 import IconsGrid from './IconsGrid';
 import IconInspector from './IconInspector';
+import { MOTION_NAMES } from './iconMotion';
 import { svgMarkup } from './iconSnippets';
 import {
   getCachedManifest,
@@ -24,6 +25,9 @@ const COLOR_PRESETS = [
   { id: 'blue', label: 'Flawik Blue', value: 'var(--component-accent)' },
 ];
 
+// Cache assembled animated list so navigating back to /icons/animated avoids re-cloning.
+let cachedAnimatedList = null;
+
 export default function IconsWorkspace() {
   const { set: setParam } = useParams();
   const navigate = useNavigate();
@@ -36,11 +40,17 @@ export default function IconsWorkspace() {
   const [manifestError, setManifestError] = useState('');
 
   const [styleOverrides, setStyleOverrides] = useState({});
+  const [animatedFilter, setAnimatedFilter] = useState('all');
   const [activeCategory, setActiveCategory] = useState('all');
   const [query, setQuery] = useState('');
   const deferredQuery = useDeferredValue(query);
 
   const [shardState, setShardState] = useState({ file: '', icons: [], error: '' });
+  const [animatedState, setAnimatedState] = useState(() =>
+    cachedAnimatedList
+      ? { ready: true, icons: cachedAnimatedList, error: '' }
+      : { ready: false, icons: [], error: '' }
+  );
 
   const [size, setSize] = useState(28);
   const [strokeOverride, setStrokeOverride] = useState(null);
@@ -81,9 +91,26 @@ export default function IconsWorkspace() {
   }, [manifest]);
 
   const animatedOnly = setParam === 'animated';
+  const animatedSources = useMemo(() => {
+    if (!manifest) return [];
+    const list = [];
+    const solar = manifest.sets.find((s) => s.id === 'solar');
+    const solarLinear = solar?.styles?.find((st) => st.id === 'linear');
+    if (solar && solarLinear) {
+      list.push({ id: 'solar', label: 'Solar WAAPI', set: solar, style: solarLinear, filterWaapi: true });
+    }
+    for (const s of manifest.sets) {
+      const animStyle = s.styles.find((st) => st.id === 'animated');
+      if (animStyle) {
+        list.push({ id: s.id, label: s.label, set: s, style: animStyle, filterWaapi: false });
+      }
+    }
+    return list;
+  }, [manifest]);
+
   const activeSet = useMemo(() => {
     if (!manifest) return null;
-    if (animatedOnly) return manifest.sets.find((s) => s.id === 'solar') || manifest.sets[0];
+    if (animatedOnly) return manifest.sets.find((s) => s.id === 'pqoqubbw') || manifest.sets.find((s) => s.id === 'solar') || manifest.sets[0];
     return (
       manifest.sets.find((s) => s.id === setParam || s.subpath === setParam) ||
       manifest.sets.find((s) => s.id === 'solar') ||
@@ -94,7 +121,7 @@ export default function IconsWorkspace() {
   const activeSetId = activeSet?.id || 'solar';
   const activeStyle = useMemo(() => {
     if (!activeSet) return null;
-    if (animatedOnly) return activeSet.styles.find((st) => st.id === 'linear') || activeSet.styles[0];
+    if (animatedOnly) return activeSet.styles.find((st) => st.id === 'animated') || activeSet.styles[0];
     const picked = styleOverrides[activeSet.id];
     return activeSet.styles.find((st) => st.id === picked) || activeSet.styles[0];
   }, [activeSet, animatedOnly, styleOverrides]);
@@ -104,24 +131,30 @@ export default function IconsWorkspace() {
   useEffect(() => {
     if (!manifest) return;
     if (animatedOnly) {
-      applyMeta(iconsMeta('Animated', manifest.totalIcons, 'animated'));
+      applyMeta(iconsMeta('Animated', manifest.totalIcons, 'animated', undefined, manifest.sets.length));
     } else if (!setParam || activeSet?.id === 'solar') {
-      applyMeta(iconsMeta(null, manifest.totalIcons, null));
+      applyMeta(iconsMeta(null, manifest.totalIcons, null, undefined, manifest.sets.length));
     } else if (activeSet) {
       applyMeta(
-        iconsMeta(activeSet.label, manifest.totalIcons, activeSet.id, {
-          total: activeSet.total,
-          styles: activeSet.styles?.length || 1,
-          license: activeSet.license?.title || activeSet.license?.spdx || 'MIT',
-        })
+        iconsMeta(
+          activeSet.label,
+          manifest.totalIcons,
+          activeSet.id,
+          {
+            total: activeSet.total,
+            styles: activeSet.styles?.length || 1,
+            license: activeSet.license?.title || activeSet.license?.spdx || 'MIT',
+          },
+          manifest.sets.length
+        )
       );
     }
   }, [manifest, setParam, activeSet, animatedOnly]);
 
-  const cachedIcons = activeStyle ? getCachedShard(activeStyle.file) : null;
+  const cachedIcons = !animatedOnly && activeStyle ? getCachedShard(activeStyle.file) : null;
 
   useEffect(() => {
-    if (!activeStyle || cachedIcons) return undefined;
+    if (animatedOnly || !activeStyle || cachedIcons) return undefined;
     const targetFile = activeStyle.file;
     let cancelled = false;
     loadShard(targetFile)
@@ -134,30 +167,61 @@ export default function IconsWorkspace() {
     return () => {
       cancelled = true;
     };
-  }, [activeStyle, cachedIcons]);
+  }, [animatedOnly, activeStyle, cachedIcons]);
 
-  const icons = useMemo(
-    () => cachedIcons || (activeStyle && shardState.file === activeStyle.file ? shardState.icons : []),
-    [cachedIcons, activeStyle, shardState]
-  );
-  const loadingIcons = Boolean(activeStyle && !cachedIcons && shardState.file !== activeStyle.file);
-  const loadError = activeStyle && !cachedIcons && shardState.file === activeStyle.file ? shardState.error : '';
+  useEffect(() => {
+    if (!animatedOnly || !animatedSources.length || animatedState.ready) return undefined;
+    let cancelled = false;
+    const waapiSet = new Set(MOTION_NAMES);
+    Promise.all(
+      animatedSources.map((src) =>
+        loadShard(src.style.file).then((list) => {
+          const picked = src.filterWaapi ? list.filter((ic) => waapiSet.has(ic.name)) : list;
+          return picked.map((ic) => Object.assign(Object.create(ic), {
+            _sourceId: src.id,
+            _set: src.set,
+            _style: src.style,
+          }));
+        })
+      )
+    )
+      .then((groups) => {
+        const flat = groups.flat();
+        cachedAnimatedList = flat;
+        if (!cancelled) setAnimatedState({ ready: true, icons: flat, error: '' });
+      })
+      .catch((err) => {
+        if (!cancelled) setAnimatedState({ ready: true, icons: [], error: err.message || 'Could not load animated icons' });
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [animatedOnly, animatedSources, animatedState.ready]);
 
-  const animatedSet = useMemo(
-    () => new Set(manifest?.animatedNames || []),
-    [manifest]
-  );
+  const icons = useMemo(() => {
+    if (animatedOnly) return animatedState.icons;
+    return cachedIcons || (activeStyle && shardState.file === activeStyle.file ? shardState.icons : []);
+  }, [animatedOnly, animatedState.icons, cachedIcons, activeStyle, shardState]);
+
+  const loadingIcons = animatedOnly
+    ? !animatedState.ready
+    : Boolean(activeStyle && !cachedIcons && shardState.file !== activeStyle.file);
+  const loadError = animatedOnly
+    ? animatedState.error
+    : activeStyle && !cachedIcons && shardState.file === activeStyle.file
+      ? shardState.error
+      : '';
 
   const filteredIcons = useMemo(() => {
     const q = deferredQuery.trim().toLowerCase();
     if (!animatedOnly && activeCategory === 'all' && !q) return icons;
     return icons.filter((icon) => {
-      if (animatedOnly && !animatedSet.has(icon.name)) return false;
+      if (animatedOnly && animatedFilter !== 'all' && icon._sourceId !== animatedFilter) return false;
       if (!animatedOnly && activeCategory !== 'all' && icon.category !== activeCategory) return false;
       if (q && !icon.haystack.includes(q)) return false;
       return true;
     });
-  }, [icons, animatedOnly, animatedSet, activeCategory, deferredQuery]);
+  }, [icons, animatedOnly, animatedFilter, activeCategory, deferredQuery]);
 
   const handleToggleTheme = () => {
     const next = theme === 'light' ? 'dark' : 'light';
@@ -188,11 +252,13 @@ export default function IconsWorkspace() {
   };
 
   const handleQuickCopy = useCallback((icon) => {
-    if (!activeSet) return;
-    const svg = svgMarkup(icon, activeSet, {
+    const targetSet = icon._set || activeSet;
+    const targetStyle = icon._style || activeStyle;
+    if (!targetSet) return;
+    const svg = svgMarkup(icon, targetSet, {
       size,
       strokeWidth,
-      stroked: Boolean(activeStyle?.stroked),
+      stroked: Boolean(targetStyle?.stroked),
       color,
     });
     navigator.clipboard?.writeText(svg).then(() => {
@@ -390,7 +456,46 @@ export default function IconsWorkspace() {
             </div>
           </div>
 
-          {/* Sliding-pill style bar */}
+          {/* Sliding-pill style / animated source bar */}
+          {animatedOnly && animatedSources.length > 0 && (
+            <div
+              role="tablist"
+              aria-label="Animated icon source"
+              className="flex w-fit max-w-full flex-nowrap items-center gap-1 overflow-x-auto no-scrollbar rounded-[16px] border border-[var(--border)] bg-[var(--surface)]/90 p-1 backdrop-blur-md sm:flex-wrap sm:overflow-visible"
+            >
+              {[{ id: 'all', label: 'All animated' }, ...animatedSources.map((s) => ({ id: s.id, label: s.label }))].map((opt) => {
+                const active = animatedFilter === opt.id;
+                return (
+                  <button
+                    key={opt.id}
+                    type="button"
+                    role="tab"
+                    aria-selected={active}
+                    onClick={() => {
+                      setAnimatedFilter(opt.id);
+                      setSelectedIcon(null);
+                    }}
+                    className={`relative min-h-[36px] shrink-0 cursor-pointer whitespace-nowrap rounded-[11px] px-3 py-1.5 text-[12.5px] transition-colors focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-[var(--component-accent,#007aff)] sm:min-h-0 ${
+                      active
+                        ? 'font-semibold text-[var(--text-primary)]'
+                        : 'font-normal text-[var(--text-secondary)] hover:text-[var(--text-primary)]'
+                    }`}
+                  >
+                    {active && (
+                      <motion.span
+                        layoutId="flawik-icon-anim-pill"
+                        transition={{ type: 'spring', stiffness: 420, damping: 34 }}
+                        aria-hidden="true"
+                        className="pointer-events-none absolute inset-0 rounded-[11px] border border-[var(--border)] bg-[var(--sunken)] shadow-[0_1px_2px_rgba(0,0,0,0.05)]"
+                      />
+                    )}
+                    <span className="relative z-10">{opt.label}</span>
+                  </button>
+                );
+              })}
+            </div>
+          )}
+
           {!animatedOnly && activeSet && activeSet.styles.length > 1 && (
             <div
               role="tablist"
@@ -618,8 +723,8 @@ export default function IconsWorkspace() {
             >
               <IconInspector
                 icon={selectedIcon}
-                set={activeSet}
-                styleInfo={activeStyle}
+                set={selectedIcon._set || activeSet}
+                styleInfo={selectedIcon._style || activeStyle}
                 size={size}
                 strokeWidth={strokeWidth}
                 color={color}

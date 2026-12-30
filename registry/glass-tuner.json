@@ -1,0 +1,14 @@
+{
+  "name": "glass-tuner",
+  "category": "liquid-glass",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/GlassTuner.jsx",
+      "target": "GlassTuner.jsx"
+    }
+  ]
+}

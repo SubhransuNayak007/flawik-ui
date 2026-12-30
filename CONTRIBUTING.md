@@ -9,36 +9,37 @@ component works standalone when it lands in someone else's project.
 Requires Node 18+.
 
 ```bash
-npm install
+npm install --legacy-peer-deps
 npm run dev
 ```
 
 | Script | What it does |
 |---|---|
 | `npm run dev` | Vite dev server |
-| `npm run build` | Production build into `dist/` |
+| `npm run build` | Generate catalog stats + production build into `dist/` |
 | `npm run preview` | Serve the production build |
 | `npm run lint` | ESLint over `src/`, `cli/` and `scripts/` |
 | `npm run check:colour` | Monochrome guard (see [AGENTS.md](AGENTS.md)) |
+| `npm run test:security` | Registry integrity and icon shard security tests |
 | `npm run registry` | Regenerate `registry/*.json` from `docsRegistry.js` |
+| `npm run styles` | Regenerate `public/styles-data/` from design system specs |
 
-`npm run lint` must pass with zero problems before a pull request.
+`npm run lint`, `npm run check:colour`, `npm run test:security`, and `npm run build` must pass before a pull request.
 
 ## Adding a component
 
-1. Write the implementation in `src/components/ui/<Name>.tsx`. Any stylesheet
+1. Write the implementation in `src/components/ui/<Name>.jsx` (or `.tsx`). Any stylesheet
    goes beside it as `<Name>.css` — the registry ships siblings automatically.
-2. Write a showcase in `src/components/ui/<Name>Showcase.jsx`. The showcase is
-   the demo stage; it is not what a visitor installs.
+2. Write a showcase in `src/components/ui/<Name>Showcase.jsx`. Its root element
+   must include `flex h-full w-full items-center justify-center`.
 3. Register it in [`src/components/docsRegistry.js`](src/components/docsRegistry.js)
    with `makeLazy('Title', 'slug', () => import('./ui/<Name>Showcase'), '<Name>Showcase')`.
-4. Document props and interaction in
-   [`src/components/componentDocs.js`](src/components/componentDocs.js), and the
-   copy-paste example in
-   [`src/components/componentUsage.js`](src/components/componentUsage.js).
-   Only document props the component actually reads.
+4. Document `hint`, description, and props in
+   [`src/components/componentDocs.js`](src/components/componentDocs.js), and add
+   from-scratch build notes in
+   [`src/components/componentRecipes.js`](src/components/componentRecipes.js).
 5. Run `npm run registry` and commit the generated manifest.
-6. Run `npm run lint` and `npm run build`.
+6. Run `npm run check:colour`, `npm run test:security`, `npx eslint <changed-files>`, and `npm run build`.
 
 The implementation must own its own lifecycle: canvas and WebGL components
 pause when off screen, debounce resize, cap `devicePixelRatio`, and dispose

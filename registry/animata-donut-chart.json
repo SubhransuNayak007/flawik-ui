@@ -1,0 +1,12 @@
+{
+  "name": "animata-donut-chart",
+  "category": "charts",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataDonutChart.jsx",
+      "target": "AnimataDonutChart.jsx"
+    }
+  ]
+}

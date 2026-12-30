@@ -1,0 +1,14 @@
+{
+  "name": "kibo-list",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KiboList.jsx",
+      "target": "KiboList.jsx"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "kokonut-ai-autocomplete",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutAiAutocomplete.jsx",
+      "target": "KokonutAiAutocomplete.jsx"
+    }
+  ]
+}

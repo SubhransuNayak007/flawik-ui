@@ -1,0 +1,14 @@
+{
+  "name": "cult-halo-progress",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultHaloProgress.jsx",
+      "target": "CultHaloProgress.jsx"
+    }
+  ]
+}

@@ -37,25 +37,37 @@ function r2() {
     service: 's3',
     region: 'auto',
   });
+  const rawPrefix = process.env.R2_CLIPS_PREFIX || 'flawik/clips/';
+  const prefix = rawPrefix.endsWith('/') ? rawPrefix : `${rawPrefix}/`;
   return {
     client,
     base: `https://${R2_ACCOUNT_ID}.r2.cloudflarestorage.com/${R2_BUCKET}/`,
-    prefix: process.env.R2_CLIPS_PREFIX || 'flawik/clips/',
+    prefix,
   };
 }
 
 async function serve(request, method) {
-  const key = new URL(request.url).searchParams.get('key') ?? '';
+  let key = '';
+  try {
+    key = new URL(request.url).searchParams.get('key') ?? '';
+  } catch {
+    return new Response('Bad request', { status: 400 });
+  }
   if (!KEY.test(key)) return new Response('Not found', { status: 404 });
 
   const store = r2();
   if (!store) return new Response('Clips are not configured', { status: 503 });
 
   const range = request.headers.get('range');
-  const upstream = await store.client.fetch(store.base + store.prefix + key, {
-    method,
-    headers: range ? { range } : {},
-  });
+  let upstream;
+  try {
+    upstream = await store.client.fetch(store.base + store.prefix + key, {
+      method,
+      headers: range ? { range } : {},
+    });
+  } catch {
+    return new Response('Upstream error', { status: 502 });
+  }
 
   if (upstream.status === 404 || upstream.status === 403) {
     // Never echo R2's own error body: it names the bucket.
@@ -63,7 +75,8 @@ async function serve(request, method) {
   }
   if (!upstream.ok) return new Response('Upstream error', { status: 502 });
 
-  const headers = new Headers({ 'cache-control': CACHE, 'x-content-type-options': 'nosniff' });
+  const cacheControl = upstream.status === 206 ? 'public, max-age=3600, no-transform' : CACHE;
+  const headers = new Headers({ 'cache-control': cacheControl, 'x-content-type-options': 'nosniff' });
   for (const name of PASS) {
     const value = upstream.headers.get(name);
     if (value) headers.set(name, value);

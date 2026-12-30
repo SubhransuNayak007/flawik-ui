@@ -9,6 +9,10 @@
     {
       "source": "src/components/ui/BorderBeamButton.jsx",
       "target": "BorderBeamButton.jsx"
+    },
+    {
+      "source": "src/components/ui/BorderBeamButton.css",
+      "target": "BorderBeamButton.css"
     }
   ]
 }

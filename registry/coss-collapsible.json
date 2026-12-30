@@ -1,0 +1,14 @@
+{
+  "name": "coss-collapsible",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CossCollapsible.jsx",
+      "target": "CossCollapsible.jsx"
+    }
+  ]
+}

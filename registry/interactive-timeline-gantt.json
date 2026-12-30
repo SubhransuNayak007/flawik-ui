@@ -1,0 +1,15 @@
+{
+  "name": "interactive-timeline-gantt",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/InteractiveTimelineGantt.jsx",
+      "target": "InteractiveTimelineGantt.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "kokonut-ai-agent-lanes",
+  "category": "ai-ui",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutAiAgentLanes.jsx",
+      "target": "KokonutAiAgentLanes.jsx"
+    }
+  ]
+}

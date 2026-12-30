@@ -1,0 +1,14 @@
+{
+  "name": "kokonut-ai-branches",
+  "category": "ai-ui",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutAiBranches.jsx",
+      "target": "KokonutAiBranches.jsx"
+    }
+  ]
+}

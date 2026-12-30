@@ -187,7 +187,19 @@ function main() {
     results.written.push({ slug, targetName, isSelfContained, npmDependencies });
   }
 
-  console.log(`\nWritten: ${results.written.length}`);
+  // Emit registry/index.json so `npx flawik add --all` works outside the monorepo.
+  const indexNames = fs
+    .readdirSync(REGISTRY_DIR)
+    .filter((f) => f.endsWith('.json') && f !== 'schema.json' && f !== 'index.json')
+    .map((f) => f.replace(/\.json$/, ''))
+    .sort();
+  fs.writeFileSync(
+    path.join(REGISTRY_DIR, 'index.json'),
+    JSON.stringify({ components: indexNames }, null, 2) + '\n',
+    'utf8'
+  );
+
+  console.log(`\nWritten: ${results.written.length} (index.json: ${indexNames.length})`);
   console.log(`Skipped: ${results.skipped.length}`);
   if (results.skipped.length) {
     console.log(JSON.stringify(results.skipped, null, 2));

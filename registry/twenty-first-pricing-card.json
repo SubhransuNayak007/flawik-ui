@@ -1,0 +1,14 @@
+{
+  "name": "twenty-first-pricing-card",
+  "category": "cards",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/TwentyFirstPricingCard.jsx",
+      "target": "TwentyFirstPricingCard.jsx"
+    }
+  ]
+}

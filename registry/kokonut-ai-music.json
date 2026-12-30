@@ -1,0 +1,15 @@
+{
+  "name": "kokonut-ai-music",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutAiMusic.jsx",
+      "target": "KokonutAiMusic.jsx"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "coss-form",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CossForm.jsx",
+      "target": "CossForm.jsx"
+    }
+  ]
+}

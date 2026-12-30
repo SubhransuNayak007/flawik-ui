@@ -1,0 +1,12 @@
+{
+  "name": "animata-ring-chart",
+  "category": "charts",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataRingChart.jsx",
+      "target": "AnimataRingChart.jsx"
+    }
+  ]
+}

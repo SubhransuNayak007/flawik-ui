@@ -1,0 +1,31 @@
+name: Component Request
+description: Propose a new interactive React component, icon set, or design style
+labels: [enhancement]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Component name
+      placeholder: e.g. Morphing Timeline Pill
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Interaction & behavior
+      description: Describe the motion, states, keyboard behavior, and props.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Reference repository or license (must be MIT / permissive)
+      placeholder: e.g. https://github.com/owner/repo (MIT)
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Flawik fit
+      options:
+        - label: Works in pure neutral greyscale + single blue accent
+        - label: Respects prefers-reduced-motion
+        - label: No non-MIT / unlicensed source code

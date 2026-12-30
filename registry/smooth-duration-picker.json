@@ -1,0 +1,14 @@
+{
+  "name": "smooth-duration-picker",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothDurationPicker.jsx",
+      "target": "SmoothDurationPicker.jsx"
+    }
+  ]
+}

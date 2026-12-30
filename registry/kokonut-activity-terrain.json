@@ -1,0 +1,12 @@
+{
+  "name": "kokonut-activity-terrain",
+  "category": "charts",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutActivityTerrain.jsx",
+      "target": "KokonutActivityTerrain.jsx"
+    }
+  ]
+}

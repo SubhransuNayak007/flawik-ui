@@ -1,0 +1,12 @@
+{
+  "name": "smooth-candlestick-chart",
+  "category": "charts",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothCandlestickChart.jsx",
+      "target": "SmoothCandlestickChart.jsx"
+    }
+  ]
+}

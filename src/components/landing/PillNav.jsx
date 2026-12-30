@@ -2,7 +2,7 @@ import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Menu, X } from 'lucide-react';
 
-import { ICON_COUNT } from './galleryData';
+import { ICON_COUNT } from '../../lib/catalogStats';
 import { FlawikMark } from '../brand/FlawikMark';
 import { prefetchComponentsWorkspace, prefetchIconsWorkspace } from '../icons/iconCache';
 import { prefetchStylesWorkspace } from '../styles/stylesCache';

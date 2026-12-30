@@ -1,5 +1,5 @@
 {
-  "$schema": "https://raw.githubusercontent.com/your-org/flawik/main/registry/schema.json",
+  "$schema": "https://raw.githubusercontent.com/SubhransuNayak007/flawik-ui/main/registry/schema.json",
   "aliases": {
     "components": "src/components/ui",
     "utils": "src/lib"
@@ -7,6 +7,6 @@
   "tailwind": {
     "css": "src/index.css"
   },
-  "registryUrl": "https://raw.githubusercontent.com/your-org/flawik/main/registry",
-  "repoRawUrl": "https://raw.githubusercontent.com/your-org/flawik/main"
+  "registryUrl": "https://raw.githubusercontent.com/SubhransuNayak007/flawik-ui/main/registry",
+  "repoRawUrl": "https://raw.githubusercontent.com/SubhransuNayak007/flawik-ui/main"
 }

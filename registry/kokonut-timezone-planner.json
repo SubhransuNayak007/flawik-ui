@@ -1,0 +1,12 @@
+{
+  "name": "kokonut-timezone-planner",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutTimezonePlanner.jsx",
+      "target": "KokonutTimezonePlanner.jsx"
+    }
+  ]
+}

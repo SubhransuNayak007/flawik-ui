@@ -1,0 +1,12 @@
+{
+  "name": "coss-context-menu",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CossContextMenu.jsx",
+      "target": "CossContextMenu.jsx"
+    }
+  ]
+}

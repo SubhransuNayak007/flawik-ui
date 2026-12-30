@@ -174,12 +174,19 @@ export interface IconSearchOptions {
   animatedOnly?: boolean;
 }
 
+function isAnimatedIcon(icon: IconRecord, solarMotionNames: Set<string>): boolean {
+  if (icon.set.id === 'solar') {
+    return icon.style.id === 'linear' && solarMotionNames.has(icon.name);
+  }
+  return icon.style.id === 'animated';
+}
+
 export function searchIconShapes(
   query: string,
   options: IconSearchOptions = {},
 ): { results: IconShapeResult[]; error?: string } {
   const manifest = getIconsManifest();
-  const animatedSet = new Set(manifest.animatedNames);
+  const solarMotionNames = new Set(getIconMeta().motions.map((m) => m.name));
 
   let targetSets: IconSetMeta[] = manifest.sets;
   if (options.set) {
@@ -214,10 +221,14 @@ export function searchIconShapes(
     if (options.animatedOnly && set.animatedCount === 0) continue;
     for (const style of set.styles) {
       if (resolvedStyle && style.id !== resolvedStyle) continue;
-      if (options.animatedOnly && !(set.id === 'solar' && style.id === 'linear')) continue;
+      if (options.animatedOnly) {
+        const hasAnim = (set.id === 'solar' && style.id === 'linear') || style.id === 'animated';
+        if (!hasAnim) continue;
+      }
       const icons = getIconsForShard(set, style);
       for (const icon of icons) {
-        if (options.animatedOnly && !animatedSet.has(icon.name)) continue;
+        const anim = isAnimatedIcon(icon, solarMotionNames);
+        if (options.animatedOnly && !anim) continue;
         if (catFilter) {
           const normCat = icon.category.replace(/^\$Extends:/i, '').toLowerCase();
           if (normCat !== catFilter && icon.category.toLowerCase() !== catFilter) continue;
@@ -234,14 +245,14 @@ export function searchIconShapes(
             shape: icon.base,
             category: icon.category.replace(/^\$Extends:/i, ''),
             icons: [icon.name],
-            animated: set.id === 'solar' && animatedSet.has(icon.name),
+            animated: anim,
             score,
             styleOrder,
           });
         } else {
           if (!existing.icons.includes(icon.name)) existing.icons.push(icon.name);
           if (score > existing.score) existing.score = score;
-          if (set.id === 'solar' && animatedSet.has(icon.name)) existing.animated = true;
+          if (anim) existing.animated = true;
         }
       }
     }

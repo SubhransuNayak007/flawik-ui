@@ -1,0 +1,14 @@
+{
+  "name": "smooth-assembly-loader",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothAssemblyLoader.jsx",
+      "target": "SmoothAssemblyLoader.jsx"
+    }
+  ]
+}

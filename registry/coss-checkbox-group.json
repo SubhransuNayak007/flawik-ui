@@ -1,0 +1,14 @@
+{
+  "name": "coss-checkbox-group",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CossCheckboxGroup.jsx",
+      "target": "CossCheckboxGroup.jsx"
+    }
+  ]
+}

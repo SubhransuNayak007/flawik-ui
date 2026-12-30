@@ -1,0 +1,14 @@
+{
+  "name": "cult-prompt-library",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultPromptLibrary.jsx",
+      "target": "CultPromptLibrary.jsx"
+    }
+  ]
+}

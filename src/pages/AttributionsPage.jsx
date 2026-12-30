@@ -4,6 +4,13 @@ import { ArrowLeft, ExternalLink, Moon, Scale, Sun } from 'lucide-react';
 import { applyMeta, attributionsMeta } from '../lib/pageMeta';
 import { getSiteTheme, setSiteTheme, SITE_THEME_EVENT } from '../lib/siteTheme';
 import { FlawikMark } from '../components/brand/FlawikMark';
+import {
+  COMPONENT_COUNT,
+  ICON_COUNT,
+  ICON_SET_COUNT,
+} from '../lib/catalogStats';
+import { prefetchComponentsWorkspace, prefetchIconsWorkspace } from '../components/icons/iconCache';
+import { prefetchStylesWorkspace } from '../components/styles/stylesCache';
 
 const REPOS = [
   {
@@ -56,14 +63,34 @@ const REPOS = [
       '3,144 curated pure self-contained HTML & CSS interactive UI elements (Buttons, Loaders, Cards, Toggle Switches, Inputs, Checkboxes, Forms, Patterns, Radio Buttons, Tooltips, Notifications) served live inside /components with sandboxed zero-JS previews.',
   },
   {
+    name: 'Liquid Glass UI',
+    role: 'Verbatim WebGL2 refraction engine, controls & 38 exact interactive glass components',
+    author: 'Bilal Gürşen (bilalgursen)',
+    license: 'MIT License',
+    url: 'https://github.com/bilalgursen/liquid-glass',
+    licenseUrl: 'https://opensource.org/licenses/MIT',
+    notes:
+      'Flawik vendors the MIT-licensed WebGL2 liquid-glass engine, canvas controls, and interactive component primitives from liquidglass.onemorethink.dev under src/components/liquid-glass/. Includes embedded MIT notices for frosted material shading (unzoid/liquid-glass, Glass HQ, ktiays) and rolling counter reference (Transitions.dev).',
+  },
+  {
+    name: 'UI SDK (@ui-sdk/core, @ui-sdk/react)',
+    role: 'Accessible headless behavior primitives powering Liquid Glass UI',
+    author: 'Vercel Labs (vercel-labs/ui)',
+    license: 'Apache-2.0',
+    url: 'https://github.com/vercel-labs/ui',
+    licenseUrl: 'https://www.apache.org/licenses/LICENSE-2.0',
+    notes:
+      'Runtime headless primitives for dialogs, alert dialogs, menus, popovers, selects, sliders, switches, checkboxes, tabs, carousels, date inputs, toasts, and accordions used by the vendored Liquid Glass UI components.',
+  },
+  {
     name: 'Liquid Glass, Motion UI, Shaders, App Widgets & Animated Icons',
-    role: '166 live interactive React & WebGL components',
+    role: `${COMPONENT_COUNT} live interactive React & WebGL components`,
     author: 'StarKnightt, rdev, bilalgursen, liquefy-ui, enabled404, ruucm, ibelick, magicuidesign, nolly-studio, kokonut-labs, shadcnblocks, codse, educlopez, michellesijiama, fuma-nama, serafimcloud, pqoqubbw & Avijit07x',
     license: 'MIT License',
     url: 'https://github.com/ibelick/motion-primitives',
     licenseUrl: 'https://opensource.org/licenses/MIT',
     notes:
-      'Complete 38-widget Liquid Glass suite plus live React components adapted from Magic UI, Motion Primitives, Cult UI, Kokonut UI, Kibo UI, Animata, SmoothUI, Atomic Motion UI, Fumadocs UI, 21st, startercn, Shader Gradient, pqoqubbw/icons, and AnimateIcons into Flawik’s monochrome + blue token system.',
+      'Live React components adapted from Magic UI, Motion Primitives, Cult UI, Kokonut UI, Kibo UI, Animata, SmoothUI, Atomic Motion UI, Fumadocs UI, 21st, startercn, Shader Gradient, pqoqubbw/icons, and AnimateIcons into Flawik’s monochrome + blue token system.',
   },
   {
     name: 'Sitepeel DESIGN.md Library',
@@ -148,6 +175,16 @@ const ICON_SETS = [
     notes:
       '1,144 multicolor brand logos (SVGL, MIT), 3,480 monochrome brand marks (Simple Icons, CC0-1.0), and 534 multicolor country flags (Flag Icons, MIT). Trademarks belong to their respective owners.',
   },
+  {
+    name: 'Lucide Animated & AnimateIcons',
+    author: 'pqoqubbw & Avijit07x contributors',
+    license: 'MIT License',
+    attributionRequired: false,
+    url: 'https://github.com/pqoqubbw/icons',
+    licenseUrl: 'https://opensource.org/licenses/MIT',
+    notes:
+      '1,969 motion-ready animated icons across Lucide Animated (469, MIT), AnimateIcons Lucide (999, MIT), and AnimateIcons Huge (501, MIT), surfaced under /icons/animated alongside Solar WAAPI motions.',
+  },
 ];
 
 const STACK = [
@@ -197,6 +234,7 @@ export function AttributionsPage() {
           <nav aria-label="Primary" className="flex shrink-0 items-center gap-1.5 sm:gap-2">
             <Link
               to="/components"
+              onPointerEnter={prefetchComponentsWorkspace}
               className="inline-flex min-h-[36px] items-center gap-1.5 rounded-full border border-[var(--border)] bg-[var(--surface)] px-2.5 py-1.5 text-[12px] font-medium text-[var(--text-secondary)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--text-primary)] focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-[var(--component-accent,#007aff)] sm:px-3"
             >
               <ArrowLeft className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
@@ -205,9 +243,17 @@ export function AttributionsPage() {
             </Link>
             <Link
               to="/icons"
+              onPointerEnter={prefetchIconsWorkspace}
               className="inline-flex min-h-[36px] items-center rounded-full border border-[var(--border)] bg-[var(--surface)] px-2.5 py-1.5 text-[12px] font-medium text-[var(--text-secondary)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--text-primary)] focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-[var(--component-accent,#007aff)] sm:px-3"
             >
               Icons
+            </Link>
+            <Link
+              to="/styles"
+              onPointerEnter={prefetchStylesWorkspace}
+              className="inline-flex min-h-[36px] items-center rounded-full border border-[var(--border)] bg-[var(--surface)] px-2.5 py-1.5 text-[12px] font-medium text-[var(--text-secondary)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--text-primary)] focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-[var(--component-accent,#007aff)] sm:px-3"
+            >
+              Styles
             </Link>
             <button
               type="button"
@@ -297,7 +343,7 @@ export function AttributionsPage() {
             Icon sets & artwork licenses
           </h2>
           <p className="mt-1.5 text-[14px] text-[var(--text-secondary)]">
-            Every icon shown in Flawik comes from 21 verified open-source collections (53,448 icons total).
+            Every icon shown in Flawik comes from {ICON_SET_COUNT} verified open-source collections ({ICON_COUNT.toLocaleString()} icons total).
           </p>
           <div className="mt-6 grid gap-4 sm:grid-cols-2">
             {ICON_SETS.map((set) => (
@@ -414,6 +460,12 @@ export function AttributionsPage() {
               className="transition-colors hover:text-[var(--text-primary)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--component-accent,#007aff)]"
             >
               Icons
+            </Link>
+            <Link
+              to="/styles"
+              className="transition-colors hover:text-[var(--text-primary)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--component-accent,#007aff)]"
+            >
+              Styles
             </Link>
             <Link
               to="/components/documentation"

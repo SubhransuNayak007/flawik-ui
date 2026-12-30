@@ -1,0 +1,15 @@
+{
+  "name": "smooth-barcode-scan",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothBarcodeScan.jsx",
+      "target": "SmoothBarcodeScan.jsx"
+    }
+  ]
+}

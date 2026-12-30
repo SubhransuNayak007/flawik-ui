@@ -1,0 +1,14 @@
+{
+  "name": "magic-rainbow-button",
+  "category": "buttons",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/MagicRainbowButton.jsx",
+      "target": "MagicRainbowButton.jsx"
+    }
+  ]
+}

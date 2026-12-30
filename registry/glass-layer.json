@@ -1,0 +1,14 @@
+{
+  "name": "glass-layer",
+  "category": "liquid-glass",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/GlassLayer.jsx",
+      "target": "GlassLayer.jsx"
+    }
+  ]
+}

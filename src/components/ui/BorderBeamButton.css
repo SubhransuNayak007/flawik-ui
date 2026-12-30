@@ -1,0 +1,15 @@
+@keyframes fw-bb-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+.fw-bb-wrap {
+  background: var(--border);
+  box-shadow: 0 8px 22px -14px rgba(0, 0, 0, 0.25);
+}
+.fw-bb-ring {
+  background: conic-gradient(from 0deg, transparent 0deg, transparent 275deg, var(--component-accent, #007aff) 330deg, transparent 360deg);
+  animation: fw-bb-spin 3.2s linear infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .fw-bb-ring { animation: none; opacity: 0.3; }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "cult-poll-widget",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultPollWidget.jsx",
+      "target": "CultPollWidget.jsx"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "animata-follow-button",
+  "category": "buttons",
+  "npmDependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataFollowButton.jsx",
+      "target": "AnimataFollowButton.jsx"
+    }
+  ]
+}

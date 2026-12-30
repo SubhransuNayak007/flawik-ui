@@ -1,0 +1,14 @@
+{
+  "name": "cult-grid-beam",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultGridBeam.jsx",
+      "target": "CultGridBeam.jsx"
+    }
+  ]
+}

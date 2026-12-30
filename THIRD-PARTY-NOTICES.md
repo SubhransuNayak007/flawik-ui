@@ -66,9 +66,24 @@ SOFTWARE.
 
 - **Sitepeel DESIGN.md Library** (`https://github.com/Josephbadigar/design-md`, `https://sitepeel.dev`) — **CC BY 4.0** (409 measured `DESIGN.md` style guides across 14 categories; credit required: "Sitepeel (sitepeel.dev)"). Brand names and trademarks belong to their respective owners.
 
+## Exact Vendored WebGL2 Liquid Glass UI & Headless Primitives
+
+### Liquid Glass UI (`bilalgursen/liquid-glass`)
+
+- Repository: https://github.com/bilalgursen/liquid-glass
+- Website: https://liquidglass.onemorethink.dev/
+- Location: `src/components/liquid-glass/` (engine, canvas controls, components, and 38 live demos)
+- License: **MIT License** (Copyright (c) Bilal Gürşen). Also embeds MIT notices inside `glass-surface.tsx` for frosted material shading from `unzoid/liquid-glass` (Copyright (c) 2026 Glass HQ, unzoid, ktiays) and credits `Transitions.dev` in `glass-counter.tsx`.
+
+### UI SDK (`@ui-sdk/core`, `@ui-sdk/react`)
+
+- Repository: https://github.com/vercel-labs/ui
+- Homepage: https://ui-sdk.dev
+- License: **Apache-2.0** (runtime headless behavior primitives powering the vendored Liquid Glass UI components)
+
 ## Liquid Glass, Shaders, Motion Primitives & Animated Icons (Live React Components)
 
-Adapted into Flawik's standalone monochrome + blue token system (`src/components/ui/` — 166 live components total):
+Adapted into Flawik's standalone monochrome + blue token system (`src/components/ui/` — 582 live React components total):
 - **Liquid Glass (38 live widgets)**: `bilalgursen/liquid-glass` (MIT), `liquefy-ui/liquefy-ui` (MIT), `rdev/liquid-glass-react` (MIT), `enabled404/prism-liquid-glass` (MIT), `StarKnightt/liquid-glass` (MIT)
 - **3D Shaders**: `ruucm/shadergradient` (`@shadergradient/react`, MIT) — Shader Mesh Gradient
 - **Motion Primitives**: `ibelick/motion-primitives` (MIT) — Morphing Dialog, Image Comparison, Magnetic Dock, Text Loop, Text Morph, Text Roll, Text Shimmer, Spinning Text, Border Trail, Glow Effect, Animated Group, Transition Panel, Dynamic Toolbar

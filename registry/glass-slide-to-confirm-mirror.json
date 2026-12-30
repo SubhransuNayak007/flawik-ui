@@ -1,0 +1,14 @@
+{
+  "name": "glass-slide-to-confirm-mirror",
+  "category": "liquid-glass",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/GlassSlideToConfirmMirror.jsx",
+      "target": "GlassSlideToConfirmMirror.jsx"
+    }
+  ]
+}

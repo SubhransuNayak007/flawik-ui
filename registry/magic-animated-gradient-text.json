@@ -1,0 +1,14 @@
+{
+  "name": "magic-animated-gradient-text",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/MagicAnimatedGradientText.jsx",
+      "target": "MagicAnimatedGradientText.jsx"
+    }
+  ]
+}

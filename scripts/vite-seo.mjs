@@ -186,6 +186,15 @@ const setLicenseLabel = (s) => s.license?.title || s.license?.spdx || 'MIT';
 
 const siteFooterNav = `<nav aria-label="Footer"><a href="/">Home</a> · <a href="/components">UI Elements</a> · <a href="/icons">Icons</a> · <a href="/components/documentation">Documentation</a> · <a href="/attributions">Attributions</a></nav>`;
 
+function categorySummary(reg) {
+  return `<h2>React component categories (${reg.count})</h2><ul>${reg.categories
+    .map(
+      (cat) =>
+        `<li><a href="/components">${esc(cat.name)}</a>: ${cat.components.length} animated components.</li>`,
+    )
+    .join('')}</ul>`;
+}
+
 function catalogue(reg) {
   return reg.categories
     .map(
@@ -263,7 +272,7 @@ function buildPages(root, reg, elements, icons, faq, dates) {
         'Copy any React component directly, add it with npx flawik add <slug>, or paste its AI build prompt into Claude, Cursor, or v0. Icons export cleanly to SVG, React, Vue, Svelte, Angular, React Native, Astro, SwiftUI, Flutter, Android Compose, and HTML sprites.',
       ),
       `<p><a href="/components">Browse all ${reg.count} React components and ${elements.totalElements.toLocaleString()} HTML &amp; CSS elements</a>, explore <a href="/icons">${icons.totalIcons.toLocaleString()} icons</a>, read <a href="/components/documentation">the documentation</a>, or view <a href="/attributions">open-source attributions</a>.${repoLinkHtml}</p>`,
-      catalogue(reg),
+      categorySummary(reg),
       elementsDirectory(elements),
       iconSetsDirectory(icons),
       `<h2>Questions</h2>${faq.map(({ q, a }) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join('')}`,

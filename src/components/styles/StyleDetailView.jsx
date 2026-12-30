@@ -52,12 +52,10 @@ export default function StyleDetailView({ brand, theme = 'dark', onBack }) {
 
   if (!brand) return null;
 
-  const btnCls = dark
-    ? 'border-white/[0.12] bg-white/[0.05] text-neutral-100 hover:bg-white/[0.1]'
-    : 'border-black/[0.1] bg-neutral-100 text-neutral-900 hover:bg-neutral-200';
-  const cardCls = dark
-    ? 'border-white/[0.08] bg-[#141414]'
-    : 'border-black/[0.07] bg-white';
+  const btnCls =
+    'border-[var(--border-strong)] bg-[var(--elevated)] text-[var(--text-primary)] hover:bg-[var(--sunken)]';
+  const cardCls =
+    'border-[var(--border)] bg-[var(--surface)]';
 
   return (
     <div className="mx-auto flex w-full max-w-[1040px] flex-col gap-6 pb-16">

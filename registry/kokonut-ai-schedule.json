@@ -1,0 +1,14 @@
+{
+  "name": "kokonut-ai-schedule",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutAiSchedule.jsx",
+      "target": "KokonutAiSchedule.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "smooth-ai-approval",
+  "category": "ai-ui",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothAiApproval.jsx",
+      "target": "SmoothAiApproval.jsx"
+    }
+  ]
+}

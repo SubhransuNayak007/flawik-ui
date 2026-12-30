@@ -137,9 +137,9 @@ export function createServer(): McpServer {
         '(2) Community HTML/CSS elements (use flawik_list_element_categories / flawik_search_elements / flawik_get_element ' +
         'for copy-paste HTML+CSS widgets), (3) Design Styles & DESIGN.md (use flawik_list_style_categories / ' +
         'flawik_search_styles / flawik_get_style for 409 brand design systems, CSS variables, tokens, and raw DESIGN.md guides; ' +
-        'CC BY 4.0 credit: Sitepeel / sitepeel.dev), and (4) Icons across 21 sets / 53,448+ icons plus 10 WAAPI animations ' +
+        'CC BY 4.0 credit: Sitepeel / sitepeel.dev), and (4) Icons across 24 sets / 55,417+ icons plus 1,979 animated icons ' +
         '(use flawik_list_icon_sets / flawik_search_icons / flawik_get_icon / flawik_list_icon_animations). ' +
-        'Solar icons are CC BY 4.0: always preserve the credit line returned by flawik_get_icon. ' +
+        'Check each icon set license (Solar icons are CC BY 4.0: always preserve the credit line returned by flawik_get_icon). ' +
         MIXING_RULE,
     },
   );
@@ -184,13 +184,16 @@ export function createServer(): McpServer {
             id: s.id,
             label: s.label,
             icons: s.total,
+            animatedCount: s.animatedCount,
             styles: s.styles.map((st) => st.id),
-            license: s.license.title || s.license.spdx || 'Open Source',
+            license: s.license.title || s.license.name || s.license.spdx || 'Open Source',
             multicolor: s.multicolor,
           })),
         },
         iconAnimations: {
-          total: meta.motions.length,
+          total: icons.sets.reduce((n, s) => n + (s.animatedCount || 0), 0),
+          solarWaapiMotions: meta.motions.length,
+          animatedSets: icons.sets.filter((s) => s.animatedCount > 0).map((s) => ({ id: s.id, count: s.animatedCount })),
           icons: meta.motions.map((m) => m.name),
         },
       });
@@ -898,7 +901,7 @@ export function createServer(): McpServer {
     {
       title: 'List Flawik icon sets',
       description:
-        'Lists all 21 icon sets (53,448+ icons, 45 styles) with style IDs, stroke defaults, multicolor flags, upstream packages, and licenses.',
+        'Lists all 24 icon sets (55,417+ icons, 48 styles, including 1,979 animated icons) with style IDs, stroke defaults, multicolor flags, upstream packages, and licenses.',
       inputSchema: z.strictObject({
         include_categories: z.boolean().default(false).describe('Include per-set category counts (increases payload size).'),
         response_format: z.enum(ResponseFormat).default(ResponseFormat.JSON),
@@ -953,14 +956,14 @@ export function createServer(): McpServer {
     {
       title: 'Search Flawik icons',
       description:
-        'Ranked search across all 53,448+ Flawik icons by name, alias, category, and concept synonyms ("email" also finds letter and inbox). ' +
-        'Groups results by shape so Solar’s 7 styles return as one row. Narrow with `set` or `style` for faster, cleaner results.',
+        'Ranked search across all 55,417+ Flawik icons by name, alias, category, and concept synonyms ("email" also finds letter and inbox). ' +
+        'Groups results by shape so Solar’s 7 styles return as one row. Narrow with `set`, `style`, or `animated_only` for faster, cleaner results.',
       inputSchema: z.strictObject({
         query: z.string().max(200).describe('Plain search words, e.g. "bell", "shopping cart", "email", "arrow left". Empty string browses when filtering.'),
-        set: z.string().optional().describe('Optional icon set ID (e.g. "solar", "lucide", "tabler", "phosphor", "heroicons", "pixelarticons", "vadivam", "withicons-sticker", "svgl", "simple-icons", "flag-icons").'),
-        style: z.string().optional().describe('Optional style ID or label, e.g. "linear", "bold-duotone", "outline", "filled", "regular".'),
+        set: z.string().optional().describe('Optional icon set ID (e.g. "solar", "lucide", "tabler", "phosphor", "heroicons", "pqoqubbw", "animateicons-lucide", "animateicons-huge", "pixelarticons", "vadivam", "withicons-sticker", "svgl", "simple-icons", "flag-icons").'),
+        style: z.string().optional().describe('Optional style ID or label, e.g. "linear", "bold-duotone", "outline", "filled", "regular", "animated".'),
         category: z.string().optional().describe('Optional category name.'),
-        animated_only: z.boolean().default(false).describe('Return only icons with WAAPI micro-animations (10 Solar Linear icons).'),
+        animated_only: z.boolean().default(false).describe('Return only animated icons (10 Solar Linear WAAPI + 469 Lucide Animated + 999 AnimateIcons Lucide + 501 AnimateIcons Huge).'),
         limit: z.number().int().min(1).max(100).default(25).describe('Maximum shapes to return per page.'),
         offset: z.number().int().min(0).default(0).describe('Offset for pagination.'),
         response_format: z.enum(ResponseFormat).default(ResponseFormat.JSON),
@@ -1065,7 +1068,7 @@ export function createServer(): McpServer {
             }
           : {}),
         license: {
-          title: icon.set.license.title || icon.set.license.spdx || 'Open Source',
+          title: icon.set.license.title || icon.set.license.name || icon.set.license.spdx || 'Open Source',
           attributionRequired: Boolean(icon.set.license.attributionRequired),
           credit: creditLine(icon.set),
         },
@@ -1079,15 +1082,26 @@ export function createServer(): McpServer {
     {
       title: 'List animated icons',
       description:
-        'Lists the 10 Web Animations API micro-animations for Solar Linear icons and how to play or bake them into standalone CSS-animated SVGs.',
+        'Lists the 10 Solar Linear WAAPI micro-animations plus summary counts for the 3 dedicated animated icon sets ' +
+        '(pqoqubbw Lucide Animated, AnimateIcons Lucide, AnimateIcons Huge). Use flawik_search_icons with animated_only=true to browse all animated icons.',
       inputSchema: z.strictObject({}),
       annotations: READ_ONLY_ANNOTATIONS,
     },
     async () => {
       const { motions } = getIconMeta();
+      const animatedSets = getIconsManifest()
+        .sets.filter((s) => s.animatedCount > 0)
+        .map((s) => ({
+          id: s.id,
+          label: s.label,
+          count: s.animatedCount,
+          license: creditLine(s),
+        }));
       return jsonResult({
         install: 'npm i @icons-d2/animated',
         total: motions.length,
+        totalAnimatedIcons: animatedSets.reduce((n, s) => n + s.count, 0),
+        animatedSets,
         motions: motions.map((m) => ({ icon: m.name, motion: m.label, trigger: m.trigger })),
         play: "import { playMotion } from '@icons-d2/animated'\nplayMotion(svg, 'bell-linear') // hover\nplayMotion(svg, 'hamburger-menu-linear', { on: open }) // toggle",
         bake: "import { bakeMotion } from '@icons-d2/animated'\nbakeMotion('bell-linear', svgMarkup)?.svg",

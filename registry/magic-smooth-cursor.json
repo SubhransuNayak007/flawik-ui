@@ -1,0 +1,14 @@
+{
+  "name": "magic-smooth-cursor",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/MagicSmoothCursor.jsx",
+      "target": "MagicSmoothCursor.jsx"
+    }
+  ]
+}

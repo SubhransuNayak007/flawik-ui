@@ -3,7 +3,7 @@ import CultDirectionTabs from './CultDirectionTabs';
 
 export default function CultDirectionTabsShowcase() {
   return (
-    <div className="flex h-full w-full items-center justify-center p-6">
+    <div className="flex h-full w-full items-center justify-center p-4">
       <CultDirectionTabs />
     </div>
   );

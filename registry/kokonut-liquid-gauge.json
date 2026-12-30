@@ -1,0 +1,14 @@
+{
+  "name": "kokonut-liquid-gauge",
+  "category": "charts",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutLiquidGauge.jsx",
+      "target": "KokonutLiquidGauge.jsx"
+    }
+  ]
+}

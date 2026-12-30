@@ -92,10 +92,13 @@ const kotlinString = (s: string) => JSON.stringify(s).replace(/\$/g, '\\$');
 const dartString = (s: string) => quoted(s).replace(/\$/g, '\\$');
 
 export function creditLine(set: IconSetMeta): string {
-  const title = set.license.title || set.license.spdx || 'Open Source';
+  const title = set.license.title || set.license.name || set.license.spdx || 'Open Source';
   if (set.license.attributionRequired && set.license.author) {
     const mod = set.modified ? ', modified by icons-d2' : '';
     return `Icons by ${set.license.author}${mod} (${title}${set.license.url ? ` — ${set.license.url}` : ''}).`;
+  }
+  if (set.license.author) {
+    return `${set.label} by ${set.license.author} (${title}${set.license.url ? ` — ${set.license.url}` : ''}).`;
   }
   return `${set.label} (${title}${set.license.url ? ` — ${set.license.url}` : ''}).`;
 }

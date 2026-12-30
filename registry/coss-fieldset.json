@@ -1,0 +1,12 @@
+{
+  "name": "coss-fieldset",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CossFieldset.jsx",
+      "target": "CossFieldset.jsx"
+    }
+  ]
+}

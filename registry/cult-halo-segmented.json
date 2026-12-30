@@ -1,0 +1,14 @@
+{
+  "name": "cult-halo-segmented",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultHaloSegmented.jsx",
+      "target": "CultHaloSegmented.jsx"
+    }
+  ]
+}

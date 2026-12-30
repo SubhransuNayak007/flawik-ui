@@ -1,0 +1,12 @@
+{
+  "name": "smooth-box-plot-chart",
+  "category": "charts",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothBoxPlotChart.jsx",
+      "target": "SmoothBoxPlotChart.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "animata-gauge-chart",
+  "category": "charts",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataGaugeChart.jsx",
+      "target": "AnimataGaugeChart.jsx"
+    }
+  ]
+}

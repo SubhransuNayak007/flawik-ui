@@ -152,6 +152,7 @@ export default function SoftAuroraShowcase() {
             gl.deleteProgram(program);
             gl.deleteShader(vs);
             gl.deleteShader(fs);
+            gl.getExtension('WEBGL_lose_context')?.loseContext();
         };
     }, []);
 

@@ -1,0 +1,14 @@
+{
+  "name": "kokonut-currency-transfer",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutCurrencyTransfer.jsx",
+      "target": "KokonutCurrencyTransfer.jsx"
+    }
+  ]
+}

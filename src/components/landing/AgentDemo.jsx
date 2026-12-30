@@ -96,10 +96,10 @@ const AGENT_DEMOS = [
   {
     id: 'switch',
     label: '3D power switch',
-    prompt: 'Give me the pure HTML & CSS 3D power toggle with zero JavaScript.',
-    cmd: 'curl -s flawik.dev/elements/u-toggles-3d-power-switch',
+    prompt: 'Give me the pure HTML & CSS 3D power toggle shard from Flawik.',
+    cmd: 'curl -s https://flawik.ui/elements-data/u-toggles.json',
     output: [
-      '✓ Fetched HTML + CSS (0 KB JS, MIT licensed)',
+      '✓ Fetched 223 pure HTML + CSS toggles (0 KB JS, MIT)',
       '✓ Accessible role="switch" markup verified',
     ],
     file: 'power-switch.html',
@@ -126,20 +126,20 @@ const AGENT_DEMOS = [
   },
   {
     id: 'icon',
-    label: 'Solar bell icon',
-    prompt: 'Copy a Solar Linear bell icon as React TSX at 24px with stroke 1.5.',
-    cmd: 'flawik icon solar/bell --style linear --react',
+    label: 'Icon manifest',
+    prompt: 'Browse or fetch the Solar & animated icon shards directly.',
+    cmd: 'curl -s https://flawik.ui/icons-data/manifest.json',
     output: [
-      '✓ Found Solar Linear "bell" (24×24 viewBox)',
-      '✓ Snippets ready for 11 platforms',
+      '✓ Loaded 55,417 icons across 24 sets & 48 styles',
+      '✓ Ready to copy SVG, React, Vue, Svelte & SwiftUI',
     ],
-    file: 'Bell.tsx',
-    note: 'Pick from 53,448 icons across 21 open-source sets—React, Vue, Svelte, SwiftUI, Flutter & SVG.',
+    file: 'BellIcon.tsx',
+    note: 'Pick from 55,417 icons across 24 open-source sets—React, Vue, Svelte, SwiftUI, Flutter & SVG.',
     code: [
       { kind: 'kw', text: 'import ' },
       { kind: 'plain', text: '{ Bell } ' },
       { kind: 'kw', text: 'from ' },
-      { kind: 'str', text: '"@flawik/icons-react"' },
+      { kind: 'str', text: '"lucide-react"' },
       { kind: 'plain', text: '\n\n' },
       { kind: 'kw', text: 'export function ' },
       { kind: 'fn', text: 'Notice' },
@@ -372,12 +372,12 @@ export default function AgentDemo() {
           {showProse && (
             <p key={`note-${demo.id}`} className="flw-agent-note">
               {noteWords.map((word, wi) => (
-                <span
-                  key={`${demo.id}-w-${wi}`}
-                  className={`flw-word ${wi < visibleWords ? 'is-in' : ''}`}
-                >
-                  {word}{' '}
-                </span>
+                <React.Fragment key={`${demo.id}-w-${wi}`}>
+                  <span className={`flw-word ${wi < visibleWords ? 'is-in' : ''}`}>
+                    {word}
+                  </span>
+                  {wi < noteWords.length - 1 ? ' ' : ''}
+                </React.Fragment>
               ))}
             </p>
           )}

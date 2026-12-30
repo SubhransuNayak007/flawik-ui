@@ -1,0 +1,14 @@
+{
+  "name": "animata-comment-reply-card",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataCommentReplyCard.jsx",
+      "target": "AnimataCommentReplyCard.jsx"
+    }
+  ]
+}

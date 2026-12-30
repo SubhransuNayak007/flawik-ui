@@ -3,10 +3,20 @@
  * HTML+CSS UI elements served seamlessly inside the existing /components page.
  */
 
+const MAX_CACHED_SHARDS = 4;
 let manifestPromise = null;
 let manifestData = null;
 const shardPromises = new Map();
 const shardData = new Map();
+
+function touchLru(map, key, value, max) {
+  if (map.has(key)) map.delete(key);
+  map.set(key, value);
+  while (map.size > max) {
+    const oldest = map.keys().next().value;
+    map.delete(oldest);
+  }
+}
 
 export function isCommunitySlug(slug) {
   return typeof slug === 'string' && slug.startsWith('u-');
@@ -17,7 +27,10 @@ export function getCachedElementsManifest() {
 }
 
 export function getCachedElementsShard(catId) {
-  return catId ? shardData.get(catId) || null : null;
+  if (!catId || !shardData.has(catId)) return null;
+  const val = shardData.get(catId);
+  touchLru(shardData, catId, val, MAX_CACHED_SHARDS);
+  return val;
 }
 
 export function getCategoryForCommunitySlug(slug, manifest = manifestData) {
@@ -46,7 +59,11 @@ export function loadElementsManifest() {
 
 export function loadElementsShard(catId) {
   if (!catId) return Promise.resolve([]);
-  if (shardData.has(catId)) return Promise.resolve(shardData.get(catId));
+  if (shardData.has(catId)) {
+    const val = shardData.get(catId);
+    touchLru(shardData, catId, val, MAX_CACHED_SHARDS);
+    return Promise.resolve(val);
+  }
   if (shardPromises.has(catId)) return shardPromises.get(catId);
   const promise = loadElementsManifest()
     .then((manifest) => {
@@ -58,7 +75,8 @@ export function loadElementsShard(catId) {
       });
     })
     .then((items) => {
-      shardData.set(catId, items);
+      shardPromises.delete(catId);
+      touchLru(shardData, catId, items, MAX_CACHED_SHARDS);
       return items;
     })
     .catch((err) => {
@@ -92,7 +110,7 @@ export function buildElementSrcDoc(element, theme = 'dark', { scale = 1, interac
   const fg = isDark ? '#FAFAFA' : '#0A0A0A';
   const isPattern = element?.category === 'u-patterns';
   const safeHtml = element?.html || '';
-  const safeCss = element?.css || '';
+  const safeCss = (element?.css || '').replace(/<\/style/gi, '<\\/style');
   const safeOverflow = interactive ? 'auto' : 'hidden';
   const bodyPadding = isPattern
     ? '0'
@@ -104,6 +122,7 @@ export function buildElementSrcDoc(element, theme = 'dark', { scale = 1, interac
 <html lang="en" class="flawik-el-html">
 <head>
 <meta charset="utf-8" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:;" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
 <style>
 *,*::before,*::after{box-sizing:border-box}

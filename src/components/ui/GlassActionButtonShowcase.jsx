@@ -1,14 +1,12 @@
 import React from 'react';
-import GlassActionButton from './GlassActionButton';
+import { GlassActionButtonDemo } from '../liquid-glass/demos/GlassActionButtonDemo';
 
-export default function GlassActionButtonShowcase() {
+export function GlassActionButtonShowcase() {
   return (
-    <div className="flex h-full w-full items-center justify-center px-4">
-      <GlassActionButton
-        label="Publish cat notes"
-        loadingLabel="Saving…"
-        doneLabel="Published"
-      />
+    <div className="flex h-full w-full items-center justify-center">
+      <GlassActionButtonDemo />
     </div>
   );
 }
+
+export default GlassActionButtonShowcase;

@@ -1,0 +1,15 @@
+{
+  "name": "kokonut-attract-button",
+  "category": "buttons",
+  "npmDependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutAttractButton.jsx",
+      "target": "KokonutAttractButton.jsx"
+    }
+  ]
+}

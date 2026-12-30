@@ -1,0 +1,15 @@
+{
+  "name": "cult-copy-button",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultCopyButton.jsx",
+      "target": "CultCopyButton.jsx"
+    }
+  ]
+}

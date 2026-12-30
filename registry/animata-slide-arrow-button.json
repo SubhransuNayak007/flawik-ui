@@ -1,0 +1,14 @@
+{
+  "name": "animata-slide-arrow-button",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataSlideArrowButton.jsx",
+      "target": "AnimataSlideArrowButton.jsx"
+    }
+  ]
+}

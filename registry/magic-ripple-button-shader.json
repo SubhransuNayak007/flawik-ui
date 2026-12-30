@@ -1,0 +1,14 @@
+{
+  "name": "magic-ripple-button-shader",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/MagicRippleButtonShader.jsx",
+      "target": "MagicRippleButtonShader.jsx"
+    }
+  ]
+}

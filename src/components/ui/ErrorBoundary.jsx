@@ -52,7 +52,7 @@ export class ErrorBoundary extends Component {
           <button
             type="button"
             onClick={this.handleRetry}
-            className="mt-4 inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl text-xs font-medium bg-[var(--surface)] hover:bg-[var(--elevated)] border border-[var(--border)] text-[var(--text-primary)] shadow-2xs transition-all active:scale-95 cursor-pointer"
+            className="mt-4 inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl text-xs font-medium bg-[var(--surface)] hover:bg-[var(--elevated)] border border-[var(--border)] text-[var(--text-primary)] shadow-2xs transition-[transform,background-color,border-color] active:scale-95 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--component-accent,#007aff)]"
           >
             <RotateCw className="w-3.5 h-3.5" />
             <span>Retry</span>

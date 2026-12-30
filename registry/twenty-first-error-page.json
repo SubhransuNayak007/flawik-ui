@@ -1,0 +1,12 @@
+{
+  "name": "twenty-first-error-page",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/TwentyFirstErrorPage.jsx",
+      "target": "TwentyFirstErrorPage.jsx"
+    }
+  ]
+}

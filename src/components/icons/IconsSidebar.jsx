@@ -115,7 +115,7 @@ export default function IconsSidebar({
 
   const activeSet = manifest?.sets?.find((s) => s.id === activeSetId) || null;
   const showCategories = !animatedOnly && activeSet && activeSet.categories.length > 1;
-  const totalLabel = manifest?.totalIcons ? manifest.totalIcons.toLocaleString() : '53,448';
+  const totalLabel = manifest?.totalIcons ? manifest.totalIcons.toLocaleString() : '55,417';
 
   useLayoutEffect(() => {
     const list = listRef.current;
@@ -201,7 +201,15 @@ export default function IconsSidebar({
           <RailItem
             label="Animated"
             icon={Sparkles}
-            meta={manifest?.animatedNames?.length || 10}
+            meta={
+              manifest
+                ? (
+                    manifest.sets
+                      .filter((s) => s.styles.some((st) => st.id === 'animated'))
+                      .reduce((sum, s) => sum + s.total, 0) + 10
+                  ).toLocaleString()
+                : '1,979'
+            }
             active={animatedOnly}
             onClick={onSelectAnimated}
             innerRef={animatedOnly ? activeRef : undefined}

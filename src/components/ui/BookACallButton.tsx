@@ -150,13 +150,13 @@ const styles = `
 .bac-layer{display:block;position:relative;width:200px;height:56px;margin:-1px;pointer-events:none}
 .bac-layer>span{display:flex;align-items:center;justify-content:center;position:absolute;white-space:nowrap;transition:transform .46s var(--curve),opacity .2s ease,filter .24s ease}
 .bac-title,.bac-talk{inset:0;letter-spacing:-.025em}
-.bac-title{text-transform:uppercase;letter-spacing:.065em;font-size:13px}
+.bac-title{font-size:13px;letter-spacing:-0.01em}
 .bac[data-phase=idle] .bac-title{transition-delay:70ms}
 .bac:not([data-phase=idle]) .bac-title{opacity:0;filter:blur(3px);transform:translateY(-16px)}
 .bac-person,.bac-you{width:36px;height:36px;top:10px;left:82px;border-radius:50%;box-shadow:0 0 0 1.5px var(--edge),0 2px 6px #0002;overflow:hidden}
 .bac-person{background:linear-gradient(145deg,#a3a3a3,#5b5b5b);color:white;transform:translateX(-31px)}
 .bac-person img{width:100%;height:100%;object-fit:cover}
-.bac-you{background:white;color:#1c1c21;font-size:10px;letter-spacing:.04em;text-transform:uppercase;transform:translateX(31px)}
+.bac-you{background:white;color:#1c1c21;font-size:10px;letter-spacing:-0.01em;transform:translateX(31px)}
 .bac-plus{inset:0;font-size:17px;font-weight:400;opacity:.64}
 .bac-talk{gap:10px;opacity:0;transform:translate(52px,6px);filter:blur(3px)}
 .bac[data-phase=idle] .bac-person,.bac[data-phase=idle] .bac-you{opacity:0;filter:blur(2px);transition-duration:.36s,.15s,.18s}

@@ -1,0 +1,14 @@
+{
+  "name": "cult-speech-bubble",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultSpeechBubble.jsx",
+      "target": "CultSpeechBubble.jsx"
+    }
+  ]
+}

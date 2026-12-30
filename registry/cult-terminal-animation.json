@@ -1,0 +1,14 @@
+{
+  "name": "cult-terminal-animation",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultTerminalAnimation.jsx",
+      "target": "CultTerminalAnimation.jsx"
+    }
+  ]
+}

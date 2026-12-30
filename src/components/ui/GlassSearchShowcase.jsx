@@ -1,19 +1,12 @@
 import React from 'react';
-import GlassSearch from './GlassSearch';
+import { GlassSearchDemo } from '../liquid-glass/demos/GlassSearchDemo';
 
-const CATS = [
-  'Miso — Tabby',
-  'Nori — Tuxedo',
-  'Mochi — Calico',
-  'Biscuit — Ginger',
-  'Shadow — Bombay',
-  'Clover — Ragdoll',
-];
-
-export default function GlassSearchShowcase() {
+export function GlassSearchShowcase() {
   return (
-    <div className="flex h-full w-full items-center justify-center px-4">
-      <GlassSearch items={CATS} placeholder="Search library cats…" />
+    <div className="flex h-full w-full items-center justify-center">
+      <GlassSearchDemo />
     </div>
   );
 }
+
+export default GlassSearchShowcase;

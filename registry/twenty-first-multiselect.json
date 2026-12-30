@@ -1,0 +1,14 @@
+{
+  "name": "twenty-first-multiselect",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/TwentyFirstMultiselect.jsx",
+      "target": "TwentyFirstMultiselect.jsx"
+    }
+  ]
+}

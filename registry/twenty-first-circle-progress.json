@@ -1,0 +1,12 @@
+{
+  "name": "twenty-first-circle-progress",
+  "category": "charts",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/TwentyFirstCircleProgress.jsx",
+      "target": "TwentyFirstCircleProgress.jsx"
+    }
+  ]
+}

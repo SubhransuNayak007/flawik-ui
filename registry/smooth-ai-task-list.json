@@ -1,0 +1,14 @@
+{
+  "name": "smooth-ai-task-list",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothAiTaskList.jsx",
+      "target": "SmoothAiTaskList.jsx"
+    }
+  ]
+}

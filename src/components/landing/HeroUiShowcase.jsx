@@ -8,7 +8,7 @@ import RollingCounter from '../ui/RollingCounter';
 import BorderBeamButton from '../ui/BorderBeamButton';
 import ShimmerButton from '../ui/ShimmerButton';
 import GlassStatus from '../ui/GlassStatus';
-import { COMPONENT_COUNT, ICON_COUNT } from './galleryData';
+import { COMPONENT_COUNT, ICON_COUNT } from '../../lib/catalogStats';
 import { prefetchComponentsWorkspace, prefetchIconsWorkspace } from '../icons/iconCache';
 
 const HTML_COUNT = 3144;

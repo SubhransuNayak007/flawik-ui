@@ -81,7 +81,8 @@ export interface CommunityElement {
 
 export interface IconLicense {
   spdx?: string;
-  title: string;
+  title?: string;
+  name?: string;
   url?: string;
   author?: string;
   authorUrl?: string;

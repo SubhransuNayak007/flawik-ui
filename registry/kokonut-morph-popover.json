@@ -1,0 +1,15 @@
+{
+  "name": "kokonut-morph-popover",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutMorphPopover.jsx",
+      "target": "KokonutMorphPopover.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "kokonut-ai-file-tree",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutAiFileTree.jsx",
+      "target": "KokonutAiFileTree.jsx"
+    }
+  ]
+}

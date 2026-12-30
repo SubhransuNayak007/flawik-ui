@@ -1,0 +1,14 @@
+{
+  "name": "interactive-chart-studio",
+  "category": "charts",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/InteractiveChartStudio.jsx",
+      "target": "InteractiveChartStudio.jsx"
+    }
+  ]
+}

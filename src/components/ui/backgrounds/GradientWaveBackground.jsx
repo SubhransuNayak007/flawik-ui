@@ -376,15 +376,12 @@ export default function GradientWaveBackground({
     const resizeObserver = new ResizeObserver(handleResize);
     resizeObserver.observe(container);
 
-    const startTime = performance.now();
-    const animate = () => {
-      animationRef.current = requestAnimationFrame(animate);
-      if (!isVisibleRef.current) return;
-
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const renderFrame = (timeSec) => {
       const targets = targetsRef.current;
       if (!targets) return;
 
-      waveMaterial.uniforms.uTime.value = (performance.now() - startTime) * 0.001;
+      waveMaterial.uniforms.uTime.value = timeSec;
 
       renderer.setRenderTarget(targets.water);
       renderer.render(water.scene, camera);
@@ -406,10 +403,28 @@ export default function GradientWaveBackground({
       renderer.setRenderTarget(null);
       renderer.render(composite.scene, camera);
     };
+
+    const startTime = performance.now();
+    const animate = () => {
+      if (reducedMotion.matches) {
+        animationRef.current = 0;
+        renderFrame(0);
+        return;
+      }
+      animationRef.current = requestAnimationFrame(animate);
+      if (!isVisibleRef.current) return;
+      renderFrame((performance.now() - startTime) * 0.001);
+    };
+    const onMotionChange = () => {
+      cancelAnimationFrame(animationRef.current);
+      animate();
+    };
+    reducedMotion.addEventListener?.('change', onMotionChange);
     animate();
 
     return () => {
       cancelAnimationFrame(animationRef.current);
+      reducedMotion.removeEventListener?.('change', onMotionChange);
       window.removeEventListener('resize', handleResize);
       resizeObserver.disconnect();
       if (resizeTimeoutRef.current) {

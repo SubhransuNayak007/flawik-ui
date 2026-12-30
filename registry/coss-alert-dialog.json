@@ -1,0 +1,12 @@
+{
+  "name": "coss-alert-dialog",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CossAlertDialog.jsx",
+      "target": "CossAlertDialog.jsx"
+    }
+  ]
+}

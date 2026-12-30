@@ -1,0 +1,14 @@
+{
+  "name": "animata-boids-ecosystem",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataBoidsEcosystem.jsx",
+      "target": "AnimataBoidsEcosystem.jsx"
+    }
+  ]
+}

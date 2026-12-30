@@ -1,0 +1,12 @@
+{
+  "name": "animata-led-board",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataLedBoard.jsx",
+      "target": "AnimataLedBoard.jsx"
+    }
+  ]
+}

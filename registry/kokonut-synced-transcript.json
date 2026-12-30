@@ -1,0 +1,14 @@
+{
+  "name": "kokonut-synced-transcript",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutSyncedTranscript.jsx",
+      "target": "KokonutSyncedTranscript.jsx"
+    }
+  ]
+}

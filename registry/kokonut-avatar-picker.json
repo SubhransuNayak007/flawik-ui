@@ -1,0 +1,12 @@
+{
+  "name": "kokonut-avatar-picker",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutAvatarPicker.jsx",
+      "target": "KokonutAvatarPicker.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "cult-timer",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultTimer.jsx",
+      "target": "CultTimer.jsx"
+    }
+  ]
+}

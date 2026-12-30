@@ -1,0 +1,12 @@
+{
+  "name": "animata-blur-stack",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataBlurStack.jsx",
+      "target": "AnimataBlurStack.jsx"
+    }
+  ]
+}

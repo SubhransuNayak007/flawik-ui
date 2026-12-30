@@ -5,6 +5,8 @@
  * Also includes `bakeMotion()` to export standalone CSS-keyframe SVGs with no JS required.
  */
 
+import { sanitizeSvg } from './sanitizeSvg';
+
 export const EASE_OUT = 'cubic-bezier(0.23, 1, 0.32, 1)';
 export const EASE_IN_OUT = 'cubic-bezier(0.77, 0, 0.175, 1)';
 const CHECK_EASE = 'cubic-bezier(0.22, 1, 0.36, 1)';
@@ -299,7 +301,7 @@ export function bakeMotion(name, svgMarkup) {
   const host = document.createElement('div');
   host.setAttribute('aria-hidden', 'true');
   host.style.cssText = 'position:fixed;left:-10000px;top:0;visibility:hidden;pointer-events:none';
-  host.innerHTML = svgMarkup;
+  host.innerHTML = sanitizeSvg(svgMarkup);
   document.body.append(host);
 
   try {

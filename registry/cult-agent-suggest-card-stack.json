@@ -1,0 +1,15 @@
+{
+  "name": "cult-agent-suggest-card-stack",
+  "category": "ai-ui",
+  "npmDependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultAgentSuggestStack.jsx",
+      "target": "CultAgentSuggestStack.jsx"
+    }
+  ]
+}

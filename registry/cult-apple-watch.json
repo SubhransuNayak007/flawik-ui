@@ -1,0 +1,12 @@
+{
+  "name": "cult-apple-watch",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultAppleWatch.jsx",
+      "target": "CultAppleWatch.jsx"
+    }
+  ]
+}

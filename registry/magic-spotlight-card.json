@@ -1,0 +1,12 @@
+{
+  "name": "magic-spotlight-card",
+  "category": "cards",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/MagicSpotlightCard.jsx",
+      "target": "MagicSpotlightCard.jsx"
+    }
+  ]
+}

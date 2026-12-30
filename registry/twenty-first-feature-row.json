@@ -1,0 +1,14 @@
+{
+  "name": "twenty-first-feature-row",
+  "category": "cards",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/TwentyFirstFeatureRow.jsx",
+      "target": "TwentyFirstFeatureRow.jsx"
+    }
+  ]
+}

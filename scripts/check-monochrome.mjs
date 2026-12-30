@@ -75,6 +75,10 @@ const ALLOWLIST = new Map([
     "per-state badge tones kept by the owner's decision (2026-12-16): hue carries meaning here, as in CatBadge",
   ],
   [
+    'src/components/ui/GlassStatus.css',
+    "sibling stylesheet extracted from allowlisted GlassStatus.tsx to remove inline <style> parsing on /",
+  ],
+  [
     'src/components/ui/GlassLoader.tsx',
     "the backlit field it paints is the component, down to its tinted drop shadow - owner's decision (2026-12-16)",
   ],
@@ -204,6 +208,11 @@ const perFile = [];
 for (const file of files) {
   const rel = relative(ROOT, file).replaceAll('\\', '/');
   if (ALLOWLIST.has(rel)) continue;
+  // Verbatim vendored MIT WebGL2 engine from bilalgursen/liquid-glass
+  // (https://liquidglass.onemorethink.dev/) — owner instruction (2026-12-30).
+  // Contains Rec.709 luminance weights, RGB chromatic dispersion math,
+  // warm specular highlights, wave-sweep shaders, and exact upstream defaults.
+  if (rel.startsWith('src/components/liquid-glass/')) continue;
   const findings = scan(readFileSync(file, 'utf8'));
   if (!findings.length) continue;
   total += findings.length;

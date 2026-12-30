@@ -4,6 +4,7 @@ import { Check, Copy } from 'lucide-react';
 
 import { loadManifest, loadShard, prefetchIconsWorkspace } from '../icons/iconCache';
 import { MOTION_MAP, MOTION_NAMES, playMotion } from '../icons/iconMotion';
+import { sanitizeSvg } from '../icons/sanitizeSvg';
 import { buildSnippet } from '../icons/iconSnippets';
 import {
   ICON_ANIMATED_COUNT,
@@ -219,7 +220,7 @@ export function IconsPreview() {
                         stroke={activeSet?.multicolor ? undefined : 'currentColor'}
                         strokeWidth={activeStyle?.stroked ? activeSet?.defaultStrokeWidth : undefined}
                         aria-hidden="true"
-                        dangerouslySetInnerHTML={{ __html: icon.body }}
+                        dangerouslySetInnerHTML={{ __html: sanitizeSvg(icon.body) }}
                       />
                     </button>
                   );
@@ -242,7 +243,7 @@ export function IconsPreview() {
                     stroke={activeSet?.multicolor ? undefined : 'currentColor'}
                     strokeWidth={activeStyle?.stroked ? previewStroke : undefined}
                     aria-hidden="true"
-                    dangerouslySetInnerHTML={{ __html: selectedIcon.body }}
+                    dangerouslySetInnerHTML={{ __html: sanitizeSvg(selectedIcon.body) }}
                   />
                 ) : null}
               </div>

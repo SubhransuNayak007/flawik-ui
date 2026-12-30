@@ -1,0 +1,12 @@
+{
+  "name": "glass-surface-provider",
+  "category": "liquid-glass",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/GlassSurfaceProvider.jsx",
+      "target": "GlassSurfaceProvider.jsx"
+    }
+  ]
+}

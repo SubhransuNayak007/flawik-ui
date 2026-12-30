@@ -1,0 +1,14 @@
+{
+  "name": "twenty-first-cmd-pill",
+  "category": "search-bars",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/TwentyFirstCmdPill.jsx",
+      "target": "TwentyFirstCmdPill.jsx"
+    }
+  ]
+}

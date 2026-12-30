@@ -1,0 +1,12 @@
+{
+  "name": "kokonut-ai-token-alternatives",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutAiTokenAlternatives.jsx",
+      "target": "KokonutAiTokenAlternatives.jsx"
+    }
+  ]
+}

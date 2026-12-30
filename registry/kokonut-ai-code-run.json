@@ -1,0 +1,14 @@
+{
+  "name": "kokonut-ai-code-run",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutAiCodeRun.jsx",
+      "target": "KokonutAiCodeRun.jsx"
+    }
+  ]
+}

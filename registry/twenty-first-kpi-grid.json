@@ -1,0 +1,12 @@
+{
+  "name": "twenty-first-kpi-grid",
+  "category": "cards",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/TwentyFirstKpiGrid.jsx",
+      "target": "TwentyFirstKpiGrid.jsx"
+    }
+  ]
+}

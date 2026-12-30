@@ -1,0 +1,14 @@
+{
+  "name": "fuma-note-card",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/FumaNoteCard.jsx",
+      "target": "FumaNoteCard.jsx"
+    }
+  ]
+}

@@ -1,5 +1,6 @@
 "use client";
 import * as React from "react";
+import "./GlassStatus.css";
 
 // Label, highlight, body, ink, eyes, mouth. Matching SVG commands allow expression changes.
 const states = {
@@ -108,6 +109,7 @@ export function GlassStatus({
     obs.observe(node);
     return () => obs.disconnect();
   }, [text, size]);
+  const rectRef = React.useRef<DOMRect | null>(null);
   return (
     <span
       role="status"
@@ -123,17 +125,23 @@ export function GlassStatus({
           ...style,
         } as React.CSSProperties
       }
+      onPointerEnter={(e) => {
+        rectRef.current = e.currentTarget.getBoundingClientRect();
+      }}
       onPointerMove={(e) => {
-        const el = e.currentTarget,
-          r = el.getBoundingClientRect();
+        const el = e.currentTarget;
+        const r = rectRef.current || el.getBoundingClientRect();
+        rectRef.current = r;
         el.style.setProperty(
           "--gs-x",
-          (100 * (e.clientX - r.left)) / r.width + "%",
+          (100 * (e.clientX - r.left)) / Math.max(1, r.width) + "%",
         );
       }}
-      onPointerLeave={(e) => e.currentTarget.style.removeProperty("--gs-x")}
+      onPointerLeave={(e) => {
+        rectRef.current = null;
+        e.currentTarget.style.removeProperty("--gs-x");
+      }}
     >
-      <style>{css}</style>
       <span className="gs-orb" aria-hidden>
         <svg
           viewBox="0 0 24 24"
@@ -159,27 +167,3 @@ export function GlassStatus({
   );
 }
 export default GlassStatus;
-const css = `
-.gs-badge{isolation:isolate;position:relative;box-sizing:border-box;display:inline-flex;align-items:center;vertical-align:middle;height:2em;gap:.45em;padding:0 .86em 0 .29em;border-radius:2em;white-space:nowrap;font-family:inherit;font-weight:550;letter-spacing:-.025em;line-height:1.2;color:var(--gs-ink);background-color:color-mix(in srgb,var(--gs-light) 30%,#ffffff94);backdrop-filter:blur(14px) saturate(155%);-webkit-backdrop-filter:blur(14px) saturate(155%);box-shadow:inset 0 1px 1px #fffffff5,inset 0 -1px 1px #ffffffc9,inset 0 -.12em .3em color-mix(in srgb,var(--gs-color) 17%,transparent),0 0 0 1px color-mix(in srgb,var(--gs-color) 24%,transparent),0 .18em .45em -.18em color-mix(in srgb,var(--gs-color) 24%,transparent);transition:color .42s,background-color .48s,box-shadow .45s}
-.gs-badge::before,.gs-badge::after,.gs-orb::before{content:"";position:absolute;inset:0;pointer-events:none;border-radius:inherit}
-.gs-badge::before{z-index:-1;background:linear-gradient(168deg,#ffffff80,transparent 43%,#ffffff30 80%),radial-gradient(ellipse 44% 82% at var(--gs-x,27%) 0%,#ffffffbf,transparent)}
-.gs-badge::after{z-index:-1;background:linear-gradient(110deg,transparent 27%,#fff8,transparent 68%) no-repeat;background-size:26% 100%;background-position:-50% 0;transition:background-position .72s}
-.gs-badge:hover::after{background-position:150% 0}
-.gs-orb{display:block;position:relative;height:1.42em;width:1.42em;flex:none;border-radius:50%;background-color:var(--gs-color);background-image:radial-gradient(ellipse at 52% 117%,#fff9,transparent 43%),radial-gradient(circle at 33% 15%,#fff6,transparent 56%),linear-gradient(155deg,transparent 31%,#13084223 78%,transparent);box-shadow:inset .04em .08em .08em #fff9,inset -.05em -.08em .13em #15192c23,0 .08em .13em #20284129,0 0 0 .05em #fff9;transition:background-color .42s}
-.gs-orb:before{inset:7% 20% 57% 16%;background:linear-gradient(#fffd,#fff0);transform:rotate(-12deg);opacity:.84}
-.gs-orb svg{display:block;width:100%;height:100%;filter:drop-shadow(0 .035em .025em #0002)}
-.gs-orb path{transition:d .35s ease}
-.gs-orb i{position:absolute;inset:-.094em;border:.08em solid transparent;border-top-color:var(--gs-color);border-right-color:var(--gs-color);border-radius:50%;animation:gs-orbit 1.45s linear infinite}
-.gs-face,.gs-eyes{transform-origin:center;transform-box:fill-box}
-.gs-eyes{animation:gs-blink 4.3s infinite}
-.gs-badge[data-state=review] .gs-face{animation:gs-scan 2.8s ease-in-out infinite}
-.gs-badge[data-state=shipped] .gs-face{transform:rotate(-9deg)}
-.gs-badge[data-state=paused] .gs-eyes,.gs-badge[data-state=canceled] .gs-eyes{animation:none}
-.gs-clip{display:inline-block;overflow:hidden;transition:width .42s cubic-bezier(.22,.78,.24,1);padding-block:.14em}
-.gs-name{display:inline-block;animation:gs-enter .35s ease-out both}
-@keyframes gs-enter{from{opacity:0;transform:translateY(.34em);filter:blur(.1em)}}
-@keyframes gs-orbit{to{transform:rotate(360deg)}}
-@keyframes gs-blink{0%,45%,49%,100%{transform:scaleY(1)}47%{transform:scaleY(.08)}}
-@keyframes gs-scan{0%,100%{transform:translateX(-1.6px)}50%{transform:translateX(1.6px)}}
-@media(prefers-reduced-motion:reduce){.gs-badge,.gs-badge *,.gs-badge:after{animation:none!important;transition:none!important}}
-`;

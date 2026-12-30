@@ -53,13 +53,60 @@ const ComponentGallery = lazy(() => import('./ComponentGallery'));
 const CodeBlock = lazy(() => import('../ui/CodeBlock'));
 const DocumentationContent = lazy(() => import('../ui/DocumentationContent'));
 
-// Raw source text for every showcase/component file - lazily fetched per-file
-// only when the code drawer actually opens (Vite code-splits each glob entry).
-const RAW_JS_MODULES = import.meta.glob('../ui/**/*.{jsx,tsx,js,ts}', { query: '?raw', import: 'default' });
-const RAW_CSS_MODULES = import.meta.glob('../ui/**/*.css', { query: '?raw', import: 'default' });
-// Robust resolver for glob keys in Vite dev and production build
-function resolveRawPath(entry, slug) {
-  const allKeys = Object.keys(RAW_JS_MODULES);
+// Raw source files served statically from /source-data/ (emitted by scripts/vite-sources.mjs)
+// instead of import.meta.glob('?raw'), removing ~1,050 duplicate chunks from dist/assets/.
+let sourceManifestPromise = null;
+let sourceJsSet = null;
+let sourceCssSet = null;
+const sourceTextCache = new Map();
+
+function loadSourceManifest() {
+  if (sourceJsSet && sourceCssSet) return Promise.resolve({ js: sourceJsSet, css: sourceCssSet });
+  if (sourceManifestPromise) return sourceManifestPromise;
+  sourceManifestPromise = fetch('/source-data/manifest.json')
+    .then((res) => {
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      return res.json();
+    })
+    .then((data) => {
+      const files = Array.isArray(data?.files) ? data.files : [];
+      sourceJsSet = new Set();
+      sourceCssSet = new Set();
+      for (const rel of files) {
+        const key = `../ui/${rel}`;
+        if (rel.endsWith('.css')) sourceCssSet.add(key);
+        else sourceJsSet.add(key);
+      }
+      return { js: sourceJsSet, css: sourceCssSet };
+    })
+    .catch((err) => {
+      sourceManifestPromise = null;
+      throw err;
+    });
+  return sourceManifestPromise;
+}
+
+function fetchRawSource(key) {
+  if (sourceTextCache.has(key)) return Promise.resolve(sourceTextCache.get(key));
+  const rel = key.replace(/^\.\.\/ui\//, '');
+  return fetch(`/source-data/files/${rel}.txt`)
+    .then((res) => {
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      return res.text();
+    })
+    .then((txt) => {
+      if (sourceTextCache.size > 40) {
+        const oldest = sourceTextCache.keys().next().value;
+        sourceTextCache.delete(oldest);
+      }
+      sourceTextCache.set(key, txt);
+      return txt;
+    });
+}
+
+// Robust resolver for /source-data/ keys in Vite dev and production build
+function resolveRawPath(entry, slug, jsSet) {
+  const allKeys = jsSet ? [...jsSet] : [];
   if (!allKeys.length) return null;
 
   // 1. Explicit fileName from docsRegistry entry (e.g. 'TrafficGlobeShowcase')
@@ -492,42 +539,40 @@ export default function FlawikShowcase({ missing = false }) {
     // Nor is the source fetched before a drawer asks for it.
     if (isDocsView || isCommunityView || !panelOpen || loadedFor.current === activeSlug) return;
     const entry = currentFound?.entry;
-    const mainPath = resolveRawPath(entry, activeSlug);
-    if (!mainPath) {
-      // Fallback usage
-      const title = entry?.title || 'Component';
-      const componentName = title.replace(/\s+/g, '');
-      setLoadedSource({
-        code: `// Source for ${title}\n// Please see documentation for full props and configuration.`,
-        css: '',
-        usage:
-          `import ${componentName} from './${componentName}';\n\nexport default function Example() {\n  return (\n    <div className="w-full h-full flex items-center justify-center p-8">\n      <${componentName} />\n    </div>\n  );\n}`,
-        dependencies: [],
-        loading: false,
-      });
-      return;
-    }
-
     let cancelled = false;
     setLoadedSource((prev) => ({ ...prev, loading: true }));
 
     (async () => {
       try {
-        const mainSource = await RAW_JS_MODULES[mainPath]();
+        const { js: jsSet, css: cssSet } = await loadSourceManifest();
+        if (cancelled) return;
+        const mainPath = resolveRawPath(entry, activeSlug, jsSet);
+        if (!mainPath) {
+          const title = entry?.title || 'Component';
+          const componentName = title.replace(/\s+/g, '');
+          setLoadedSource({
+            code: `// Source for ${title}\n// Please see documentation for full props and configuration.`,
+            css: '',
+            usage:
+              `import ${componentName} from './${componentName}';\n\nexport default function Example() {\n  return (\n    <div className="w-full h-full flex items-center justify-center p-8">\n      <${componentName} />\n    </div>\n  );\n}`,
+            dependencies: [],
+            loading: false,
+          });
+          return;
+        }
+
+        const mainSource = await fetchRawSource(mainPath);
         const localPaths = extractLocalImportPaths(mainSource, mainPath);
         const sourcePaths = extractSourceImportPaths(mainSource, mainPath);
 
         // 1. Load the actual reusable component files (not the Showcase wrapper)
         const localSources = [];
-        // The files those imports really resolve to, extension and all: the
-        // import specifiers have none, and both the drawer's filename label
-        // and the sibling-CSS lookup below need it.
         const localFiles = [];
         for (const rawRel of localPaths) {
           const candidates = [`${rawRel}.jsx`, `${rawRel}.tsx`, `${rawRel}.js`, `${rawRel}.ts`, rawRel];
-          const match = candidates.find((p) => RAW_JS_MODULES[p]);
+          const match = candidates.find((p) => jsSet.has(p));
           if (match) {
-            localSources.push(await RAW_JS_MODULES[match]());
+            localSources.push(await fetchRawSource(match));
             localFiles.push(match);
           }
         }
@@ -537,9 +582,9 @@ export default function FlawikShowcase({ missing = false }) {
         let sourceUsage = '';
         for (const rawRel of sourcePaths) {
           const candidates = [`${rawRel}.ts`, `${rawRel}.js`, `${rawRel}.tsx`, `${rawRel}.jsx`, rawRel];
-          const match = candidates.find((p) => RAW_JS_MODULES[p]);
+          const match = candidates.find((p) => jsSet.has(p));
           if (match) {
-            const rawSourceText = await RAW_JS_MODULES[match]();
+            const rawSourceText = await fetchRawSource(match);
             const parsed = parseSourceExports(rawSourceText);
             if (parsed.code) sourceCode = parsed.code;
             if (parsed.usage) sourceUsage = parsed.usage;
@@ -550,8 +595,8 @@ export default function FlawikShowcase({ missing = false }) {
         const cssCandidates = [mainPath, ...localFiles].map((p) => p.replace(/\.(jsx|tsx|js|ts)$/, '.css'));
         let cssText = '';
         for (const cssPath of cssCandidates) {
-          if (RAW_CSS_MODULES[cssPath]) {
-            cssText += await RAW_CSS_MODULES[cssPath]();
+          if (cssSet.has(cssPath)) {
+            cssText += await fetchRawSource(cssPath);
           }
         }
 

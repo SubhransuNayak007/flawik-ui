@@ -1,0 +1,12 @@
+{
+  "name": "kokonut-seat-map",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutSeatMap.jsx",
+      "target": "KokonutSeatMap.jsx"
+    }
+  ]
+}

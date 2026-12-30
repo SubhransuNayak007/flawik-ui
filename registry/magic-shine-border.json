@@ -1,0 +1,14 @@
+{
+  "name": "magic-shine-border",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/MagicShineBorder.jsx",
+      "target": "MagicShineBorder.jsx"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "coss-frame",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CossFrame.jsx",
+      "target": "CossFrame.jsx"
+    }
+  ]
+}

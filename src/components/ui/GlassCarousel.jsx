@@ -83,7 +83,7 @@ export default function GlassCarousel({ slides = [], className = '' }) {
               type="button"
               aria-label={`Go to ${s.title}`}
               onClick={() => setIndex(idx)}
-              className={`h-2 cursor-pointer rounded-full transition-all focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--component-accent,#007aff)] ${
+              className={`h-2 cursor-pointer rounded-full transition-[transform,background-color,opacity] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--component-accent,#007aff)] ${
                 idx === index
                   ? 'w-6 bg-[var(--component-accent,#007aff)]'
                   : 'w-2 bg-[var(--border-strong)]'

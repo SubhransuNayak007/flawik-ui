@@ -1,0 +1,12 @@
+{
+  "name": "fuma-badge-row",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/FumaBadgeRow.jsx",
+      "target": "FumaBadgeRow.jsx"
+    }
+  ]
+}

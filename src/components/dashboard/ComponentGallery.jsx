@@ -359,6 +359,8 @@ export default function ComponentGallery({
   const activeCat = communityCategory || selectedCat;
   const [shardState, setShardState] = useState({ cat: '', items: [] });
   const [visibleCount, setVisibleCount] = useState(48);
+  const [reactLimit, setReactLimit] = useState(48);
+  const sentinelRef = useRef(null);
 
   useEffect(() => {
     if (embedded || manifest) return undefined;
@@ -386,17 +388,59 @@ export default function ComponentGallery({
     };
   }, [embedded, manifest, activeCat, cachedItems]);
 
-  const groups = categories
-    .map((cat) => ({
-      ...cat,
-      components: needle
-        ? cat.components.filter((c) => c.title.toLowerCase().includes(needle))
-        : cat.components,
-    }))
-    .filter((cat) => cat.components.length);
+  const groups = useMemo(
+    () =>
+      categories
+        .map((cat) => ({
+          ...cat,
+          components: needle
+            ? cat.components.filter((c) => c.title.toLowerCase().includes(needle))
+            : cat.components,
+        }))
+        .filter((cat) => cat.components.length),
+    [needle]
+  );
 
-  const coreTotal = groups.reduce((n, c) => n + c.components.length, 0);
+  const coreTotal = useMemo(
+    () => groups.reduce((n, c) => n + c.components.length, 0),
+    [groups]
+  );
   const totalWithLibrary = coreTotal + (manifest?.totalElements || 0);
+
+  // Progressively expand visible React component groups to avoid allocating 500+
+  // observers on initial mount when clips are absent.
+  useEffect(() => {
+    if (needle || reactLimit >= coreTotal) return undefined;
+    const node = sentinelRef.current;
+    if (!node) return undefined;
+    const io = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((e) => e.isIntersecting)) {
+          setReactLimit((n) => n + 48);
+        }
+      },
+      { rootMargin: '600px 0px' }
+    );
+    io.observe(node);
+    return () => io.disconnect();
+  }, [needle, reactLimit, coreTotal]);
+
+  const visibleGroups = useMemo(() => {
+    if (needle) return groups;
+    const out = [];
+    let remaining = reactLimit;
+    for (const cat of groups) {
+      if (remaining <= 0) break;
+      if (cat.components.length <= remaining) {
+        out.push(cat);
+        remaining -= cat.components.length;
+      } else {
+        out.push({ ...cat, components: cat.components.slice(0, remaining) });
+        remaining = 0;
+      }
+    }
+    return out;
+  }, [groups, needle, reactLimit]);
 
   const rawCommunityItems = cachedItems || (shardState.cat === activeCat ? shardState.items : EMPTY_ITEMS);
   const communityItems = useMemo(() => {
@@ -450,7 +494,7 @@ export default function ComponentGallery({
         </header>
 
         {!showCommunityOnly &&
-          groups.map((cat) => (
+          visibleGroups.map((cat) => (
             <section key={cat.id} className="mb-12">
               <div className="mb-4 flex items-baseline gap-3">
                 <h2
@@ -477,6 +521,10 @@ export default function ComponentGallery({
               </div>
             </section>
           ))}
+
+        {!showCommunityOnly && !needle && reactLimit < coreTotal && (
+          <div ref={sentinelRef} className="h-8 w-full" aria-hidden="true" />
+        )}
 
         {!embedded && manifest && (
           <section id="community-elements" className={showCommunityOnly ? 'mb-12' : 'mt-16 mb-12 pt-10 border-t border-[var(--border)]'}>

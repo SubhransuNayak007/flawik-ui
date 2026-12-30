@@ -1,0 +1,14 @@
+{
+  "name": "twenty-first-fullscreen-btn",
+  "category": "buttons",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/TwentyFirstFullscreenBtn.jsx",
+      "target": "TwentyFirstFullscreenBtn.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "fuma-search-dialog",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/FumaSearchDialog.jsx",
+      "target": "FumaSearchDialog.jsx"
+    }
+  ]
+}

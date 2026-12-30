@@ -1,0 +1,12 @@
+{
+  "name": "animata-commit-graph",
+  "category": "charts",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataCommitGraph.jsx",
+      "target": "AnimataCommitGraph.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "coss-composer",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CossComposer.jsx",
+      "target": "CossComposer.jsx"
+    }
+  ]
+}

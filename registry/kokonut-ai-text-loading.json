@@ -1,0 +1,14 @@
+{
+  "name": "kokonut-ai-text-loading",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutAiTextLoading.jsx",
+      "target": "KokonutAiTextLoading.jsx"
+    }
+  ]
+}

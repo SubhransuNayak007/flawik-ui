@@ -1,0 +1,14 @@
+{
+  "name": "kokonut-apple-activity-card",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutAppleActivityCard.jsx",
+      "target": "KokonutAppleActivityCard.jsx"
+    }
+  ]
+}

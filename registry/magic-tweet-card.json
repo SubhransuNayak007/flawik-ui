@@ -1,0 +1,14 @@
+{
+  "name": "magic-tweet-card",
+  "category": "cards",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/MagicTweetCard.jsx",
+      "target": "MagicTweetCard.jsx"
+    }
+  ]
+}

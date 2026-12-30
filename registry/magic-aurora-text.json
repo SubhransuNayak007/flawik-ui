@@ -1,0 +1,14 @@
+{
+  "name": "magic-aurora-text",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/MagicAuroraText.jsx",
+      "target": "MagicAuroraText.jsx"
+    }
+  ]
+}

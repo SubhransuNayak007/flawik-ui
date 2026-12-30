@@ -1,0 +1,14 @@
+{
+  "name": "smooth-animated-avatar-group",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothAnimatedAvatarGroup.jsx",
+      "target": "SmoothAnimatedAvatarGroup.jsx"
+    }
+  ]
+}

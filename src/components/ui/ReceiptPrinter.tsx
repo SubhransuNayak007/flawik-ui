@@ -1144,7 +1144,7 @@ const CSS = `
 @keyframes rp-blink{50%{opacity:.25}}
 @keyframes rp-hum{0%{transform:translate(-50%,0)}50%{transform:translate(calc(-50% + .4px),.3px)}100%{transform:translate(-50%,0)}}
 
-.ps-screen{position:relative; max-width:402px; margin:0 auto; min-height:100vh; background:#fff; overflow-x:hidden;
+.ps-screen{position:relative; max-width:402px; margin:0 auto; min-height:100vh; background:#fff; overflow-x:clip;
   font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; color:#111; -webkit-font-smoothing:antialiased; padding-bottom:28px}
 .ps-head{display:flex; align-items:center; justify-content:space-between; padding:14px 22px 6px; position:relative; z-index:7; background:#fff}
 .ps-head h1{margin:0; font-size:20px; font-weight:700; text-decoration:underline; text-underline-offset:4px; text-decoration-thickness:1.5px}

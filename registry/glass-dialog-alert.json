@@ -1,0 +1,15 @@
+{
+  "name": "glass-dialog-alert",
+  "category": "liquid-glass",
+  "npmDependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/GlassDialogAlert.jsx",
+      "target": "GlassDialogAlert.jsx"
+    }
+  ]
+}

@@ -2,6 +2,7 @@ import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Check, Sparkles } from 'lucide-react';
 import { getMotion, playMotion } from './iconMotion';
 import { scaleSvgBody } from './iconSnippets';
+import { sanitizeSvg } from './sanitizeSvg';
 
 const OVERSCAN_ROWS = 4;
 
@@ -16,18 +17,20 @@ const IconTile = React.memo(function IconTile({
   stroked,
   color,
   selected,
-  copiedName,
+  isCopied,
   onSelect,
   onQuickCopy,
 }) {
   const svgRef = useRef(null);
   const toggleRef = useRef(false);
   const motion = useMemo(() => getMotion(icon.name), [icon.name]);
-  const isCopied = copiedName === icon.name;
 
   const body = useMemo(() => {
-    if (!stroked || strokeWidth === set.defaultStrokeWidth) return icon.body;
-    return scaleSvgBody(icon.body, set.defaultStrokeWidth, strokeWidth, true);
+    const raw =
+      !stroked || strokeWidth === set.defaultStrokeWidth
+        ? icon.body
+        : scaleSvgBody(icon.body, set.defaultStrokeWidth, strokeWidth, true);
+    return sanitizeSvg(raw);
   }, [icon.body, set.defaultStrokeWidth, strokeWidth, stroked]);
 
   const handlePlay = () => {
@@ -136,12 +139,12 @@ export default function IconsGrid({
     };
   }, []);
 
-  const handleScroll = (e) => {
-    const next = e.currentTarget.scrollTop;
+  const handleScroll = () => {
     if (rafRef.current) return;
     rafRef.current = requestAnimationFrame(() => {
       rafRef.current = 0;
-      setScrollTop(next);
+      const el = scrollerRef.current;
+      if (el) setScrollTop(el.scrollTop);
     });
   };
 
@@ -187,8 +190,8 @@ export default function IconsGrid({
       <div className="relative w-full" style={{ height: totalHeight }}>
         {visibleRows.map(({ rowIndex, items }) => (
           <div
-            key={`${rowIndex}-${tileHeight}-${gap}`}
-            className="absolute inset-x-0 grid [contain:layout_style] will-change-transform"
+            key={rowIndex}
+            className="absolute inset-x-0 grid [contain:layout_style]"
             style={{
               top: 0,
               height: tileHeight,
@@ -199,15 +202,15 @@ export default function IconsGrid({
           >
             {items.map((icon) => (
               <IconTile
-                key={icon.name}
+                key={icon._sourceId ? `${icon._sourceId}:${icon.name}` : icon.name}
                 icon={icon}
-                set={set}
+                set={icon._set || set}
                 size={size}
                 strokeWidth={strokeWidth}
-                stroked={stroked}
+                stroked={icon._style ? Boolean(icon._style.stroked) : stroked}
                 color={color}
                 selected={selectedName === icon.name}
-                copiedName={copiedName}
+                isCopied={copiedName === icon.name}
                 onSelect={onSelect}
                 onQuickCopy={onQuickCopy}
               />

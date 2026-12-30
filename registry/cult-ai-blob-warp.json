@@ -1,0 +1,14 @@
+{
+  "name": "cult-ai-blob-warp",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultAiBlobWarp.jsx",
+      "target": "CultAiBlobWarp.jsx"
+    }
+  ]
+}

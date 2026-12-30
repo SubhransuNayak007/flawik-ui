@@ -1,0 +1,14 @@
+{
+  "name": "kibo-table",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KiboTable.jsx",
+      "target": "KiboTable.jsx"
+    }
+  ]
+}

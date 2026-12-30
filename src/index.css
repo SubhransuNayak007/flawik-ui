@@ -3,7 +3,7 @@
 @import "tailwindcss" source("./");
 @source "../index.html";
 
-@custom-variant dark (&:where(.dark, .dark *));
+@custom-variant dark (&:where(.dark, .dark *, [data-theme="dark"], [data-theme="dark"] *));
 
 @theme {
   /* Monochrome is the entire palette - see AGENTS.md.
@@ -43,6 +43,7 @@
     --sunken: var(--neutral-100);
     --shell-bg: #FAFAFA;
     --stage-bg: #EAEAEA;
+    --glass-surface: var(--stage-bg);
 
     /* Lines: hairline for dividers, strong for interactive/focus edges */
     --border: var(--neutral-200);
@@ -182,9 +183,8 @@
   h1, h2, h3, h4, h5, h6 {
     font-family: var(--font-display);
     font-weight: 600;
-    letter-spacing: 0.06em;
+    letter-spacing: -0.02em;
     line-height: 1.15;
-    text-transform: uppercase;
   }
 }
 
@@ -382,8 +382,8 @@
 }
 
 h2.g-gal-name {
-  text-transform: uppercase !important;
-  letter-spacing: 0.1em;
+  text-transform: none !important;
+  letter-spacing: -0.02em;
 }
 
 /* Shared sentence-case SF Pro headings for both UI Elements and Icons workspaces. */
@@ -461,4 +461,150 @@ h2.g-gal-name {
 
 .animate-component-fade-in {
   animation: fadeInComponent 200ms ease-out forwards;
+}
+
+/* Signature Flawik desktop cursor (matches SidebarNav ActiveCursor).
+   Strictly fine-pointer desktop only; never affects mobile or touch. */
+.fw-cursor-layer {
+  display: none;
+}
+
+@media (hover: hover) and (pointer: fine) and (min-width: 768px) {
+  html.fw-has-cursor,
+  html.fw-has-cursor * {
+    cursor: none !important;
+  }
+
+  .fw-cursor-layer {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: 2147483000;
+    pointer-events: none;
+    overflow: hidden;
+    contain: strict;
+  }
+
+  .fw-cursor-arrow {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    transform-origin: 0 0;
+    pointer-events: none;
+    opacity: 0;
+    will-change: transform;
+    transition: opacity 90ms ease;
+  }
+
+  .fw-cursor-arrow svg {
+    position: absolute;
+    /* 4x supersampled origin: (-16 / 36) * 144 = -64, (-18 / 36) * 144 = -72 */
+    left: -64px;
+    top: -72px;
+    display: block;
+  }
+
+  .fw-cursor-arrow[data-visible='true'] {
+    opacity: 1;
+  }
+
+  .fw-cursor-arrow[data-visible='true'][data-disabled='true'] {
+    opacity: 0.55;
+  }
+
+  .fw-cursor-contour {
+    stroke: #ffffff;
+    transition: stroke 120ms ease;
+  }
+
+  .fw-cursor-body {
+    fill: url(#fw-cur-grad-light);
+    stroke: var(--component-accent, #007aff);
+    transition: fill 120ms ease, stroke 120ms ease;
+  }
+
+  .dark .fw-cursor-body,
+  [data-theme='dark'] .fw-cursor-body {
+    fill: url(#fw-cur-grad-dark);
+  }
+
+  /* Automatic contrast flip over primary blue buttons */
+  .fw-cursor-arrow[data-inverted='true'] .fw-cursor-contour {
+    stroke: var(--component-accent-fill, #0071eb);
+  }
+
+  .fw-cursor-arrow[data-inverted='true'] .fw-cursor-body {
+    fill: url(#fw-cur-grad-inv);
+    stroke: #ffffff;
+  }
+
+  .fw-cursor-arrow[data-inverted='true'] .fw-cursor-shade {
+    fill: rgba(0, 74, 173, 0.08);
+  }
+
+  .fw-cursor-ibeam {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    transform-origin: 0 0;
+    pointer-events: none;
+    opacity: 0;
+    will-change: transform;
+    transition: opacity 90ms ease;
+  }
+
+  .fw-cursor-ibeam svg {
+    position: absolute;
+    /* 4x supersampled origin: (-8 / 16) * 64 = -32, (-12 / 24) * 96 = -48 */
+    left: -32px;
+    top: -48px;
+    display: block;
+  }
+
+  .fw-cursor-ibeam[data-visible='true'] {
+    opacity: 1;
+  }
+
+  .fw-cursor-ibeam-halo {
+    stroke: #ffffff;
+  }
+
+  .dark .fw-cursor-ibeam-halo,
+  [data-theme='dark'] .fw-cursor-ibeam-halo {
+    stroke: #0a0a0a;
+  }
+
+  .fw-cursor-ibeam-core {
+    stroke: var(--component-accent, #007aff);
+  }
+
+  .fw-cursor-check,
+  .fw-cursor-ext {
+    position: fixed;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+    opacity: 0;
+    will-change: transform;
+    transition: opacity 140ms ease;
+  }
+
+  .fw-cursor-check[data-visible='true'],
+  .fw-cursor-ext[data-visible='true'] {
+    opacity: 1;
+  }
+
+  .fw-cursor-check-bg {
+    fill: #ffffff;
+    stroke: var(--component-accent, #007aff);
+    stroke-width: 1.5;
+  }
+
+  .fw-cursor-check-mark {
+    stroke: var(--component-accent, #007aff);
+  }
 }

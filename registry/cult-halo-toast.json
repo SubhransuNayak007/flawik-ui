@@ -1,0 +1,15 @@
+{
+  "name": "cult-halo-toast",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultHaloToast.jsx",
+      "target": "CultHaloToast.jsx"
+    }
+  ]
+}

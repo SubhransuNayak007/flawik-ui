@@ -1,0 +1,14 @@
+{
+  "name": "twenty-first-copy-prompt",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/TwentyFirstCopyPrompt.jsx",
+      "target": "TwentyFirstCopyPrompt.jsx"
+    }
+  ]
+}

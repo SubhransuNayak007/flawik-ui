@@ -1,0 +1,14 @@
+{
+  "name": "interactive-orb-canvas",
+  "category": "liquid-glass",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/InteractiveOrbCanvas.jsx",
+      "target": "InteractiveOrbCanvas.jsx"
+    }
+  ]
+}

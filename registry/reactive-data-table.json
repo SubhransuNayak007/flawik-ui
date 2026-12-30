@@ -1,0 +1,14 @@
+{
+  "name": "reactive-data-table",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ReactiveDataTable.jsx",
+      "target": "ReactiveDataTable.jsx"
+    }
+  ]
+}

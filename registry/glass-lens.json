@@ -1,0 +1,14 @@
+{
+  "name": "glass-lens",
+  "category": "liquid-glass",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/GlassLens.jsx",
+      "target": "GlassLens.jsx"
+    }
+  ]
+}

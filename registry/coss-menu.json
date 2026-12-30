@@ -1,0 +1,14 @@
+{
+  "name": "coss-menu",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CossMenu.jsx",
+      "target": "CossMenu.jsx"
+    }
+  ]
+}

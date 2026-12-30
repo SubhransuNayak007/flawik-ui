@@ -1,0 +1,12 @@
+{
+  "name": "twenty-first-avatar-chip",
+  "category": "cards",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/TwentyFirstAvatarChip.jsx",
+      "target": "TwentyFirstAvatarChip.jsx"
+    }
+  ]
+}

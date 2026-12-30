@@ -1,33 +1,57 @@
 import React, { useState } from 'react';
-import { motion, useReducedMotion } from 'framer-motion';
+import { motion } from 'framer-motion';
 
 /**
- * AtomicStickerPeel — playful corner-peeling badge reacting smoothly on hover/click.
+ * AtomicStickerPeel — tactile peelable library badge whose corner lifts,
+ * folds back, and casts depth shadow on hover or press toggle.
  * Adapted from michellesijiama/atomicmotion-ui (MIT).
  */
-export default function AtomicStickerPeel() {
+export default function AtomicStickerPeel({ className = '' }) {
   const [peeled, setPeeled] = useState(false);
-  const reduceMotion = useReducedMotion();
 
   return (
-    <button
-      type="button"
-      onMouseEnter={() => setPeeled(true)}
-      onMouseLeave={() => setPeeled(false)}
-      onClick={() => setPeeled((v) => !v)}
-      className="relative h-28 w-28 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--component-accent)]"
-      aria-label="Peel sticker"
-    >
-      <div className="absolute inset-0 flex items-center justify-center rounded-3xl border border-dashed border-[var(--border-strong)] bg-[var(--sunken)] font-mono text-[11px] font-semibold text-[var(--text-secondary)]">
-        Miso 04
-      </div>
-      <motion.div
-        animate={reduceMotion ? undefined : { rotate: peeled ? -14 : 0, x: peeled ? -8 : 0, y: peeled ? -10 : 0 }}
-        transition={{ type: 'spring', stiffness: 320, damping: 22 }}
-        className="absolute inset-0 flex items-center justify-center rounded-3xl bg-[var(--component-accent-fill)] text-[14px] font-semibold text-white shadow-lg"
+    <div className={`flex flex-col items-center gap-4 ${className}`}>
+      <button
+        type="button"
+        aria-pressed={peeled}
+        onMouseEnter={() => setPeeled(true)}
+        onMouseLeave={() => setPeeled(false)}
+        onClick={() => setPeeled((v) => !v)}
+        className="relative h-36 w-36 cursor-pointer overflow-hidden rounded-3xl border border-[var(--border)] bg-[var(--sunken)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--component-accent,#007aff)]"
       >
-        Peel me
-      </motion.div>
-    </button>
+        <div className="flex h-full w-full items-end justify-end p-4">
+          <span className="text-[11px] font-semibold text-[var(--text-secondary)]">MIT</span>
+        </div>
+
+        <motion.div
+          animate={{
+            clipPath: peeled
+              ? 'polygon(0 0, 100% 0, 100% 42%, 44% 100%, 0 100%)'
+              : 'polygon(0 0, 100% 0, 100% 100%, 0 100%, 0 100%)',
+          }}
+          transition={{ type: 'spring', stiffness: 260, damping: 24 }}
+          className="absolute inset-0 flex flex-col items-center justify-center rounded-3xl bg-[var(--component-accent-fill,#0071eb)] text-white"
+        >
+          <span className="text-[18px] font-semibold tracking-[-0.03em]">Flawik</span>
+          <span className="mt-0.5 text-[11px] opacity-85">Peel corner</span>
+        </motion.div>
+
+        <motion.div
+          aria-hidden="true"
+          animate={{
+            scale: peeled ? 1 : 0.01,
+            opacity: peeled ? 1 : 0,
+            x: peeled ? 0 : 28,
+            y: peeled ? 0 : 28,
+          }}
+          transition={{ type: 'spring', stiffness: 260, damping: 24 }}
+          className="pointer-events-none absolute right-0 bottom-0 h-20 w-20 origin-bottom-right rounded-tl-2xl bg-[var(--surface)] shadow-[-8px_-8px_20px_-6px_rgba(0,0,0,0.45)]"
+          style={{
+            clipPath: 'polygon(0 100%, 100% 0, 100% 100%)',
+          }}
+        />
+      </button>
+      <p className="text-[11.5px] text-[var(--text-secondary)]">Hover or click to peel the sticker</p>
+    </div>
   );
 }

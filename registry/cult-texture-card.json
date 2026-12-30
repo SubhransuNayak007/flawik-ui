@@ -1,0 +1,12 @@
+{
+  "name": "cult-texture-card",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultTextureCard.jsx",
+      "target": "CultTextureCard.jsx"
+    }
+  ]
+}

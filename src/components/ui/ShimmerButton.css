@@ -1,0 +1,12 @@
+@keyframes fw-shimmer-pass {
+  0% { transform: translate3d(-120%, 0, 0) skewX(-18deg); }
+  55%, 100% { transform: translate3d(220%, 0, 0) skewX(-18deg); }
+}
+.fw-shimmer-sweep {
+  width: 55%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.28), transparent);
+  animation: fw-shimmer-pass 2.8s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .fw-shimmer-sweep { animation: none; opacity: 0; }
+}

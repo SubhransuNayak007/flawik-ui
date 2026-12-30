@@ -1,0 +1,14 @@
+{
+  "name": "atomic-rotating-word",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AtomicRotatingWord.jsx",
+      "target": "AtomicRotatingWord.jsx"
+    }
+  ]
+}

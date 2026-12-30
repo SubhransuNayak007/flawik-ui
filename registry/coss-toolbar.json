@@ -1,0 +1,14 @@
+{
+  "name": "coss-toolbar",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CossToolbar.jsx",
+      "target": "CossToolbar.jsx"
+    }
+  ]
+}

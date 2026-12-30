@@ -1,0 +1,12 @@
+{
+  "name": "cult-hero-heatmap",
+  "category": "charts",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultHeroHeatmap.jsx",
+      "target": "CultHeroHeatmap.jsx"
+    }
+  ]
+}

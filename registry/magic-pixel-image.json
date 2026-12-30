@@ -1,0 +1,12 @@
+{
+  "name": "magic-pixel-image",
+  "category": "cards",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/MagicPixelImage.jsx",
+      "target": "MagicPixelImage.jsx"
+    }
+  ]
+}

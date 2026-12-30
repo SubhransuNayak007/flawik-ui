@@ -1,0 +1,14 @@
+{
+  "name": "fuma-image-zoom",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/FumaImageZoom.jsx",
+      "target": "FumaImageZoom.jsx"
+    }
+  ]
+}

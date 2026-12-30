@@ -1,0 +1,15 @@
+{
+  "name": "animata-content-scan",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataContentScan.jsx",
+      "target": "AnimataContentScan.jsx"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "magic-dotted-map",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/MagicDottedMap.jsx",
+      "target": "MagicDottedMap.jsx"
+    }
+  ]
+}

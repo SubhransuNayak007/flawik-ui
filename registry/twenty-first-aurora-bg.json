@@ -1,0 +1,14 @@
+{
+  "name": "twenty-first-aurora-bg",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/TwentyFirstAuroraBg.jsx",
+      "target": "TwentyFirstAuroraBg.jsx"
+    }
+  ]
+}

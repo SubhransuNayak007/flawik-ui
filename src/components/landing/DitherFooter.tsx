@@ -423,13 +423,21 @@ function createScene(
 
   if (still) letters.forEach((l) => (l.y = 0));
 
+  let cachedFontFamily = getComputedStyle(root).fontFamily;
+  let canvasRect: DOMRect | null = null;
+  let fieldTexAllocated = false;
+
   const font = (size: number) => {
-    const family = getComputedStyle(root).fontFamily;
-    return family.includes('Outfit') ? `900 ${size}px ${family}` : `900 ${size}px 'Outfit', ${family}`;
+    return cachedFontFamily.includes('Outfit')
+      ? `900 ${size}px ${cachedFontFamily}`
+      : `900 ${size}px 'Outfit', ${cachedFontFamily}`;
   };
 
   function layout() {
+    cachedFontFamily = getComputedStyle(root).fontFamily;
     const rect = root.getBoundingClientRect();
+    canvasRect = canvas.getBoundingClientRect();
+    fieldTexAllocated = false;
     W = Math.max(1, Math.round(rect.width));
     H = Math.max(1, Math.round(rect.height));
     canvas.width = W;
@@ -618,9 +626,16 @@ function createScene(
 
     for (let i = 0; i < field.length; i++) fieldBytes[i] = field[i] * 255;
     gl!.activeTexture(gl!.TEXTURE0 + UNIT.uField);
-    gl!.texImage2D(
-      gl!.TEXTURE_2D, 0, gl!.R8, cols, rows, 0, gl!.RED, gl!.UNSIGNED_BYTE, fieldBytes
-    );
+    if (!fieldTexAllocated) {
+      gl!.texImage2D(
+        gl!.TEXTURE_2D, 0, gl!.R8, cols, rows, 0, gl!.RED, gl!.UNSIGNED_BYTE, fieldBytes
+      );
+      fieldTexAllocated = true;
+    } else {
+      gl!.texSubImage2D(
+        gl!.TEXTURE_2D, 0, 0, 0, cols, rows, gl!.RED, gl!.UNSIGNED_BYTE, fieldBytes
+      );
+    }
 
     packFlies();
     waves.forEach((w, i) => waveData.set([w.x, w.y, w.r, w.hour], i * 4));
@@ -668,10 +683,13 @@ function createScene(
   }
 
   /* ── Wiring ── */
+  const invalidateRect = () => {
+    canvasRect = null;
+  };
   const onMove = (e: PointerEvent) => {
-    const rect = canvas.getBoundingClientRect();
-    pointer.x = e.clientX - rect.left;
-    pointer.y = e.clientY - rect.top;
+    if (!canvasRect) canvasRect = canvas.getBoundingClientRect();
+    pointer.x = e.clientX - canvasRect.left;
+    pointer.y = e.clientY - canvasRect.top;
     if (!pointer.inside) {
       pointer.px = pointer.x;
       pointer.py = pointer.y;
@@ -716,6 +734,7 @@ function createScene(
   document.addEventListener('visibilitychange', sync);
   document.fonts?.addEventListener?.('loadingdone', onFonts);
   document.fonts?.ready.then(onFonts);
+  window.addEventListener('scroll', invalidateRect, { passive: true });
   canvas.addEventListener('webglcontextlost', onContextLost);
   if (!still) {
     root.addEventListener('pointermove', onMove);
@@ -732,9 +751,9 @@ function createScene(
         draw();
         return;
       }
-      const rect = canvas.getBoundingClientRect();
-      const x = clientX - rect.left;
-      const y = clientY - rect.top;
+      if (!canvasRect) canvasRect = canvas.getBoundingClientRect();
+      const x = clientX - canvasRect.left;
+      const y = clientY - canvasRect.top;
       /* A fourth ring before the first has finished: settle the oldest. */
       if (waves.length === MAX_WAVES) hour = waves.shift()!.hour;
       waves = [
@@ -752,6 +771,7 @@ function createScene(
       resizer.disconnect();
       document.removeEventListener('visibilitychange', sync);
       document.fonts?.removeEventListener?.('loadingdone', onFonts);
+      window.removeEventListener('scroll', invalidateRect);
       canvas.removeEventListener('webglcontextlost', onContextLost);
       root.removeEventListener('pointermove', onMove);
       root.removeEventListener('pointerdown', onMove);
@@ -761,6 +781,7 @@ function createScene(
       textures.forEach((t) => gl.deleteTexture(t));
       gl.deleteBuffer(quad);
       gl.deleteProgram(program);
+      gl.getExtension('WEBGL_lose_context')?.loseContext();
     },
   };
 }
@@ -769,8 +790,16 @@ function createScene(
 
 function BarLink({ link }: { link: FooterLink }) {
   if (link.to) {
+    const onPrefetch =
+      link.to.startsWith('/components')
+        ? () => { import('../../pages/ComponentsPage').catch(() => {}); }
+        : link.to.startsWith('/icons')
+          ? () => { import('../../pages/IconsPage').catch(() => {}); }
+          : link.to.startsWith('/styles')
+            ? () => { import('../../pages/StylesPage').catch(() => {}); }
+            : undefined;
     return (
-      <Link to={link.to} className="g-dfoot-link">
+      <Link to={link.to} onPointerEnter={onPrefetch} className="g-dfoot-link">
         {link.label}
       </Link>
     );

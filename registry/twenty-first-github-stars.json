@@ -1,0 +1,14 @@
+{
+  "name": "twenty-first-github-stars",
+  "category": "buttons",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/TwentyFirstGithubStars.jsx",
+      "target": "TwentyFirstGithubStars.jsx"
+    }
+  ]
+}

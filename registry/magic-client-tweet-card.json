@@ -1,0 +1,15 @@
+{
+  "name": "magic-client-tweet-card",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/MagicClientTweetCard.jsx",
+      "target": "MagicClientTweetCard.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "kokonut-focal-point-picker",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutFocalPointPicker.jsx",
+      "target": "KokonutFocalPointPicker.jsx"
+    }
+  ]
+}

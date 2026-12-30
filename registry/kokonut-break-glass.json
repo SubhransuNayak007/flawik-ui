@@ -1,0 +1,14 @@
+{
+  "name": "kokonut-break-glass",
+  "category": "buttons",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutBreakGlass.jsx",
+      "target": "KokonutBreakGlass.jsx"
+    }
+  ]
+}

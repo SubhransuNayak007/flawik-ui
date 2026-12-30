@@ -14,7 +14,7 @@ import {
   loadStylesManifest,
 } from './stylesCache';
 
-function StyleCard({ brand, dark, onOpen }) {
+function StyleCard({ brand, dark, onOpen, priority = false }) {
   const [copiedHex, setCopiedHex] = useState('');
   const [imgFailed, setImgFailed] = useState(false);
   const p = brand.preview || {};
@@ -30,10 +30,10 @@ function StyleCard({ brand, dark, onOpen }) {
 
   return (
     <article
-      className={`group relative flex flex-col rounded-[26px] border p-2.5 transition-[transform,box-shadow,border-color] duration-200 hover:-translate-y-0.5 motion-reduce:hover:translate-y-0 ${
+      className={`group relative flex flex-col rounded-[26px] border border-[var(--border)] bg-[var(--surface)] p-2.5 transition-[transform,box-shadow,border-color] duration-200 hover:-translate-y-0.5 hover:border-[var(--border-strong)] motion-reduce:hover:translate-y-0 ${
         dark
-          ? 'border-white/[0.08] bg-[#141414] hover:border-white/[0.18] hover:shadow-[0_18px_40px_-20px_rgba(0,0,0,0.8)]'
-          : 'border-black/[0.07] bg-white hover:border-black/[0.15] hover:shadow-[0_18px_40px_-20px_rgba(0,0,0,0.2)]'
+          ? 'hover:shadow-[0_18px_40px_-20px_rgba(0,0,0,0.8)]'
+          : 'hover:shadow-[0_18px_40px_-20px_rgba(0,0,0,0.2)]'
       }`}
     >
       {/* Real website screenshot preview (falls back cleanly to live token specimen) */}
@@ -48,8 +48,12 @@ function StyleCard({ brand, dark, onOpen }) {
           <img
             src={brand.screenshot}
             alt={`${brand.name} (${brand.host}) website preview`}
-            loading="lazy"
+            width={640}
+            height={400}
+            loading={priority ? 'eager' : 'lazy'}
+            fetchPriority={priority ? 'high' : 'auto'}
             decoding="async"
+            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
             onError={() => setImgFailed(true)}
             className="h-full w-full object-cover object-top transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.03] motion-reduce:transition-none"
           />
@@ -86,7 +90,7 @@ function StyleCard({ brand, dark, onOpen }) {
       {/* Brand metadata + interactive color swatch strip */}
       <div className="flex items-center justify-between gap-3 px-2.5 pb-2 pt-3.5">
         <div className="min-w-0 flex-1">
-          <h3 className={`truncate text-[15.5px] font-semibold leading-[1.3] tracking-[-0.015em] ${dark ? 'text-white' : 'text-neutral-900'}`}>
+          <h3 className="truncate text-[15.5px] font-semibold leading-[1.3] tracking-[-0.015em] text-[var(--text-primary)]">
             {brand.name}
           </h3>
           <p className="mt-0.5 truncate text-[12px] text-[var(--text-subtle)]">
@@ -103,9 +107,7 @@ function StyleCard({ brand, dark, onOpen }) {
               onClick={(e) => handleCopyHex(e, hex)}
               title={`Copy ${hex}`}
               aria-label={`Copy color ${hex}`}
-              className={`grid h-5 w-5 cursor-pointer place-items-center rounded-full border transition-transform hover:scale-115 focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-[var(--component-accent,#007aff)] ${
-                dark ? 'border-white/20' : 'border-black/15'
-              }`}
+              className={`grid h-5 w-5 cursor-pointer place-items-center rounded-full border border-[var(--border-strong)] transition-transform hover:scale-115 focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-[var(--component-accent,#007aff)]`}
               style={{ backgroundColor: hex }}
             >
               {copiedHex === hex && <Check className="h-3 w-3 text-white mix-blend-difference" />}
@@ -113,7 +115,7 @@ function StyleCard({ brand, dark, onOpen }) {
           ))}
           <ArrowUpRight
             aria-hidden="true"
-            className={`ml-1 h-4 w-4 shrink-0 transition-colors ${dark ? 'text-neutral-500 group-hover:text-white' : 'text-neutral-400 group-hover:text-neutral-900'}`}
+            className="ml-1 h-4 w-4 shrink-0 text-[var(--text-subtle)] transition-colors group-hover:text-[var(--text-primary)]"
           />
         </div>
       </div>
@@ -131,6 +133,7 @@ export default function StylesWorkspace() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   const [manifest, setManifest] = useState(() => getCachedStylesManifest());
+  const [manifestError, setManifestError] = useState('');
   const [query, setQuery] = useState('');
   const deferredQuery = useDeferredValue(query);
   const [activeCategory, setActiveCategory] = useState('All');
@@ -149,8 +152,15 @@ export default function StylesWorkspace() {
     if (manifest) return undefined;
     let alive = true;
     loadStylesManifest()
-      .then((d) => alive && setManifest(d))
-      .catch(() => {});
+      .then((d) => {
+        if (alive) {
+          setManifestError('');
+          setManifest(d);
+        }
+      })
+      .catch((err) => {
+        if (alive) setManifestError(err?.message || 'Could not load styles catalog.');
+      });
     return () => {
       alive = false;
     };
@@ -318,23 +328,14 @@ export default function StylesWorkspace() {
       )}
 
       {/* Desktop Sidebar */}
-      <aside
-        className="hidden h-full shrink-0 flex-col overflow-hidden bg-[var(--shell-bg)] transition-[width,opacity] duration-250 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none md:flex"
-        style={{
-          width: sidebarOpen ? 280 : 0,
-          opacity: sidebarOpen ? 1 : 0,
-          pointerEvents: sidebarOpen ? 'auto' : 'none',
-        }}
-      >
-        {renderSidebar(false)}
-      </aside>
+      {sidebarOpen && (
+        <aside className="hidden h-full w-[280px] shrink-0 flex-col overflow-hidden bg-[var(--shell-bg)] md:flex">
+          {renderSidebar(false)}
+        </aside>
+      )}
 
       {/* Main Stage */}
-      <div
-        className={`relative flex min-w-0 flex-1 flex-col overflow-hidden rounded-[20px] sm:rounded-[24px] ${
-          dark ? 'bg-[#121212] text-white' : 'bg-white text-neutral-900'
-        }`}
-      >
+      <div className="relative flex min-w-0 flex-1 flex-col overflow-hidden rounded-[20px] bg-[var(--stage-bg)] text-[var(--text-primary)] sm:rounded-[24px]">
         {/* Top bar */}
         <header className="flex shrink-0 items-center justify-between gap-2 border-b border-[var(--border)] px-4 py-3 sm:px-6">
           <div className="flex items-center gap-2.5 min-w-0">
@@ -442,11 +443,12 @@ export default function StylesWorkspace() {
               {filteredBrands.length > 0 ? (
                 <>
                   <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-                    {filteredBrands.slice(0, visibleCount).map((brand) => (
+                    {filteredBrands.slice(0, visibleCount).map((brand, idx) => (
                       <StyleCard
                         key={brand.host}
                         brand={brand}
                         dark={dark}
+                        priority={idx < 6}
                         onOpen={(h) => navigate(`/styles/${h}`)}
                       />
                     ))}
@@ -467,6 +469,23 @@ export default function StylesWorkspace() {
                     </div>
                   )}
                 </>
+              ) : manifestError ? (
+                <div className="py-20 text-center" role="alert">
+                  <p className="text-[15px] font-semibold text-[var(--text-primary)]">Could not load styles</p>
+                  <p className="mt-1 text-[13px] text-[var(--text-subtle)]">{manifestError}</p>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setManifestError('');
+                      loadStylesManifest()
+                        .then((d) => setManifest(d))
+                        .catch((err) => setManifestError(err?.message || 'Could not load styles catalog.'));
+                    }}
+                    className="mt-4 cursor-pointer rounded-full border border-[var(--border-strong)] bg-[var(--surface)] px-5 py-2 text-[13px] font-semibold text-[var(--text-primary)] transition-colors hover:bg-[var(--elevated)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--component-accent,#007aff)]"
+                  >
+                    Retry
+                  </button>
+                </div>
               ) : manifest ? (
                 <p className="py-20 text-center text-[14px] text-[var(--text-subtle)]">
                   No styles match your current filter.

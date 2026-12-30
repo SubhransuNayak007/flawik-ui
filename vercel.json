@@ -49,11 +49,11 @@
       ]
     },
     {
-      "source": "/(images|logos|og|clips/bento|icons-data|elements-data|styles-data)/(.*)",
+      "source": "/(images|logos|og|clips/bento|icons-data|elements-data|styles-data|source-data)/(.*)",
       "headers": [
         {
           "key": "Cache-Control",
-          "value": "public, max-age=86400, stale-while-revalidate=604800"
+          "value": "public, max-age=604800, stale-while-revalidate=2592000"
         }
       ]
     },
@@ -88,6 +88,10 @@
         {
           "key": "Permissions-Policy",
           "value": "camera=(), microphone=(), geolocation=(), interest-cohort=()"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' 'sha256-eb6xOdRtxV9BDAxVWE/+ne5LEfa+eWx7L0f41kKhQnE=' https://va.vercel-scripts.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; media-src 'self' blob: https:; connect-src 'self' https://va.vercel-scripts.com https://vitals.vercel-insights.com; object-src 'none'; base-uri 'self'; frame-ancestors 'self';"
         }
       ]
     }

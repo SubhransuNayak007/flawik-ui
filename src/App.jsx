@@ -1,9 +1,11 @@
 import { useEffect, lazy, Suspense } from 'react'
-import { Routes, Route, Navigate } from 'react-router-dom'
+import { Routes, Route, Navigate, useLocation } from 'react-router-dom'
 import { MotionConfig } from 'framer-motion'
 import { Analytics } from '@vercel/analytics/react'
 
 import { PackageManagerProvider } from './components/ui/InstallSection'
+import ErrorBoundary from './components/ui/ErrorBoundary'
+import FlawikCursor from './components/cursor/FlawikCursor'
 
 // One bundle per route, loaded when the route is visited.
 const LandingPage = lazy(() => import('./pages/LandingPage').then((m) => ({ default: m.LandingPage })))
@@ -18,34 +20,58 @@ const ENABLE_ANALYTICS =
   window.location.hostname !== 'localhost' &&
   window.location.hostname !== '127.0.0.1';
 
+function RouteFallback() {
+  return (
+    <div
+      role="status"
+      aria-live="polite"
+      className="flex min-h-[100dvh] w-full items-center justify-center bg-[var(--bg)] text-[13px] text-[var(--text-subtle)]"
+    >
+      Loading…
+    </div>
+  )
+}
+
+function ScrollToTop() {
+  const { pathname } = useLocation()
+  useEffect(() => {
+    window.scrollTo(0, 0)
+  }, [pathname])
+  return null
+}
+
 function App() {
   useEffect(() => {
     if ('scrollRestoration' in window.history) {
       window.history.scrollRestoration = 'manual'
     }
-    window.scrollTo(0, 0)
   }, [])
 
   return (
     <MotionConfig reducedMotion="user">
     <PackageManagerProvider>
-      <Suspense fallback={null}>
-        <Routes>
-          <Route path="/" element={<LandingPage />} />
-          <Route path="/components" element={<ComponentsPage />} />
-          <Route path="/components/:slug" element={<ComponentsPage />} />
-          <Route path="/icons" element={<IconsPage />} />
-          <Route path="/icons/solar" element={<Navigate to="/icons" replace />} />
-          <Route path="/icons/:set" element={<IconsPage />} />
-          <Route path="/styles" element={<StylesPage />} />
-          <Route path="/styles/:host" element={<StylesPage />} />
-          <Route path="/attributions" element={<AttributionsPage />} />
-          <Route path="/components/attributions" element={<Navigate to="/attributions" replace />} />
-          <Route path="/documentation" element={<Navigate to="/components/documentation" replace />} />
-          {/* Any other address: the shell, with its own not-found view. */}
-          <Route path="*" element={<ComponentsPage missing />} />
-        </Routes>
-      </Suspense>
+      <ScrollToTop />
+      <ErrorBoundary className="min-h-[100dvh] w-full rounded-none border-0">
+        <Suspense fallback={<RouteFallback />}>
+          <Routes>
+            <Route path="/" element={<LandingPage />} />
+            <Route path="/components" element={<ComponentsPage />} />
+            <Route path="/components/:slug" element={<ComponentsPage />} />
+            <Route path="/icons" element={<IconsPage />} />
+            <Route path="/icons/solar" element={<Navigate to="/icons" replace />} />
+            <Route path="/icons/:set" element={<IconsPage />} />
+            <Route path="/styles" element={<StylesPage />} />
+            <Route path="/styles/:host" element={<StylesPage />} />
+            <Route path="/attributions" element={<AttributionsPage />} />
+            <Route path="/components/attributions" element={<Navigate to="/attributions" replace />} />
+            <Route path="/documentation" element={<Navigate to="/components/documentation" replace />} />
+            <Route path="/docs" element={<Navigate to="/components/documentation" replace />} />
+            {/* Any other address: the shell, with its own not-found view. */}
+            <Route path="*" element={<ComponentsPage missing />} />
+          </Routes>
+        </Suspense>
+      </ErrorBoundary>
+      <FlawikCursor />
       {ENABLE_ANALYTICS ? <Analytics /> : null}
     </PackageManagerProvider>
     </MotionConfig>

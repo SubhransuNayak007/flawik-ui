@@ -1,0 +1,12 @@
+{
+  "name": "kokonut-metric-card",
+  "category": "cards",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutMetricCard.jsx",
+      "target": "KokonutMetricCard.jsx"
+    }
+  ]
+}

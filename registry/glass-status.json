@@ -7,6 +7,10 @@
     {
       "source": "src/components/ui/GlassStatus.tsx",
       "target": "GlassStatus.tsx"
+    },
+    {
+      "source": "src/components/ui/GlassStatus.css",
+      "target": "GlassStatus.css"
     }
   ]
 }

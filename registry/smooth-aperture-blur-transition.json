@@ -1,0 +1,14 @@
+{
+  "name": "smooth-aperture-blur-transition",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothApertureBlurTransition.jsx",
+      "target": "SmoothApertureBlurTransition.jsx"
+    }
+  ]
+}

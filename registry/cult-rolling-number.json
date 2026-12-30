@@ -1,0 +1,14 @@
+{
+  "name": "cult-rolling-number",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultRollingNumber.jsx",
+      "target": "CultRollingNumber.jsx"
+    }
+  ]
+}

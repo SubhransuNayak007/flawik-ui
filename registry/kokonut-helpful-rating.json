@@ -1,0 +1,15 @@
+{
+  "name": "kokonut-helpful-rating",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutHelpfulRating.jsx",
+      "target": "KokonutHelpfulRating.jsx"
+    }
+  ]
+}

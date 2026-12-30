@@ -1,0 +1,15 @@
+{
+  "name": "cult-side-panel",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultSidePanel.jsx",
+      "target": "CultSidePanel.jsx"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "glass-popup",
+  "category": "liquid-glass",
+  "npmDependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/GlassPopup.jsx",
+      "target": "GlassPopup.jsx"
+    }
+  ]
+}

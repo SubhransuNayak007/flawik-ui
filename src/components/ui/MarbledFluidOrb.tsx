@@ -137,7 +137,7 @@ export default function MarbledFluidOrb({ className = "", size = 40, speed = 1 }
     let frame = 0, last = 0;
 
     const draw = () => {
-      const side = Math.max(1, Math.round(size * Math.min(window.devicePixelRatio || 1, 3)));
+      const side = Math.max(1, Math.round(size * Math.min(window.devicePixelRatio || 1, 2)));
       if (canvas.width !== side) canvas.width = canvas.height = side;
       gl.viewport(0, 0, side, side);
       gl.uniform1f(at.size, side);
@@ -215,6 +215,7 @@ export default function MarbledFluidOrb({ className = "", size = 40, speed = 1 }
       shaders.forEach((shader) => gl.deleteShader(shader));
       gl.deleteProgram(program);
       gl.deleteBuffer(buffer);
+      gl.getExtension("WEBGL_lose_context")?.loseContext();
     };
   }, [size]);
 

@@ -1,5 +1,5 @@
 {
-  "$id": "https://raw.githubusercontent.com/your-org/flawik/main/registry/schema.json",
+  "$id": "https://raw.githubusercontent.com/SubhransuNayak007/flawik-ui/main/registry/schema.json",
   "type": "object",
   "required": ["name", "category", "files"],
   "properties": {

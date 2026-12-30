@@ -7,8 +7,8 @@
  */
 export const SITE_URL = 'https://flawik.ui';
 
-/** Repository URL only when a real org is configured (never emit placeholder `your-org`). */
-export const SITE_REPO_URL = null;
+/** Production repository URL (matches git origin). */
+export const SITE_REPO_URL = 'https://github.com/SubhransuNayak007/flawik-ui';
 
 /** Whole sentences up to `limit`, or a clean cut at a word when those would
  *  leave next to nothing, or nothing at all. */
@@ -23,7 +23,7 @@ export function summarise(text = '', limit = 158) {
   return `${cut.slice(0, cut.lastIndexOf(' ')).replace(/[\s,;:-]+$/, '')}…`;
 }
 
-export const homeMeta = (count, iconCount = 53448, elementCount = 3144, iconSets = 21) => ({
+export const homeMeta = (count, iconCount = 55417, elementCount = 3144, iconSets = 24) => ({
   path: '/',
   ogType: 'website',
   title: 'Flawik - Animated React Components & Multi-Platform Icons',
@@ -67,22 +67,22 @@ export const missingMeta = () => ({
   description: 'There is no page at this address.',
 });
 
-export const iconsMeta = (setLabel, count = 53448, setSlug = undefined, setDetails = undefined) => {
+export const iconsMeta = (setLabel, count = 55417, setSlug = undefined, setDetails = undefined, setCount = 24) => {
   const derivedSlug = setSlug === undefined
     ? (setLabel ? setLabel.toLowerCase().replace(/\s+/g, '-') : null)
     : setSlug;
   const path = derivedSlug ? `/icons/${derivedSlug}` : '/icons';
   const isAnimated = derivedSlug === 'animated';
   const title = isAnimated
-    ? 'Animated Solar Icons - WAAPI Motions | Flawik'
+    ? 'Animated Icons - Motion & WAAPI Sets | Flawik'
     : setLabel && derivedSlug
       ? `${setLabel} Icons - Multi-Platform SVG & React | Flawik`
-      : `${Number(count).toLocaleString()} Free Icons - 21 Open-Source Sets | Flawik`;
+      : `${Number(count).toLocaleString()} Free Icons - ${setCount} Open-Source Sets | Flawik`;
   const description = isAnimated
-    ? '10 interactive animated Solar icons built with the Web Animations API. Copy ready-to-paste snippets for React, SVG, Vue, Svelte, SwiftUI, Flutter, and Android.'
+    ? 'Browse 1,979 animated icons across Solar WAAPI motions, Lucide Animated, AnimateIcons Lucide, and AnimateIcons Huge. Copy SVG, React, Vue, Svelte, SwiftUI, Flutter, or Android snippets.'
     : setLabel && setDetails
       ? `Browse ${Number(setDetails.total).toLocaleString()} ${setLabel} icons across ${setDetails.styles} ${setDetails.styles === 1 ? 'style' : 'styles'} (${setDetails.license}). Copy SVG, React, Vue, Svelte, Angular, SwiftUI, Flutter, or Android snippets.`
-      : `Browse ${Number(count).toLocaleString()} free icons across 21 open-source sets including Solar, Lucide, Heroicons, Tabler, Phosphor, Hugeicons, Feather, Bootstrap Icons, Iconoir, Ionicons, Octicons, and Flag Icons.`;
+      : `Browse ${Number(count).toLocaleString()} free icons across ${setCount} open-source sets including Solar, Lucide, Heroicons, Tabler, Phosphor, Hugeicons, Lucide Animated, AnimateIcons, Bootstrap Icons, Iconoir, Ionicons, Octicons, and Flag Icons.`;
   return {
     path,
     ogType: 'website',
@@ -110,7 +110,7 @@ export const attributionsMeta = () => ({
 });
 
 /** Point the document at a page. Used on route changes in the app. */
-export function applyMeta({ path, title, description, ogType = 'website', imageAlt }) {
+export function applyMeta({ path, title, description, ogType = 'website', image, imageAlt, markdownPath }) {
   const set = (selector, attribute, value) => document.head.querySelector(selector)?.setAttribute(attribute, value);
   document.title = title;
   set('meta[name="description"]', 'content', description);
@@ -119,10 +119,15 @@ export function applyMeta({ path, title, description, ogType = 'website', imageA
   set('meta[property="og:description"]', 'content', description);
   set('meta[name="twitter:title"]', 'content', title);
   set('meta[name="twitter:description"]', 'content', description);
+  const ogImage = image || `${SITE_URL}/og/flawik.jpg`;
+  set('meta[property="og:image"]', 'content', ogImage);
+  set('meta[name="twitter:image"]', 'content', ogImage);
   if (imageAlt) {
     set('meta[property="og:image:alt"]', 'content', imageAlt);
     set('meta[name="twitter:image:alt"]', 'content', imageAlt);
   }
+  const mdHref = markdownPath || (path && path.startsWith('/components/') && path !== '/components/documentation' ? `${SITE_URL}${path}.md` : `${SITE_URL}/llms.txt`);
+  set('link[rel="alternate"][type="text/markdown"]', 'href', mdHref);
   set('meta[name="robots"]', 'content', path ? 'index, follow, max-image-preview:large, max-snippet:-1' : 'noindex, follow');
   if (path) {
     set('link[rel="canonical"]', 'href', SITE_URL + path);

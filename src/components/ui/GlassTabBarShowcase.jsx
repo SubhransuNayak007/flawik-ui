@@ -1,19 +1,12 @@
-import React, { useState } from 'react';
-import { BookOpen, Cat, Heart, Search } from 'lucide-react';
-import GlassTabBar from './GlassTabBar';
+import React from 'react';
+import { GlassTabBarDemo } from '../liquid-glass/demos/GlassTabBarDemo';
 
-const ITEMS = [
-  { id: 'feed', label: 'Feed', icon: Cat },
-  { id: 'search', label: 'Search', icon: Search },
-  { id: 'saved', label: 'Saved', icon: Heart },
-  { id: 'library', label: 'Library', icon: BookOpen },
-];
-
-export default function GlassTabBarShowcase() {
-  const [active, setActive] = useState('feed');
+export function GlassTabBarShowcase() {
   return (
-    <div className="flex h-full w-full items-center justify-center px-4">
-      <GlassTabBar items={ITEMS} activeId={active} onChange={setActive} />
+    <div className="flex h-full w-full items-center justify-center">
+      <GlassTabBarDemo />
     </div>
   );
 }
+
+export default GlassTabBarShowcase;

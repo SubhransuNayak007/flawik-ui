@@ -1,0 +1,14 @@
+{
+  "name": "animata-flip-card",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataFlipCard.jsx",
+      "target": "AnimataFlipCard.jsx"
+    }
+  ]
+}

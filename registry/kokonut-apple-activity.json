@@ -1,0 +1,12 @@
+{
+  "name": "kokonut-apple-activity",
+  "category": "charts",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutAppleActivity.jsx",
+      "target": "KokonutAppleActivity.jsx"
+    }
+  ]
+}

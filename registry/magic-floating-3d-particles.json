@@ -1,0 +1,12 @@
+{
+  "name": "magic-floating-3d-particles",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/MagicFloating3dParticles.jsx",
+      "target": "MagicFloating3dParticles.jsx"
+    }
+  ]
+}

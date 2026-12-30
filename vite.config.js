@@ -5,6 +5,7 @@ import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 import { seo } from './scripts/vite-seo.mjs'
 import { clips } from './scripts/vite-clips.mjs'
+import { sources } from './scripts/vite-sources.mjs'
 
 const hasR2 = Boolean(
   process.env.R2_ACCOUNT_ID &&
@@ -32,6 +33,7 @@ export default defineConfig(({ command }) => {
       tailwindcss(),
       seo(),
       clips(),
+      sources(),
     ],
     server: {
       watch: {

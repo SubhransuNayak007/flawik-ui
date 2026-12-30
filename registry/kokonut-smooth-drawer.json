@@ -1,0 +1,15 @@
+{
+  "name": "kokonut-smooth-drawer",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutSmoothDrawer.jsx",
+      "target": "KokonutSmoothDrawer.jsx"
+    }
+  ]
+}

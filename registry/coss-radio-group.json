@@ -1,0 +1,12 @@
+{
+  "name": "coss-radio-group",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CossRadioGroup.jsx",
+      "target": "CossRadioGroup.jsx"
+    }
+  ]
+}

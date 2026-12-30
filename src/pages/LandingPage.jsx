@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useRef, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
   ArrowRight,
@@ -20,19 +20,30 @@ import {
 
 import '../styles/flawik-home.css';
 
-import { categories } from '../components/docsRegistry';
-import { COMPONENT_COUNT, ICON_COUNT, ICON_SET_COUNT, ICON_STYLE_COUNT, REPO_URL } from '../components/landing/galleryData';
-import { loadManifest, loadShard, prefetchComponentsWorkspace, prefetchIconsWorkspace } from '../components/icons/iconCache';
+import {
+  CATEGORY_COUNT,
+  CATEGORY_COUNTS,
+  COMPONENT_COUNT,
+  HTML_ELEMENT_COUNT,
+  ICON_COUNT,
+  ICON_SET_COUNT,
+  ICON_STYLE_COUNT,
+  REPO_URL,
+  STYLE_BRAND_COUNT,
+} from '../lib/catalogStats';
+import { prefetchComponentsWorkspace, prefetchIconsWorkspace } from '../components/icons/iconCache';
 import { prefetchStylesWorkspace } from '../components/styles/stylesCache';
 import MobileGlassNav from '../components/landing/MobileGlassNav';
 import HeroUiShowcase from '../components/landing/HeroUiShowcase';
+import LiveElementsPlayground from '../components/landing/LiveElementsPlayground';
 import AgentDemo from '../components/landing/AgentDemo';
 import { DitherFooter } from '../components/landing/DitherFooter';
 import { getSiteTheme, setSiteTheme, SITE_THEME_EVENT } from '../lib/siteTheme';
 import { applyMeta, homeMeta } from '../lib/pageMeta';
 
-const HTML_ELEMENT_COUNT = 3144;
 const TOTAL_UI_ELEMENTS = COMPONENT_COUNT + HTML_ELEMENT_COUNT;
+
+const catCount = (id) => CATEGORY_COUNTS[id] ?? 0;
 
 const MOCKUP_SIDEBARS = [
   {
@@ -43,14 +54,14 @@ const MOCKUP_SIDEBARS = [
     items: [
       { label: 'All elements', count: TOTAL_UI_ELEMENTS.toLocaleString(), active: true },
       { label: 'Animated React', count: COMPONENT_COUNT },
-      { label: 'UI for AI', count: 15 },
-      { label: 'Backgrounds', count: 9 },
-      { label: 'Buttons', count: 8 },
-      { label: 'Toggles', count: 7 },
-      { label: 'Charts', count: 6 },
-      { label: 'Loaders', count: 4 },
-      { label: 'Navbars', count: 9 },
-      { label: 'Cards', count: 11 },
+      { label: 'Liquid Glass', count: catCount('liquid-glass') },
+      { label: 'App Widgets', count: catCount('app-widgets') },
+      { label: 'Cards', count: catCount('cards') },
+      { label: 'Backgrounds', count: catCount('bgs') },
+      { label: 'Buttons', count: catCount('buttons') },
+      { label: 'Text Effects', count: catCount('text-effects') },
+      { label: 'UI for AI', count: catCount('ai-ui') },
+      { label: 'Navbars', count: catCount('navbars') },
     ],
   },
   {
@@ -191,11 +202,29 @@ function CopyBtn({ text, label = 'Copy code' }) {
   );
 }
 
+const solarPreviewCache = new Map();
+
+function loadSolarPreview(styleId) {
+  if (solarPreviewCache.has(styleId)) return Promise.resolve(solarPreviewCache.get(styleId));
+  return fetch(`/icons-data/previews/solar-${styleId}.json`)
+    .then((res) => {
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      return res.json();
+    })
+    .then((rows) => {
+      const list = rows.map(([name, body]) => ({ name, body }));
+      solarPreviewCache.set(styleId, list);
+      return list;
+    });
+}
+
 function LiveSolarShowcase() {
-  const [manifest, setManifest] = useState(null);
   const [styleId, setStyleId] = useState('linear');
   const [icons, setIcons] = useState([]);
+  const [loadError, setLoadError] = useState('');
   const [copiedIcon, setCopiedIcon] = useState('');
+  const [near, setNear] = useState(() => typeof IntersectionObserver === 'undefined');
+  const sectionRef = useRef(null);
   const copyTimerRef = useRef(0);
 
   useEffect(() => () => {
@@ -203,30 +232,37 @@ function LiveSolarShowcase() {
   }, []);
 
   useEffect(() => {
-    let alive = true;
-    loadManifest()
-      .then((m) => alive && setManifest(m))
-      .catch(() => {});
-    return () => { alive = false; };
-  }, []);
-
-  const solarSet = useMemo(
-    () => manifest?.sets?.find((s) => s.id === 'solar') || null,
-    [manifest]
-  );
+    if (near) return undefined;
+    const el = sectionRef.current;
+    if (!el) return undefined;
+    const io = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((e) => e.isIntersecting)) {
+          setNear(true);
+          io.disconnect();
+        }
+      },
+      { rootMargin: '360px 0px' },
+    );
+    io.observe(el);
+    return () => io.disconnect();
+  }, [near]);
 
   useEffect(() => {
-    if (!solarSet) return undefined;
-    const style = solarSet.styles.find((st) => st.id === styleId) || solarSet.styles[0];
-    if (!style?.file) return undefined;
+    if (!near) return undefined;
     let alive = true;
-    loadShard(style.file)
+    loadSolarPreview(styleId)
       .then((list) => {
-        if (alive) setIcons(list.slice(0, 30));
+        if (alive) {
+          setLoadError('');
+          setIcons(list);
+        }
       })
-      .catch(() => {});
+      .catch(() => {
+        if (alive) setLoadError('Could not load selected icon style.');
+      });
     return () => { alive = false; };
-  }, [solarSet, styleId]);
+  }, [near, styleId]);
 
   const handleCopyIcon = (icon) => {
     const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">${icon.body}</svg>`;
@@ -238,7 +274,7 @@ function LiveSolarShowcase() {
   };
 
   return (
-    <section aria-label="Interactive Solar style showcase" className="flw-showcase">
+    <section ref={sectionRef} aria-label="Interactive Solar style showcase" className="flw-showcase">
       <div className="flw-showcase-head">
         <h2 className="flw-showcase-title">
           {copiedIcon ? `Copied ${copiedIcon}.svg` : 'One Solar shape, seven styles'}
@@ -251,6 +287,7 @@ function LiveSolarShowcase() {
               role="tab"
               aria-selected={styleId === st.id}
               onClick={() => setStyleId(st.id)}
+              onPointerEnter={() => loadSolarPreview(st.id).catch(() => {})}
               className="flw-tab-btn"
             >
               {st.label}
@@ -259,50 +296,56 @@ function LiveSolarShowcase() {
         </div>
       </div>
 
-      <div className="flw-icon-grid">
-        {icons.length > 0
-          ? icons.map((icon) => (
-              <button
-                key={icon.name}
-                type="button"
-                onClick={() => handleCopyIcon(icon)}
-                title={`Copy ${icon.name} SVG`}
-                aria-label={`Copy ${icon.name} SVG`}
-                className="flw-icon-tile"
-              >
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width={26}
-                  height={26}
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  aria-hidden="true"
-                  dangerouslySetInnerHTML={{ __html: icon.body }}
-                />
-              </button>
-            ))
-          : Array.from({ length: 24 }, (_, i) => (
-              <div key={i} className="flw-icon-tile" aria-hidden="true" />
-            ))}
-      </div>
+      {loadError ? (
+        <div className="flw-icon-grid" role="alert">
+          <p style={{ gridColumn: '1 / -1', textAlign: 'center', opacity: 0.75, padding: '24px 0' }}>
+            {loadError} <Link to="/icons" className="underline">Open /icons</Link>
+          </p>
+        </div>
+      ) : (
+        <div className="flw-icon-grid">
+          {icons.length > 0
+            ? icons.map((icon) => (
+                <button
+                  key={icon.name}
+                  type="button"
+                  onClick={() => handleCopyIcon(icon)}
+                  title={`Copy ${icon.name} SVG`}
+                  aria-label={`Copy ${icon.name} SVG`}
+                  className="flw-icon-tile"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width={26}
+                    height={26}
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    aria-hidden="true"
+                    dangerouslySetInnerHTML={{ __html: icon.body }}
+                  />
+                </button>
+              ))
+            : Array.from({ length: 24 }, (_, i) => (
+                <div key={i} className="flw-icon-tile" aria-hidden="true" />
+              ))}
+        </div>
+      )}
     </section>
   );
 }
 
 export function LandingPage() {
-  const [theme, setTheme] = useState(() => {
-    if (typeof window === 'undefined') return 'dark';
-    try {
-      const stored = localStorage.getItem('flawik-theme');
-      if (stored === 'light' || stored === 'dark') return stored;
-    } catch {
-      // ignore
-    }
-    return 'dark';
-  });
+  const [theme, setTheme] = useState(() => getSiteTheme());
   const [cliId, setCliId] = useState(CLI_TABS[0].id);
 
-  useEffect(() => applyMeta(homeMeta(COMPONENT_COUNT, ICON_COUNT)), []);
+  useEffect(() => applyMeta(homeMeta(COMPONENT_COUNT, ICON_COUNT, HTML_ELEMENT_COUNT, ICON_SET_COUNT)), []);
+
+  // Keep <html> data-theme/dark class synchronized with the active landing page theme.
+  useEffect(() => {
+    const root = document.documentElement;
+    root.setAttribute('data-theme', theme);
+    root.classList.toggle('dark', theme === 'dark');
+  }, [theme]);
 
   useEffect(() => {
     const onTheme = (e) => {
@@ -324,7 +367,7 @@ export function LandingPage() {
   const isLight = theme === 'light';
   const logoSrc = isLight ? '/logos/flawik-mark.svg' : '/logos/flawik-mark-light.svg';
   const cli = CLI_TABS.find((t) => t.id === cliId) || CLI_TABS[0];
-  const categoryCount = categories.length;
+  const categoryCount = CATEGORY_COUNT;
 
   return (
     <div className="flw-home" data-theme={isLight ? 'light' : 'dark'}>
@@ -390,10 +433,6 @@ export function LandingPage() {
       <main className="flw-home-shell flw-main">
         {/* ── 1. Hero + Live Interactive UI Elements Showcase ── */}
         <section className="flw-hero">
-          <span className="flw-announce">
-            {ICON_SET_COUNT} icon sets, {ICON_COUNT.toLocaleString()} icons, {TOTAL_UI_ELEMENTS.toLocaleString()} UI elements
-          </span>
-
           <h1 className="flw-h1">
             Open-source UI elements and icons, ready for every platform.
           </h1>
@@ -480,7 +519,10 @@ export function LandingPage() {
           </div>
         </dl>
 
-        {/* ── 4. Live Solar Style Showcase ── */}
+        {/* ── 4. Live WebGL2 & Reactive Elements Playground ── */}
+        <LiveElementsPlayground />
+
+        {/* ── 5. Live Solar Style Showcase ── */}
         <LiveSolarShowcase />
 
         {/* ── 5. Features 2x2 Grid ── */}
@@ -602,7 +644,7 @@ export function LandingPage() {
                 <h3>Styles</h3>
               </div>
               <p>
-                409 measured brand design systems with live color tokens, typography scales, CSS variables, and downloadable DESIGN.md specs.
+                {STYLE_BRAND_COUNT} measured brand design systems with live color tokens, typography scales, CSS variables, and downloadable DESIGN.md specs.
               </p>
               <span className="flw-promo-cta">
                 Explore /styles <ArrowRight size={14} aria-hidden="true" />

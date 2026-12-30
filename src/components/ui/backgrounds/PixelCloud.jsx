@@ -283,8 +283,15 @@ export default function PixelCloud({
     const resizeObserver = new ResizeObserver(handleResize);
     resizeObserver.observe(container);
 
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
     const startTime = performance.now();
     const animate = () => {
+      if (reducedMotion.matches) {
+        animationRef.current = 0;
+        material.uniforms.uTime.value = 0;
+        renderer.render(scene, camera);
+        return;
+      }
       animationRef.current = requestAnimationFrame(animate);
 
       if (isVisibleRef.current) {
@@ -292,10 +299,16 @@ export default function PixelCloud({
         renderer.render(scene, camera);
       }
     };
+    const onMotionChange = () => {
+      cancelAnimationFrame(animationRef.current);
+      animate();
+    };
+    reducedMotion.addEventListener?.('change', onMotionChange);
     animate();
 
     return () => {
       cancelAnimationFrame(animationRef.current);
+      reducedMotion.removeEventListener?.('change', onMotionChange);
       window.removeEventListener('resize', handleResize);
       resizeObserver.disconnect();
       if (resizeTimeoutRef.current) {

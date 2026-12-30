@@ -1,0 +1,15 @@
+{
+  "name": "smooth-breakable-vinyl",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothBreakableVinyl.jsx",
+      "target": "SmoothBreakableVinyl.jsx"
+    }
+  ]
+}

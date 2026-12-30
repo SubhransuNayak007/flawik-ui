@@ -1,0 +1,12 @@
+{
+  "name": "coss-toggle-group",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CossToggleGroup.jsx",
+      "target": "CossToggleGroup.jsx"
+    }
+  ]
+}

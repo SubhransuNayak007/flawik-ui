@@ -1,0 +1,14 @@
+{
+  "name": "animata-blurry-blob",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataBlurryBlob.jsx",
+      "target": "AnimataBlurryBlob.jsx"
+    }
+  ]
+}

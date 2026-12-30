@@ -1,0 +1,14 @@
+{
+  "name": "kokonut-ai-terminal",
+  "category": "ai-ui",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutAiTerminal.jsx",
+      "target": "KokonutAiTerminal.jsx"
+    }
+  ]
+}

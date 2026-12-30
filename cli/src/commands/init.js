@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-const REPO_RAW_BASE = 'https://raw.githubusercontent.com/your-org/flawik/main';
+const REPO_RAW_BASE = 'https://raw.githubusercontent.com/SubhransuNayak007/flawik-ui/main';
 
 const DEFAULT_CONFIG = {
   $schema: `${REPO_RAW_BASE}/registry/schema.json`,

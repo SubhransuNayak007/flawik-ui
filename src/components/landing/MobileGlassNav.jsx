@@ -2,7 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Boxes, FileText, Github, Menu, Moon, Palette, Scale, Shapes, Sparkles, Sun, X } from 'lucide-react';
 
-import { COMPONENT_COUNT, ICON_COUNT, ICON_SET_COUNT, REPO_URL } from './galleryData';
+import { COMPONENT_COUNT, ICON_COUNT, ICON_SET_COUNT, REPO_URL } from '../../lib/catalogStats';
 import { prefetchComponentsWorkspace, prefetchIconsWorkspace } from '../icons/iconCache';
 import { prefetchStylesWorkspace } from '../styles/stylesCache';
 

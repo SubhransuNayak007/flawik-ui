@@ -1,0 +1,14 @@
+{
+  "name": "interactive-token-workbench",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/InteractiveTokenWorkbench.jsx",
+      "target": "InteractiveTokenWorkbench.jsx"
+    }
+  ]
+}

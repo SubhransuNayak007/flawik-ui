@@ -1,0 +1,14 @@
+{
+  "name": "magic-confetti",
+  "category": "buttons",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/MagicConfetti.jsx",
+      "target": "MagicConfetti.jsx"
+    }
+  ]
+}

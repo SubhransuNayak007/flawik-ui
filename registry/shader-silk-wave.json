@@ -1,0 +1,14 @@
+{
+  "name": "shader-silk-wave",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ShaderSilkWave.jsx",
+      "target": "ShaderSilkWave.jsx"
+    }
+  ]
+}

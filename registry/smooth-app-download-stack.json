@@ -1,0 +1,15 @@
+{
+  "name": "smooth-app-download-stack",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothAppDownloadStack.jsx",
+      "target": "SmoothAppDownloadStack.jsx"
+    }
+  ]
+}

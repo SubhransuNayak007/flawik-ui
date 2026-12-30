@@ -147,6 +147,12 @@
   box-sizing: border-box;
 }
 
+/* Preserve Tailwind v4's layered .box-content utility for WebGL2 glass
+   components (e.g. GlassActionButton label padding mask) inside .flw-home. */
+.flw-home .box-content {
+  box-sizing: content-box;
+}
+
 .flw-home :focus-visible {
   outline: 2px solid var(--fh-accent-text);
   outline-offset: 2px;
@@ -626,27 +632,6 @@
   align-items: center;
   text-align: center;
   gap: 18px;
-}
-
-.flw-announce {
-  display: inline-flex;
-  align-items: center;
-  min-height: 28px;
-  padding: 4px 12px;
-  border-radius: 999px;
-  background: linear-gradient(180deg, rgba(43, 127, 255, 0.14) 0%, rgba(21, 93, 252, 0.05) 100%);
-  box-shadow:
-    0 0 0 1px rgba(43, 127, 255, 0.24),
-    inset 0 1px 0 rgba(255, 255, 255, 0.08);
-  color: var(--fh-accent-text);
-  font-size: 12px;
-  font-weight: 600;
-  line-height: 1.2;
-}
-
-.flw-home[data-theme='light'] .flw-announce {
-  background: linear-gradient(180deg, rgba(21, 93, 252, 0.1) 0%, rgba(21, 93, 252, 0.04) 100%);
-  box-shadow: 0 0 0 1px rgba(21, 93, 252, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.8);
 }
 
 .flw-h1 {
@@ -2318,6 +2303,289 @@
     margin-top: 4px;
     font-size: 12px;
   }
+}
+
+/* ═══════════════════════════════════════════════════════════════════
+   Live WebGL2 & Reactive Elements Playground
+   Inspired by liquidglass.onemorethink.dev/docs/date-reel: quiet
+   neutral stages letting real optical components take centre stage.
+   ═══════════════════════════════════════════════════════════════════ */
+.flw-pg-section {
+  --fh-stage: #18181c;
+  --stage-bg: #18181c;
+  --glass-surface: #18181c;
+  --surface: #18181c;
+  --sunken: #111114;
+  --border: rgba(255, 255, 255, 0.1);
+  --border-strong: rgba(255, 255, 255, 0.18);
+  --text-primary: #f5f5f7;
+  --text-secondary: #a3a3ab;
+  --text-subtle: #8d8d95;
+  --accent: #ffffff;
+  --accent-contrast: #0a0a0a;
+  --component-accent: #4da3ff;
+  --component-accent-fill: #0071eb;
+
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding-block: 44px;
+}
+
+.flw-home[data-theme='light'] .flw-pg-section {
+  --fh-stage: #ececee;
+  --stage-bg: #ececee;
+  --glass-surface: #ececee;
+  --surface: #ffffff;
+  --sunken: #e4e4e7;
+  --border: rgba(0, 0, 0, 0.08);
+  --border-strong: rgba(0, 0, 0, 0.14);
+  --text-primary: #0b0b0c;
+  --text-secondary: #52525b;
+  --text-subtle: #6e6e75;
+  --accent: #0a0a0a;
+  --accent-contrast: #ffffff;
+  --component-accent: #007aff;
+  --component-accent-fill: #0071eb;
+}
+
+.flw-pg-tabs-row {
+  display: flex;
+  justify-content: center;
+}
+
+.flw-pg-placeholder {
+  min-height: 540px;
+  border-radius: 24px;
+  background: var(--fh-stage);
+  box-shadow: var(--fh-bevel);
+}
+
+.flw-pg-bento {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+}
+
+@media (min-width: 768px) {
+  .flw-pg-bento {
+    grid-template-columns: minmax(0, 1.16fr) minmax(0, 1fr);
+    gap: 16px;
+  }
+}
+
+.flw-pg-stack {
+  display: grid;
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  min-width: 0;
+}
+
+@media (min-width: 768px) {
+  .flw-pg-stack {
+    gap: 16px;
+  }
+}
+
+.flw-pg-grid-2 {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+}
+
+@media (min-width: 768px) {
+  .flw-pg-grid-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+}
+
+.flw-pg-grid-ai {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+}
+
+@media (min-width: 768px) {
+  .flw-pg-grid-ai {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .flw-pg-tile--span2 {
+    grid-column: 1 / -1;
+  }
+}
+
+.flw-pg-tile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+  border-radius: 24px;
+  background: var(--fh-stage);
+  box-shadow: var(--fh-bevel);
+}
+
+.flw-pg-stage {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  min-height: 230px;
+  padding: 20px 16px 8px;
+  overflow: hidden;
+}
+
+.flw-pg-stage--bleed {
+  padding: 0;
+}
+
+.flw-pg-tile--reel .flw-pg-stage {
+  min-height: 440px;
+  padding: 16px 12px 4px;
+}
+
+.flw-pg-tile--compact .flw-pg-stage {
+  min-height: 200px;
+  padding: 18px 14px 6px;
+}
+
+.flw-pg-tile--wide .flw-pg-stage {
+  min-height: 280px;
+}
+
+.flw-pg-tile--controls .flw-pg-stage {
+  min-height: 280px;
+  padding: 28px 24px 12px;
+}
+
+.flw-pg-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+  max-width: 320px;
+}
+
+.flw-pg-controls-row {
+  display: flex;
+  justify-content: center;
+}
+
+.flw-pg-controls-slide {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.flw-pg-controls-slide > * {
+  width: 100%;
+  max-width: 240px;
+}
+
+.flw-pg-fit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.flw-pg-loading {
+  width: 100%;
+  min-height: 180px;
+}
+
+.flw-pg-fallback {
+  margin: 0;
+  padding: 20px;
+  font-size: 13px;
+  color: var(--fh-ink-60);
+  text-align: center;
+}
+
+.flw-pg-meta {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 20px 18px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.flw-pg-meta-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.flw-pg-meta-title {
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+  color: var(--fh-ink);
+}
+
+.flw-pg-meta-cap {
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--fh-ink-55);
+}
+
+.flw-pg-meta-arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  border-radius: 999px;
+  background: var(--fh-control);
+  color: var(--fh-ink);
+  box-shadow: var(--fh-bevel-ctrl);
+  transition: background-color 140ms ease, transform 140ms ease;
+}
+
+.flw-pg-meta:hover .flw-pg-meta-arrow {
+  background: var(--fh-control-h);
+  transform: translate(1px, -1px);
+}
+
+.flw-pg-index {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px 14px;
+  margin: 4px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.flw-pg-index-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 2px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--fh-ink-55);
+  text-decoration: none;
+  transition: color 140ms ease;
+}
+
+.flw-pg-index-link:hover {
+  color: var(--fh-ink);
+}
+
+.flw-pg-index-link--all {
+  color: var(--fh-ink);
 }
 
 /* ── Reduced Motion ── */

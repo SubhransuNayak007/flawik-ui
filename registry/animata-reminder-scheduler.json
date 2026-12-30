@@ -1,0 +1,14 @@
+{
+  "name": "animata-reminder-scheduler",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataReminderScheduler.jsx",
+      "target": "AnimataReminderScheduler.jsx"
+    }
+  ]
+}

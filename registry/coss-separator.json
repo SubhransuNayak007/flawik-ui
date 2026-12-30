@@ -1,0 +1,12 @@
+{
+  "name": "coss-separator",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CossSeparator.jsx",
+      "target": "CossSeparator.jsx"
+    }
+  ]
+}

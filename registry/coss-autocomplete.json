@@ -1,0 +1,12 @@
+{
+  "name": "coss-autocomplete",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CossAutocomplete.jsx",
+      "target": "CossAutocomplete.jsx"
+    }
+  ]
+}

@@ -420,6 +420,7 @@ export default function Webgl2GlassLens({
       gl.deleteProgram(prog);
       gl.deleteShader(vs);
       gl.deleteShader(fs);
+      gl.getExtension('WEBGL_lose_context')?.loseContext();
       glRef.current = null;
       texRef.current = null;
     };

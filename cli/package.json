@@ -20,10 +20,10 @@
   "author": "Flawik",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/your-org/flawik.git",
+    "url": "git+https://github.com/SubhransuNayak007/flawik-ui.git",
     "directory": "cli"
   },
-  "homepage": "https://github.com/your-org/flawik#readme",
+  "homepage": "https://github.com/SubhransuNayak007/flawik-ui#readme",
   "keywords": [
     "react",
     "components",

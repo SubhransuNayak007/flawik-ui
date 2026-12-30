@@ -9,6 +9,10 @@
     {
       "source": "src/components/ui/ShimmerButton.jsx",
       "target": "ShimmerButton.jsx"
+    },
+    {
+      "source": "src/components/ui/ShimmerButton.css",
+      "target": "ShimmerButton.css"
     }
   ]
 }

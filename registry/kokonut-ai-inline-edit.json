@@ -1,0 +1,14 @@
+{
+  "name": "kokonut-ai-inline-edit",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutAiInlineEdit.jsx",
+      "target": "KokonutAiInlineEdit.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "kokonut-team-selector",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutTeamSelector.jsx",
+      "target": "KokonutTeamSelector.jsx"
+    }
+  ]
+}

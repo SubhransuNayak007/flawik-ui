@@ -1,0 +1,15 @@
+{
+  "name": "glass-wave-canvas",
+  "category": "liquid-glass",
+  "npmDependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/GlassWaveCanvas.jsx",
+      "target": "GlassWaveCanvas.jsx"
+    }
+  ]
+}

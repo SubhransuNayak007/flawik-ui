@@ -1,0 +1,14 @@
+{
+  "name": "twenty-first-newsletter",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/TwentyFirstNewsletter.jsx",
+      "target": "TwentyFirstNewsletter.jsx"
+    }
+  ]
+}
