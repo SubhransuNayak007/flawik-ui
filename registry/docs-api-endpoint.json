@@ -1,0 +1,14 @@
+{
+  "name": "docs-api-endpoint",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/DocsApiEndpoint.jsx",
+      "target": "DocsApiEndpoint.jsx"
+    }
+  ]
+}

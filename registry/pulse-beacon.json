@@ -1,0 +1,14 @@
+{
+  "name": "pulse-beacon",
+  "category": "loaders",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/PulseBeacon.jsx",
+      "target": "PulseBeacon.jsx"
+    }
+  ]
+}

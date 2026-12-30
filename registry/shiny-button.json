@@ -1,0 +1,14 @@
+{
+  "name": "shiny-button",
+  "category": "buttons",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ShinyButton.jsx",
+      "target": "ShinyButton.jsx"
+    }
+  ]
+}

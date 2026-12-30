@@ -1,0 +1,14 @@
+{
+  "name": "magnetic-wrap",
+  "category": "buttons",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/MagneticWrap.jsx",
+      "target": "MagneticWrap.jsx"
+    }
+  ]
+}

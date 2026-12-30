@@ -1,0 +1,12 @@
+{
+  "name": "spotlight-lens",
+  "category": "cards",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SpotlightLens.jsx",
+      "target": "SpotlightLens.jsx"
+    }
+  ]
+}

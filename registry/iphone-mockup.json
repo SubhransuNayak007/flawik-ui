@@ -1,0 +1,12 @@
+{
+  "name": "iphone-mockup",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/IphoneMockup.jsx",
+      "target": "IphoneMockup.jsx"
+    }
+  ]
+}

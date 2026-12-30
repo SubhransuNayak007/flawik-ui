@@ -1,0 +1,14 @@
+{
+  "name": "custom-cursor",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CustomCursor.jsx",
+      "target": "CustomCursor.jsx"
+    }
+  ]
+}

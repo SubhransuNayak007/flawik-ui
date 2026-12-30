@@ -1,0 +1,14 @@
+{
+  "name": "animated-grid-pattern",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimatedGridPattern.jsx",
+      "target": "AnimatedGridPattern.jsx"
+    }
+  ]
+}

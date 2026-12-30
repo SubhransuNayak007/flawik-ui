@@ -1,0 +1,12 @@
+{
+  "name": "hexagon-pattern",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HexagonPattern.jsx",
+      "target": "HexagonPattern.jsx"
+    }
+  ]
+}

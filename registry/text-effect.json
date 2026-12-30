@@ -1,0 +1,14 @@
+{
+  "name": "text-effect",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/TextEffect.jsx",
+      "target": "TextEffect.jsx"
+    }
+  ]
+}

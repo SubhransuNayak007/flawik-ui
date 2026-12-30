@@ -1,0 +1,14 @@
+{
+  "name": "top-banner",
+  "category": "navbars",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/TopBanner.jsx",
+      "target": "TopBanner.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "text-scramble",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/TextScramble.jsx",
+      "target": "TextScramble.jsx"
+    }
+  ]
+}

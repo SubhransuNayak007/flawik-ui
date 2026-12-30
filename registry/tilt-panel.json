@@ -1,0 +1,14 @@
+{
+  "name": "tilt-panel",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/TiltPanel.jsx",
+      "target": "TiltPanel.jsx"
+    }
+  ]
+}

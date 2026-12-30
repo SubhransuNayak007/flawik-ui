@@ -1,0 +1,12 @@
+{
+  "name": "safari-mockup",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SafariMockup.jsx",
+      "target": "SafariMockup.jsx"
+    }
+  ]
+}

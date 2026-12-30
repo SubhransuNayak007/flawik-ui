@@ -1,0 +1,14 @@
+{
+  "name": "ripple-button",
+  "category": "buttons",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RippleButton.jsx",
+      "target": "RippleButton.jsx"
+    }
+  ]
+}

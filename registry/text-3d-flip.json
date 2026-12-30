@@ -1,0 +1,14 @@
+{
+  "name": "text-3d-flip",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/Text3dFlip.jsx",
+      "target": "Text3dFlip.jsx"
+    }
+  ]
+}

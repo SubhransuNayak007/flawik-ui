@@ -1,0 +1,12 @@
+{
+  "name": "progressive-blur",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ProgressiveBlur.jsx",
+      "target": "ProgressiveBlur.jsx"
+    }
+  ]
+}

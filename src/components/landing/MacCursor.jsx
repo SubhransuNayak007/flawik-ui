@@ -1,26 +1,20 @@
 import React, { useEffect, useRef, useState } from 'react';
 
 /**
- * Full spring-physics macOS cursor engine for fine-pointer desktop devices.
+ * Crisp, zero-lag macOS arrow cursor with subtle micro-particle hover sparks
+ * on fine-pointer desktop devices.
  *
- * Strictly disabled on touch / mobile / tablet screens and when
- * `prefers-reduced-motion: reduce` is set:
- *  - Only mounts when `(hover: hover) and (pointer: fine)` matches and the
- *    viewport is not a coarse-only touch device.
- *  - Even after mount, activates only on `pointerType === 'mouse'` events and
- *    immediately hides + disengages on any `touchstart` or non-mouse pointer.
- *
- * Physics behaviors (restrained, tactile, GPU-friendly):
- *  - Arrow cursor tracks the pointer with a tight spring + subtle velocity tilt
- *    (returns smoothly to 0 deg when still).
- *  - Translucent glass lens trails on a softer spring and magnetically wraps
- *    interactive controls (buttons, links, tabs, chips, icon tiles), snapping
- *    to their exact bounds and border radius while updating `--spot-x/--spot-y`
- *    on hovered cards for a delicate machined specular sheen.
- *  - Text inputs and code blocks morph cleanly to a slim macOS I-beam caret.
- *  - Small buttons/chips (`data-magnetic` or matching selector) receive a
- *    subtle magnetic transform offset toward the pointer and spring home.
- *  - Pointer-down fires a restrained squash impulse and a single faint ring.
+ * Design & reliability guarantees:
+ *  - No trailing bubble/circle and no rectangular hover box around elements.
+ *  - Pointer arrow and I-beam caret track `(clientX, clientY)` 1:1 on the next
+ *    rAF frame: zero spring lag, zero velocity tilt wobble, zero shaking.
+ *  - Hovering an interactive element (or clicking) emits a restrained burst of
+ *    crisp pixel-like micro-particles on a single fixed overlay `<canvas>`:
+ *      • zero DOM churn, zero layout reflow, zero SVG attribute resizing
+ *      • auto-sleeps (0% idle CPU) the moment all particles finish fading
+ *      • capped particle pool (MAX_PARTICLES = 48) and DPR capped at 2
+ *  - Strictly disabled on mobile/touch/coarse-pointer devices and when
+ *    `prefers-reduced-motion: reduce` is enabled.
  */
 
 const INTERACTIVE_SEL = [
@@ -46,53 +40,27 @@ const SPOTLIGHT_SEL = [
   '.flw-feature',
   '.flw-promo-card',
   '.flw-hero-tile',
-  '.flw-agent-box',
-  '.flw-card',
-  '.flw-showcase',
 ].join(',');
 
-const MAGNETIC_SEL = [
-  '[data-magnetic]',
-  '.flw-btn',
-  '.flw-theme-btn',
-  '.flw-pill-split',
-  '.flw-copy-icon',
-  '.flw-agent-send',
-  '.flw-mnav-toggle',
-  '.flw-mnav-theme',
-].join(',');
-
-const clamp = (v, min, max) => Math.max(min, Math.min(max, v));
-
-function parseRadius(el, rect) {
-  try {
-    const raw = getComputedStyle(el).borderTopLeftRadius || '10px';
-    if (raw.endsWith('%')) {
-      return (Math.min(rect.width, rect.height) * parseFloat(raw)) / 100;
-    }
-    const n = parseFloat(raw);
-    if (!Number.isFinite(n)) return 10;
-    return Math.min(n, Math.min(rect.width, rect.height) / 2);
-  } catch {
-    return 10;
-  }
-}
+const MAX_PARTICLES = 48;
 
 function canUseDesktopCursor() {
   if (typeof window === 'undefined' || !window.matchMedia) return false;
   const fine = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const coarseOnly = window.matchMedia('(pointer: coarse)').matches;
-  const wideEnough = window.innerWidth >= 768;
-  return Boolean(fine && !coarseOnly && !reduced && wideEnough);
+  return Boolean(fine && !coarseOnly && !reduced && window.innerWidth >= 768);
 }
 
 export default function MacCursor({ light = false }) {
   const arrowRef = useRef(null);
-  const lensRef = useRef(null);
-  const rectRef = useRef(null);
   const ibeamRef = useRef(null);
-  const rippleLayerRef = useRef(null);
+  const canvasRef = useRef(null);
+  const lightRef = useRef(light);
+
+  useEffect(() => {
+    lightRef.current = light;
+  }, [light]);
 
   const [enabled, setEnabled] = useState(canUseDesktopCursor);
 
@@ -122,206 +90,161 @@ export default function MacCursor({ light = false }) {
     }
 
     const root = document.documentElement;
+    const canvas = canvasRef.current;
+    const ctx = canvas ? canvas.getContext('2d') : null;
+
+    let vw = window.innerWidth;
+    let vh = window.innerHeight;
+    let dpr = Math.min(2, window.devicePixelRatio || 1);
+
+    const resizeCanvas = () => {
+      vw = window.innerWidth;
+      vh = window.innerHeight;
+      dpr = Math.min(2, window.devicePixelRatio || 1);
+      if (!canvas || !ctx) return;
+      canvas.width = Math.max(1, Math.round(vw * dpr));
+      canvas.height = Math.max(1, Math.round(vh * dpr));
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    };
+    resizeCanvas();
+
     let active = false;
-    let raf = 0;
-    let lastTs = 0;
     let visible = false;
     let pressed = false;
-    let mode = 'default'; // 'default' | 'snap' | 'text'
+    let mode = 'default'; // 'default' | 'interactive' | 'text'
+    let raf = 0;
+    let lastTs = 0;
 
-    // Pointer target & arrow spring state
-    let tx = -120;
-    let ty = -120;
-    let ax = -120;
-    let ay = -120;
-    let avx = 0;
-    let avy = 0;
-    let rot = 0;
-    let rotV = 0;
-    let arrowScale = 1;
-    let arrowScaleV = 0;
+    // Instant 1:1 pointer coordinates
+    let px = -120;
+    let py = -120;
 
-    // Follower lens spring state (x, y = center, w, h, r = radius, o = opacity)
-    const lens = {
-      x: -120, y: -120, vx: 0, vy: 0,
-      w: 28, h: 28, vw: 0, vh: 0,
-      r: 14, vr: 0,
-      o: 0, vo: 0,
-    };
-
-    let snapEl = null;
+    // Cached hover targets (zero per-pixel layout reads)
+    let hoverEl = null;
+    let lastBurstAt = 0;
     let spotEl = null;
-    let magEl = null;
+    let spotRect = null;
+    let lastSpotX = -1;
+    let lastSpotY = -1;
 
-    const resetMagnetic = (el) => {
-      if (!el) return;
-      el.style.removeProperty('--mag-x');
-      el.style.removeProperty('--mag-y');
-      el.removeAttribute('data-mag-active');
-    };
+    // Micro-particle pool (no DOM allocations)
+    const particles = [];
 
-    const resetSpotlight = (el) => {
-      if (!el) return;
-      el.removeAttribute('data-spot-active');
-    };
-
-    const disengage = () => {
-      visible = false;
-      active = false;
-      pressed = false;
-      mode = 'default';
-      snapEl = null;
-      resetMagnetic(magEl);
-      magEl = null;
-      resetSpotlight(spotEl);
-      spotEl = null;
-      root.classList.remove('flw-has-cursor');
-      if (arrowRef.current) arrowRef.current.style.opacity = '0';
-      if (ibeamRef.current) ibeamRef.current.style.opacity = '0';
-      if (lensRef.current) lensRef.current.style.opacity = '0';
-      if (raf) {
-        cancelAnimationFrame(raf);
-        raf = 0;
+    const clearSpot = () => {
+      if (spotEl) {
+        spotEl.removeAttribute('data-spot-active');
+        spotEl = null;
+        spotRect = null;
+        lastSpotX = -1;
+        lastSpotY = -1;
       }
     };
 
-    const springStep = (val, vel, target, stiffness, damping, dt) => {
-      const f = (target - val) * stiffness - vel * damping;
-      const nextVel = vel + f * dt;
-      return [val + nextVel * dt, nextVel];
+    const setVisibilityAttrs = () => {
+      const arrowEl = arrowRef.current;
+      const ibeamEl = ibeamRef.current;
+      if (arrowEl) {
+        arrowEl.dataset.visible = visible && mode !== 'text' ? 'true' : 'false';
+      }
+      if (ibeamEl) {
+        ibeamEl.dataset.visible = visible && mode === 'text' ? 'true' : 'false';
+      }
     };
 
-    const spawnRipple = (x, y) => {
-      const layer = rippleLayerRef.current;
-      if (!layer) return;
-      const dot = document.createElement('span');
-      dot.className = 'flw-cursor-ripple';
-      dot.style.left = `${x}px`;
-      dot.style.top = `${y}px`;
-      layer.appendChild(dot);
-      dot.addEventListener('animationend', () => dot.remove(), { once: true });
-      window.setTimeout(() => dot.remove(), 520);
+    const emitParticles = (x, y, count, speedScale = 1) => {
+      if (!ctx) return;
+      const isLight = lightRef.current;
+      const palette = isLight
+        ? ['#0a0a0a', '#525252', '#007aff']
+        : ['#ffffff', '#a3a3a3', '#4da3ff'];
+
+      for (let i = 0; i < count; i++) {
+        if (particles.length >= MAX_PARTICLES) particles.shift();
+        const angle = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.55;
+        const speed = (42 + Math.random() * 68) * speedScale;
+        const life = 0.28 + Math.random() * 0.18;
+        particles.push({
+          x: x + (Math.random() - 0.5) * 4,
+          y: y + (Math.random() - 0.5) * 4,
+          vx: Math.cos(angle) * speed,
+          vy: Math.sin(angle) * speed - 8,
+          size: Math.random() > 0.4 ? 2.5 : 3.5,
+          life,
+          age: 0,
+          square: Math.random() > 0.35, // crisp pixel-glitch feel mixed with dots
+          color: palette[i === 0 ? 2 : i % 2],
+        });
+      }
+    };
+
+    const paintCursor = () => {
+      const arrowEl = arrowRef.current;
+      if (arrowEl) {
+        const s = pressed ? 0.88 : 1;
+        arrowEl.style.transform = `translate3d(${px}px, ${py}px, 0) scale(${s})`;
+      }
+      const ibeamEl = ibeamRef.current;
+      if (ibeamEl) {
+        const sy = pressed ? 0.9 : 1;
+        ibeamEl.style.transform = `translate3d(${px}px, ${py}px, 0) scaleY(${sy})`;
+      }
+      if (spotEl && spotRect) {
+        const sx = Math.round(px - spotRect.left);
+        const sy = Math.round(py - spotRect.top);
+        if (Math.abs(sx - lastSpotX) >= 2 || Math.abs(sy - lastSpotY) >= 2) {
+          lastSpotX = sx;
+          lastSpotY = sy;
+          spotEl.style.setProperty('--spot-x', `${sx}px`);
+          spotEl.style.setProperty('--spot-y', `${sy}px`);
+        }
+      }
     };
 
     const step = (ts) => {
       raf = 0;
       if (!active) return;
-      const dt = lastTs ? Math.min(0.032, (ts - lastTs) / 1000) : 0.016;
+
+      const rawDt = lastTs ? (ts - lastTs) / 1000 : 0.016;
+      const dt = Number.isFinite(rawDt) ? Math.min(0.05, Math.max(0.001, rawDt)) : 0.016;
       lastTs = ts;
 
-      // Resolve snap target geometry live (tracks scroll/transitions seamlessly)
-      let targetLx = tx;
-      let targetLy = ty;
-      let targetLw = 28;
-      let targetLh = 28;
-      let targetLr = 14;
-      let targetLo = visible ? 0.55 : 0;
+      paintCursor();
 
-      let arrowTx = tx;
-      let arrowTy = ty;
+      if (ctx) {
+        ctx.clearRect(0, 0, vw, vh);
+        for (let i = particles.length - 1; i >= 0; i--) {
+          const p = particles[i];
+          p.age += dt;
+          if (p.age >= p.life) {
+            particles.splice(i, 1);
+            continue;
+          }
+          const t = p.age / p.life;
+          const ease = 1 - t;
+          const drag = Math.exp(-3.8 * dt);
+          p.vx *= drag;
+          p.vy = p.vy * drag + 48 * dt;
+          p.x += p.vx * dt;
+          p.y += p.vy * dt;
 
-      if (visible && mode === 'snap' && snapEl && snapEl.isConnected) {
-        const rect = snapEl.getBoundingClientRect();
-        if (rect.width > 0 && rect.height > 0 && rect.width < 560 && rect.height < 180) {
-          const pad = pressed ? 1 : 4;
-          targetLx = rect.left + rect.width / 2;
-          targetLy = rect.top + rect.height / 2;
-          targetLw = rect.width + pad * 2;
-          targetLh = rect.height + pad * 2;
-          targetLr = parseRadius(snapEl, rect) + pad;
-          targetLo = pressed ? 1 : 0.92;
+          // Crisp pixel-glitch micro-jitter on very first ~60ms of life
+          const gx = p.age < 0.065 ? (Math.random() - 0.5) * 2.2 : 0;
+          const size = p.size * (0.55 + 0.45 * ease);
 
-          // Gentle magnetic attraction for the arrow tip
-          const pull = rect.width <= 200 ? 0.12 : 0.04;
-          arrowTx = tx + clamp((targetLx - tx) * pull, -5, 5);
-          arrowTy = ty + clamp((targetLy - ty) * pull, -4, 4);
-        } else {
-          // Larger interactive card: soft compact glass orb
-          targetLw = 40;
-          targetLh = 40;
-          targetLr = 20;
-          targetLo = 0.42;
+          ctx.globalAlpha = ease * 0.9;
+          ctx.fillStyle = p.color;
+          if (p.square) {
+            ctx.fillRect(Math.round(p.x + gx - size / 2), Math.round(p.y - size / 2), size, size);
+          } else {
+            ctx.beginPath();
+            ctx.arc(p.x + gx, p.y, size / 2, 0, Math.PI * 2);
+            ctx.fill();
+          }
         }
-      } else if (visible && mode === 'text') {
-        targetLw = 10;
-        targetLh = 26;
-        targetLr = 5;
-        targetLo = 0.24;
+        ctx.globalAlpha = 1;
       }
 
-      // Tight arrow spring
-      [ax, avx] = springStep(ax, avx, arrowTx, 920, 48, dt);
-      [ay, avy] = springStep(ay, avy, arrowTy, 920, 48, dt);
-
-      // Subtle velocity-driven arrow tilt (returns to 0 when resting)
-      const tiltTarget = clamp(avx * 0.011, -12, 12);
-      [rot, rotV] = springStep(rot, rotV, tiltTarget, 280, 22, dt);
-
-      // Tactile press/hover scale
-      const targetScale = pressed ? 0.84 : mode === 'snap' ? 1.06 : 1;
-      [arrowScale, arrowScaleV] = springStep(arrowScale, arrowScaleV, targetScale, 520, 28, dt);
-
-      // Looser glass lens spring
-      const lensStiff = mode === 'snap' ? 340 : 210;
-      const lensDamp = mode === 'snap' ? 28 : 24;
-      [lens.x, lens.vx] = springStep(lens.x, lens.vx, targetLx, lensStiff, lensDamp, dt);
-      [lens.y, lens.vy] = springStep(lens.y, lens.vy, targetLy, lensStiff, lensDamp, dt);
-      [lens.w, lens.vw] = springStep(lens.w, lens.vw, targetLw, 320, 27, dt);
-      [lens.h, lens.vh] = springStep(lens.h, lens.vh, targetLh, 320, 27, dt);
-      [lens.r, lens.vr] = springStep(lens.r, lens.vr, targetLr, 300, 26, dt);
-      [lens.o, lens.vo] = springStep(lens.o, lens.vo, targetLo, 260, 28, dt);
-
-      // Paint arrow
-      const arrowEl = arrowRef.current;
-      if (arrowEl) {
-        const showArrow = visible && mode !== 'text';
-        arrowEl.style.transform = `translate3d(${ax.toFixed(2)}px, ${ay.toFixed(2)}px, 0) rotate(${rot.toFixed(2)}deg) scale(${arrowScale.toFixed(3)})`;
-        arrowEl.style.opacity = showArrow ? '1' : '0';
-      }
-
-      // Paint I-beam caret
-      const ibeamEl = ibeamRef.current;
-      if (ibeamEl) {
-        const showBeam = visible && mode === 'text';
-        ibeamEl.style.transform = `translate3d(${ax.toFixed(2)}px, ${ay.toFixed(2)}px, 0) scaleY(${pressed ? 0.88 : 1})`;
-        ibeamEl.style.opacity = showBeam ? '1' : '0';
-      }
-
-      // Paint magnetic morph lens via SVG rect (zero reflow, crisp radii)
-      const lensWrap = lensRef.current;
-      const rectEl = rectRef.current;
-      if (lensWrap && rectEl) {
-        const rw = Math.max(8, lens.w);
-        const rh = Math.max(8, lens.h);
-        const rx = clamp(lens.r, 0, Math.min(rw, rh) / 2);
-        lensWrap.style.opacity = clamp(lens.o, 0, 1).toFixed(3);
-        lensWrap.dataset.mode = mode;
-        lensWrap.style.transform = `translate3d(${(lens.x - rw / 2).toFixed(2)}px, ${(lens.y - rh / 2).toFixed(2)}px, 0)`;
-        lensWrap.setAttribute('width', `${Math.ceil(rw + 4)}`);
-        lensWrap.setAttribute('height', `${Math.ceil(rh + 4)}`);
-        lensWrap.setAttribute('viewBox', `0 0 ${Math.ceil(rw + 4)} ${Math.ceil(rh + 4)}`);
-        rectEl.setAttribute('x', '2');
-        rectEl.setAttribute('y', '2');
-        rectEl.setAttribute('width', rw.toFixed(2));
-        rectEl.setAttribute('height', rh.toFixed(2));
-        rectEl.setAttribute('rx', rx.toFixed(2));
-      }
-
-      // Sleep when fully settled
-      const moving =
-        Math.abs(ax - arrowTx) > 0.15 ||
-        Math.abs(ay - arrowTy) > 0.15 ||
-        Math.abs(avx) > 0.6 ||
-        Math.abs(avy) > 0.6 ||
-        Math.abs(rot) > 0.1 ||
-        Math.abs(arrowScale - targetScale) > 0.004 ||
-        Math.abs(lens.x - targetLx) > 0.18 ||
-        Math.abs(lens.y - targetLy) > 0.18 ||
-        Math.abs(lens.w - targetLw) > 0.25 ||
-        Math.abs(lens.h - targetLh) > 0.25 ||
-        Math.abs(lens.o - targetLo) > 0.008;
-
-      if (moving) {
+      if (particles.length > 0) {
         raf = requestAnimationFrame(step);
       } else {
         lastTs = 0;
@@ -330,15 +253,16 @@ export default function MacCursor({ light = false }) {
 
     const wake = () => {
       if (!raf && active) {
-        lastTs = 0;
         raf = requestAnimationFrame(step);
       }
     };
 
-    const updateTargets = (target, clientX, clientY) => {
+    const resolveTarget = (target) => {
       if (!target || typeof target.closest !== 'function') {
         mode = 'default';
-        snapEl = null;
+        hoverEl = null;
+        clearSpot();
+        setVisibilityAttrs();
         return;
       }
 
@@ -347,44 +271,52 @@ export default function MacCursor({ light = false }) {
 
       if (textHit && !interactiveHit) {
         mode = 'text';
-        snapEl = null;
+        hoverEl = null;
       } else if (interactiveHit) {
-        mode = 'snap';
-        snapEl = interactiveHit;
+        mode = 'interactive';
+        if (interactiveHit !== hoverEl) {
+          hoverEl = interactiveHit;
+          const now = performance.now();
+          if (now - lastBurstAt > 90) {
+            lastBurstAt = now;
+            emitParticles(px, py, 6, 0.85);
+            wake();
+          }
+        }
       } else {
         mode = 'default';
-        snapEl = null;
+        hoverEl = null;
       }
 
-      // Card spotlight (--spot-x / --spot-y)
       const nextSpot = target.closest(SPOTLIGHT_SEL);
       if (nextSpot !== spotEl) {
-        resetSpotlight(spotEl);
-        spotEl = nextSpot;
-      }
-      if (spotEl) {
-        const r = spotEl.getBoundingClientRect();
-        spotEl.style.setProperty('--spot-x', `${(clientX - r.left).toFixed(1)}px`);
-        spotEl.style.setProperty('--spot-y', `${(clientY - r.top).toFixed(1)}px`);
-        spotEl.setAttribute('data-spot-active', 'true');
-      }
-
-      // Gentle magnetic tug on small controls
-      const nextMag = target.closest(MAGNETIC_SEL);
-      if (nextMag !== magEl) {
-        resetMagnetic(magEl);
-        magEl = nextMag;
-      }
-      if (magEl) {
-        const r = magEl.getBoundingClientRect();
-        if (r.width <= 260 && r.height <= 68) {
-          const dx = clamp((clientX - (r.left + r.width / 2)) * 0.14, -4.5, 4.5);
-          const dy = clamp((clientY - (r.top + r.height / 2)) * 0.16, -3.5, 3.5);
-          magEl.style.setProperty('--mag-x', `${dx.toFixed(2)}px`);
-          magEl.style.setProperty('--mag-y', `${dy.toFixed(2)}px`);
-          magEl.setAttribute('data-mag-active', 'true');
+        clearSpot();
+        if (nextSpot) {
+          spotEl = nextSpot;
+          spotRect = nextSpot.getBoundingClientRect();
+          spotEl.setAttribute('data-spot-active', 'true');
         }
       }
+
+      setVisibilityAttrs();
+    };
+
+    const disengage = () => {
+      visible = false;
+      active = false;
+      pressed = false;
+      mode = 'default';
+      hoverEl = null;
+      particles.length = 0;
+      if (ctx) ctx.clearRect(0, 0, vw, vh);
+      clearSpot();
+      setVisibilityAttrs();
+      root.classList.remove('flw-has-cursor');
+      if (raf) {
+        cancelAnimationFrame(raf);
+        raf = 0;
+      }
+      lastTs = 0;
     };
 
     const onMove = (e) => {
@@ -392,19 +324,23 @@ export default function MacCursor({ light = false }) {
         disengage();
         return;
       }
-      tx = e.clientX;
-      ty = e.clientY;
+      px = e.clientX;
+      py = e.clientY;
       if (!active) {
         active = true;
-        ax = tx;
-        ay = ty;
-        lens.x = tx;
-        lens.y = ty;
         root.classList.add('flw-has-cursor');
       }
-      visible = true;
-      updateTargets(e.target, e.clientX, e.clientY);
+      if (!visible) {
+        visible = true;
+        setVisibilityAttrs();
+      }
       wake();
+    };
+
+    const onOver = (e) => {
+      if (e.pointerType && e.pointerType !== 'mouse') return;
+      if (!active) return;
+      resolveTarget(e.target);
     };
 
     const onDown = (e) => {
@@ -412,119 +348,115 @@ export default function MacCursor({ light = false }) {
         disengage();
         return;
       }
-      tx = e.clientX;
-      ty = e.clientY;
+      px = e.clientX;
+      py = e.clientY;
       pressed = true;
-      updateTargets(e.target, e.clientX, e.clientY);
-      spawnRipple(e.clientX, e.clientY);
+      emitParticles(px, py, 9, 1.15);
+      setVisibilityAttrs();
       wake();
     };
 
-    const onUp = (e) => {
-      if (e.pointerType !== 'mouse') return;
+    const onUp = () => {
+      if (!pressed) return;
       pressed = false;
+      setVisibilityAttrs();
       wake();
     };
 
     const onLeave = () => {
       visible = false;
-      resetMagnetic(magEl);
-      magEl = null;
-      resetSpotlight(spotEl);
-      spotEl = null;
-      wake();
+      pressed = false;
+      hoverEl = null;
+      clearSpot();
+      setVisibilityAttrs();
     };
 
-    const onTouch = () => disengage();
     const onScroll = () => {
-      if (active && visible) wake();
+      spotRect = null;
+      if (spotEl) {
+        spotEl.removeAttribute('data-spot-active');
+        spotEl = null;
+      }
+      hoverEl = null;
+    };
+
+    const onResize = () => {
+      onScroll();
+      resizeCanvas();
+    };
+
+    const onVisibility = () => {
+      if (document.hidden) onLeave();
     };
 
     window.addEventListener('pointermove', onMove, { passive: true });
+    document.addEventListener('pointerover', onOver, { passive: true });
     window.addEventListener('pointerdown', onDown, { passive: true });
     window.addEventListener('pointerup', onUp, { passive: true });
-    window.addEventListener('touchstart', onTouch, { passive: true });
+    window.addEventListener('pointercancel', onUp, { passive: true });
+    window.addEventListener('touchstart', disengage, { passive: true });
     window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onResize, { passive: true });
     window.addEventListener('blur', onLeave);
     document.addEventListener('mouseleave', onLeave);
+    document.addEventListener('visibilitychange', onVisibility);
 
     return () => {
       disengage();
       window.removeEventListener('pointermove', onMove);
+      document.removeEventListener('pointerover', onOver);
       window.removeEventListener('pointerdown', onDown);
       window.removeEventListener('pointerup', onUp);
-      window.removeEventListener('touchstart', onTouch);
+      window.removeEventListener('pointercancel', onUp);
+      window.removeEventListener('touchstart', disengage);
       window.removeEventListener('scroll', onScroll);
+      window.removeEventListener('resize', onResize);
       window.removeEventListener('blur', onLeave);
       document.removeEventListener('mouseleave', onLeave);
+      document.removeEventListener('visibilitychange', onVisibility);
     };
   }, [enabled]);
 
   if (!enabled) return null;
 
-  const lensStroke = light ? 'rgba(10, 10, 10, 0.2)' : 'rgba(255, 255, 255, 0.22)';
-  const lensFill = light ? 'rgba(21, 93, 252, 0.055)' : 'rgba(255, 255, 255, 0.055)';
-  const caretColor = light ? '#0a0a0a' : '#ffffff';
+  const caretStroke = light ? '#0a0a0a' : '#ffffff';
+  const caretHalo = light ? '#ffffff' : '#0a0a0a';
 
   return (
     <div className="flw-cursor-root" aria-hidden="true">
-      {/* Subtle click ripple layer */}
-      <div ref={rippleLayerRef} className="flw-cursor-ripples" />
-
-      {/* Magnetic morphing glass lens */}
-      <svg
-        ref={lensRef}
-        className="flw-cursor-lens"
-        width="32"
-        height="32"
-        viewBox="0 0 32 32"
-        style={{ opacity: 0 }}
-      >
-        <rect
-          ref={rectRef}
-          x="2"
-          y="2"
-          width="28"
-          height="28"
-          rx="14"
-          fill={lensFill}
-          stroke={lensStroke}
-          strokeWidth="1"
-        />
-      </svg>
+      {/* Crisp micro-particle hover/click spark layer (auto-sleeps when idle) */}
+      <canvas ref={canvasRef} className="flw-cursor-canvas" />
 
       {/* Crisp macOS I-beam caret for text inputs & code blocks */}
-      <div ref={ibeamRef} className="flw-cursor-ibeam" style={{ opacity: 0 }}>
+      <div ref={ibeamRef} className="flw-cursor-ibeam" data-visible="false">
         <svg width="14" height="24" viewBox="0 0 14 24" fill="none">
           <path
             d="M4 2.5C5.6 2.5 7 3.4 7 4.8V19.2C7 20.6 5.6 21.5 4 21.5M10 2.5C8.4 2.5 7 3.4 7 4.8V19.2C7 20.6 8.4 21.5 10 21.5"
-            stroke={light ? '#ffffff' : '#0a0a0a'}
+            stroke={caretHalo}
             strokeWidth="3.2"
             strokeLinecap="round"
           />
           <path
             d="M4 2.5C5.6 2.5 7 3.4 7 4.8V19.2C7 20.6 5.6 21.5 4 21.5M10 2.5C8.4 2.5 7 3.4 7 4.8V19.2C7 20.6 8.4 21.5 10 21.5"
-            stroke={caretColor}
+            stroke={caretStroke}
             strokeWidth="1.4"
             strokeLinecap="round"
           />
         </svg>
       </div>
 
-      {/* Tactile macOS arrow pointer */}
-      <div ref={arrowRef} className="flw-mac-cursor" style={{ opacity: 0 }}>
-        <svg
-          width="24"
-          height="24"
-          viewBox="0 0 28 28"
-          fill="none"
-          xmlns="http://www.w3.org/2000/svg"
-        >
+      {/* Instant 1:1 macOS arrow with shadow baked cleanly into SVG path */}
+      <div ref={arrowRef} className="flw-mac-cursor" data-visible="false">
+        <svg width="24" height="24" viewBox="0 0 28 28" fill="none">
+          <path
+            d="M6.2 4.6L22.9 15.7L15 17L18.6 24.8L15.2 26.4L11.6 18.6L6.2 23.8V4.6Z"
+            fill="rgba(0,0,0,0.22)"
+          />
           <path
             d="M5.5 3.2L22.2 14.3L14.3 15.6L17.9 23.4L14.5 25L10.9 17.2L5.5 22.4V3.2Z"
             fill="#0a0a0a"
             stroke="#ffffff"
-            strokeWidth="1.95"
+            strokeWidth="1.9"
             strokeLinejoin="round"
           />
         </svg>

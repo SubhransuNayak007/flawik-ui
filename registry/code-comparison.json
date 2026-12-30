@@ -1,0 +1,12 @@
+{
+  "name": "code-comparison",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CodeComparison.jsx",
+      "target": "CodeComparison.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "step-progress-dots",
+  "category": "loaders",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/StepProgressDots.jsx",
+      "target": "StepProgressDots.jsx"
+    }
+  ]
+}

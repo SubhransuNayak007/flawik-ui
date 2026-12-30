@@ -1,0 +1,15 @@
+{
+  "name": "expandable-toolbar",
+  "category": "navbars",
+  "npmDependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ExpandableToolbar.jsx",
+      "target": "ExpandableToolbar.jsx"
+    }
+  ]
+}

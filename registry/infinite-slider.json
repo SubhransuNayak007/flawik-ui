@@ -1,0 +1,14 @@
+{
+  "name": "infinite-slider",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/InfiniteSlider.jsx",
+      "target": "InfiniteSlider.jsx"
+    }
+  ]
+}

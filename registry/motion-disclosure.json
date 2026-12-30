@@ -1,0 +1,15 @@
+{
+  "name": "motion-disclosure",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/MotionDisclosure.jsx",
+      "target": "MotionDisclosure.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "counter-stat-card",
+  "category": "charts",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CounterStatCard.jsx",
+      "target": "CounterStatCard.jsx"
+    }
+  ]
+}

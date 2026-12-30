@@ -1,0 +1,12 @@
+{
+  "name": "line-shadow-text",
+  "category": "text-effects",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LineShadowText.jsx",
+      "target": "LineShadowText.jsx"
+    }
+  ]
+}

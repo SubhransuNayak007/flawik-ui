@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowUpRight } from 'lucide-react';
 
@@ -42,14 +42,20 @@ export default function HeroUiShowcase({ isLight, onToggleTheme }) {
   const [mode, setMode] = useState('all');
   const [statusIdx, setStatusIdx] = useState(0);
   const [copiedCmd, setCopiedCmd] = useState(false);
+  const copyTimerRef = useRef(0);
+
+  useEffect(() => () => {
+    if (copyTimerRef.current) window.clearTimeout(copyTimerRef.current);
+  }, []);
 
   const metric = MODE_COUNTS[mode] || MODE_COUNTS.all;
   const activeStatus = STATUS_CYCLE[statusIdx];
 
   const handleCopyCli = () => {
     navigator.clipboard?.writeText('npx flawik add segmented-control').then(() => {
+      if (copyTimerRef.current) window.clearTimeout(copyTimerRef.current);
       setCopiedCmd(true);
-      window.setTimeout(() => setCopiedCmd(false), 1400);
+      copyTimerRef.current = window.setTimeout(() => setCopiedCmd(false), 1400);
     }).catch(() => {});
   };
 

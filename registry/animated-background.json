@@ -1,0 +1,14 @@
+{
+  "name": "animated-background",
+  "category": "navbars",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimatedBackground.jsx",
+      "target": "AnimatedBackground.jsx"
+    }
+  ]
+}

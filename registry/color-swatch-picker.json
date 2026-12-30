@@ -1,0 +1,14 @@
+{
+  "name": "color-swatch-picker",
+  "category": "toggles",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ColorSwatchPicker.jsx",
+      "target": "ColorSwatchPicker.jsx"
+    }
+  ]
+}

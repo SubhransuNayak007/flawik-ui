@@ -1,0 +1,14 @@
+{
+  "name": "feature-carousel",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/FeatureCarousel.jsx",
+      "target": "FeatureCarousel.jsx"
+    }
+  ]
+}

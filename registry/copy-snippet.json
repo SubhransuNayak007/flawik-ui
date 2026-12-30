@@ -1,0 +1,14 @@
+{
+  "name": "copy-snippet",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CopySnippet.jsx",
+      "target": "CopySnippet.jsx"
+    }
+  ]
+}

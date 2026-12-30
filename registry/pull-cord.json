@@ -1,0 +1,14 @@
+{
+  "name": "pull-cord",
+  "category": "toggles",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/PullCord.jsx",
+      "target": "PullCord.jsx"
+    }
+  ]
+}

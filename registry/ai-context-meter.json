@@ -1,0 +1,12 @@
+{
+  "name": "ai-context-meter",
+  "category": "ai-ui",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AiContextMeter.jsx",
+      "target": "AiContextMeter.jsx"
+    }
+  ]
+}

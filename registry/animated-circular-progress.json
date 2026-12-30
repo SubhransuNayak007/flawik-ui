@@ -1,0 +1,14 @@
+{
+  "name": "animated-circular-progress",
+  "category": "charts",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimatedCircularProgress.jsx",
+      "target": "AnimatedCircularProgress.jsx"
+    }
+  ]
+}

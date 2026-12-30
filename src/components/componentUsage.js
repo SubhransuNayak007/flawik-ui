@@ -972,6 +972,192 @@ export default () => <TextShimmerWave>Indexing...</TextShimmerWave>;`,
 export default () => <TiltPanel className="p-6 rounded-2xl border">Tilt card</TiltPanel>;`,
   'expandable-toolbar': `import ExpandableToolbar from "@/components/ui/ExpandableToolbar";
 export default () => <ExpandableToolbar />;`,
+  'dot-pattern': `import DotPattern from "@/components/ui/DotPattern";
+export default () => <div className="relative h-40"><DotPattern className="absolute inset-0" /></div>;`,
+  'grid-pattern': `import GridPattern from "@/components/ui/GridPattern";
+export default () => <div className="relative h-40"><GridPattern className="absolute inset-0" /></div>;`,
+  'animated-grid-pattern': `import AnimatedGridPattern from "@/components/ui/AnimatedGridPattern";
+export default () => <div className="relative h-40"><AnimatedGridPattern className="absolute inset-0" /></div>;`,
+  'hexagon-pattern': `import HexagonPattern from "@/components/ui/HexagonPattern";
+export default () => <div className="relative h-40"><HexagonPattern className="absolute inset-0" /></div>;`,
+  'striped-pattern': `import StripedPattern from "@/components/ui/StripedPattern";
+export default () => <div className="relative h-40"><StripedPattern className="absolute inset-0" /></div>;`,
+  'interactive-grid-pattern': `import InteractiveGridPattern from "@/components/ui/InteractiveGridPattern";
+export default () => <div className="h-40"><InteractiveGridPattern /></div>;`,
+  'light-rays': `import LightRays from "@/components/ui/LightRays";
+export default () => <div className="relative h-40 overflow-hidden"><LightRays /></div>;`,
+  'warp-background': `import WarpBackground from "@/components/ui/WarpBackground";
+export default () => <WarpBackground className="p-10">Content</WarpBackground>;`,
+  'noise-texture': `import NoiseTexture from "@/components/ui/NoiseTexture";
+export default () => <div className="relative h-40"><NoiseTexture className="absolute inset-0" /></div>;`,
+  'hyper-text': `import HyperText from "@/components/ui/HyperText";
+export default () => <HyperText text="FLAWIK LAB" />;`,
+  'sparkles-text': `import SparklesText from "@/components/ui/SparklesText";
+export default () => <SparklesText>Flawik UI</SparklesText>;`,
+  'line-shadow-text': `import LineShadowText from "@/components/ui/LineShadowText";
+export default () => <LineShadowText className="text-5xl">Miso</LineShadowText>;`,
+  'highlighter-text': `import HighlighterText from "@/components/ui/HighlighterText";
+export default () => <p>A <HighlighterText>warm sill</HighlighterText></p>;`,
+  'animated-shiny-text': `import AnimatedShinyText from "@/components/ui/AnimatedShinyText";
+export default () => <AnimatedShinyText>New release</AnimatedShinyText>;`,
+  'morphing-text': `import MorphingText from "@/components/ui/MorphingText";
+export default () => <MorphingText words={["Calm", "Crisp", "Tactile"]} />;`,
+  'text-3d-flip': `import Text3dFlip from "@/components/ui/Text3dFlip";
+export default () => <Text3dFlip front="Sleep" back="Sprint" />;`,
+  'dia-text-reveal': `import DiaTextReveal from "@/components/ui/DiaTextReveal";
+export default () => <DiaTextReveal text="Quiet speed" />;`,
+  'scroll-velocity': `import ScrollVelocity from "@/components/ui/ScrollVelocity";
+export default () => <ScrollVelocity rowA="FLAWIK UI" rowB="MONOCHROME" />;`,
+  'android-mockup': `import AndroidMockup from "@/components/ui/AndroidMockup";
+export default () => <AndroidMockup><div className="p-4">App</div></AndroidMockup>;`,
+  'iphone-mockup': `import IphoneMockup from "@/components/ui/IphoneMockup";
+export default () => <IphoneMockup><div className="p-4">App</div></IphoneMockup>;`,
+  'safari-mockup': `import SafariMockup from "@/components/ui/SafariMockup";
+export default () => <SafariMockup url="flawik.ui">Page</SafariMockup>;`,
+  'terminal-window': `import TerminalWindow from "@/components/ui/TerminalWindow";
+export default () => <TerminalWindow lines={[{ text: "$ npm run build" }]} />;`,
+  'code-comparison': `import CodeComparison from "@/components/ui/CodeComparison";
+export default () => <CodeComparison beforeCode="a" afterCode="b" />;`,
+  'animated-circular-progress': `import AnimatedCircularProgress from "@/components/ui/AnimatedCircularProgress";
+export default () => <AnimatedCircularProgress value={72} />;`,
+  'glare-hover': `import GlareHover from "@/components/ui/GlareHover";
+export default () => <GlareHover className="p-6">Hover me</GlareHover>;`,
+  'ripple-button': `import RippleButton from "@/components/ui/RippleButton";
+export default () => <RippleButton>Click</RippleButton>;`,
+  'shiny-button': `import ShinyButton from "@/components/ui/ShinyButton";
+export default () => <ShinyButton>Action</ShinyButton>;`,
+  'lens-zoom': `import LensZoom from "@/components/ui/LensZoom";
+export default () => <LensZoom><div className="p-6">Inspect</div></LensZoom>;`,
+  'expandable-card': `import ExpandableCard from "@/components/ui/ExpandableCard";
+export default () => <ExpandableCard title="Miso" subtitle="Tabby" details="Details." />;`,
+  'feature-carousel': `import FeatureCarousel from "@/components/ui/FeatureCarousel";
+export default () => <FeatureCarousel steps={[{ id: "1", label: "01", title: "Step", body: "Copy." }]} />;`,
+  'feature-voting': `import FeatureVoting from "@/components/ui/FeatureVoting";
+export default () => <FeatureVoting initialItems={[{ id: "1", title: "Perch", desc: "Warm", votes: 12, voted: false }]} />;`,
+  'family-drawer': `import FamilyDrawer from "@/components/ui/FamilyDrawer";
+export default () => <FamilyDrawer />;`,
+  'floating-panel': `import FloatingPanel from "@/components/ui/FloatingPanel";
+export default () => <FloatingPanel />;`,
+  'shift-card': `import ShiftCard from "@/components/ui/ShiftCard";
+export default () => <ShiftCard />;`,
+  'metal-button': `import MetalButton from "@/components/ui/MetalButton";
+export default () => <MetalButton>Press</MetalButton>;`,
+  'pull-cord': `import PullCord from "@/components/ui/PullCord";
+export default () => <PullCord />;`,
+  'now-playing': `import NowPlaying from "@/components/ui/NowPlaying";
+export default () => <NowPlaying />;`,
+  'split-flap-text': `import SplitFlapText from "@/components/ui/SplitFlapText";
+export default () => <SplitFlapText text="FLAWIK" />;`,
+  'wheel-picker': `import WheelPicker from "@/components/ui/WheelPicker";
+export default () => <WheelPicker />;`,
+  'notification-stack': `import NotificationStack from "@/components/ui/NotificationStack";
+export default () => <NotificationStack />;`,
+  'amount-pad': `import AmountPad from "@/components/ui/AmountPad";
+export default () => <AmountPad />;`,
+  'status-island': `import StatusIsland from "@/components/ui/StatusIsland";
+export default () => <StatusIsland />;`,
+  'avatar-stack': `import AvatarStack from "@/components/ui/AvatarStack";
+export default () => <AvatarStack />;`,
+  'top-banner': `import TopBanner from "@/components/ui/TopBanner";
+export default () => <TopBanner />;`,
+  'color-swatch-picker': `import ColorSwatchPicker from "@/components/ui/ColorSwatchPicker";
+export default () => <ColorSwatchPicker />;`,
+  'filter-combobox': `import FilterCombobox from "@/components/ui/FilterCombobox";
+export default () => <FilterCombobox />;`,
+  'member-card': `import MemberCard from "@/components/ui/MemberCard";
+export default () => <MemberCard />;`,
+  'gantt-strip': `import GanttStrip from "@/components/ui/GanttStrip";
+export default () => <GanttStrip />;`,
+  'copy-snippet': `import CopySnippet from "@/components/ui/CopySnippet";
+export default () => <CopySnippet command="npm run registry" />;`,
+  'wave-reveal': `import WaveReveal from "@/components/ui/WaveReveal";
+export default () => <WaveReveal text="Quiet Paws" />;`,
+  'counter-stat-card': `import CounterStatCard from "@/components/ui/CounterStatCard";
+export default () => <CounterStatCard />;`,
+  'ai-context-meter': `import AiContextMeter from "@/components/ui/AiContextMeter";
+export default () => <AiContextMeter />;`,
+  'ai-reasoning-drawer': `import AiReasoningDrawer from "@/components/ui/AiReasoningDrawer";
+export default () => <AiReasoningDrawer />;`,
+  'pulse-beacon': `import PulseBeacon from "@/components/ui/PulseBeacon";
+export default () => <PulseBeacon />;`,
+  'step-progress-dots': `import StepProgressDots from "@/components/ui/StepProgressDots";
+export default () => <StepProgressDots />;`,
+  'kbd-shortcut-bar': `import KbdShortcutBar from "@/components/ui/KbdShortcutBar";
+export default () => <KbdShortcutBar />;`,
+  'toast-queue': `import ToastQueue from "@/components/ui/ToastQueue";
+export default () => <ToastQueue />;`,
+  'docs-code-tabs': `import DocsCodeTabs from "@/components/ui/DocsCodeTabs";
+export default () => <DocsCodeTabs />;`,
+  'docs-api-endpoint': `import DocsApiEndpoint from "@/components/ui/DocsApiEndpoint";
+export default () => <DocsApiEndpoint />;`,
+  'spotlight-faq': `import SpotlightFaq from "@/components/ui/SpotlightFaq";
+export default () => <SpotlightFaq />;`,
+  'waitlist-bar': `import WaitlistBar from "@/components/ui/WaitlistBar";
+export default () => <WaitlistBar />;`,
+  'kibo-announcement': `import KiboAnnouncement from "@/components/ui/KiboAnnouncement";
+export default () => <KiboAnnouncement />;`,
+  'kibo-comparison': `import KiboComparison from "@/components/ui/KiboComparison";
+export default () => <KiboComparison />;`,
+  'kibo-cursor': `import KiboCursor from "@/components/ui/KiboCursor";
+export default () => <KiboCursor />;`,
+  'kibo-deck': `import KiboDeck from "@/components/ui/KiboDeck";
+export default () => <KiboDeck />;`,
+  'kibo-dialog-stack': `import KiboDialogStack from "@/components/ui/KiboDialogStack";
+export default () => <KiboDialogStack />;`,
+  'kibo-glimpse': `import KiboGlimpse from "@/components/ui/KiboGlimpse";
+export default () => <KiboGlimpse />;`,
+  'kibo-pill': `import KiboPill from "@/components/ui/KiboPill";
+export default () => <KiboPill />;`,
+  'kibo-rating': `import KiboRating from "@/components/ui/KiboRating";
+export default () => <KiboRating />;`,
+  'kibo-relative-time': `import KiboRelativeTime from "@/components/ui/KiboRelativeTime";
+export default () => <KiboRelativeTime />;`,
+  'kibo-sandbox': `import KiboSandbox from "@/components/ui/KiboSandbox";
+export default () => <KiboSandbox />;`,
+  'kibo-spinner': `import KiboSpinner from "@/components/ui/KiboSpinner";
+export default () => <KiboSpinner />;`,
+  'kibo-status': `import KiboStatus from "@/components/ui/KiboStatus";
+export default () => <KiboStatus />;`,
+  'kibo-stories': `import KiboStories from "@/components/ui/KiboStories";
+export default () => <KiboStories />;`,
+  'kibo-theme-switcher': `import KiboThemeSwitcher from "@/components/ui/KiboThemeSwitcher";
+export default () => <KiboThemeSwitcher />;`,
+  'kibo-ticker': `import KiboTicker from "@/components/ui/KiboTicker";
+export default () => <KiboTicker />;`,
+  'kibo-marquee': `import KiboMarquee from "@/components/ui/KiboMarquee";
+export default () => <KiboMarquee />;`,
+  'kokonut-action-search': `import KokonutActionSearch from "@/components/ui/KokonutActionSearch";
+export default () => <KokonutActionSearch />;`,
+  'kokonut-ai-diff-review': `import KokonutAiDiffReview from "@/components/ui/KokonutAiDiffReview";
+export default () => <KokonutAiDiffReview />;`,
+  'kokonut-ai-plan': `import KokonutAiPlan from "@/components/ui/KokonutAiPlan";
+export default () => <KokonutAiPlan />;`,
+  'kokonut-ai-tool-calls': `import KokonutAiToolCalls from "@/components/ui/KokonutAiToolCalls";
+export default () => <KokonutAiToolCalls />;`,
+  'kokonut-ai-suggestions': `import KokonutAiSuggestions from "@/components/ui/KokonutAiSuggestions";
+export default () => <KokonutAiSuggestions />;`,
+  'kokonut-ai-model-selector': `import KokonutAiModelSelector from "@/components/ui/KokonutAiModelSelector";
+export default () => <KokonutAiModelSelector />;`,
+  'kokonut-ai-memory': `import KokonutAiMemory from "@/components/ui/KokonutAiMemory";
+export default () => <KokonutAiMemory />;`,
+  'kokonut-ai-test-results': `import KokonutAiTestResults from "@/components/ui/KokonutAiTestResults";
+export default () => <KokonutAiTestResults />;`,
+  'kokonut-ai-checkpoint': `import KokonutAiCheckpoint from "@/components/ui/KokonutAiCheckpoint";
+export default () => <KokonutAiCheckpoint />;`,
+  'kokonut-save-status': `import KokonutSaveStatus from "@/components/ui/KokonutSaveStatus";
+export default () => <KokonutSaveStatus />;`,
+  'kokonut-tip-selector': `import KokonutTipSelector from "@/components/ui/KokonutTipSelector";
+export default () => <KokonutTipSelector />;`,
+  'kokonut-profile-menu': `import KokonutProfileMenu from "@/components/ui/KokonutProfileMenu";
+export default () => <KokonutProfileMenu />;`,
+  'kokonut-glitch-text': `import KokonutGlitchText from "@/components/ui/KokonutGlitchText";
+export default () => <KokonutGlitchText />;`,
+  'kokonut-slot-picker': `import KokonutSlotPicker from "@/components/ui/KokonutSlotPicker";
+export default () => <KokonutSlotPicker />;`,
+  'kokonut-focal-point': `import KokonutFocalPoint from "@/components/ui/KokonutFocalPoint";
+export default () => <KokonutFocalPoint />;`,
+  'kokonut-photo-straighten': `import KokonutPhotoStraighten from "@/components/ui/KokonutPhotoStraighten";
+export default () => <KokonutPhotoStraighten />;`,
 };
 
 export function getComponentUsage(slug) {

@@ -1,0 +1,12 @@
+{
+  "name": "striped-pattern",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/StripedPattern.jsx",
+      "target": "StripedPattern.jsx"
+    }
+  ]
+}

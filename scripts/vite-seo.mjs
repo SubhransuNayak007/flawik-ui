@@ -37,6 +37,7 @@ import {
   homeMeta,
   iconsMeta,
   missingMeta,
+  stylesMeta,
 } from '../src/lib/pageMeta.js';
 
 const LICENSE_URL = 'https://opensource.org/licenses/MIT';
@@ -84,6 +85,13 @@ function readElementsManifest(root) {
     totalElements: Number(data.totalElements || 0),
     categories: Array.isArray(data.categories) ? data.categories : [],
   };
+}
+
+function readStylesManifest(root) {
+  const file = path.join(root, 'public/styles-data/manifest.json');
+  if (!fs.existsSync(file)) return { totalBrands: 0 };
+  const data = JSON.parse(fs.readFileSync(file, 'utf8'));
+  return { totalBrands: Number(data.totalBrands || 0) };
 }
 
 function readIconsManifest(root) {
@@ -518,6 +526,34 @@ function buildPages(root, reg, elements, icons, faq, dates) {
       };
     });
 
+  const stylesCount = readStylesManifest(root).totalBrands || 409;
+  const stylesPage = {
+    ...stylesMeta(null, null, stylesCount),
+    file: 'styles.html',
+    entry: 'src/pages/StylesPage.jsx',
+    demo: 'src/pages/StylesPage.jsx',
+    image: homeImg.url,
+    imageUnique: false,
+    imageAlt: homeImg.alt,
+    markdown: '/llms.txt',
+    ld: graph(crumbs(['Flawik', '/'], ['Styles', '/styles']), {
+      '@type': 'CollectionPage',
+      name: `Flawik Design Styles (${stylesCount} DESIGN.md systems)`,
+      description: stylesMeta(null, null, stylesCount).description,
+      url: abs('/styles'),
+      isPartOf: { '@id': WEBSITE['@id'] },
+    }),
+    content: [
+      `<nav aria-label="Breadcrumb"><a href="/">Flawik</a> / Styles</nav>`,
+      `<main>`,
+      `<h1>Design Styles &amp; DESIGN.md Library (${stylesCount})</h1>`,
+      paragraphs(`Explore ${stylesCount} measured design systems with live previews, color tokens, typography scales, CSS variables, and downloadable DESIGN.md files.`),
+      `<p>Return to <a href="/components">UI Elements</a>, <a href="/icons">Icons</a>, or <a href="/components/documentation">Documentation</a>.</p>`,
+      `</main>`,
+      `<footer>${siteFooterNav}</footer>`,
+    ].join(''),
+  };
+
   const attributions = {
     ...attributionsMeta(),
     file: 'attributions.html',
@@ -562,7 +598,7 @@ function buildPages(root, reg, elements, icons, faq, dates) {
       '<main><h1>This cat wandered off</h1><p>There is no page at this address. Browse <a href="/components">UI Elements</a>, explore <a href="/icons">Icons</a>, or return <a href="/">home</a>.</p></main>',
   };
 
-  return [home, gallery, docs, ...components, iconsIndex, animatedIcons, ...iconSetPages, attributions, missing];
+  return [home, gallery, docs, ...components, iconsIndex, animatedIcons, ...iconSetPages, stylesPage, attributions, missing];
 }
 
 function fill(html, page) {

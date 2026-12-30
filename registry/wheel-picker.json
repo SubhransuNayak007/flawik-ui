@@ -1,0 +1,14 @@
+{
+  "name": "wheel-picker",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/WheelPicker.jsx",
+      "target": "WheelPicker.jsx"
+    }
+  ]
+}

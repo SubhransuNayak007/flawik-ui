@@ -1,0 +1,14 @@
+{
+  "name": "scroll-progress-bar",
+  "category": "navbars",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ScrollProgressBar.jsx",
+      "target": "ScrollProgressBar.jsx"
+    }
+  ]
+}

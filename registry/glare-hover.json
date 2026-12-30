@@ -1,0 +1,12 @@
+{
+  "name": "glare-hover",
+  "category": "cards",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/GlareHover.jsx",
+      "target": "GlareHover.jsx"
+    }
+  ]
+}

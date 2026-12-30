@@ -1,0 +1,14 @@
+{
+  "name": "feature-voting",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/FeatureVoting.jsx",
+      "target": "FeatureVoting.jsx"
+    }
+  ]
+}

@@ -156,11 +156,17 @@ const AGENT_DEMOS = [
 
 function CopyButton({ text, label = 'Copy code' }) {
   const [copied, setCopied] = useState(false);
+  const timerRef = useRef(0);
+
+  useEffect(() => () => {
+    if (timerRef.current) window.clearTimeout(timerRef.current);
+  }, []);
 
   const onCopy = () => {
     navigator.clipboard?.writeText(text).then(() => {
+      if (timerRef.current) window.clearTimeout(timerRef.current);
       setCopied(true);
-      window.setTimeout(() => setCopied(false), 1400);
+      timerRef.current = window.setTimeout(() => setCopied(false), 1400);
     }).catch(() => {});
   };
 

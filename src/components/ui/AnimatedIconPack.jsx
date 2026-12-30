@@ -1,215 +1,173 @@
-import React, { useState } from 'react';
+import React, { useMemo, useState } from 'react';
 import { motion, useReducedMotion } from 'framer-motion';
+import {
+  Bell, Heart, RefreshCw, Send, Bookmark, Search, Sparkles, Trash2, Copy, Check,
+  Plus, Download, Upload, Edit3, Lock, Unlock, Star, ThumbsUp, Share2, Pin,
+  Play, Pause, Volume2, VolumeX, Mic, Camera, Music, Radio, Headphones, SkipForward,
+  ArrowRight, ArrowUp, ChevronDown, Compass, Home, Menu, ExternalLink, MapPin, Navigation, Globe,
+  AlertCircle, ShieldCheck, Zap, Flame, Sun, Moon, Wifi, BatteryCharging,
+} from 'lucide-react';
 
 /**
- * AnimatedIconPack — interactive collection of animated Lucide-style React
- * icons powered by Framer Motion, triggering crisp micro-animations on hover
- * or click. Adapted from pqoqubbw/icons (MIT) and Avijit07x/animateicons (MIT).
+ * AnimatedIconPack — 48 interactive animated Lucide React icons with category
+ * tabs and Hover/Click trigger toggle. Inspired by pqoqubbw/icons (MIT) and
+ * Avijit07x/animateicons (MIT).
  */
+const CATS = ['All', 'Actions', 'Media', 'Navigation', 'Status'];
+
+const WOBBLE = { rest: { rotate: 0 }, active: { rotate: [0, -14, 14, -8, 6, 0] } };
+const BOUNCE = { rest: { scale: 1 }, active: { scale: [1, 1.24, 0.94, 1.1, 1] } };
+const SPIN = { rest: { rotate: 0 }, active: { rotate: 360 } };
+const NUDGE_R = { rest: { x: 0 }, active: { x: [0, 4, -1, 0] } };
+const NUDGE_U = { rest: { y: 0 }, active: { y: [0, -4, 1, 0] } };
+const NUDGE_D = { rest: { y: 0 }, active: { y: [0, 4, -1, 0] } };
+const POP_TILT = { rest: { rotate: 0, scale: 1 }, active: { rotate: [0, 12, -10, 0], scale: [1, 1.18, 1] } };
+const LIFT = { rest: { y: 0, scale: 1 }, active: { y: [0, -3, 0], scale: [1, 1.12, 1] } };
+
 const ICONS = [
-  {
-    id: 'bell',
-    label: 'Bell',
-    variants: { rest: { rotate: 0 }, active: { rotate: [0, -14, 14, -9, 7, 0] } },
-    origin: '12px 3px',
-    paths: (
-      <>
-        <path d="M10.268 21a2 2 0 0 0 3.464 0" />
-        <path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326" />
-      </>
-    ),
-  },
-  {
-    id: 'heart',
-    label: 'Heart',
-    variants: { rest: { scale: 1 }, active: { scale: [1, 1.24, 0.96, 1.12, 1] } },
-    origin: '12px 12px',
-    paths: (
-      <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
-    ),
-  },
-  {
-    id: 'refresh',
-    label: 'Refresh',
-    variants: { rest: { rotate: 0 }, active: { rotate: 360 } },
-    origin: '12px 12px',
-    paths: (
-      <>
-        <path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
-        <path d="M3 3v5h5" />
-        <path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16" />
-        <path d="M16 16h5v5" />
-      </>
-    ),
-  },
-  {
-    id: 'send',
-    label: 'Send',
-    variants: { rest: { x: 0, y: 0 }, active: { x: [0, 3, -1, 0], y: [0, -3, 1, 0] } },
-    origin: '12px 12px',
-    paths: (
-      <>
-        <path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z" />
-        <path d="m21.854 2.147-10.94 10.939" />
-      </>
-    ),
-  },
-  {
-    id: 'bookmark',
-    label: 'Bookmark',
-    variants: { rest: { scaleY: 1 }, active: { scaleY: [1, 1.2, 0.92, 1] } },
-    origin: '12px 4px',
-    paths: <path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z" />,
-  },
-  {
-    id: 'search',
-    label: 'Search',
-    variants: { rest: { x: 0, y: 0 }, active: { x: [0, -2, 2, 0], y: [0, -2, 0, 0] } },
-    origin: '12px 12px',
-    paths: (
-      <>
-        <circle cx="11" cy="11" r="8" />
-        <path d="m21 21-4.3-4.3" />
-      </>
-    ),
-  },
-  {
-    id: 'sparkles',
-    label: 'Sparkles',
-    variants: { rest: { rotate: 0, scale: 1 }, active: { rotate: [0, 12, -12, 0], scale: [1, 1.18, 1] } },
-    origin: '12px 12px',
-    paths: (
-      <>
-        <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" />
-        <path d="M20 3v4" />
-        <path d="M22 5h-4" />
-      </>
-    ),
-  },
-  {
-    id: 'trash',
-    label: 'Trash',
-    variants: { rest: { rotate: 0 }, active: { rotate: [0, -8, 8, -4, 0] } },
-    origin: '12px 18px',
-    paths: (
-      <>
-        <path d="M3 6h18" />
-        <path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6" />
-        <path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2" />
-      </>
-    ),
-  },
-  {
-    id: 'copy',
-    label: 'Copy',
-    variants: { rest: { x: 0, y: 0 }, active: { x: [0, 2, 0], y: [0, -2, 0] } },
-    origin: '12px 12px',
-    paths: (
-      <>
-        <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
-        <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
-      </>
-    ),
-  },
-  {
-    id: 'volume',
-    label: 'Volume',
-    variants: { rest: { scale: 1 }, active: { scale: [1, 1.16, 0.94, 1.08, 1] } },
-    origin: '12px 12px',
-    paths: (
-      <>
-        <path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z" />
-        <path d="M16 9a5 5 0 0 1 0 6" />
-        <path d="M19.364 18.364a9 9 0 0 0 0-12.728" />
-      </>
-    ),
-  },
-  {
-    id: 'sun',
-    label: 'Sun',
-    variants: { rest: { rotate: 0 }, active: { rotate: 180 } },
-    origin: '12px 12px',
-    paths: (
-      <>
-        <circle cx="12" cy="12" r="4" />
-        <path d="M12 2v2" />
-        <path d="M12 20v2" />
-        <path d="m4.93 4.93 1.41 1.41" />
-        <path d="m17.66 17.66 1.41 1.41" />
-        <path d="M2 12h2" />
-        <path d="M20 12h2" />
-        <path d="m6.34 17.66-1.41 1.41" />
-        <path d="m19.07 4.93-1.41 1.41" />
-      </>
-    ),
-  },
-  {
-    id: 'check',
-    label: 'Check',
-    variants: { rest: { scale: 1 }, active: { scale: [1, 0.85, 1.2, 1] } },
-    origin: '12px 12px',
-    paths: (
-      <>
-        <circle cx="12" cy="12" r="10" />
-        <path d="m9 12 2 2 4-4" />
-      </>
-    ),
-  },
+  // Actions (16)
+  { id: 'bell', label: 'Bell', cat: 'Actions', Icon: Bell, variants: WOBBLE },
+  { id: 'heart', label: 'Heart', cat: 'Actions', Icon: Heart, variants: BOUNCE },
+  { id: 'refresh', label: 'Refresh', cat: 'Actions', Icon: RefreshCw, variants: SPIN },
+  { id: 'send', label: 'Send', cat: 'Actions', Icon: Send, variants: NUDGE_R },
+  { id: 'bookmark', label: 'Bookmark', cat: 'Actions', Icon: Bookmark, variants: LIFT },
+  { id: 'search', label: 'Search', cat: 'Actions', Icon: Search, variants: POP_TILT },
+  { id: 'sparkles', label: 'Sparkles', cat: 'Actions', Icon: Sparkles, variants: POP_TILT },
+  { id: 'trash', label: 'Trash', cat: 'Actions', Icon: Trash2, variants: WOBBLE },
+  { id: 'copy', label: 'Copy', cat: 'Actions', Icon: Copy, variants: LIFT },
+  { id: 'check', label: 'Check', cat: 'Actions', Icon: Check, variants: BOUNCE },
+  { id: 'plus', label: 'Plus', cat: 'Actions', Icon: Plus, variants: SPIN },
+  { id: 'download', label: 'Download', cat: 'Actions', Icon: Download, variants: NUDGE_D },
+  { id: 'upload', label: 'Upload', cat: 'Actions', Icon: Upload, variants: NUDGE_U },
+  { id: 'edit', label: 'Edit', cat: 'Actions', Icon: Edit3, variants: WOBBLE },
+  { id: 'lock', label: 'Lock', cat: 'Actions', Icon: Lock, variants: WOBBLE },
+  { id: 'unlock', label: 'Unlock', cat: 'Actions', Icon: Unlock, variants: LIFT },
+  // Media (10)
+  { id: 'play', label: 'Play', cat: 'Media', Icon: Play, variants: NUDGE_R },
+  { id: 'pause', label: 'Pause', cat: 'Media', Icon: Pause, variants: BOUNCE },
+  { id: 'volume', label: 'Volume', cat: 'Media', Icon: Volume2, variants: BOUNCE },
+  { id: 'mute', label: 'Mute', cat: 'Media', Icon: VolumeX, variants: WOBBLE },
+  { id: 'mic', label: 'Mic', cat: 'Media', Icon: Mic, variants: LIFT },
+  { id: 'camera', label: 'Camera', cat: 'Media', Icon: Camera, variants: BOUNCE },
+  { id: 'music', label: 'Music', cat: 'Media', Icon: Music, variants: WOBBLE },
+  { id: 'radio', label: 'Radio', cat: 'Media', Icon: Radio, variants: POP_TILT },
+  { id: 'headphones', label: 'Audio', cat: 'Media', Icon: Headphones, variants: LIFT },
+  { id: 'skip', label: 'Skip', cat: 'Media', Icon: SkipForward, variants: NUDGE_R },
+  // Navigation (10)
+  { id: 'right', label: 'Next', cat: 'Navigation', Icon: ArrowRight, variants: NUDGE_R },
+  { id: 'up', label: 'Top', cat: 'Navigation', Icon: ArrowUp, variants: NUDGE_U },
+  { id: 'chevron', label: 'Expand', cat: 'Navigation', Icon: ChevronDown, variants: NUDGE_D },
+  { id: 'compass', label: 'Compass', cat: 'Navigation', Icon: Compass, variants: SPIN },
+  { id: 'home', label: 'Home', cat: 'Navigation', Icon: Home, variants: LIFT },
+  { id: 'menu', label: 'Menu', cat: 'Navigation', Icon: Menu, variants: BOUNCE },
+  { id: 'external', label: 'Open', cat: 'Navigation', Icon: ExternalLink, variants: NUDGE_U },
+  { id: 'pin', label: 'Map Pin', cat: 'Navigation', Icon: MapPin, variants: NUDGE_D },
+  { id: 'nav', label: 'Route', cat: 'Navigation', Icon: Navigation, variants: POP_TILT },
+  { id: 'globe', label: 'Globe', cat: 'Navigation', Icon: Globe, variants: SPIN },
+  // Status (12)
+  { id: 'star', label: 'Star', cat: 'Status', Icon: Star, variants: POP_TILT },
+  { id: 'like', label: 'Like', cat: 'Status', Icon: ThumbsUp, variants: LIFT },
+  { id: 'share', label: 'Share', cat: 'Status', Icon: Share2, variants: NUDGE_R },
+  { id: 'thumbtack', label: 'Pin', cat: 'Status', Icon: Pin, variants: WOBBLE },
+  { id: 'alert', label: 'Alert', cat: 'Status', Icon: AlertCircle, variants: WOBBLE },
+  { id: 'shield', label: 'Verified', cat: 'Status', Icon: ShieldCheck, variants: BOUNCE },
+  { id: 'zap', label: 'Bolt', cat: 'Status', Icon: Zap, variants: POP_TILT },
+  { id: 'flame', label: 'Hot', cat: 'Status', Icon: Flame, variants: LIFT },
+  { id: 'sun', label: 'Light', cat: 'Status', Icon: Sun, variants: SPIN },
+  { id: 'moon', label: 'Dark', cat: 'Status', Icon: Moon, variants: WOBBLE },
+  { id: 'wifi', label: 'Signal', cat: 'Status', Icon: Wifi, variants: BOUNCE },
+  { id: 'battery', label: 'Charge', cat: 'Status', Icon: BatteryCharging, variants: LIFT },
 ];
 
 export default function AnimatedIconPack({ className = '' }) {
   const reduceMotion = useReducedMotion();
+  const [cat, setCat] = useState('All');
+  const [mode, setMode] = useState('hover');
   const [activeId, setActiveId] = useState(null);
-  const [pinned, setPinned] = useState(null);
+
+  const visible = useMemo(
+    () => (cat === 'All' ? ICONS : ICONS.filter((item) => item.cat === cat)),
+    [cat]
+  );
+
+  const triggerClick = (id) => {
+    setActiveId(id);
+    if (mode === 'click') {
+      window.setTimeout(() => setActiveId((cur) => (cur === id ? null : cur)), 600);
+    }
+  };
 
   return (
-    <div className={`grid grid-cols-3 gap-3 sm:grid-cols-4 ${className}`}>
-      {ICONS.map((icon) => {
-        const isActive = activeId === icon.id;
-        const isPinned = pinned === icon.id;
-        return (
-          <button
-            key={icon.id}
-            type="button"
-            onMouseEnter={() => setActiveId(icon.id)}
-            onMouseLeave={() => setActiveId((prev) => (prev === icon.id ? null : prev))}
-            onFocus={() => setActiveId(icon.id)}
-            onBlur={() => setActiveId((prev) => (prev === icon.id ? null : prev))}
-            onClick={() => {
-              setPinned(icon.id);
-              setActiveId(null);
-              requestAnimationFrame(() => setActiveId(icon.id));
-            }}
-            aria-label={icon.label}
-            aria-pressed={isPinned}
-            className={`group flex h-24 cursor-pointer flex-col items-center justify-center gap-2 rounded-[20px] border transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--component-accent,#007aff)] ${
-              isPinned
-                ? 'border-[var(--component-accent,#007aff)] bg-[var(--elevated)] text-[var(--component-accent,#007aff)]'
-                : 'border-[var(--border)] bg-[var(--surface)] text-[var(--text-primary)] hover:border-[var(--border-strong)]'
-            }`}
-          >
-            <motion.svg
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="1.8"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              className="h-6 w-6"
-              variants={icon.variants}
-              initial="rest"
-              animate={!reduceMotion && isActive ? 'active' : 'rest'}
-              transition={reduceMotion ? { duration: 0 } : { duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
-              style={{ transformOrigin: icon.origin }}
+    <div className={`w-full rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-4 ${className}`}>
+      <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+        <div className="flex flex-wrap gap-1">
+          {CATS.map((c) => (
+            <button
+              key={c}
+              type="button"
+              aria-pressed={cat === c}
+              onClick={() => setCat(c)}
+              className={`rounded-lg px-2.5 py-1 text-[11px] font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-[var(--component-accent)] ${
+                cat === c
+                  ? 'bg-[var(--component-accent-fill)] text-white'
+                  : 'bg-[var(--sunken)] text-[var(--text-secondary)] hover:text-[var(--text-primary)]'
+              }`}
             >
-              {icon.paths}
-            </motion.svg>
-            <span className="text-[11.5px] font-medium text-[var(--text-secondary)]">
-              {icon.label}
-            </span>
-          </button>
-        );
-      })}
+              {c}
+            </button>
+          ))}
+        </div>
+        <div className="flex items-center gap-1 rounded-lg bg-[var(--sunken)] p-0.5">
+          {['hover', 'click'].map((m) => (
+            <button
+              key={m}
+              type="button"
+              aria-pressed={mode === m}
+              onClick={() => setMode(m)}
+              className={`rounded-md px-2 py-0.5 text-[11px] font-semibold capitalize focus-visible:outline-2 focus-visible:outline-[var(--component-accent)] ${
+                mode === m ? 'bg-[var(--surface)] text-[var(--text-primary)] shadow-xs' : 'text-[var(--text-secondary)]'
+              }`}
+            >
+              {m}
+            </button>
+          ))}
+        </div>
+      </div>
+
+      <div className="grid max-h-[260px] grid-cols-6 gap-2 overflow-y-auto pr-1 sm:grid-cols-8">
+        {visible.map(({ id, label, Icon, variants }) => {
+          const isAct = activeId === id;
+          return (
+            <button
+              key={id}
+              type="button"
+              aria-label={label}
+              title={label}
+              onMouseEnter={() => mode === 'hover' && setActiveId(id)}
+              onMouseLeave={() => mode === 'hover' && setActiveId(null)}
+              onClick={() => triggerClick(id)}
+              className={`flex h-11 items-center justify-center rounded-xl border transition-colors focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-[var(--component-accent)] ${
+                isAct
+                  ? 'border-[var(--component-accent)] bg-[var(--component-accent)]/10 text-[var(--component-accent)]'
+                  : 'border-[var(--border)] bg-[var(--sunken)] text-[var(--text-primary)] hover:border-[var(--border-strong)]'
+              }`}
+            >
+              <motion.span
+                variants={variants}
+                initial="rest"
+                animate={reduceMotion ? 'rest' : isAct ? 'active' : 'rest'}
+                transition={{ duration: 0.48, ease: [0.22, 1, 0.36, 1] }}
+                className="inline-flex"
+              >
+                <Icon className="h-4 w-4" aria-hidden="true" />
+              </motion.span>
+            </button>
+          );
+        })}
+      </div>
+      <p className="mt-2.5 text-center text-[11px] text-[var(--text-secondary)]">
+        Showing {visible.length} of {ICONS.length} animated icons
+      </p>
     </div>
   );
 }

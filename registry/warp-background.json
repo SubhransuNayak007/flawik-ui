@@ -1,0 +1,14 @@
+{
+  "name": "warp-background",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/WarpBackground.jsx",
+      "target": "WarpBackground.jsx"
+    }
+  ]
+}

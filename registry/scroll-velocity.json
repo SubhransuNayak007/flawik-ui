@@ -1,0 +1,14 @@
+{
+  "name": "scroll-velocity",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ScrollVelocity.jsx",
+      "target": "ScrollVelocity.jsx"
+    }
+  ]
+}

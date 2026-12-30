@@ -1,0 +1,14 @@
+{
+  "name": "amount-pad",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AmountPad.jsx",
+      "target": "AmountPad.jsx"
+    }
+  ]
+}

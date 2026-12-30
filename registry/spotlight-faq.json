@@ -1,0 +1,12 @@
+{
+  "name": "spotlight-faq",
+  "category": "cards",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SpotlightFaq.jsx",
+      "target": "SpotlightFaq.jsx"
+    }
+  ]
+}

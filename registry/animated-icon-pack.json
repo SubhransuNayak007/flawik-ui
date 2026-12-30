@@ -2,7 +2,8 @@
   "name": "animated-icon-pack",
   "category": "buttons",
   "npmDependencies": [
-    "framer-motion"
+    "framer-motion",
+    "lucide-react"
   ],
   "registryDependencies": [],
   "files": [

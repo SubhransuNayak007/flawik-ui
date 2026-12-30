@@ -1,0 +1,14 @@
+{
+  "name": "shift-card",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ShiftCard.jsx",
+      "target": "ShiftCard.jsx"
+    }
+  ]
+}

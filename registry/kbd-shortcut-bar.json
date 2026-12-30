@@ -1,0 +1,12 @@
+{
+  "name": "kbd-shortcut-bar",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KbdShortcutBar.jsx",
+      "target": "KbdShortcutBar.jsx"
+    }
+  ]
+}

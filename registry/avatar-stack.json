@@ -1,0 +1,12 @@
+{
+  "name": "avatar-stack",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AvatarStack.jsx",
+      "target": "AvatarStack.jsx"
+    }
+  ]
+}

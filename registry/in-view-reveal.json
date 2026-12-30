@@ -1,0 +1,14 @@
+{
+  "name": "in-view-reveal",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/InViewReveal.jsx",
+      "target": "InViewReveal.jsx"
+    }
+  ]
+}

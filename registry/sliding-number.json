@@ -1,0 +1,14 @@
+{
+  "name": "sliding-number",
+  "category": "charts",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SlidingNumber.jsx",
+      "target": "SlidingNumber.jsx"
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
   ArrowRight,
@@ -11,6 +11,7 @@ import {
   Layers,
   LayoutGrid,
   Moon,
+  Palette,
   Search,
   Shapes,
   Sparkles,
@@ -22,6 +23,7 @@ import '../styles/flawik-home.css';
 import { categories } from '../components/docsRegistry';
 import { COMPONENT_COUNT, ICON_COUNT, ICON_SET_COUNT, ICON_STYLE_COUNT, REPO_URL } from '../components/landing/galleryData';
 import { loadManifest, loadShard, prefetchComponentsWorkspace, prefetchIconsWorkspace } from '../components/icons/iconCache';
+import { prefetchStylesWorkspace } from '../components/styles/stylesCache';
 import MacCursor from '../components/landing/MacCursor';
 import MobileGlassNav from '../components/landing/MobileGlassNav';
 import HeroUiShowcase from '../components/landing/HeroUiShowcase';
@@ -116,13 +118,13 @@ const FEATURES = [
   },
   {
     Icon: Layers,
-    title: '3,215 live UI elements',
-    desc: '71 animated React components alongside 3,144 curated pure HTML & CSS buttons, loaders, cards, and switches.',
+    title: `${TOTAL_UI_ELEMENTS.toLocaleString()} live UI elements`,
+    desc: `${COMPONENT_COUNT} animated React components alongside ${HTML_ELEMENT_COUNT.toLocaleString()} curated pure HTML & CSS buttons, loaders, cards, and switches.`,
   },
   {
     Icon: Shapes,
-    title: '21 open-source icon sets',
-    desc: '53,448 icons across 45 styles with live size, stroke, and color controls plus copy snippets for 11 platforms.',
+    title: `${ICON_SET_COUNT} open-source icon sets`,
+    desc: `${ICON_COUNT.toLocaleString()} icons across ${ICON_STYLE_COUNT} styles with live size, stroke, and color controls plus copy snippets for 11 platforms.`,
   },
   {
     Icon: Sparkles,
@@ -136,7 +138,7 @@ const CLI_TABS = [
   { id: 'pnpm', label: 'pnpm', cmd: 'pnpm dlx flawik add liquid-todo', note: 'Works seamlessly in pnpm workspaces with zero global install.' },
   { id: 'yarn', label: 'yarn', cmd: 'yarn dlx flawik add growth-chart', note: 'Drops source directly into src/components/ui/.' },
   { id: 'bun', label: 'bun', cmd: 'bunx flawik add soft-aurora', note: 'Fastest way to scaffold WebGL shaders and interactive demos.' },
-  { id: 'all', label: 'All', cmd: 'npx flawik add --all', note: 'Pulls all 71 React components into your project at once.' },
+  { id: 'all', label: 'All', cmd: 'npx flawik add --all', note: `Pulls all ${COMPONENT_COUNT} React components into your project at once.` },
 ];
 
 const SOLAR_STYLES_ORDER = [
@@ -152,6 +154,7 @@ const SOLAR_STYLES_ORDER = [
 const FOOTER_LINKS = [
   { label: 'UI Elements', to: '/components' },
   { label: 'Icons', to: '/icons' },
+  { label: 'Styles', to: '/styles' },
   { label: 'Docs', to: '/components/documentation' },
   { label: 'Attributions', to: '/attributions' },
   { label: 'GitHub', href: REPO_URL },
@@ -159,10 +162,17 @@ const FOOTER_LINKS = [
 
 function CopyBtn({ text, label = 'Copy code' }) {
   const [ok, setOk] = useState(false);
+  const timerRef = useRef(0);
+
+  useEffect(() => () => {
+    if (timerRef.current) window.clearTimeout(timerRef.current);
+  }, []);
+
   const onCopy = () => {
     navigator.clipboard?.writeText(text).then(() => {
+      if (timerRef.current) window.clearTimeout(timerRef.current);
       setOk(true);
-      window.setTimeout(() => setOk(false), 1400);
+      timerRef.current = window.setTimeout(() => setOk(false), 1400);
     }).catch(() => {});
   };
   return (
@@ -187,6 +197,11 @@ function LiveSolarShowcase() {
   const [styleId, setStyleId] = useState('linear');
   const [icons, setIcons] = useState([]);
   const [copiedIcon, setCopiedIcon] = useState('');
+  const copyTimerRef = useRef(0);
+
+  useEffect(() => () => {
+    if (copyTimerRef.current) window.clearTimeout(copyTimerRef.current);
+  }, []);
 
   useEffect(() => {
     let alive = true;
@@ -217,8 +232,9 @@ function LiveSolarShowcase() {
   const handleCopyIcon = (icon) => {
     const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">${icon.body}</svg>`;
     navigator.clipboard?.writeText(svg).then(() => {
+      if (copyTimerRef.current) window.clearTimeout(copyTimerRef.current);
       setCopiedIcon(icon.name);
-      window.setTimeout(() => setCopiedIcon(''), 1200);
+      copyTimerRef.current = window.setTimeout(() => setCopiedIcon(''), 1200);
     }).catch(() => {});
   };
 
@@ -333,6 +349,9 @@ export function LandingPage() {
             </Link>
             <Link to="/icons" onPointerEnter={prefetchIconsWorkspace} className="flw-nav-link">
               Icons
+            </Link>
+            <Link to="/styles" onPointerEnter={prefetchStylesWorkspace} className="flw-nav-link">
+              Styles
             </Link>
             <Link to="/icons/animated" onPointerEnter={prefetchIconsWorkspace} className="flw-nav-link">
               Animated
@@ -540,11 +559,11 @@ export function LandingPage() {
           </div>
         </section>
 
-        {/* ── 8. Flanked Divider + 2-Up Workspace Cards ── */}
+        {/* ── 8. Flanked Divider + 3-Up Workspace Cards ── */}
         <section aria-label="Explore Flawik workspaces" className="flw-promo-section">
           <div className="flw-flanked">
             <span className="flw-flanked-line" aria-hidden="true" />
-            <span className="flw-flanked-label">Two focused workspaces</span>
+            <span className="flw-flanked-label">Three focused workspaces</span>
             <span className="flw-flanked-line flw-flanked-line--r" aria-hidden="true" />
           </div>
 
@@ -576,6 +595,21 @@ export function LandingPage() {
               </p>
               <span className="flw-promo-cta">
                 Explore /icons <ArrowRight size={14} aria-hidden="true" />
+              </span>
+            </Link>
+
+            <Link to="/styles" onPointerEnter={prefetchStylesWorkspace} className="flw-promo-card">
+              <div className="flw-promo-head">
+                <span className="flw-gloss-badge" aria-hidden="true">
+                  <Palette size={18} />
+                </span>
+                <h3>Styles</h3>
+              </div>
+              <p>
+                409 measured brand design systems with live color tokens, typography scales, CSS variables, and downloadable DESIGN.md specs.
+              </p>
+              <span className="flw-promo-cta">
+                Explore /styles <ArrowRight size={14} aria-hidden="true" />
               </span>
             </Link>
           </div>

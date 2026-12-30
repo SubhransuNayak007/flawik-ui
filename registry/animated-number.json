@@ -1,0 +1,14 @@
+{
+  "name": "animated-number",
+  "category": "charts",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimatedNumber.jsx",
+      "target": "AnimatedNumber.jsx"
+    }
+  ]
+}

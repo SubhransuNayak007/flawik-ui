@@ -32,6 +32,14 @@
     {
       "source": "/clips/(.*)",
       "destination": "/api/clip?key=$1"
+    },
+    {
+      "source": "/styles",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/styles/(.*)",
+      "destination": "/index.html"
     }
   ],
   "headers": [
@@ -45,7 +53,7 @@
       ]
     },
     {
-      "source": "/(images|logos|og|clips/bento|icons-data|elements-data)/(.*)",
+      "source": "/(images|logos|og|clips/bento|icons-data|elements-data|styles-data)/(.*)",
       "headers": [
         {
           "key": "Cache-Control",

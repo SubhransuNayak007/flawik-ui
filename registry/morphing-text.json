@@ -1,0 +1,14 @@
+{
+  "name": "morphing-text",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/MorphingText.jsx",
+      "target": "MorphingText.jsx"
+    }
+  ]
+}

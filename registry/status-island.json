@@ -1,0 +1,14 @@
+{
+  "name": "status-island",
+  "category": "navbars",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/StatusIsland.jsx",
+      "target": "StatusIsland.jsx"
+    }
+  ]
+}

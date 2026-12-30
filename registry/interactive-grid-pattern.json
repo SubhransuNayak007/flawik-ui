@@ -1,0 +1,12 @@
+{
+  "name": "interactive-grid-pattern",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/InteractiveGridPattern.jsx",
+      "target": "InteractiveGridPattern.jsx"
+    }
+  ]
+}
