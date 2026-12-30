@@ -1,0 +1,12 @@
+{
+  "name": "coss-meter",
+  "category": "charts",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CossMeter.jsx",
+      "target": "CossMeter.jsx"
+    }
+  ]
+}

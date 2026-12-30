@@ -1,0 +1,14 @@
+{
+  "name": "smooth-status-switch",
+  "category": "toggles",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothStatusSwitch.jsx",
+      "target": "SmoothStatusSwitch.jsx"
+    }
+  ]
+}

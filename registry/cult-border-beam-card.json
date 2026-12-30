@@ -1,0 +1,14 @@
+{
+  "name": "cult-border-beam-card",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultBorderBeamCard.jsx",
+      "target": "CultBorderBeamCard.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "smooth-clip-reveal",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothClipReveal.jsx",
+      "target": "SmoothClipReveal.jsx"
+    }
+  ]
+}

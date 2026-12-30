@@ -1,0 +1,12 @@
+{
+  "name": "cult-feature-poll",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultFeaturePoll.jsx",
+      "target": "CultFeaturePoll.jsx"
+    }
+  ]
+}

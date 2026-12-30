@@ -1,0 +1,15 @@
+{
+  "name": "kibo-cursor",
+  "category": "cards",
+  "npmDependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KiboCursor.jsx",
+      "target": "KiboCursor.jsx"
+    }
+  ]
+}

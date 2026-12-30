@@ -1,0 +1,14 @@
+{
+  "name": "kibo-pill",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KiboPill.jsx",
+      "target": "KiboPill.jsx"
+    }
+  ]
+}

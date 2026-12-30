@@ -1,0 +1,12 @@
+{
+  "name": "kokonut-photo-straighten",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutPhotoStraighten.jsx",
+      "target": "KokonutPhotoStraighten.jsx"
+    }
+  ]
+}

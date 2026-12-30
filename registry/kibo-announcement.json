@@ -1,0 +1,14 @@
+{
+  "name": "kibo-announcement",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KiboAnnouncement.jsx",
+      "target": "KiboAnnouncement.jsx"
+    }
+  ]
+}

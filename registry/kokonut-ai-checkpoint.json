@@ -1,0 +1,14 @@
+{
+  "name": "kokonut-ai-checkpoint",
+  "category": "ai-ui",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutAiCheckpoint.jsx",
+      "target": "KokonutAiCheckpoint.jsx"
+    }
+  ]
+}

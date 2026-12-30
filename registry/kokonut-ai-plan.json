@@ -1,0 +1,14 @@
+{
+  "name": "kokonut-ai-plan",
+  "category": "ai-ui",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutAiPlan.jsx",
+      "target": "KokonutAiPlan.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "fuma-github-info",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/FumaGithubInfo.jsx",
+      "target": "FumaGithubInfo.jsx"
+    }
+  ]
+}

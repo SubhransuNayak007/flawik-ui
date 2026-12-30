@@ -1,0 +1,14 @@
+{
+  "name": "kokonut-glitch-text",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutGlitchText.jsx",
+      "target": "KokonutGlitchText.jsx"
+    }
+  ]
+}

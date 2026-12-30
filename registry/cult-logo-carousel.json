@@ -1,0 +1,14 @@
+{
+  "name": "cult-logo-carousel",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultLogoCarousel.jsx",
+      "target": "CultLogoCarousel.jsx"
+    }
+  ]
+}

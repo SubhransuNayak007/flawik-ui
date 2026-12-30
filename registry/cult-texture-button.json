@@ -1,0 +1,12 @@
+{
+  "name": "cult-texture-button",
+  "category": "buttons",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultTextureButton.jsx",
+      "target": "CultTextureButton.jsx"
+    }
+  ]
+}

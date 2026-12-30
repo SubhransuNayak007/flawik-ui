@@ -1,0 +1,14 @@
+{
+  "name": "kibo-theme-switcher",
+  "category": "toggles",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KiboThemeSwitcher.jsx",
+      "target": "KiboThemeSwitcher.jsx"
+    }
+  ]
+}

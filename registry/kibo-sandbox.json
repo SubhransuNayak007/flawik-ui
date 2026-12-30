@@ -1,0 +1,12 @@
+{
+  "name": "kibo-sandbox",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KiboSandbox.jsx",
+      "target": "KiboSandbox.jsx"
+    }
+  ]
+}

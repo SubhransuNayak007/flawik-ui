@@ -1,0 +1,14 @@
+{
+  "name": "kokonut-action-search",
+  "category": "search-bars",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutActionSearch.jsx",
+      "target": "KokonutActionSearch.jsx"
+    }
+  ]
+}

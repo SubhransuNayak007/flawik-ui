@@ -1,4 +1,4 @@
-/* hallmark: v2.0.0 | theme: flawik-home (icons.d2studio.dev machined showcase + Rewamp-UI dither valley footer) | genre: developer-foundry | shape: dark-obsidian-showcase | hero: centred-badge-live-bento | nav: mobile-glass-pill-desktop-bar | footer: dither-valley | signature: spring-physics macOS cursor + live hero UI bento + streaming coding-agent chat + Bayer dither valley footer */
+/* hallmark: v2.0.0 | theme: flawik-home (icons.d2studio.dev machined showcase + Rewamp-UI dither valley footer) | genre: developer-foundry | shape: dark-obsidian-showcase | hero: centred-badge-live-bento | nav: mobile-glass-pill-desktop-bar | footer: dither-valley | signature: live hero UI bento + streaming coding-agent chat + Bayer dither valley footer */
 
 .flw-home {
   color-scheme: dark;
@@ -36,7 +36,6 @@
 
   --fh-line: rgba(255, 255, 255, 0.06);
   --fh-line-strong: rgba(255, 255, 255, 0.12);
-  --fh-spot: rgba(255, 255, 255, 0.055);
   --fh-bevel:
     0 0 0 1px rgba(0, 0, 0, 0.22),
     inset 0 1px 0 rgba(255, 255, 255, 0.05),
@@ -125,7 +124,6 @@
 
   --fh-line: rgba(0, 0, 0, 0.07);
   --fh-line-strong: rgba(0, 0, 0, 0.14);
-  --fh-spot: rgba(21, 93, 252, 0.055);
   --fh-bevel:
     0 1px 3px rgba(0, 0, 0, 0.055),
     0 0 0 1px rgba(0, 0, 0, 0.065),
@@ -176,75 +174,6 @@
   }
 }
 
-/* ═══════════════════════════════════════════════════════════════════
-   Zero-lag macOS cursor + hover micro-particle canvas (desktop only).
-   No trailing bubble, no hover box, no SVG resize, no filter blur.
-   ═══════════════════════════════════════════════════════════════════ */
-.flw-cursor-root {
-  display: none;
-}
-
-@media (hover: hover) and (pointer: fine) and (min-width: 768px) {
-  html.flw-has-cursor,
-  html.flw-has-cursor * {
-    cursor: none !important;
-  }
-
-  .flw-cursor-root {
-    display: block;
-    position: fixed;
-    inset: 0;
-    z-index: 9999;
-    pointer-events: none;
-    overflow: hidden;
-    contain: strict;
-  }
-
-  .flw-cursor-canvas {
-    position: fixed;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    pointer-events: none;
-    display: block;
-  }
-
-  .flw-cursor-ibeam {
-    position: fixed;
-    top: -12px;
-    left: -7px;
-    pointer-events: none;
-    opacity: 0;
-    will-change: transform;
-    contain: layout style;
-  }
-
-  .flw-cursor-ibeam[data-visible='true'] {
-    opacity: 1;
-  }
-
-  .flw-mac-cursor {
-    position: fixed;
-    top: -2px;
-    left: -4px;
-    pointer-events: none;
-    transform-origin: 4px 3px;
-    opacity: 0;
-    will-change: transform;
-    contain: layout style;
-  }
-
-  .flw-mac-cursor[data-visible='true'] {
-    opacity: 1;
-  }
-
-  .flw-mac-cursor svg,
-  .flw-cursor-ibeam svg {
-    display: block;
-  }
-}
-
-/* Machined radial spotlight reacting to pointer position */
 .flw-mockup,
 .flw-stat,
 .flw-feature,
@@ -253,35 +182,6 @@
 .flw-cli-card {
   position: relative;
   overflow: hidden;
-}
-
-.flw-mockup::after,
-.flw-stat::after,
-.flw-feature::after,
-.flw-promo-card::after,
-.flw-hero-tile::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  border-radius: inherit;
-  pointer-events: none;
-  opacity: 0;
-  background: radial-gradient(
-    260px circle at var(--spot-x, 50%) var(--spot-y, 50%),
-    var(--fh-spot),
-    transparent 62%
-  );
-  transition: opacity 220ms ease;
-}
-
-@media (hover: hover) and (pointer: fine) and (min-width: 768px) {
-  .flw-mockup[data-spot-active='true']::after,
-  .flw-stat[data-spot-active='true']::after,
-  .flw-feature[data-spot-active='true']::after,
-  .flw-promo-card[data-spot-active='true']::after,
-  .flw-hero-tile[data-spot-active='true']::after {
-    opacity: 1;
-  }
 }
 
 /* ═══════════════════════════════════════════════════════════════════

@@ -1,0 +1,12 @@
+{
+  "name": "kibo-comparison",
+  "category": "cards",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KiboComparison.jsx",
+      "target": "KiboComparison.jsx"
+    }
+  ]
+}

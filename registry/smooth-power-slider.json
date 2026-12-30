@@ -1,0 +1,12 @@
+{
+  "name": "smooth-power-slider",
+  "category": "toggles",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothPowerSlider.jsx",
+      "target": "SmoothPowerSlider.jsx"
+    }
+  ]
+}

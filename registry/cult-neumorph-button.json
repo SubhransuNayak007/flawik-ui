@@ -1,0 +1,12 @@
+{
+  "name": "cult-neumorph-button",
+  "category": "buttons",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultNeumorphButton.jsx",
+      "target": "CultNeumorphButton.jsx"
+    }
+  ]
+}

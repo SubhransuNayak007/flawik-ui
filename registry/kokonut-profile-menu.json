@@ -1,0 +1,14 @@
+{
+  "name": "kokonut-profile-menu",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutProfileMenu.jsx",
+      "target": "KokonutProfileMenu.jsx"
+    }
+  ]
+}

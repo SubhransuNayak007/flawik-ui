@@ -1,0 +1,14 @@
+{
+  "name": "kokonut-ai-model-selector",
+  "category": "ai-ui",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutAiModelSelector.jsx",
+      "target": "KokonutAiModelSelector.jsx"
+    }
+  ]
+}

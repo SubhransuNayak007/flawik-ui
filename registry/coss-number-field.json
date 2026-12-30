@@ -1,0 +1,14 @@
+{
+  "name": "coss-number-field",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CossNumberField.jsx",
+      "target": "CossNumberField.jsx"
+    }
+  ]
+}

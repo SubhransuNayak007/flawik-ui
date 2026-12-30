@@ -24,7 +24,6 @@ import { categories } from '../components/docsRegistry';
 import { COMPONENT_COUNT, ICON_COUNT, ICON_SET_COUNT, ICON_STYLE_COUNT, REPO_URL } from '../components/landing/galleryData';
 import { loadManifest, loadShard, prefetchComponentsWorkspace, prefetchIconsWorkspace } from '../components/icons/iconCache';
 import { prefetchStylesWorkspace } from '../components/styles/stylesCache';
-import MacCursor from '../components/landing/MacCursor';
 import MobileGlassNav from '../components/landing/MobileGlassNav';
 import HeroUiShowcase from '../components/landing/HeroUiShowcase';
 import AgentDemo from '../components/landing/AgentDemo';
@@ -329,9 +328,6 @@ export function LandingPage() {
 
   return (
     <div className="flw-home" data-theme={isLight ? 'light' : 'dark'}>
-      {/* Desktop-only spring physics cursor (strictly absent on mobile & touch) */}
-      <MacCursor light={isLight} />
-
       {/* Mobile-only floating frosted-glass pill navigation (< 768px) */}
       <MobileGlassNav isLight={isLight} logoSrc={logoSrc} onToggleTheme={handleToggleTheme} />
 

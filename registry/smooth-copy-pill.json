@@ -1,0 +1,14 @@
+{
+  "name": "smooth-copy-pill",
+  "category": "buttons",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothCopyPill.jsx",
+      "target": "SmoothCopyPill.jsx"
+    }
+  ]
+}

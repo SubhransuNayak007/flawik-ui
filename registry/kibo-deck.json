@@ -1,0 +1,14 @@
+{
+  "name": "kibo-deck",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KiboDeck.jsx",
+      "target": "KiboDeck.jsx"
+    }
+  ]
+}

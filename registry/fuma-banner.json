@@ -1,0 +1,14 @@
+{
+  "name": "fuma-banner",
+  "category": "navbars",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/FumaBanner.jsx",
+      "target": "FumaBanner.jsx"
+    }
+  ]
+}

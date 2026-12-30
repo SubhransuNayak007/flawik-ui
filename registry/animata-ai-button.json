@@ -1,0 +1,14 @@
+{
+  "name": "animata-ai-button",
+  "category": "buttons",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataAiButton.jsx",
+      "target": "AnimataAiButton.jsx"
+    }
+  ]
+}

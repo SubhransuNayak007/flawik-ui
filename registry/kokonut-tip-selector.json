@@ -1,0 +1,12 @@
+{
+  "name": "kokonut-tip-selector",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutTipSelector.jsx",
+      "target": "KokonutTipSelector.jsx"
+    }
+  ]
+}

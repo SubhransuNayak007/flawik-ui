@@ -1,0 +1,14 @@
+{
+  "name": "kokonut-ai-test-results",
+  "category": "ai-ui",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutAiTestResults.jsx",
+      "target": "KokonutAiTestResults.jsx"
+    }
+  ]
+}

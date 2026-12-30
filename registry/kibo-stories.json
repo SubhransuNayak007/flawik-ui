@@ -1,0 +1,12 @@
+{
+  "name": "kibo-stories",
+  "category": "cards",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KiboStories.jsx",
+      "target": "KiboStories.jsx"
+    }
+  ]
+}

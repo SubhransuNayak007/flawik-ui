@@ -1,0 +1,14 @@
+{
+  "name": "kokonut-ai-diff-review",
+  "category": "ai-ui",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutAiDiffReview.jsx",
+      "target": "KokonutAiDiffReview.jsx"
+    }
+  ]
+}

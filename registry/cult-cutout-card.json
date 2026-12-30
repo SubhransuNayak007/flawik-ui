@@ -1,0 +1,12 @@
+{
+  "name": "cult-cutout-card",
+  "category": "cards",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultCutoutCard.jsx",
+      "target": "CultCutoutCard.jsx"
+    }
+  ]
+}

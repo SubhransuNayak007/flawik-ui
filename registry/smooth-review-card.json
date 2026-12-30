@@ -1,0 +1,14 @@
+{
+  "name": "smooth-review-card",
+  "category": "cards",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothReviewCard.jsx",
+      "target": "SmoothReviewCard.jsx"
+    }
+  ]
+}

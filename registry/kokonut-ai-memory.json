@@ -1,0 +1,14 @@
+{
+  "name": "kokonut-ai-memory",
+  "category": "ai-ui",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutAiMemory.jsx",
+      "target": "KokonutAiMemory.jsx"
+    }
+  ]
+}

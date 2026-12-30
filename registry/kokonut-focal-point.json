@@ -1,0 +1,12 @@
+{
+  "name": "kokonut-focal-point",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutFocalPoint.jsx",
+      "target": "KokonutFocalPoint.jsx"
+    }
+  ]
+}

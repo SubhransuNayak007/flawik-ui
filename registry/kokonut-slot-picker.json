@@ -1,0 +1,12 @@
+{
+  "name": "kokonut-slot-picker",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutSlotPicker.jsx",
+      "target": "KokonutSlotPicker.jsx"
+    }
+  ]
+}

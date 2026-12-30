@@ -1,0 +1,14 @@
+{
+  "name": "kibo-rating",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KiboRating.jsx",
+      "target": "KiboRating.jsx"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "cult-edge-blur",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultEdgeBlur.jsx",
+      "target": "CultEdgeBlur.jsx"
+    }
+  ]
+}

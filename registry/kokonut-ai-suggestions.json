@@ -1,0 +1,14 @@
+{
+  "name": "kokonut-ai-suggestions",
+  "category": "ai-ui",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutAiSuggestions.jsx",
+      "target": "KokonutAiSuggestions.jsx"
+    }
+  ]
+}

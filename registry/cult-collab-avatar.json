@@ -1,0 +1,12 @@
+{
+  "name": "cult-collab-avatar",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultCollabAvatar.jsx",
+      "target": "CultCollabAvatar.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "coss-empty-state",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CossEmptyState.jsx",
+      "target": "CossEmptyState.jsx"
+    }
+  ]
+}

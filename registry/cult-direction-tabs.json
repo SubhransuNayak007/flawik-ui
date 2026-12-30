@@ -1,0 +1,14 @@
+{
+  "name": "cult-direction-tabs",
+  "category": "navbars",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultDirectionTabs.jsx",
+      "target": "CultDirectionTabs.jsx"
+    }
+  ]
+}

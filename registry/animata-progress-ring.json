@@ -1,0 +1,12 @@
+{
+  "name": "animata-progress-ring",
+  "category": "charts",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataProgressRing.jsx",
+      "target": "AnimataProgressRing.jsx"
+    }
+  ]
+}

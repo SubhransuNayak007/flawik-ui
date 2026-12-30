@@ -1,0 +1,14 @@
+{
+  "name": "kibo-dialog-stack",
+  "category": "cards",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KiboDialogStack.jsx",
+      "target": "KiboDialogStack.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "kibo-spinner",
+  "category": "loaders",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KiboSpinner.jsx",
+      "target": "KiboSpinner.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "cult-popover-form",
+  "category": "navbars",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultPopoverForm.jsx",
+      "target": "CultPopoverForm.jsx"
+    }
+  ]
+}
