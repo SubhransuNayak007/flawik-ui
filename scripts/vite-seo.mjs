@@ -611,6 +611,7 @@ function buildPages(root, reg, elements, icons, faq, dates) {
 }
 
 function fill(html, page) {
+  const gscToken = (process.env.GOOGLE_SITE_VERIFICATION || process.env.VITE_GSC_VERIFICATION || '').trim();
   const values = {
     TITLE: esc(page.title),
     DESCRIPTION: esc(page.description),
@@ -620,12 +621,15 @@ function fill(html, page) {
     IMAGE: page.image,
     IMAGE_ALT: esc(page.imageAlt),
     MARKDOWN: page.markdown,
+    GSC_META: gscToken ? `<meta name="google-site-verification" content="${esc(gscToken)}" />` : '',
     JSONLD: page.ld
       .map((o) => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>`)
       .join('\n  '),
     CONTENT: `<div class="rw-static">${page.content}</div>`,
   };
-  const out = html.replace(/%RW_([A-Z_]+)%/g, (all, key) => values[key] ?? all);
+  const out = html
+    .replace(/%RW_([A-Z_]+)%/g, (all, key) => values[key] ?? all)
+    .replace(/\n[ \t]*\n([ \t]*<script type="application\/ld\+json">)/, '\n$1');
   return page.path ? out : out.replace(/\s*<link rel="canonical"[^>]*>/, '').replace(/\s*<meta property="og:url"[^>]*>/, '');
 }
 

@@ -46,7 +46,7 @@ export function buildFaq({
     },
     {
       q: 'How do I add a component to my project?',
-      a: 'Copy the source from the component\u2019s page at flawik.ui/components, copy its prompt and have your AI build it, or run the CLI: npx flawik add segmented-control. pnpm dlx, bunx and yarn dlx work too. The CLI copies the component, any stylesheet it needs, and prints the npm packages it depends on.',
+      a: 'Copy the source from the component\u2019s page at flawik-ui.vercel.app/components, copy its prompt and have your AI build it, or run the CLI: npx flawik add segmented-control. pnpm dlx, bunx and yarn dlx work too. The CLI copies the component, any stylesheet it needs, and prints the npm packages it depends on.',
       code: 'npx flawik add segmented-control',
     },
     {
@@ -71,7 +71,7 @@ export function buildFaq({
     },
     {
       q: 'What kinds of components are there?',
-      a: `${count} components across ${categories.length} categories: ${cats}. Every one has a live preview, its props, copy-paste code and an AI prompt at flawik.ui/components.`,
+      a: `${count} components across ${categories.length} categories: ${cats}. Every one has a live preview, its props, copy-paste code and an AI prompt at flawik-ui.vercel.app/components.`,
     },
   ];
 }

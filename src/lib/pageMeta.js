@@ -5,7 +5,7 @@
  *
  * Imports nothing on purpose: vite.config loads it outside the app.
  */
-export const SITE_URL = 'https://flawik.ui';
+export const SITE_URL = 'https://flawik-ui.vercel.app';
 
 /** Production repository URL (matches git origin). */
 export const SITE_REPO_URL = 'https://github.com/SubhransuNayak007/flawik-ui';
