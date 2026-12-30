@@ -1446,6 +1446,15 @@ export default () => <LiquidGlassDockPro />;`,
 export default () => <MorphingFilterDrawer />;`,
   'interactive-credit-card-3d': `import InteractiveCreditCard3D from "@/components/ui/InteractiveCreditCard3D";
 export default () => <InteractiveCreditCard3D />;`,
+  'gyroscope-cursor': `import GyroscopeCursor from "@/components/ui/GyroscopeCursor";
+
+export default function Example() {
+  return (
+    <GyroscopeCursor showAngle accentTip className="grid h-64 place-items-center rounded-3xl border border-[var(--border)] bg-[var(--surface)]">
+      <p className="text-sm text-[var(--text-secondary)]">Move across this floor</p>
+    </GyroscopeCursor>
+  );
+}`,
 };
 
 export function getComponentUsage(slug) {

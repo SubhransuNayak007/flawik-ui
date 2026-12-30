@@ -1598,6 +1598,23 @@ export const componentDocs = {
   'kokonut-ai-schedule': { hint: 'Pick a daily time slot or pause the scheduled prompt', description: 'Scheduled task card with selectable time pills and pause/resume state.', interaction: 'Select slot or toggle Pause.', props: [] },
   'kokonut-ai-send': { hint: 'Click Send prompt to preview spring icon confirmation', description: 'Kinetic send action pill morphing smoothly from Send to Sent.', interaction: 'Click button.', props: [] },
   'kokonut-ai-text-loading': { hint: 'Watch the cycling shimmer status phrases update automatically', description: 'Async status label cycling through shimmer thinking phrases.', interaction: 'Ambient status loop.', props: [] },
+  'gyroscope-cursor': {
+    hint: 'Move the pointer across the compass floor to steer the arrow',
+    hintTouch: 'Touch screens keep the native pointer cleanly',
+    description: 'An original directional arrow cursor that rotates smoothly toward the direction of motion using shortest-arc angular damping and velocity-scaled stretch.',
+    interaction: 'Move the pointer across the container (or enable global mode) to watch the arrow align along your velocity vector; click to trigger a tactile press squash. Toggle the bearing readout and accent tip below the floor.',
+    props: [
+      { name: 'global', type: 'boolean', description: 'Track pointer across the entire viewport instead of only inside the wrapper. Default false.' },
+      { name: 'size', type: 'number', description: 'Arrow cursor size in px. Default 28.' },
+      { name: 'smoothing', type: 'number', description: 'Position follow damping factor (0.04–0.95). Default 0.22.' },
+      { name: 'rotationSmoothing', type: 'number', description: 'Angular damping factor (0.04–0.95). Default 0.18.' },
+      { name: 'minSpeed', type: 'number', description: 'Minimum px/frame speed required before updating the heading angle. Default 0.35.' },
+      { name: 'showAngle', type: 'boolean', description: 'Show a live 3-digit degree bearing pill beside the arrow. Default false.' },
+      { name: 'accentTip', type: 'boolean', description: 'Highlight the nose of the arrow with the theme accent color. Default false.' },
+      { name: 'hideNativeCursor', type: 'boolean', description: 'Hide the native cursor while hovering inside the container. Default true.' },
+      { name: 'onHeadingChange', type: '(headingDeg: number, speed: number) => void', description: 'Throttled callback firing with the rounded heading angle (0–359) and speed.' },
+    ],
+  },
 };
 
 export function getComponentDoc(slug) {

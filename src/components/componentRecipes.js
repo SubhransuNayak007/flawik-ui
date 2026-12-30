@@ -1044,6 +1044,14 @@ export const componentRecipes = {
   'kokonut-ai-schedule': ui(['lucide-react'], ['Display time slot buttons updating active schedule readout alongside a Pause/Resume toggle.'], 'Use tabular numerals.'),
   'kokonut-ai-send': ui([...MOTION, 'lucide-react'], ['Morph send pill icon and label briefly into confirmation state with timeout reset.'], 'Use spring icon scale.'),
   'kokonut-ai-text-loading': ui(MOTION, ['Rotate status labels inside AnimatePresence mode="wait" on an interval inside role="status".'], 'Clear interval on unmount.'),
+  'gyroscope-cursor': ui([], [
+    'Track pointer position and velocity inside a single requestAnimationFrame loop stored in a ref so moving the cursor never triggers React re-renders.',
+    'Compute the travel heading with Math.atan2(vy, vx) * (180 / Math.PI) + 90 only when speed passes a small deadzone (0.35 px/frame), preventing idle jitter.',
+    'Unwrap angular deltas using ((((target - current) % 360) + 540) % 360) - 180 so crossing the 180/-180 seam always rotates along the shortest arc.',
+    'Add gentle velocity-scaled stretch along the arrow axis paired with inverse-sqrt width squash for volume preservation, plus a tactile press scale (0.84) on pointer down.',
+    'Draw a crisp SVG arrow using --text-primary, --surface stroke, and optional --component-accent tip; optionally attach a live tabular degree pill (000°-359°).',
+    'Support both container-scoped tracking and global viewport tracking, and bail out cleanly on (pointer: coarse) and prefers-reduced-motion: reduce.',
+  ], 'Never spin 359 degrees backwards when crossing north, and keep the cursor layer aria-hidden with pointer-events: none.'),
 };
 
 export const getComponentRecipe = (slug) => componentRecipes[slug] || null;

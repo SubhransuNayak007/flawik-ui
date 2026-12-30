@@ -149,6 +149,7 @@ export const categories = [
             { ...makeLazy('Animated Beam', 'animated-beam', () => import('./ui/AnimatedBeamShowcase'), 'AnimatedBeamShowcase'), isNew: true },
             { ...makeLazy('Scramble Text', 'scramble-text', () => import('./ui/ScrambleTextShowcase'), 'ScrambleTextShowcase'), isNew: true },
             { ...makeLazy('Cursor Trail', 'cursor-trail', () => import('./ui/CursorTrailShowcase'), 'CursorTrailShowcase'), isNew: true },
+            { ...makeLazy('Gyroscope Cursor', 'gyroscope-cursor', () => import('./ui/GyroscopeCursorShowcase'), 'GyroscopeCursorShowcase'), isNew: true },
             { ...makeLazy('Prompt Composer', 'prompt-composer', () => import('./ui/PromptComposerShowcase'), 'PromptComposerShowcase'), isNew: true },
             { ...makeLazy('AI Tool Approval', 'ai-tool-approval', () => import('./ui/AiToolApprovalShowcase'), 'AiToolApprovalShowcase'), isNew: true },
             { ...makeLazy('Agent Ring', 'agent-ring', () => import('./ui/AgentRingShowcase'), 'AgentRingShowcase'), isNew: true },

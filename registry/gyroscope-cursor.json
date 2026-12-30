@@ -1,0 +1,12 @@
+{
+  "name": "gyroscope-cursor",
+  "category": "ai-ui",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/GyroscopeCursor.jsx",
+      "target": "GyroscopeCursor.jsx"
+    }
+  ]
+}
