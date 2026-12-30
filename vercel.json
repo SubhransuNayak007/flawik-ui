@@ -34,12 +34,8 @@
       "destination": "/api/clip?key=$1"
     },
     {
-      "source": "/styles",
-      "destination": "/index.html"
-    },
-    {
-      "source": "/styles/(.*)",
-      "destination": "/index.html"
+      "source": "/styles/:host",
+      "destination": "/styles"
     }
   ],
   "headers": [
