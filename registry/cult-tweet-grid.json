@@ -1,0 +1,12 @@
+{
+  "name": "cult-tweet-grid",
+  "category": "cards",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultTweetGrid.jsx",
+      "target": "CultTweetGrid.jsx"
+    }
+  ]
+}

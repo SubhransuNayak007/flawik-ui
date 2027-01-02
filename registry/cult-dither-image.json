@@ -1,0 +1,12 @@
+{
+  "name": "cult-dither-image",
+  "category": "cards",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultDitherImage.jsx",
+      "target": "CultDitherImage.jsx"
+    }
+  ]
+}

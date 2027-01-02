@@ -1,0 +1,12 @@
+{
+  "name": "lw-fluid-button",
+  "category": "buttons",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwFluidButton.tsx",
+      "target": "LwFluidButton.tsx"
+    }
+  ]
+}

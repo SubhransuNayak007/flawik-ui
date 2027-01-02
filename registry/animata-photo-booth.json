@@ -1,0 +1,12 @@
+{
+  "name": "animata-photo-booth",
+  "category": "cards",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataPhotoBooth.jsx",
+      "target": "AnimataPhotoBooth.jsx"
+    }
+  ]
+}

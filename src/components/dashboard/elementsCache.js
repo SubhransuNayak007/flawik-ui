@@ -22,6 +22,22 @@ export function isCommunitySlug(slug) {
   return typeof slug === 'string' && slug.startsWith('u-');
 }
 
+const WHITE_FG_RE = /color\s*:\s*(?:white|#fff(?:fff)?\b|rgb\(\s*25[0-5]\s*,\s*25[0-5]\s*,\s*25[0-5]|rgba\(\s*25[0-5]\s*,\s*25[0-5]\s*,\s*25[0-5])/i;
+const SOLID_BG_RE = /background(?:-color)?\s*:\s*(?!transparent\b|none\b|inherit\b|initial\b|rgba\([^)]*,\s*0(?:\.\d+)?\s*\))[^;{}]+/i;
+
+/**
+ * Detects pure HTML & CSS elements authored with light/white foreground text
+ * and transparent/missing backgrounds so they stay legible on light mode.
+ */
+export function needsDarkBackdrop(element) {
+  if (!element) return false;
+  if (element.surface === 'dark') return true;
+  if (element.surface === 'light') return false;
+  const css = element.css || '';
+  if (!WHITE_FG_RE.test(css)) return false;
+  return !SOLID_BG_RE.test(css) || /background(?:-color)?\s*:\s*(?:transparent|none)\b/i.test(css);
+}
+
 export function getCachedElementsManifest() {
   return manifestData;
 }

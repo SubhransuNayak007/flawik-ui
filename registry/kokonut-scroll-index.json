@@ -1,0 +1,12 @@
+{
+  "name": "kokonut-scroll-index",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutScrollIndex.jsx",
+      "target": "KokonutScrollIndex.jsx"
+    }
+  ]
+}

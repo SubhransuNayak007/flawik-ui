@@ -25,7 +25,6 @@ export default function CommunityElementPreview({
       title={element.title}
       srcDoc={srcDoc}
       sandbox=""
-      loading="lazy"
       tabIndex={interactive ? 0 : -1}
       style={{ background: 'transparent', colorScheme: theme === 'dark' ? 'dark' : 'light' }}
       className={`block h-full w-full border-0 ${

@@ -1,0 +1,15 @@
+{
+  "name": "smooth-fold-tunnel",
+  "category": "bgs",
+  "npmDependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothFoldTunnel.jsx",
+      "target": "SmoothFoldTunnel.jsx"
+    }
+  ]
+}

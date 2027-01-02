@@ -1,0 +1,14 @@
+{
+  "name": "paper-halftone-cmyk",
+  "category": "bgs",
+  "npmDependencies": [
+    "@paper-design/shaders-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/PaperHalftoneCmyk.jsx",
+      "target": "PaperHalftoneCmyk.jsx"
+    }
+  ]
+}

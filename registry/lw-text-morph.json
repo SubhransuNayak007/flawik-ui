@@ -1,0 +1,14 @@
+{
+  "name": "lw-text-morph",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwTextMorph.tsx",
+      "target": "LwTextMorph.tsx"
+    }
+  ]
+}

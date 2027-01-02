@@ -1,0 +1,12 @@
+{
+  "name": "coss-slider",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CossSlider.jsx",
+      "target": "CossSlider.jsx"
+    }
+  ]
+}

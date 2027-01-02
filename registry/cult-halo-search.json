@@ -1,0 +1,14 @@
+{
+  "name": "cult-halo-search",
+  "category": "search-bars",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultHaloSearch.jsx",
+      "target": "CultHaloSearch.jsx"
+    }
+  ]
+}

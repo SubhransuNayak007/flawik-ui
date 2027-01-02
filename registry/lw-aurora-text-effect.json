@@ -1,0 +1,16 @@
+{
+  "name": "lw-aurora-text-effect",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwAuroraTextEffect.tsx",
+      "target": "LwAuroraTextEffect.tsx"
+    },
+    {
+      "source": "src/components/ui/lw/cn.js",
+      "target": "lw/cn.js"
+    }
+  ]
+}

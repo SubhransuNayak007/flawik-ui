@@ -1,0 +1,14 @@
+{
+  "name": "paper-static-mesh-gradient",
+  "category": "bgs",
+  "npmDependencies": [
+    "@paper-design/shaders-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/PaperStaticMeshGradient.jsx",
+      "target": "PaperStaticMeshGradient.jsx"
+    }
+  ]
+}

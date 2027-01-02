@@ -1,0 +1,18 @@
+{
+  "name": "lw-3d-image-ring",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/Lw3dImageRing.tsx",
+      "target": "Lw3dImageRing.tsx"
+    },
+    {
+      "source": "src/components/ui/lw/cn.js",
+      "target": "lw/cn.js"
+    }
+  ]
+}

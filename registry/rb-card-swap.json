@@ -1,0 +1,14 @@
+{
+  "name": "rb-card-swap",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbCardSwap.jsx",
+      "target": "RbCardSwap.jsx"
+    }
+  ]
+}

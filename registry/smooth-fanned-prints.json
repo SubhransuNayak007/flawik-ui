@@ -1,0 +1,14 @@
+{
+  "name": "smooth-fanned-prints",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothFannedPrints.jsx",
+      "target": "SmoothFannedPrints.jsx"
+    }
+  ]
+}

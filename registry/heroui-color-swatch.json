@@ -1,0 +1,12 @@
+{
+  "name": "heroui-color-swatch",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiColorSwatch.jsx",
+      "target": "HeroUiColorSwatch.jsx"
+    }
+  ]
+}

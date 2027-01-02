@@ -1,0 +1,14 @@
+{
+  "name": "animata-flight-widget",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataFlightWidget.jsx",
+      "target": "AnimataFlightWidget.jsx"
+    }
+  ]
+}

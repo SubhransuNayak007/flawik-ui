@@ -1,0 +1,14 @@
+{
+  "name": "fancy-underline-goes-out-comes-in",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/FancyUnderlineGoesOutComesIn.jsx",
+      "target": "FancyUnderlineGoesOutComesIn.jsx"
+    }
+  ]
+}

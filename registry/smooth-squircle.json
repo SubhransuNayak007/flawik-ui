@@ -1,0 +1,14 @@
+{
+  "name": "smooth-squircle",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothSquircleShowcase.jsx",
+      "target": "SmoothSquircleShowcase.jsx"
+    }
+  ]
+}

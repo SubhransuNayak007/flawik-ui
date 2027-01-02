@@ -1,0 +1,12 @@
+{
+  "name": "lw-liquid-glass-avatar",
+  "category": "liquid-glass",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwLiquidGlassAvatar.tsx",
+      "target": "LwLiquidGlassAvatar.tsx"
+    }
+  ]
+}

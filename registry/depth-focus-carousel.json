@@ -1,0 +1,15 @@
+{
+  "name": "depth-focus-carousel",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/DepthFocusCarousel.tsx",
+      "target": "DepthFocusCarousel.tsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "cult-type-animate",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultTypeAnimate.jsx",
+      "target": "CultTypeAnimate.jsx"
+    }
+  ]
+}

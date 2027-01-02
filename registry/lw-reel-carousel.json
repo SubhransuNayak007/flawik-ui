@@ -1,0 +1,14 @@
+{
+  "name": "lw-reel-carousel",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwReelCarousel.tsx",
+      "target": "LwReelCarousel.tsx"
+    }
+  ]
+}

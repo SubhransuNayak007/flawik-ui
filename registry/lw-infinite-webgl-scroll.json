@@ -1,0 +1,12 @@
+{
+  "name": "lw-infinite-webgl-scroll",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwInfiniteWebglScroll.tsx",
+      "target": "LwInfiniteWebglScroll.tsx"
+    }
+  ]
+}

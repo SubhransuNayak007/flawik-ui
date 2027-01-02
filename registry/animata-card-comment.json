@@ -1,0 +1,12 @@
+{
+  "name": "animata-card-comment",
+  "category": "cards",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataCardComment.jsx",
+      "target": "AnimataCardComment.jsx"
+    }
+  ]
+}

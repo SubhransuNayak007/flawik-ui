@@ -1,0 +1,12 @@
+{
+  "name": "lw-animated-prism",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwAnimatedPrism.tsx",
+      "target": "LwAnimatedPrism.tsx"
+    }
+  ]
+}

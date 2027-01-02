@@ -1,0 +1,12 @@
+{
+  "name": "animata-image-box-shadow",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataImageBoxShadow.jsx",
+      "target": "AnimataImageBoxShadow.jsx"
+    }
+  ]
+}

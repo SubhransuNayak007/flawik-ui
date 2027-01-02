@@ -1,0 +1,13 @@
+import React from 'react';
+import { Bold } from 'lucide-react';
+import { Toggle } from './LwToggle';
+
+export default function LwToggleShowcase() {
+  return (
+    <div className="flex items-center justify-center p-4">
+      <Toggle aria-label="Toggle bold">
+        <Bold className="h-4 w-4" />
+      </Toggle>
+    </div>
+  );
+}

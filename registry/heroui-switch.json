@@ -1,0 +1,12 @@
+{
+  "name": "heroui-switch",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiSwitch.jsx",
+      "target": "HeroUiSwitch.jsx"
+    }
+  ]
+}

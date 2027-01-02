@@ -1,0 +1,12 @@
+{
+  "name": "animata-double-underline",
+  "category": "text-effects",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataDoubleUnderline.jsx",
+      "target": "AnimataDoubleUnderline.jsx"
+    }
+  ]
+}

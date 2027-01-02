@@ -1,0 +1,12 @@
+{
+  "name": "heroui-typography",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiTypography.jsx",
+      "target": "HeroUiTypography.jsx"
+    }
+  ]
+}

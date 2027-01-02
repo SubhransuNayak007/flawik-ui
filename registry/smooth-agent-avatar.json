@@ -1,0 +1,12 @@
+{
+  "name": "smooth-agent-avatar",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothAgentAvatar.jsx",
+      "target": "SmoothAgentAvatar.jsx"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "animata-vhs-tape",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataVhsTape.jsx",
+      "target": "AnimataVhsTape.jsx"
+    },
+    {
+      "source": "src/components/ui/AnimataShaderSurface.jsx",
+      "target": "AnimataShaderSurface.jsx"
+    }
+  ]
+}

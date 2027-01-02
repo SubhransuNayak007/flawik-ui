@@ -1,0 +1,12 @@
+{
+  "name": "shadcn-tabs",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ShadcnTabs.jsx",
+      "target": "ShadcnTabs.jsx"
+    }
+  ]
+}

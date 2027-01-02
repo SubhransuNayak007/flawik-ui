@@ -1,0 +1,14 @@
+{
+  "name": "smooth-breakpoint-indicator",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothBreakpointIndicator.jsx",
+      "target": "SmoothBreakpointIndicator.jsx"
+    }
+  ]
+}

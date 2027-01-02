@@ -1,0 +1,16 @@
+{
+  "name": "lw-bento-grid",
+  "category": "cards",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwBentoGrid.tsx",
+      "target": "LwBentoGrid.tsx"
+    },
+    {
+      "source": "src/components/ui/lw/cn.js",
+      "target": "lw/cn.js"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "fancy-drag-elements",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/FancyDragElements.jsx",
+      "target": "FancyDragElements.jsx"
+    }
+  ]
+}

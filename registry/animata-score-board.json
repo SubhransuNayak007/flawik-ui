@@ -1,0 +1,18 @@
+{
+  "name": "animata-score-board",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataScoreBoard.jsx",
+      "target": "AnimataScoreBoard.jsx"
+    },
+    {
+      "source": "src/components/ui/AnimataBarChart.jsx",
+      "target": "AnimataBarChart.jsx"
+    }
+  ]
+}

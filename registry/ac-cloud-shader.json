@@ -1,0 +1,14 @@
+{
+  "name": "ac-cloud-shader",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AcCloudShader.jsx",
+      "target": "AcCloudShader.jsx"
+    }
+  ]
+}

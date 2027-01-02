@@ -1,0 +1,19 @@
+{
+  "name": "lw-context-menu",
+  "category": "text-effects",
+  "npmDependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwContextMenu.tsx",
+      "target": "LwContextMenu.tsx"
+    },
+    {
+      "source": "src/components/ui/lw/cn.js",
+      "target": "lw/cn.js"
+    }
+  ]
+}

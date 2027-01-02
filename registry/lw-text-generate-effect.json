@@ -1,0 +1,14 @@
+{
+  "name": "lw-text-generate-effect",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwTextGenerateEffect.tsx",
+      "target": "LwTextGenerateEffect.tsx"
+    }
+  ]
+}

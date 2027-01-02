@@ -1,0 +1,14 @@
+{
+  "name": "ac-wavy-background",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AcWavyBackground.jsx",
+      "target": "AcWavyBackground.jsx"
+    }
+  ]
+}

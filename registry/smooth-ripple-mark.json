@@ -1,0 +1,12 @@
+{
+  "name": "smooth-ripple-mark",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothRippleMarkShowcase.jsx",
+      "target": "SmoothRippleMarkShowcase.jsx"
+    }
+  ]
+}

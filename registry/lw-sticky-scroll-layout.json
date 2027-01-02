@@ -1,0 +1,12 @@
+{
+  "name": "lw-sticky-scroll-layout",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwStickyScrollLayout.tsx",
+      "target": "LwStickyScrollLayout.tsx"
+    }
+  ]
+}

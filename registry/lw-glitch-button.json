@@ -1,0 +1,12 @@
+{
+  "name": "lw-glitch-button",
+  "category": "buttons",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwGlitchButton.tsx",
+      "target": "LwGlitchButton.tsx"
+    }
+  ]
+}

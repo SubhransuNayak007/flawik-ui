@@ -1,0 +1,14 @@
+{
+  "name": "cult-ai-instructions",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultAiInstructions.jsx",
+      "target": "CultAiInstructions.jsx"
+    }
+  ]
+}

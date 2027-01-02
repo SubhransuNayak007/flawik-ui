@@ -1,0 +1,12 @@
+{
+  "name": "coss-tabs",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CossTabs.jsx",
+      "target": "CossTabs.jsx"
+    }
+  ]
+}

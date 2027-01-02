@@ -1,0 +1,12 @@
+{
+  "name": "cult-texture-overlay",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultTextureOverlay.jsx",
+      "target": "CultTextureOverlay.jsx"
+    }
+  ]
+}

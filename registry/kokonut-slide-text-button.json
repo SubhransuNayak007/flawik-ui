@@ -1,0 +1,12 @@
+{
+  "name": "kokonut-slide-text-button",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutSlideTextButton.jsx",
+      "target": "KokonutSlideTextButton.jsx"
+    }
+  ]
+}

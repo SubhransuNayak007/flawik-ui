@@ -1,0 +1,12 @@
+{
+  "name": "lw-animated-flow",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwAnimatedFlow.tsx",
+      "target": "LwAnimatedFlow.tsx"
+    }
+  ]
+}

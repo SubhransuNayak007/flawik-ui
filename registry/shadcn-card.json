@@ -1,0 +1,12 @@
+{
+  "name": "shadcn-card",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ShadcnCard.jsx",
+      "target": "ShadcnCard.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "lw-liquid-glass-tab-bar",
+  "category": "liquid-glass",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwLiquidGlassTabBar.tsx",
+      "target": "LwLiquidGlassTabBar.tsx"
+    }
+  ]
+}

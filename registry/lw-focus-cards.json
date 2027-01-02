@@ -1,0 +1,12 @@
+{
+  "name": "lw-focus-cards",
+  "category": "cards",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwFocusCards.tsx",
+      "target": "LwFocusCards.tsx"
+    }
+  ]
+}

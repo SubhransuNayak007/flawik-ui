@@ -31,12 +31,17 @@ import {
   SITE_REPO_URL,
   SITE_URL,
   attributionsMeta,
+  bloodMeta,
+  compareMeta,
   componentMeta,
   docsMeta,
   galleryMeta,
   homeMeta,
   iconsMeta,
+  liquidGlassMeta,
+  mcpMeta,
   missingMeta,
+  mobileMeta,
   stylesMeta,
 } from '../src/lib/pageMeta.js';
 
@@ -89,9 +94,107 @@ function readElementsManifest(root) {
 
 function readStylesManifest(root) {
   const file = path.join(root, 'public/styles-data/manifest.json');
-  if (!fs.existsSync(file)) return { totalBrands: 0 };
+  if (!fs.existsSync(file)) return { totalBrands: 0, categories: [], brands: [] };
   const data = JSON.parse(fs.readFileSync(file, 'utf8'));
-  return { totalBrands: Number(data.totalBrands || 0) };
+  return {
+    totalBrands: Number(data.totalBrands || 0),
+    categories: Array.isArray(data.categories) ? data.categories : [],
+    brands: Array.isArray(data.brands) ? data.brands : [],
+  };
+}
+
+function readMobileManifest(root) {
+  const file = path.join(root, 'public/mobile-data/manifest.json');
+  if (!fs.existsSync(file)) return { counts: null, patterns: [], guides: [], guideCategories: [] };
+  const data = JSON.parse(fs.readFileSync(file, 'utf8'));
+  return {
+    counts: data.counts || null,
+    patterns: Array.isArray(data.patterns) ? data.patterns : [],
+    guides: Array.isArray(data.guides) ? data.guides : [],
+    guideCategories: Array.isArray(data.guideCategories) ? data.guideCategories : [],
+  };
+}
+
+function readBloodCount(root) {
+  const file = path.join(root, 'public/blood-data/manifest.json');
+  if (!fs.existsSync(file)) return 1041;
+  try {
+    return Number(JSON.parse(fs.readFileSync(file, 'utf8')).totalComponents || 1041);
+  } catch {
+    return 1041;
+  }
+}
+
+function animatedIconStats(icons) {
+  const packSets = icons.sets.filter((s) => s.styles.some((st) => st.id === 'animated'));
+  const packTotal = packSets.reduce((sum, s) => sum + Number(s.total || 0), 0);
+  const solarSet = icons.sets.find((s) => s.id === 'solar');
+  const solarMotions = solarSet ? 10 : 0;
+  return { packSets, packTotal, solarMotions, uniqueNames: icons.animatedNames.length };
+}
+
+function resolveDemoDate(dates, demo) {
+  if (!demo) return '';
+  if (dates[demo]) return dates[demo];
+  const base = demo.replace(/\.(jsx|tsx|js|ts)$/, '');
+  for (const ext of ['.tsx', '.jsx', '.ts', '.js']) {
+    if (dates[base + ext]) return dates[base + ext];
+  }
+  return '';
+}
+
+function pickRelated(list, current, max = 10) {
+  const idx = list.indexOf(current);
+  if (idx < 0 || list.length <= 1) return [];
+  const out = [];
+  const seen = new Set([current]);
+  const n = list.length;
+  for (let offset = 1; out.length < Math.min(max, n - 1) && offset < n; offset++) {
+    const a = list[(idx + offset) % n];
+    if (!seen.has(a)) {
+      seen.add(a);
+      out.push(a);
+    }
+    if (out.length >= max) break;
+    const b = list[(idx - offset + n) % n];
+    if (!seen.has(b)) {
+      seen.add(b);
+      out.push(b);
+    }
+  }
+  return out;
+}
+
+function sourcePrefixTag(slug) {
+  const m = slug.match(/^(animata|smooth|lw|kokonut|fancy|cult|kibo|ac|magic|coss|atomic|shadcn)-/);
+  if (!m) return '';
+  const map = { lw: 'LW', ac: 'Aceternity', coss: 'Coss' };
+  return map[m[1]] || m[1].charAt(0).toUpperCase() + m[1].slice(1);
+}
+
+function buildUniqueComponentTitles(all) {
+  const base = all.map((c) => componentMeta({ ...c, categoryLabel: c.category }).title);
+  const counts = new Map();
+  for (const t of base) counts.set(t, (counts.get(t) || 0) + 1);
+  const used = new Set();
+  return all.map((c, i) => {
+    let t = base[i];
+    if ((counts.get(t) || 0) > 1 || used.has(t)) {
+      const tag = sourcePrefixTag(c.slug) || c.slug.split('-')[0].toUpperCase();
+      const cand = `${c.title} (${tag}) | Flawik`;
+      t = cand.length <= 60 ? cand : `${c.title.slice(0, 44).trim()} (${tag}) | Flawik`;
+    }
+    if (t.length > 60 || esc(t).length > 60) {
+      const short = `${c.title} | Flawik`;
+      t = esc(short).length <= 60 ? short : `${c.title.slice(0, 46).trim()} | Flawik`;
+    }
+    if (used.has(t)) {
+      const alt = `${c.title} ${c.slug.slice(0, 12)} | Flawik`;
+      t = esc(alt).length <= 60 ? alt : `${c.slug.slice(0, 50)} | Flawik`;
+    }
+    used.add(t);
+    return t;
+  });
 }
 
 function readIconsManifest(root) {
@@ -148,6 +251,7 @@ const AUTHOR = {
   '@id': `${SITE_URL}/#author`,
   name: 'Flawik',
   url: abs('/'),
+  ...(REPO_URL ? { sameAs: [REPO_URL] } : {}),
   logo: {
     '@type': 'ImageObject',
     url: abs('/logos/icon-512.png'),
@@ -164,6 +268,14 @@ const WEBSITE = {
   url: abs('/'),
   inLanguage: 'en',
   publisher: { '@id': AUTHOR['@id'] },
+  potentialAction: {
+    '@type': 'SearchAction',
+    target: {
+      '@type': 'EntryPoint',
+      urlTemplate: `${SITE_URL}/components?q={search_term_string}`,
+    },
+    'query-input': 'required name=search_term_string',
+  },
 };
 
 const crumbs = (...items) => ({
@@ -184,13 +296,13 @@ const packagesText = (c) =>
 const addCommand = (c) => `npx flawik add ${c.slug}`;
 const setLicenseLabel = (s) => s.license?.title || s.license?.spdx || 'MIT';
 
-const siteFooterNav = `<nav aria-label="Footer"><a href="/">Home</a> · <a href="/components">UI Elements</a> · <a href="/icons">Icons</a> · <a href="/components/documentation">Documentation</a> · <a href="/attributions">Attributions</a></nav>`;
+const siteFooterNav = `<nav aria-label="Footer"><a href="/">Home</a> | <a href="/components">UI Elements</a> | <a href="/liquid-glass">Liquid Glass</a> | <a href="/icons">Icons</a> | <a href="/styles">Styles</a> | <a href="/mobile">Mobile</a> | <a href="/mcp">MCP</a> | <a href="/compare">Compare</a> | <a href="/components/documentation">Documentation</a> | <a href="/attributions">Attributions</a></nav>`;
 
 function categorySummary(reg) {
   return `<h2>React component categories (${reg.count})</h2><ul>${reg.categories
     .map(
       (cat) =>
-        `<li><a href="/components">${esc(cat.name)}</a>: ${cat.components.length} animated components.</li>`,
+        `<li><a href="/components?cat=${esc(cat.id)}">${esc(cat.name)}</a>: ${cat.components.length} animated components.</li>`,
     )
     .join('')}</ul>`;
 }
@@ -218,17 +330,19 @@ function elementsDirectory(elements) {
 
 function iconSetsDirectory(icons) {
   if (!icons.sets.length) return '';
+  const anim = animatedIconStats(icons);
   return `<h2>Icon sets (${icons.totalIcons.toLocaleString()} icons across ${icons.sets.length} sets)</h2><ul>${icons.sets
     .map(
       (s) =>
         `<li><a href="${iconSetPath(s)}">${esc(s.label)}</a>: ${Number(s.total).toLocaleString()} icons across ${s.styles.length} ${s.styles.length === 1 ? 'style' : 'styles'} (${esc(setLicenseLabel(s))}).</li>`,
     )
-    .join('')}<li><a href="/icons/animated">Animated Solar Icons</a>: ${icons.animatedNames.length} interactive Web Animations API motions.</li></ul>`;
+    .join('')}<li><a href="/icons/animated">Animated Icons</a>: ${anim.packTotal.toLocaleString()} animated pack icons plus ${anim.solarMotions} Solar Web Animations API motions (${anim.uniqueNames.toLocaleString()} unique icon names).</li></ul>`;
 }
 
 /* ── Pages ─────────────────────────────────────────────────────────────── */
 
-function buildPages(root, reg, elements, icons, faq, dates) {
+function buildPages(root, reg, elements, icons, stylesMan, mobileMan, bloodCount, faq, dates) {
+  const anim = animatedIconStats(icons);
   const homeImg = {
     url: abs('/og/flawik.jpg'),
     hasUnique: fs.existsSync(path.join(root, 'public/og/flawik.jpg')),
@@ -239,7 +353,7 @@ function buildPages(root, reg, elements, icons, faq, dates) {
     '@type': 'SoftwareSourceCode',
     '@id': `${SITE_URL}/#library`,
     name: 'Flawik',
-    description: `A free, MIT-licensed library of ${reg.count} animated React components, ${elements.totalElements.toLocaleString()} curated pure HTML & CSS elements, and ${icons.totalIcons.toLocaleString()} multi-platform icons across ${icons.sets.length} open-source sets.`,
+    description: `A free, MIT-licensed library of ${reg.count} animated React components, ${elements.totalElements.toLocaleString()} curated pure HTML & CSS elements, ${icons.totalIcons.toLocaleString()} multi-platform icons across ${icons.sets.length} open-source sets, and ${stylesMan.totalBrands} measured DESIGN.md brand systems.`,
     url: abs('/'),
     ...(REPO_URL ? { codeRepository: REPO_URL } : {}),
     programmingLanguage: ['TypeScript', 'JavaScript', 'HTML', 'CSS'],
@@ -264,14 +378,14 @@ function buildPages(root, reg, elements, icons, faq, dates) {
     ld: graph(library, faqNode),
     markdown: '/llms.txt',
     content: [
-      `<header><nav aria-label="Primary"><a href="/">Flawik</a> | <a href="/components">UI Elements</a> | <a href="/icons">Icons</a> | <a href="/components/documentation">Docs</a> | <a href="/attributions">Attributions</a></nav></header>`,
+      `<header><nav aria-label="Primary"><a href="/">Flawik</a> | <a href="/components">UI Elements</a> | <a href="/icons">Icons</a> | <a href="/styles">Styles</a> | <a href="/mobile">Mobile</a> | <a href="/mcp">MCP</a> | <a href="/components/documentation">Docs</a> | <a href="/attributions">Attributions</a></nav></header>`,
       `<main>`,
-      `<h1>Flawik: free animated React components, HTML &amp; CSS elements, and multi-platform icons</h1>`,
+      `<h1>Open-source UI elements and icons, ready for every platform.</h1>`,
       paragraphs(
-        `Flawik is a free, open-source UI library built for developers and designers who want production-ready source code without wrapper packages. It ships ${reg.count} animated React components across ${reg.categories.length} categories, ${elements.totalElements.toLocaleString()} curated MIT-licensed HTML & CSS elements with sandboxed zero-JS previews, and ${icons.totalIcons.toLocaleString()} icons across ${icons.sets.length} sets and ${icons.totalStyles} styles (including ${icons.animatedNames.length} animated Web Animations API motions).`,
+        `Flawik is a free, open-source UI library built for developers and designers who want production-ready source code without wrapper packages. It ships ${reg.count} animated React components across ${reg.categories.length} categories, ${elements.totalElements.toLocaleString()} curated MIT-licensed HTML & CSS elements with sandboxed zero-JS previews, ${icons.totalIcons.toLocaleString()} icons across ${icons.sets.length} sets and ${icons.totalStyles} styles (${anim.packTotal.toLocaleString()} animated pack icons plus ${anim.solarMotions} Solar WAAPI motions), and ${stylesMan.totalBrands} measured DESIGN.md brand systems.`,
         'Copy any React component directly, add it with npx flawik add <slug>, or paste its AI build prompt into Claude, Cursor, or v0. Icons export cleanly to SVG, React, Vue, Svelte, Angular, React Native, Astro, SwiftUI, Flutter, Android Compose, and HTML sprites.',
       ),
-      `<p><a href="/components">Browse all ${reg.count} React components and ${elements.totalElements.toLocaleString()} HTML &amp; CSS elements</a>, explore <a href="/icons">${icons.totalIcons.toLocaleString()} icons</a>, read <a href="/components/documentation">the documentation</a>, or view <a href="/attributions">open-source attributions</a>.${repoLinkHtml}</p>`,
+      `<p><a href="/components">Browse all ${reg.count} React components and ${elements.totalElements.toLocaleString()} HTML &amp; CSS elements</a>, explore <a href="/icons">${icons.totalIcons.toLocaleString()} icons</a>, inspect <a href="/styles">${stylesMan.totalBrands} DESIGN.md brand systems</a>, open <a href="/mobile">Mobile Design Systems</a>, connect the <a href="/mcp">Flawik MCP server</a>, read <a href="/components/documentation">the documentation</a>, or view <a href="/attributions">open-source attributions</a>.${repoLinkHtml}</p>`,
       categorySummary(reg),
       elementsDirectory(elements),
       iconSetsDirectory(icons),
@@ -362,15 +476,18 @@ function buildPages(root, reg, elements, icons, faq, dates) {
     ].join(''),
   };
 
-  const components = reg.all.map((c) => {
+  const uniqueTitles = buildUniqueComponentTitles(reg.all);
+  const components = reg.all.map((c, idx) => {
     const p = `/components/${c.slug}`;
     const img = resolveShareImage(root, c.slug, c.title);
-    const related = reg.categories.find((x) => x.name === c.category).components.filter((x) => x !== c);
+    const catList = reg.categories.find((x) => x.name === c.category).components;
+    const related = pickRelated(catList, c, 10);
     const prompt = buildComponentPrompt(c);
     const usage = componentUsage[c.slug];
     if (!prompt || !c.doc) throw new Error(`vite-seo: ${c.slug} has no ${c.doc ? 'recipe' : 'docs'}`);
     return {
       ...componentMeta({ ...c, categoryLabel: c.category }),
+      title: uniqueTitles[idx],
       component: c,
       prompt,
       file: `components/${c.slug}.html`,
@@ -398,10 +515,12 @@ function buildPages(root, reg, elements, icons, faq, dates) {
         isPartOf: { '@id': library['@id'] },
       }),
       content: [
-        `<nav aria-label="Breadcrumb"><a href="/">Flawik</a> / <a href="/components">Components</a> / ${esc(c.title)}</nav>`,
+        `<nav aria-label="Breadcrumb"><a href="/">Flawik</a> / <a href="/components">Components</a> / <a href="/components?cat=${esc(c.categoryId)}">${esc(c.category)}</a> / ${esc(c.title)}</nav>`,
         `<main><article>`,
         `<h1>${esc(c.title)}</h1>${paragraphs(c.doc.description)}`,
-        `<img src="${img.url.replace(SITE_URL, '')}" width="1200" height="630" loading="lazy" alt="${esc(img.alt)}">`,
+        img.hasUnique
+          ? `<img src="${img.url.replace(SITE_URL, '')}" width="1200" height="630" loading="lazy" alt="${esc(img.alt)}">`
+          : '',
         `<h2>How it works</h2>${paragraphs(c.doc.interaction)}`,
         `<h2>Add it to your project</h2><pre><code>${addCommand(c)}</code></pre>${paragraphs(packagesText(c))}`,
         usage ? `<h2>Usage</h2><pre><code>${esc(usage)}</code></pre>` : '',
@@ -409,7 +528,9 @@ function buildPages(root, reg, elements, icons, faq, dates) {
           ? `<h2>Props</h2><dl>${c.doc.props.map((x) => `<dt><code>${esc(x.name)}</code>: <code>${esc(x.type)}</code></dt><dd>${esc(x.description)}</dd>`).join('')}</dl>`
           : '',
         `<h2>Prompt to build it with AI</h2><pre><code>${esc(prompt)}</code></pre>`,
-        related.length ? `<h2>More in ${esc(c.category)}</h2><ul>${related.map((x) => `<li>${link(x)}</li>`).join('')}</ul>` : '',
+        related.length
+          ? `<h2>More in ${esc(c.category)}</h2><ul>${related.map((x) => `<li>${link(x)}</li>`).join('')}</ul><p><a href="/components?cat=${esc(c.categoryId)}">Browse all ${catList.length} ${esc(c.category)} components</a></p>`
+          : '',
         `</article></main>`,
         `<footer>${siteFooterNav}</footer>`,
       ].join(''),
@@ -447,7 +568,7 @@ function buildPages(root, reg, elements, icons, faq, dates) {
       `<main>`,
       `<h1>${icons.totalIcons.toLocaleString()} free multi-platform icons</h1>`,
       paragraphs(
-        `Explore ${icons.totalIcons.toLocaleString()} open-source icons across ${icons.sets.length} sets, ${icons.totalStyles} styles, and ${icons.animatedNames.length} animated Web Animations API motions.`,
+        `Explore ${icons.totalIcons.toLocaleString()} open-source icons across ${icons.sets.length} sets, ${icons.totalStyles} styles, ${anim.packTotal.toLocaleString()} animated pack icons, and ${anim.solarMotions} Solar Web Animations API motions.`,
         'Copy clean, ready-to-paste snippets for SVG, React, Vue, Svelte, Angular, React Native, Astro, SwiftUI, Flutter, Android Compose, HTML sprites, or Markdown.',
       ),
       iconSetsDirectory(icons),
@@ -467,7 +588,7 @@ function buildPages(root, reg, elements, icons, faq, dates) {
     markdown: '/icons/animated.md',
     ld: graph(crumbs(['Flawik', '/'], ['Icons', '/icons'], ['Animated Icons', '/icons/animated']), {
       '@type': 'CollectionPage',
-      name: 'Animated Solar Icons',
+      name: 'Animated Icons - Motion Packs & Solar WAAPI',
       description: iconsMeta('Animated', icons.totalIcons, 'animated').description,
       url: abs('/icons/animated'),
       isPartOf: { '@id': WEBSITE['@id'] },
@@ -475,16 +596,21 @@ function buildPages(root, reg, elements, icons, faq, dates) {
     content: [
       `<nav aria-label="Breadcrumb"><a href="/">Flawik</a> / <a href="/icons">Icons</a> / Animated</nav>`,
       `<main>`,
-      `<h1>${icons.animatedNames.length} animated Solar icons</h1>`,
-      paragraphs('Interactive animated icons powered by the native Web Animations API. Hover or click to trigger crisp vector motion without heavy animation bundles.'),
-      `<ul>${icons.animatedNames.map((n) => `<li><code>${esc(n)}</code></li>`).join('')}</ul>`,
+      `<h1>${anim.packTotal.toLocaleString()} animated icons + ${anim.solarMotions} Solar WAAPI motions</h1>`,
+      paragraphs(
+        `Browse ${anim.packTotal.toLocaleString()} animated icons across ${anim.packSets.map((s) => `${s.label} (${Number(s.total).toLocaleString()})`).join(', ')}, plus ${anim.solarMotions} interactive Solar motions powered by the native Web Animations API (${anim.uniqueNames.toLocaleString()} unique icon names).`,
+      ),
+      `<h2>Animated icon sets</h2><ul>${anim.packSets
+        .map((s) => `<li><a href="${iconSetPath(s)}">${esc(s.label)}</a>: ${Number(s.total).toLocaleString()} animated icons</li>`)
+        .join('')}<li><a href="/icons">Solar Icons</a>: ${anim.solarMotions} native WAAPI motions</li></ul>`,
+      `<h2>Sample animated icon names</h2><ul>${icons.animatedNames.slice(0, 120).map((n) => `<li><code>${esc(n)}</code></li>`).join('')}</ul>`,
       iconSetsDirectory(icons),
       `</main>`,
       `<footer>${siteFooterNav}</footer>`,
     ].join(''),
   };
 
-  // Solar is canonical at /icons; emit standalone pages for the other 20 icon sets.
+  // Solar is canonical at /icons; emit standalone pages for the other ${icons.sets.length - 1} icon sets.
   const iconSetPages = icons.sets
     .filter((s) => s.id !== 'solar')
     .map((s) => {
@@ -535,7 +661,7 @@ function buildPages(root, reg, elements, icons, faq, dates) {
       };
     });
 
-  const stylesCount = readStylesManifest(root).totalBrands || 409;
+  const stylesCount = stylesMan.totalBrands || 409;
   const stylesPage = {
     ...stylesMeta(null, null, stylesCount),
     file: 'styles.html',
@@ -544,7 +670,7 @@ function buildPages(root, reg, elements, icons, faq, dates) {
     image: homeImg.url,
     imageUnique: false,
     imageAlt: homeImg.alt,
-    markdown: '/llms.txt',
+    markdown: '/llms-styles.txt',
     ld: graph(crumbs(['Flawik', '/'], ['Styles', '/styles']), {
       '@type': 'CollectionPage',
       name: `Flawik Design Styles (${stylesCount} DESIGN.md systems)`,
@@ -556,11 +682,289 @@ function buildPages(root, reg, elements, icons, faq, dates) {
       `<nav aria-label="Breadcrumb"><a href="/">Flawik</a> / Styles</nav>`,
       `<main>`,
       `<h1>Design Styles &amp; DESIGN.md Library (${stylesCount})</h1>`,
-      paragraphs(`Explore ${stylesCount} measured design systems with live previews, color tokens, typography scales, CSS variables, and downloadable DESIGN.md files.`),
-      `<p>Return to <a href="/components">UI Elements</a>, <a href="/icons">Icons</a>, or <a href="/components/documentation">Documentation</a>.</p>`,
+      paragraphs(`Explore ${stylesCount} measured design systems across ${stylesMan.categories.length} categories with live previews, color tokens, typography scales, CSS variables, and downloadable DESIGN.md files.`),
+      stylesMan.categories.length
+        ? `<h2>Categories</h2><ul>${stylesMan.categories
+            .map((cat) => `<li>${esc(cat.name)}: ${Number(cat.count).toLocaleString()} brand systems</li>`)
+            .join('')}</ul>`
+        : '',
+      stylesMan.brands.length
+        ? `<h2>Featured DESIGN.md systems</h2><ul>${stylesMan.brands
+            .map((b) => `<li><a href="/styles/${esc(b.host)}">${esc(b.name)} (${esc(b.host)})</a>: ${esc(b.category)} · ${esc(b.theme)} theme</li>`)
+            .join('')}</ul>`
+        : '',
       `</main>`,
       `<footer>${siteFooterNav}</footer>`,
     ].join(''),
+  };
+
+  const brandPages = stylesMan.brands.map((b) => {
+    const p = `/styles/${b.host}`;
+    const meta = stylesMeta(b.name, b.host, stylesCount);
+    const sameCat = stylesMan.brands.filter((x) => x.category === b.category && x.host !== b.host).slice(0, 8);
+    const fontsText = Array.isArray(b.fonts) && b.fonts.length ? b.fonts.join(', ') : 'system sans-serif';
+    const swatchesText = Array.isArray(b.swatches) && b.swatches.length ? b.swatches.join(', ') : '';
+    return {
+      ...meta,
+      styleBrand: b,
+      description: meta.description || b.description,
+      file: `styles/${b.host}.html`,
+      entry: 'src/pages/StylesPage.jsx',
+      demo: 'src/components/styles/StylesWorkspace.jsx',
+      image: homeImg.url,
+      imageUnique: false,
+      imageAlt: `${b.name} DESIGN.md design tokens - Flawik`,
+      markdown: `${p}.md`,
+      ld: graph(crumbs(['Flawik', '/'], ['Styles', '/styles'], [b.name, p]), {
+        '@type': 'TechArticle',
+        headline: `${b.name} DESIGN.md & Style Tokens`,
+        description: b.description || meta.description,
+        url: abs(p),
+        license: 'https://creativecommons.org/licenses/by/4.0/',
+        isAccessibleForFree: true,
+        isPartOf: { '@id': WEBSITE['@id'] },
+        author: { '@id': AUTHOR['@id'] },
+      }),
+      content: [
+        `<nav aria-label="Breadcrumb"><a href="/">Flawik</a> / <a href="/styles">Styles</a> / ${esc(b.name)}</nav>`,
+        `<main><article>`,
+        `<h1>${esc(b.name)} DESIGN.md &amp; style tokens</h1>`,
+        paragraphs(
+          b.description || `Measured ${b.theme || ''} interface tokens from ${b.host}.`,
+          `Category: ${b.category || 'Design system'}. Theme: ${b.theme || 'mixed'}. Colors measured: ${b.colorCount ?? 'multiple'}. Typography roles: ${b.typeCount ?? 'multiple'}. Fonts: ${fontsText}.`,
+        ),
+        swatchesText ? `<h2>Key palette swatches</h2><p><code>${esc(swatchesText)}</code></p>` : '',
+        `<h2>Download &amp; credit</h2><p>Full tokens, WCAG 2.1 contrast matrix, CSS custom properties, Tailwind v4 @theme export, and DESIGN.md markdown are available on this page. Measured data attributed to Sitepeel (CC BY 4.0).</p>`,
+        sameCat.length
+          ? `<h2>More in ${esc(b.category)}</h2><ul>${sameCat
+              .map((x) => `<li><a href="/styles/${esc(x.host)}">${esc(x.name)} DESIGN.md</a></li>`)
+              .join('')}</ul>`
+          : '',
+        `</article></main>`,
+        `<footer>${siteFooterNav}</footer>`,
+      ].join(''),
+    };
+  });
+
+  const mobilePage = {
+    ...mobileMeta(mobileMan.counts),
+    file: 'mobile.html',
+    entry: 'src/pages/MobilePage.jsx',
+    demo: 'src/components/mobile/MobileWorkspace.jsx',
+    image: homeImg.url,
+    imageUnique: false,
+    imageAlt: 'Flawik Mobile Design Systems - iOS and Android web twins',
+    markdown: '/llms-mobile.txt',
+    ld: graph(crumbs(['Flawik', '/'], ['Mobile', '/mobile']), {
+      '@type': 'CollectionPage',
+      name: 'Flawik Mobile Design Systems',
+      description: mobileMeta(mobileMan.counts).description,
+      url: abs('/mobile'),
+      isPartOf: { '@id': WEBSITE['@id'] },
+    }),
+    content: [
+      `<nav aria-label="Breadcrumb"><a href="/">Flawik</a> / Mobile</nav>`,
+      `<main>`,
+      `<h1>Mobile Design Systems: iOS &amp; Android</h1>`,
+      paragraphs(mobileMeta(mobileMan.counts).description),
+      mobileMan.patterns.length
+        ? `<h2>Interactive mobile patterns (${mobileMan.patterns.length})</h2><ul>${mobileMan.patterns
+            .map((pt) => `<li><a href="/mobile/patterns/${esc(pt.slug)}">${esc(pt.title)}</a>: ${esc(pt.summary || pt.category)}</li>`)
+            .join('')}</ul>`
+        : '',
+      mobileMan.guides.length
+        ? `<h2>Mobile DESIGN.md guides (${mobileMan.guides.length})</h2><ul>${mobileMan.guides
+            .slice(0, 60)
+            .map((g) => `<li><a href="/mobile/guides/${esc(g.slug)}">${esc(g.name)}</a> (${esc(g.category)})</li>`)
+            .join('')}</ul>`
+        : '',
+      `</main>`,
+      `<footer>${siteFooterNav}</footer>`,
+    ].join(''),
+  };
+
+  const mobilePatternPages = mobileMan.patterns.map((pt) => {
+    const p = `/mobile/patterns/${pt.slug}`;
+    const titleBase = `${pt.title} - Mobile UI Pattern | Flawik`;
+    const title = titleBase.length <= 60 ? titleBase : `${pt.title} | Flawik`;
+    const desc = pt.summary || `Interactive ${pt.category} mobile pattern across iOS, Android, React Native, and Flutter.`;
+    return {
+      path: p,
+      ogType: 'website',
+      title,
+      description: desc.slice(0, 158),
+      file: `mobile/patterns/${pt.slug}.html`,
+      entry: 'src/pages/MobilePage.jsx',
+      demo: 'src/components/mobile/MobileWorkspace.jsx',
+      image: homeImg.url,
+      imageUnique: false,
+      imageAlt: `${pt.title} mobile pattern - Flawik`,
+      markdown: '/llms-mobile.txt',
+      ld: graph(crumbs(['Flawik', '/'], ['Mobile', '/mobile'], [pt.title, p]), {
+        '@type': 'TechArticle',
+        headline: pt.title,
+        description: desc,
+        url: abs(p),
+        isPartOf: { '@id': WEBSITE['@id'] },
+        author: { '@id': AUTHOR['@id'] },
+      }),
+      content: [
+        `<nav aria-label="Breadcrumb"><a href="/">Flawik</a> / <a href="/mobile">Mobile</a> / ${esc(pt.title)}</nav>`,
+        `<main><article>`,
+        `<h1>${esc(pt.title)}</h1>`,
+        paragraphs(desc, `Category: ${pt.category}. Default platform: ${pt.defaultPlatform || 'ios'}. Snippets included: ${pt.snippetCount ?? 0}.`),
+        Array.isArray(pt.platforms) && pt.platforms.length
+          ? `<h2>Platforms &amp; references</h2><ul>${pt.platforms.map((pl) => `<li>${esc(pl)}</li>`).join('')}</ul>`
+          : '',
+        `</article></main>`,
+        `<footer>${siteFooterNav}</footer>`,
+      ].join(''),
+    };
+  });
+
+  const mobileGuidePages = mobileMan.guides.map((g) => {
+    const p = `/mobile/guides/${g.slug}`;
+    const titleBase = `${g.name} Mobile DESIGN.md | Flawik`;
+    const title = titleBase.length <= 60 ? titleBase : `${g.name} | Flawik`;
+    const desc = `${g.name} (${g.category}) mobile design guide with ${Array.isArray(g.variants) ? g.variants.join(', ') : 'iOS and Android'} specs, font ${g.font || 'system'}, and measured palette.`;
+    return {
+      path: p,
+      ogType: 'website',
+      title,
+      description: desc.slice(0, 158),
+      file: `mobile/guides/${g.slug}.html`,
+      entry: 'src/pages/MobilePage.jsx',
+      demo: 'src/components/mobile/MobileWorkspace.jsx',
+      image: homeImg.url,
+      imageUnique: false,
+      imageAlt: `${g.name} mobile design guide - Flawik`,
+      markdown: '/llms-mobile.txt',
+      ld: graph(crumbs(['Flawik', '/'], ['Mobile', '/mobile'], [g.name, p]), {
+        '@type': 'TechArticle',
+        headline: `${g.name} Mobile DESIGN.md`,
+        description: desc,
+        url: abs(p),
+        isPartOf: { '@id': WEBSITE['@id'] },
+        author: { '@id': AUTHOR['@id'] },
+      }),
+      content: [
+        `<nav aria-label="Breadcrumb"><a href="/">Flawik</a> / <a href="/mobile">Mobile</a> / ${esc(g.name)}</nav>`,
+        `<main><article>`,
+        `<h1>${esc(g.name)} Mobile DESIGN.md</h1>`,
+        paragraphs(g.summary || desc, `Category: ${g.category}. Theme: ${g.theme || 'mixed'}. Typeface: ${g.font || 'system'}.`),
+        Array.isArray(g.swatches) && g.swatches.length ? `<p>Palette: <code>${esc(g.swatches.join(', '))}</code></p>` : '',
+        `</article></main>`,
+        `<footer>${siteFooterNav}</footer>`,
+      ].join(''),
+    };
+  });
+
+  const glassCat = reg.categories.find((c) => c.id === 'liquid-glass');
+  const glassCount = glassCat ? glassCat.components.length : 87;
+  const liquidGlassPage = {
+    ...liquidGlassMeta(glassCount),
+    file: 'liquid-glass.html',
+    entry: 'src/pages/LiquidGlassPage.jsx',
+    demo: 'src/pages/LiquidGlassPage.jsx',
+    image: homeImg.url,
+    imageUnique: false,
+    imageAlt: 'Flawik WebGL2 Liquid Glass React components',
+    markdown: '/liquid-glass.md',
+    ld: graph(crumbs(['Flawik', '/'], ['Liquid Glass', '/liquid-glass']), {
+      '@type': 'CollectionPage',
+      name: `WebGL2 Liquid Glass React Components (${glassCount})`,
+      description: liquidGlassMeta(glassCount).description,
+      url: abs('/liquid-glass'),
+      isPartOf: { '@id': WEBSITE['@id'] },
+    }),
+    content: [
+      `<nav aria-label="Breadcrumb"><a href="/">Flawik</a> / Liquid Glass</nav>`,
+      `<main><article>`,
+      `<h1>Real WebGL2 Liquid Glass for React</h1>`,
+      paragraphs(liquidGlassMeta(glassCount).description),
+      glassCat
+        ? `<h2>All ${glassCount} Liquid Glass components</h2><ul>${glassCat.components.map((c) => `<li>${link(c)}</li>`).join('')}</ul>`
+        : '',
+      `</article></main>`,
+      `<footer>${siteFooterNav}</footer>`,
+    ].join(''),
+  };
+
+  const comparePage = {
+    ...compareMeta(),
+    file: 'compare.html',
+    entry: 'src/pages/ComparePage.jsx',
+    demo: 'src/pages/ComparePage.jsx',
+    image: homeImg.url,
+    imageUnique: false,
+    imageAlt: 'Flawik comparison with shadcn/ui, Aceternity UI, Magic UI, React Bits, and Lucide',
+    markdown: '/llms.txt',
+    ld: graph(crumbs(['Flawik', '/'], ['Compare', '/compare']), {
+      '@type': 'TechArticle',
+      headline: 'Flawik vs shadcn/ui, Aceternity UI, Magic UI, React Bits & Lucide',
+      description: compareMeta().description,
+      url: abs('/compare'),
+      isPartOf: { '@id': WEBSITE['@id'] },
+      author: { '@id': AUTHOR['@id'] },
+    }),
+    content: [
+      `<nav aria-label="Breadcrumb"><a href="/">Flawik</a> / Compare</nav>`,
+      `<main><article>`,
+      `<h1>How Flawik compares honestly</h1>`,
+      paragraphs(
+        compareMeta().description,
+        `Flawik uniquely combines ${reg.count} animated React components (including ${glassCount} WebGL2 Liquid Glass demos), ${elements.totalElements.toLocaleString()} pure HTML & CSS elements, ${icons.totalIcons.toLocaleString()} multi-platform icons across ${icons.sets.length} sets, ${stylesCount} measured DESIGN.md brand systems, mobile web twins, and a 19-tool local MCP server.`,
+      ),
+      `</article></main>`,
+      `<footer>${siteFooterNav}</footer>`,
+    ].join(''),
+  };
+
+  const mcpPage = {
+    ...mcpMeta(reg.count, elements.totalElements, icons.totalIcons, stylesCount),
+    file: 'mcp.html',
+    entry: 'src/pages/McpPage.jsx',
+    demo: 'src/pages/McpPage.jsx',
+    image: homeImg.url,
+    imageUnique: false,
+    imageAlt: 'Flawik MCP Server for AI coding agents',
+    markdown: '/mcp.md',
+    ld: graph(crumbs(['Flawik', '/'], ['MCP Server', '/mcp']), {
+      '@type': 'SoftwareSourceCode',
+      name: 'Flawik MCP Server',
+      description: mcpMeta(reg.count, elements.totalElements, icons.totalIcons, stylesCount).description,
+      url: abs('/mcp'),
+      ...(REPO_URL ? { codeRepository: REPO_URL } : {}),
+      programmingLanguage: ['TypeScript'],
+      runtimePlatform: 'Node.js / Model Context Protocol',
+      license: LICENSE_URL,
+      isAccessibleForFree: true,
+      author: { '@id': AUTHOR['@id'] },
+    }),
+    content: [
+      `<nav aria-label="Breadcrumb"><a href="/">Flawik</a> / MCP Server</nav>`,
+      `<main><article>`,
+      `<h1>Flawik MCP Server for AI coding agents</h1>`,
+      paragraphs(mcpMeta(reg.count, elements.totalElements, icons.totalIcons, stylesCount).description),
+      `<h2>Setup</h2><pre><code>npm run mcp:build\nclaude mcp add flawik -- node /path/to/flawik-ui/mcp/dist/index.js</code></pre>`,
+      `<h2>Capabilities</h2><ul><li>19 typed MCP tools across React UI, HTML &amp; CSS elements, DESIGN.md styles, multi-platform icons, and mobile design systems</li><li>6 resource URI templates including <code>flawik://styles/{host}/DESIGN.md</code></li><li>3 autocomplete prompts: <code>flawik_build_component</code>, <code>flawik_apply_style</code>, <code>flawik_pick_icon</code></li></ul>`,
+      `</article></main>`,
+      `<footer>${siteFooterNav}</footer>`,
+    ].join(''),
+  };
+
+  const bloodPage = {
+    ...bloodMeta(bloodCount),
+    file: 'blood.html',
+    entry: 'src/pages/BloodPage.jsx',
+    demo: 'src/pages/BloodPage.jsx',
+    image: homeImg.url,
+    imageUnique: false,
+    imageAlt: 'Flawik Blood UI mirror',
+    markdown: '/llms.txt',
+    robots: 'noindex, follow',
+    ld: [],
+    content: `<nav aria-label="Breadcrumb"><a href="/">Flawik</a> / Blood UI</nav><main><h1>Flawik Blood UI Mirror</h1><p>Blood DSL target mirror of ${bloodCount.toLocaleString()} Flawik React components. Canonical pages live under <a href="/components">/components</a>.</p></main><footer>${siteFooterNav}</footer>`,
   };
 
   const attributions = {
@@ -584,10 +988,13 @@ function buildPages(root, reg, elements, icons, faq, dates) {
       `<main>`,
       `<h1>Attributions &amp; open-source licenses</h1>`,
       paragraphs(
-        `Flawik brings together ${reg.count} animated React components, ${elements.totalElements.toLocaleString()} pure HTML & CSS interactive elements, and ${icons.totalIcons.toLocaleString()} icons from ${icons.sets.length} verified open-source collections.`,
-        'Every upstream repository, author, modification notice, and license (MIT, ISC, CC0-1.0, and Solar CC BY 4.0) is documented here and in LICENSE / LICENSE-ICONS.md.',
+        `Flawik brings together ${reg.count} animated React components, ${elements.totalElements.toLocaleString()} pure HTML & CSS interactive elements, ${icons.totalIcons.toLocaleString()} icons from ${icons.sets.length} verified open-source collections, and ${stylesCount} measured DESIGN.md brand systems.`,
+        'Every upstream repository, author, modification notice, and license (MIT, ISC, Apache-2.0, CC0-1.0, and CC BY 4.0) is documented here and in LICENSE / LICENSE-ICONS.md / THIRD-PARTY-NOTICES.md.',
       ),
-      `<p>Return to <a href="/components">UI Elements</a>, <a href="/icons">Icons</a>, or <a href="/components/documentation">Documentation</a>.</p>`,
+      `<h2>Icon sets &amp; licenses (${icons.sets.length})</h2><ul>${icons.sets
+        .map((s) => `<li><a href="${iconSetPath(s)}">${esc(s.label)}</a>: ${Number(s.total).toLocaleString()} icons (${esc(setLicenseLabel(s))})${s.repoUrl ? ` · <a href="${esc(s.repoUrl)}">source</a>` : ''}</li>`)
+        .join('')}</ul>`,
+      `<h2>Core upstream credits</h2><ul><li>Rewamp-UI (MIT) — showcase architecture &amp; CLI structure</li><li>icons-d2 (MIT) — multi-platform icon engine &amp; WAAPI motions</li><li>bilalgursen/liquid-glass (MIT) &amp; @ui-sdk (Apache-2.0) — WebGL2 optical refraction &amp; accessible primitives</li><li>uiverse-io/galaxy (MIT) — 3,144 pure HTML &amp; CSS elements</li><li>Sitepeel DESIGN.md Library (CC BY 4.0) — ${stylesCount} measured brand systems</li></ul>`,
       `</main>`,
       `<footer>${siteFooterNav}</footer>`,
     ].join(''),
@@ -604,10 +1011,29 @@ function buildPages(root, reg, elements, icons, faq, dates) {
     markdown: '/llms.txt',
     robots: 'noindex, follow',
     content:
-      '<main><h1>This cat wandered off</h1><p>There is no page at this address. Browse <a href="/components">UI Elements</a>, explore <a href="/icons">Icons</a>, or return <a href="/">home</a>.</p></main>',
+      '<main><h1>This cat wandered off</h1><p>There is no page at this address. Browse <a href="/components">UI Elements</a>, explore <a href="/icons">Icons</a>, inspect <a href="/styles">Styles</a>, or return <a href="/">home</a>.</p></main>',
   };
 
-  return [home, gallery, docs, ...components, iconsIndex, animatedIcons, ...iconSetPages, stylesPage, attributions, missing];
+  return [
+    home,
+    gallery,
+    docs,
+    ...components,
+    iconsIndex,
+    animatedIcons,
+    ...iconSetPages,
+    stylesPage,
+    ...brandPages,
+    mobilePage,
+    ...mobilePatternPages,
+    ...mobileGuidePages,
+    liquidGlassPage,
+    comparePage,
+    mcpPage,
+    bloodPage,
+    attributions,
+    missing,
+  ];
 }
 
 function fill(html, page) {
@@ -620,7 +1046,7 @@ function fill(html, page) {
     URL: abs(page.path || '/'),
     IMAGE: page.image,
     IMAGE_ALT: esc(page.imageAlt),
-    MARKDOWN: page.markdown,
+    MARKDOWN: abs(page.markdown || '/llms.txt'),
     GSC_META: gscToken ? `<meta name="google-site-verification" content="${esc(gscToken)}" />` : '',
     JSONLD: page.ld
       .map((o) => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>`)
@@ -687,10 +1113,11 @@ function iconSetMarkdown(s, icons) {
 }
 
 function iconsIndexMarkdown(icons) {
+  const anim = animatedIconStats(icons);
   return [
     '# Flawik Icons',
     '',
-    `> ${icons.totalIcons.toLocaleString()} free icons across ${icons.sets.length} open-source sets, ${icons.totalStyles} styles, and ${icons.animatedNames.length} animated Solar motions.`,
+    `> ${icons.totalIcons.toLocaleString()} free icons across ${icons.sets.length} open-source sets, ${icons.totalStyles} styles, ${anim.packTotal.toLocaleString()} animated pack icons, and ${anim.solarMotions} Solar WAAPI motions.`,
     '',
     `- Workspace: ${abs('/icons')}`,
     `- Animated icons: ${abs('/icons/animated')}`,
@@ -705,14 +1132,34 @@ function iconsIndexMarkdown(icons) {
   ].join('\n');
 }
 
-const intro = (reg, elements, icons) => [
+function styleBrandMarkdown(b) {
+  return [
+    `# ${b.name} DESIGN.md`,
+    '',
+    b.description || `Measured interface tokens from ${b.host}.`,
+    '',
+    `- Page: ${abs(`/styles/${b.host}`)}`,
+    `- Category: ${b.category || 'Design system'}`,
+    `- Theme: ${b.theme || 'mixed'}`,
+    `- Fonts: ${Array.isArray(b.fonts) && b.fonts.length ? b.fonts.join(', ') : 'system sans-serif'}`,
+    ...(Array.isArray(b.swatches) && b.swatches.length ? [`- Swatches: ${b.swatches.join(', ')}`] : []),
+    '- License: CC BY 4.0 (measured by Sitepeel)',
+    ...(b.rawUrl ? [`- Raw DESIGN.md: ${b.rawUrl}`] : []),
+    '',
+  ].join('\n');
+}
+
+const intro = (reg, elements, icons, stylesMan) => [
   '# Flawik',
   '',
-  `> Free, open-source UI library with ${reg.count} animated React components, ${elements.totalElements.toLocaleString()} pure HTML & CSS elements, and ${icons.totalIcons.toLocaleString()} multi-platform icons across ${icons.sets.length} sets (${icons.totalStyles} styles). Copy source code, run \`npx flawik add <slug>\`, or paste an AI build prompt.`,
+  `> Free, open-source UI library with ${reg.count} animated React components, ${elements.totalElements.toLocaleString()} pure HTML & CSS elements, ${icons.totalIcons.toLocaleString()} multi-platform icons across ${icons.sets.length} sets (${icons.totalStyles} styles), and ${stylesMan.totalBrands} measured DESIGN.md brand systems.`,
   '',
   `- Site: ${abs('/')}`,
   `- UI Elements: ${abs('/components')}`,
   `- Icons: ${abs('/icons')}`,
+  `- Styles (DESIGN.md): ${abs('/styles')}`,
+  `- Mobile Design Systems: ${abs('/mobile')}`,
+  `- MCP Server: ${abs('/mcp')}`,
   `- Documentation: ${abs('/components/documentation')}`,
   `- Attributions & Licenses: ${abs('/attributions')}`,
   ...(REPO_URL ? [`- Source: ${REPO_URL}`] : []),
@@ -722,17 +1169,24 @@ const intro = (reg, elements, icons) => [
 
 const faqMarkdown = (faq) => ['## Questions', '', ...faq.flatMap(({ q, a }) => [`### ${q}`, '', a, ''])];
 
-const llmsTxt = (reg, elements, icons, faq) =>
-  [
-    ...intro(reg, elements, icons),
-    `Everything below in one file, with props and usage: ${abs('/llms-full.txt')}`,
+const llmsTxt = (reg, elements, icons, stylesMan, mobileMan, faq) => {
+  const anim = animatedIconStats(icons);
+  return [
+    ...intro(reg, elements, icons, stylesMan),
+    '## Sub-indexes (for AI coding agents)',
     '',
-    ...reg.categories.flatMap((cat) => [
-      `## ${cat.name}`,
-      '',
-      ...cat.components.map((c) => `- [${c.title}](${abs(`/components/${c.slug}.md`)}): ${componentMeta({ ...c, categoryLabel: c.category }).description}`),
-      '',
-    ]),
+    `- [All React components index](${abs('/llms-components.txt')}): ${reg.count} animated React components across ${reg.categories.length} categories`,
+    `- [Full component docs & usage](${abs('/llms-full.txt')}): complete props, usage, and descriptions`,
+    `- [DESIGN.md brand systems](${abs('/llms-styles.txt')}): ${stylesMan.totalBrands} measured brand style guides`,
+    `- [Mobile design systems](${abs('/llms-mobile.txt')}): ${mobileMan.patterns.length} patterns and ${mobileMan.guides.length} mobile guides`,
+    `- [Icons index](${abs('/icons.md')}): ${icons.totalIcons.toLocaleString()} icons across ${icons.sets.length} sets`,
+    `- [WebGL2 Liquid Glass hub](${abs('/liquid-glass.md')}): real ray-bent optical refraction React components`,
+    `- [MCP server setup](${abs('/mcp.md')}): 19 tools, 6 resources, 3 prompts`,
+    '',
+    `## React component categories (${reg.count})`,
+    '',
+    ...reg.categories.map((cat) => `- [${cat.name}](${abs(`/components?cat=${cat.id}`)}): ${cat.components.length} animated components`),
+    '',
     `## Pure HTML & CSS Elements (${elements.totalElements.toLocaleString()})`,
     '',
     ...elements.categories.map((cat) => `- [${cat.label}](${abs(`/components?set=${cat.id}`)}): ${Number(cat.count).toLocaleString()} interactive MIT elements`),
@@ -742,14 +1196,46 @@ const llmsTxt = (reg, elements, icons, faq) =>
     ...icons.sets.map(
       (s) => `- [${s.label}](${abs(iconSetMdPath(s))}): ${Number(s.total).toLocaleString()} icons, ${s.styles.length} ${s.styles.length === 1 ? 'style' : 'styles'} (${setLicenseLabel(s)})`,
     ),
-    `- [Animated Solar Icons](${abs('/icons/animated.md')}): ${icons.animatedNames.length} Web Animations API motions`,
+    `- [Animated Icons](${abs('/icons/animated.md')}): ${anim.packTotal.toLocaleString()} animated pack icons + ${anim.solarMotions} Solar WAAPI motions (${anim.uniqueNames.toLocaleString()} unique names)`,
     '',
     ...faqMarkdown(faq),
   ].join('\n');
+};
 
-const llmsFull = (reg, elements, icons, faq, pages) =>
+const llmsComponents = (reg) => [
+  '# Flawik React Components Index',
+  '',
+  ...reg.categories.flatMap((cat) => [
+    `## ${cat.name} (${cat.components.length})`,
+    '',
+    ...cat.components.map((c) => `- [${c.title}](${abs(`/components/${c.slug}.md`)}): ${componentMeta({ ...c, categoryLabel: c.category }).description}`),
+    '',
+  ]),
+].join('\n');
+
+const llmsStyles = (stylesMan) => [
+  `# Flawik DESIGN.md Styles (${stylesMan.totalBrands} brands)`,
+  '',
+  ...stylesMan.brands.map((b) => `- [${b.name}](${abs(`/styles/${b.host}.md`)}): ${b.category} (${b.theme}) — ${b.description || b.host}`),
+  '',
+].join('\n');
+
+const llmsMobile = (mobileMan) => [
+  '# Flawik Mobile Design Systems',
+  '',
+  `## Patterns (${mobileMan.patterns.length})`,
+  '',
+  ...mobileMan.patterns.map((pt) => `- [${pt.title}](${abs(`/mobile/patterns/${pt.slug}`)}): ${pt.summary || pt.category}`),
+  '',
+  `## Guides (${mobileMan.guides.length})`,
+  '',
+  ...mobileMan.guides.map((g) => `- [${g.name}](${abs(`/mobile/guides/${g.slug}`)}): ${g.category} (${g.theme})`),
+  '',
+].join('\n');
+
+const llmsFull = (reg, elements, icons, stylesMan, faq, pages) =>
   [
-    ...intro(reg, elements, icons),
+    ...intro(reg, elements, icons, stylesMan),
     ...faqMarkdown(faq),
     '## Icon Sets',
     '',
@@ -762,9 +1248,9 @@ const llmsFull = (reg, elements, icons, faq, pages) =>
 
 function sitemap(pages, dates) {
   const urls = pages
-    .filter((p) => p.path)
+    .filter((p) => p.path && !String(p.robots || '').includes('noindex'))
     .map((p) => {
-      const date = p.demo && dates[p.demo];
+      const date = resolveDemoDate(dates, p.demo);
       const includeImage = p.imageUnique && p.image;
       return [
         '  <url>',
@@ -815,35 +1301,54 @@ Sitemap: ${SITE_URL}/sitemap.xml
 export function seo() {
   let root = process.cwd();
   let outDir = 'dist';
+  let devCache = null;
 
-  const load = () => {
+  const load = (useCache = false) => {
+    if (useCache && devCache) return devCache;
     const reg = readRegistry(root);
     const elements = readElementsManifest(root);
     const icons = readIconsManifest(root);
-    const dates = commitDates(root);
+    const stylesMan = readStylesManifest(root);
+    const mobileMan = readMobileManifest(root);
+    const bloodCount = readBloodCount(root);
+    const anim = animatedIconStats(icons);
+    const dates = useCache ? {} : commitDates(root);
     const faq = buildFaq({
       count: reg.count,
       categories: reg.categories.map((c) => c.name),
       iconCount: icons.totalIcons,
       iconSets: icons.sets.length,
       iconStyles: icons.totalStyles,
+      iconAnimatedCount: anim.packTotal,
       elementCount: elements.totalElements,
     });
-    const pages = buildPages(root, reg, elements, icons, faq, dates);
+    const pages = buildPages(root, reg, elements, icons, stylesMan, mobileMan, bloodCount, faq, dates);
     const files = {
       'robots.txt': () => ROBOTS,
       'sitemap.xml': () => sitemap(pages, dates),
-      'llms.txt': () => llmsTxt(reg, elements, icons, faq),
-      'llms-full.txt': () => llmsFull(reg, elements, icons, faq, pages),
+      'llms.txt': () => llmsTxt(reg, elements, icons, stylesMan, mobileMan, faq),
+      'llms-components.txt': () => llmsComponents(reg),
+      'llms-styles.txt': () => llmsStyles(stylesMan),
+      'llms-mobile.txt': () => llmsMobile(mobileMan),
+      'llms-full.txt': () => llmsFull(reg, elements, icons, stylesMan, faq, pages),
       'icons.md': () => iconsIndexMarkdown(icons),
       'icons/animated.md': () =>
-        `# Animated Solar Icons\n\n${icons.animatedNames.length} interactive Web Animations API motions.\n\n- Page: ${abs('/icons/animated')}\n\n${icons.animatedNames.map((n) => `- \`${n}\``).join('\n')}\n`,
+        `# Animated Icons\n\n${anim.packTotal.toLocaleString()} animated pack icons across ${anim.packSets.map((s) => `${s.label} (${Number(s.total).toLocaleString()})`).join(', ')}, plus ${anim.solarMotions} Solar Web Animations API motions (${anim.uniqueNames.toLocaleString()} unique icon names).\n\n- Page: ${abs('/icons/animated')}\n`,
+      'mcp.md': () =>
+        `# Flawik MCP Server\n\nExpose ${reg.count} React components, ${elements.totalElements.toLocaleString()} HTML & CSS elements, ${icons.totalIcons.toLocaleString()} icons, ${stylesMan.totalBrands} DESIGN.md brand systems, and mobile design systems to Claude Code, Cursor, Windsurf, or Claude Desktop via 19 MCP tools, 6 resources, and 3 prompts.\n\n- Page: ${abs('/mcp')}\n- Setup: \`npm run mcp:build && claude mcp add flawik -- node /path/to/flawik-ui/mcp/dist/index.js\`\n`,
+      'liquid-glass.md': () => {
+        const glass = reg.categories.find((c) => c.id === 'liquid-glass');
+        return `# WebGL2 Liquid Glass React Components\n\n${glass ? glass.components.length : 87} open-source Liquid Glass React components using real WebGL2 ray-bent optical refraction and @ui-sdk primitives.\n\n- Page: ${abs('/liquid-glass')}\n\n${glass ? glass.components.map((c) => `- [${c.title}](${abs(`/components/${c.slug}.md`)})`).join('\n') : ''}\n`;
+      },
     };
     for (const p of pages) {
       if (p.component) files[p.markdown.slice(1)] = () => componentMarkdown(p);
       else if (p.iconSet) files[p.markdown.slice(1)] = () => iconSetMarkdown(p.iconSet, icons);
+      else if (p.styleBrand) files[p.markdown.slice(1)] = () => styleBrandMarkdown(p.styleBrand);
     }
-    return { pages, files };
+    const result = { pages, files };
+    if (useCache) devCache = result;
+    return result;
   };
 
   return {
@@ -856,7 +1361,7 @@ export function seo() {
       order: 'pre',
       handler(html, ctx) {
         if (!ctx.server) return html;
-        const { pages } = load();
+        const { pages } = load(true);
         const at = (ctx.originalUrl || '/').split(/[?#]/)[0].replace(/(.)\/$/, '$1');
         return fill(html, pages.find((p) => p.path === at) || (at.endsWith('.html') ? pages[0] : pages.at(-1)));
       },
@@ -865,7 +1370,7 @@ export function seo() {
       server.middlewares.use((req, res, next) => {
         const name = (req.url || '').split('?')[0].slice(1);
         if (!/\.(txt|xml|md)$/.test(name)) return next();
-        const make = load().files[name];
+        const make = load(true).files[name];
         if (!make) return next();
         res.setHeader('Content-Type', `${name.endsWith('.xml') ? 'application/xml' : 'text/plain'}; charset=utf-8`);
         res.end(make());

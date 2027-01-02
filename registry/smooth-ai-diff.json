@@ -1,0 +1,14 @@
+{
+  "name": "smooth-ai-diff",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothAiDiff.jsx",
+      "target": "SmoothAiDiff.jsx"
+    }
+  ]
+}

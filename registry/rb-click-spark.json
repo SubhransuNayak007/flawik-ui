@@ -1,0 +1,12 @@
+{
+  "name": "rb-click-spark",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbClickSpark.jsx",
+      "target": "RbClickSpark.jsx"
+    }
+  ]
+}

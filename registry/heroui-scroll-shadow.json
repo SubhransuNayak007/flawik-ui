@@ -1,0 +1,12 @@
+{
+  "name": "heroui-scroll-shadow",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiScrollShadow.jsx",
+      "target": "HeroUiScrollShadow.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "changelog-timeline",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ChangelogTimeline.tsx",
+      "target": "ChangelogTimeline.tsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "ac-navbar-menu",
+  "category": "navbars",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AcNavbarMenu.jsx",
+      "target": "AcNavbarMenu.jsx"
+    }
+  ]
+}

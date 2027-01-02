@@ -1,25 +1,33 @@
-// perf: isolated error boundary with retry to prevent single-component crash from breaking showcase/grid
+// perf: isolated error boundary with retry & stale-chunk auto-recovery after deploys
 import React, { Component } from 'react';
 import { AlertCircle, RotateCw } from 'lucide-react';
+import { forceReloadPage, isChunkLoadError, tryReloadForChunkError } from '../../lib/chunkRecovery';
 
 export class ErrorBoundary extends Component {
   constructor(props) {
     super(props);
-    this.state = { hasError: false, error: null };
+    this.state = { hasError: false, error: null, isChunkError: false, reloading: false };
   }
 
   static getDerivedStateFromError(error) {
-    return { hasError: true, error };
+    return { hasError: true, error, isChunkError: isChunkLoadError(error) };
   }
 
   componentDidCatch(error, errorInfo) {
     // console.error (not .warn) so failures show up under the default
     // devtools console filter instead of being easy to miss.
     console.error('[Flawik ErrorBoundary caught component load failure]:', error, errorInfo);
+    if (isChunkLoadError(error) && tryReloadForChunkError()) {
+      this.setState({ reloading: true });
+    }
   }
 
   handleRetry = () => {
-    this.setState({ hasError: false, error: null });
+    if (this.state.isChunkError) {
+      forceReloadPage();
+      return;
+    }
+    this.setState({ hasError: false, error: null, isChunkError: false, reloading: false });
     if (this.props.onRetry) {
       this.props.onRetry();
     }
@@ -34,8 +42,11 @@ export class ErrorBoundary extends Component {
         });
       }
 
+      const { isChunkError, reloading } = this.state;
+
       return (
         <div
+          data-nosnippet
           className={`flex flex-col items-center justify-center p-6 text-center rounded-2xl border border-[var(--border)] bg-[var(--elevated)] text-neutral-800 dark:text-neutral-200 select-none ${
             this.props.className || 'w-full max-w-md min-h-[220px]'
           }`}
@@ -44,19 +55,29 @@ export class ErrorBoundary extends Component {
             <AlertCircle className="w-5 h-5" />
           </div>
           <h4 className="text-sm font-semibold tracking-tight text-neutral-900 dark:text-neutral-100">
-            Couldn't load this component
+            {reloading
+              ? 'Updating to latest version…'
+              : isChunkError
+                ? 'A newer version is available'
+                : "Couldn't load this component"}
           </h4>
           <p className="text-xs text-neutral-500 dark:text-neutral-400 mt-1 max-w-xs">
-            There was an issue fetching the component bundle.
+            {reloading
+              ? 'Refreshing automatically so every element loads cleanly.'
+              : isChunkError
+                ? 'This tab references an older build. Reload to get the latest components.'
+                : 'There was an issue fetching the component bundle.'}
           </p>
-          <button
-            type="button"
-            onClick={this.handleRetry}
-            className="mt-4 inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl text-xs font-medium bg-[var(--surface)] hover:bg-[var(--elevated)] border border-[var(--border)] text-[var(--text-primary)] shadow-2xs transition-[transform,background-color,border-color] active:scale-95 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--component-accent,#007aff)]"
-          >
-            <RotateCw className="w-3.5 h-3.5" />
-            <span>Retry</span>
-          </button>
+          {!reloading && (
+            <button
+              type="button"
+              onClick={this.handleRetry}
+              className="mt-4 inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl text-xs font-medium bg-[var(--surface)] hover:bg-[var(--elevated)] border border-[var(--border)] text-[var(--text-primary)] shadow-2xs transition-[transform,background-color,border-color] active:scale-95 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--component-accent,#007aff)]"
+            >
+              <RotateCw className="w-3.5 h-3.5" />
+              <span>{isChunkError ? 'Reload page' : 'Retry'}</span>
+            </button>
+          )}
         </div>
       );
     }

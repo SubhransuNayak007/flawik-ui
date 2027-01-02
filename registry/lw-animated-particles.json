@@ -1,0 +1,12 @@
+{
+  "name": "lw-animated-particles",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwAnimatedParticles.tsx",
+      "target": "LwAnimatedParticles.tsx"
+    }
+  ]
+}

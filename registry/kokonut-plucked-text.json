@@ -1,0 +1,14 @@
+{
+  "name": "kokonut-plucked-text",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutPluckedText.jsx",
+      "target": "KokonutPluckedText.jsx"
+    }
+  ]
+}

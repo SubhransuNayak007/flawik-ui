@@ -1,0 +1,12 @@
+{
+  "name": "lw-celestial-rays",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwCelestialRays.tsx",
+      "target": "LwCelestialRays.tsx"
+    }
+  ]
+}

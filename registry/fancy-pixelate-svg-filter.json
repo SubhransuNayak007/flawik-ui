@@ -1,0 +1,12 @@
+{
+  "name": "fancy-pixelate-svg-filter",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/FancyPixelateSvgFilter.jsx",
+      "target": "FancyPixelateSvgFilter.jsx"
+    }
+  ]
+}

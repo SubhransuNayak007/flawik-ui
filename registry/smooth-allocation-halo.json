@@ -1,0 +1,14 @@
+{
+  "name": "smooth-allocation-halo",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothAllocationHalo.jsx",
+      "target": "SmoothAllocationHalo.jsx"
+    }
+  ]
+}

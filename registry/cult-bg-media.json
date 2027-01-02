@@ -1,0 +1,12 @@
+{
+  "name": "cult-bg-media",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultBgMedia.jsx",
+      "target": "CultBgMedia.jsx"
+    }
+  ]
+}

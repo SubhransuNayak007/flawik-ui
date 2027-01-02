@@ -1,0 +1,12 @@
+{
+  "name": "lw-animated-fire-glow",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwAnimatedFireGlow.tsx",
+      "target": "LwAnimatedFireGlow.tsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "lw-animated-range-input",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwAnimatedRangeInput.tsx",
+      "target": "LwAnimatedRangeInput.tsx"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "coss-input",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CossInput.jsx",
+      "target": "CossInput.jsx"
+    }
+  ]
+}

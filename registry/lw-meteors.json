@@ -1,0 +1,12 @@
+{
+  "name": "lw-meteors",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwMeteors.tsx",
+      "target": "LwMeteors.tsx"
+    }
+  ]
+}

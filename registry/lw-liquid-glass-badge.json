@@ -1,0 +1,12 @@
+{
+  "name": "lw-liquid-glass-badge",
+  "category": "liquid-glass",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwLiquidGlassBadge.tsx",
+      "target": "LwLiquidGlassBadge.tsx"
+    }
+  ]
+}

@@ -227,3 +227,80 @@ export interface StyleDetail extends StyleSummary {
   license: string;
   repoUrl: string;
 }
+
+export interface MobileSnippet {
+  platform: string;
+  repo: string;
+  license: string;
+  filePath: string;
+  url: string;
+  code: string;
+}
+
+export interface MobilePatternSummary {
+  slug: string;
+  twinId: string;
+  title: string;
+  category: string;
+  defaultPlatform: string;
+  summary: string;
+  tags: string[];
+  snippetCount: number;
+  platforms: string[];
+}
+
+export interface MobilePatternDetail extends Omit<MobilePatternSummary, 'snippetCount' | 'platforms'> {
+  snippets: MobileSnippet[];
+}
+
+export interface MobileTokenSet {
+  id: string;
+  name: string;
+  platform: string;
+  description: string;
+  colors: {
+    light: Record<string, { hex: string; role: string }>;
+    dark: Record<string, { hex: string; role: string }>;
+  };
+  typography: Array<{ role: string; size: string; lineHeight: string; weight: number; tracking: string }>;
+  radii: Record<string, string>;
+  spacing: Record<string, string>;
+  motion?: Record<string, string>;
+}
+
+export interface MobileGuideSummary {
+  slug: string;
+  name: string;
+  category: string;
+  variants: string[];
+  image?: string;
+  theme?: 'light' | 'dark';
+  font?: string;
+  summary?: string;
+  tabs?: string[];
+  palette?: Record<string, string>;
+  swatches?: string[];
+}
+
+export interface MobileGuideDetail extends MobileGuideSummary {
+  repo: string;
+  license: string;
+  sourceUrl: string;
+  contents: Record<string, string>;
+}
+
+export interface MobileManifest {
+  generatedAt: string;
+  counts: {
+    patterns: number;
+    snippets: number;
+    guides: number;
+    guideFiles: number;
+    tokenSets: number;
+  };
+  patterns: MobilePatternSummary[];
+  tokenSets: Array<{ id: string; name: string; platform: string; colorCount: number; typeCount: number }>;
+  tokens: MobileTokenSet[];
+  guideCategories: string[];
+  guides: MobileGuideSummary[];
+}

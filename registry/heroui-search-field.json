@@ -1,0 +1,14 @@
+{
+  "name": "heroui-search-field",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiSearchField.jsx",
+      "target": "HeroUiSearchField.jsx"
+    }
+  ]
+}

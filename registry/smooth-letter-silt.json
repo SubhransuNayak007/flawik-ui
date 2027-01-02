@@ -1,0 +1,12 @@
+{
+  "name": "smooth-letter-silt",
+  "category": "text-effects",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothLetterSiltShowcase.jsx",
+      "target": "SmoothLetterSiltShowcase.jsx"
+    }
+  ]
+}

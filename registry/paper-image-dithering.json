@@ -1,0 +1,14 @@
+{
+  "name": "paper-image-dithering",
+  "category": "bgs",
+  "npmDependencies": [
+    "@paper-design/shaders-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/PaperImageDithering.jsx",
+      "target": "PaperImageDithering.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "smooth-exposure-slider",
+  "category": "toggles",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothExposureSlider.jsx",
+      "target": "SmoothExposureSlider.jsx"
+    }
+  ]
+}

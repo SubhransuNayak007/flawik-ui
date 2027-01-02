@@ -1,0 +1,14 @@
+{
+  "name": "ac-ribbon-shader",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AcRibbonShader.jsx",
+      "target": "AcRibbonShader.jsx"
+    }
+  ]
+}

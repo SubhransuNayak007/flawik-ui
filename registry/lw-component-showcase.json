@@ -1,0 +1,12 @@
+{
+  "name": "lw-component-showcase",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwComponentShowcase.tsx",
+      "target": "LwComponentShowcase.tsx"
+    }
+  ]
+}

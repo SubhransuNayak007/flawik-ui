@@ -1,0 +1,12 @@
+{
+  "name": "heroui-table",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiTable.jsx",
+      "target": "HeroUiTable.jsx"
+    }
+  ]
+}

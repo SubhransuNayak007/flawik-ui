@@ -1,0 +1,12 @@
+{
+  "name": "animata-duolingo",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataDuolingo.jsx",
+      "target": "AnimataDuolingo.jsx"
+    }
+  ]
+}

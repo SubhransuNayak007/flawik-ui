@@ -1,0 +1,12 @@
+{
+  "name": "animata-tilted-cover",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataTiltedCover.jsx",
+      "target": "AnimataTiltedCover.jsx"
+    }
+  ]
+}

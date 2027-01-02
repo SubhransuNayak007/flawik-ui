@@ -1,0 +1,14 @@
+{
+  "name": "fancy-letter-3d-swap",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/FancyLetter3dSwap.jsx",
+      "target": "FancyLetter3dSwap.jsx"
+    }
+  ]
+}

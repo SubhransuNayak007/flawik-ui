@@ -1,0 +1,22 @@
+{
+  "name": "smooth-gel-type",
+  "category": "text-effects",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothGelTypeShowcase.jsx",
+      "target": "SmoothGelTypeShowcase.jsx"
+    },
+    {
+      "source": "src/components/ui/smooth-examples/demo-options.jsx",
+      "target": "smooth-examples/demo-options.jsx"
+    },
+    {
+      "source": "src/components/ui/smooth-examples/experiment-canvas.jsx",
+      "target": "smooth-examples/experiment-canvas.jsx"
+    }
+  ]
+}

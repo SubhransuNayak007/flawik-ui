@@ -1,0 +1,12 @@
+{
+  "name": "lw-holo-button",
+  "category": "buttons",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwHoloButton.tsx",
+      "target": "LwHoloButton.tsx"
+    }
+  ]
+}

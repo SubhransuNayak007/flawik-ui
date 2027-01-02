@@ -1,0 +1,12 @@
+{
+  "name": "animata-cookie-banner",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataCookieBanner.jsx",
+      "target": "AnimataCookieBanner.jsx"
+    }
+  ]
+}

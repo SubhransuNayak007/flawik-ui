@@ -1,0 +1,14 @@
+{
+  "name": "kokonut-dot-field",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutDotField.jsx",
+      "target": "KokonutDotField.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "cult-stripe-bg-guides",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultStripeBgGuides.jsx",
+      "target": "CultStripeBgGuides.jsx"
+    }
+  ]
+}

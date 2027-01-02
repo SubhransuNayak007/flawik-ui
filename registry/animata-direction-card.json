@@ -1,0 +1,15 @@
+{
+  "name": "animata-direction-card",
+  "category": "cards",
+  "npmDependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataDirectionCard.jsx",
+      "target": "AnimataDirectionCard.jsx"
+    }
+  ]
+}

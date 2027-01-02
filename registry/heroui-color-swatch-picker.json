@@ -1,0 +1,14 @@
+{
+  "name": "heroui-color-swatch-picker",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiColorSwatchPicker.jsx",
+      "target": "HeroUiColorSwatchPicker.jsx"
+    }
+  ]
+}

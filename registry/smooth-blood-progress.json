@@ -1,0 +1,22 @@
+{
+  "name": "smooth-blood-progress",
+  "category": "loaders",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothBloodProgressShowcase.jsx",
+      "target": "SmoothBloodProgressShowcase.jsx"
+    },
+    {
+      "source": "src/components/ui/smooth-lib/hydration-motion.js",
+      "target": "smooth-lib/hydration-motion.js"
+    },
+    {
+      "source": "src/components/ui/smooth-examples/demo-options.jsx",
+      "target": "smooth-examples/demo-options.jsx"
+    }
+  ]
+}

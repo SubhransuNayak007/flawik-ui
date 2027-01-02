@@ -1,0 +1,14 @@
+{
+  "name": "rb-card-nav",
+  "category": "navbars",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbCardNav.jsx",
+      "target": "RbCardNav.jsx"
+    }
+  ]
+}

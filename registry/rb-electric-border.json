@@ -1,0 +1,12 @@
+{
+  "name": "rb-electric-border",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbElectricBorder.jsx",
+      "target": "RbElectricBorder.jsx"
+    }
+  ]
+}

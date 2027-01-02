@@ -1,0 +1,15 @@
+{
+  "name": "lw-cosmic-singularity-background",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion",
+    "three"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwCosmicSingularityBackground.tsx",
+      "target": "LwCosmicSingularityBackground.tsx"
+    }
+  ]
+}

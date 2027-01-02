@@ -1,0 +1,14 @@
+{
+  "name": "streaming-json-panel",
+  "category": "ai-ui",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/StreamingJsonPanel.tsx",
+      "target": "StreamingJsonPanel.tsx"
+    }
+  ]
+}

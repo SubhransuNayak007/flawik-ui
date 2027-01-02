@@ -1,0 +1,12 @@
+{
+  "name": "heroui-error-message",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiErrorMessage.jsx",
+      "target": "HeroUiErrorMessage.jsx"
+    }
+  ]
+}

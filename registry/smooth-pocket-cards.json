@@ -1,0 +1,12 @@
+{
+  "name": "smooth-pocket-cards",
+  "category": "cards",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothPocketCardsShowcase.jsx",
+      "target": "SmoothPocketCardsShowcase.jsx"
+    }
+  ]
+}

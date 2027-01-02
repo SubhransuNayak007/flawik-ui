@@ -1,0 +1,14 @@
+{
+  "name": "cult-halo-button",
+  "category": "buttons",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultHaloButton.jsx",
+      "target": "CultHaloButton.jsx"
+    }
+  ]
+}

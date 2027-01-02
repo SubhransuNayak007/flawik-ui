@@ -1,0 +1,12 @@
+{
+  "name": "heroui-tabs",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiTabs.jsx",
+      "target": "HeroUiTabs.jsx"
+    }
+  ]
+}

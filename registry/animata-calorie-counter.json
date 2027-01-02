@@ -1,0 +1,12 @@
+{
+  "name": "animata-calorie-counter",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataCalorieCounter.jsx",
+      "target": "AnimataCalorieCounter.jsx"
+    }
+  ]
+}

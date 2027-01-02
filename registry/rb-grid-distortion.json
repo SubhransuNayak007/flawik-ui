@@ -1,0 +1,18 @@
+{
+  "name": "rb-grid-distortion",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbGridDistortion.jsx",
+      "target": "RbGridDistortion.jsx"
+    },
+    {
+      "source": "src/components/ui/RbCanvasStage.jsx",
+      "target": "RbCanvasStage.jsx"
+    }
+  ]
+}

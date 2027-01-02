@@ -1,0 +1,12 @@
+{
+  "name": "smooth-wave-text",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothWaveTextShowcase.jsx",
+      "target": "SmoothWaveTextShowcase.jsx"
+    }
+  ]
+}

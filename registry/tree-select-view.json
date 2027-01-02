@@ -1,0 +1,14 @@
+{
+  "name": "tree-select-view",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/TreeSelectView.tsx",
+      "target": "TreeSelectView.tsx"
+    }
+  ]
+}

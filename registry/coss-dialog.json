@@ -1,0 +1,14 @@
+{
+  "name": "coss-dialog",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CossDialog.jsx",
+      "target": "CossDialog.jsx"
+    }
+  ]
+}

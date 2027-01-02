@@ -1,0 +1,12 @@
+{
+  "name": "smooth-micro-scale-fade",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothMicroScaleFadeShowcase.jsx",
+      "target": "SmoothMicroScaleFadeShowcase.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "smooth-emboss-surface",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothEmbossSurfaceShowcase.jsx",
+      "target": "SmoothEmbossSurfaceShowcase.jsx"
+    }
+  ]
+}

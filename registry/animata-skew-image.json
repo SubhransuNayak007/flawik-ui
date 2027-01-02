@@ -1,0 +1,12 @@
+{
+  "name": "animata-skew-image",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataSkewImage.jsx",
+      "target": "AnimataSkewImage.jsx"
+    }
+  ]
+}

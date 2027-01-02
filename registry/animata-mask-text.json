@@ -1,0 +1,14 @@
+{
+  "name": "animata-mask-text",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataMaskText.jsx",
+      "target": "AnimataMaskText.jsx"
+    }
+  ]
+}

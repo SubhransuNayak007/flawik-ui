@@ -1,0 +1,12 @@
+{
+  "name": "shadcn-attachment",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ShadcnAttachment.jsx",
+      "target": "ShadcnAttachment.jsx"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "lw-liquid-glass-collapsible",
+  "category": "liquid-glass",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwLiquidGlassCollapsible.tsx",
+      "target": "LwLiquidGlassCollapsible.tsx"
+    }
+  ]
+}

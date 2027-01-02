@@ -1,0 +1,15 @@
+{
+  "name": "lw-cyber-hive-background",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion",
+    "three"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwCyberHiveBackground.tsx",
+      "target": "LwCyberHiveBackground.tsx"
+    }
+  ]
+}

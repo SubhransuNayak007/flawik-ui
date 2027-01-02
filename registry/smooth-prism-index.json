@@ -1,0 +1,12 @@
+{
+  "name": "smooth-prism-index",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothPrismIndexShowcase.jsx",
+      "target": "SmoothPrismIndexShowcase.jsx"
+    }
+  ]
+}

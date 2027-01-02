@@ -1,0 +1,14 @@
+{
+  "name": "lw-feature-folders",
+  "category": "cards",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwFeatureFolders.tsx",
+      "target": "LwFeatureFolders.tsx"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "smooth-flow-chart",
+  "category": "charts",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothFlowChart.jsx",
+      "target": "SmoothFlowChart.jsx"
+    }
+  ]
+}

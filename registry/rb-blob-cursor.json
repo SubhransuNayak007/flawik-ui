@@ -1,0 +1,14 @@
+{
+  "name": "rb-blob-cursor",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbBlobCursor.jsx",
+      "target": "RbBlobCursor.jsx"
+    }
+  ]
+}

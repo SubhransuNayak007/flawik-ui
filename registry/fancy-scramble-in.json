@@ -1,0 +1,14 @@
+{
+  "name": "fancy-scramble-in",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/FancyScrambleIn.jsx",
+      "target": "FancyScrambleIn.jsx"
+    }
+  ]
+}

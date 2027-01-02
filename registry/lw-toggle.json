@@ -1,0 +1,16 @@
+{
+  "name": "lw-toggle",
+  "category": "toggles",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwToggle.tsx",
+      "target": "LwToggle.tsx"
+    },
+    {
+      "source": "src/components/ui/lw/cn.js",
+      "target": "lw/cn.js"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "smooth-ascii-wake",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothAsciiWake.jsx",
+      "target": "SmoothAsciiWake.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "ac-hero-highlight",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AcHeroHighlight.jsx",
+      "target": "AcHeroHighlight.jsx"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "electric-border-button",
+  "category": "buttons",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ElectricBorderButton.tsx",
+      "target": "ElectricBorderButton.tsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "rb-reflective-card",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbReflectiveCard.jsx",
+      "target": "RbReflectiveCard.jsx"
+    }
+  ]
+}

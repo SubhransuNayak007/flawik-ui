@@ -1,0 +1,14 @@
+{
+  "name": "fancy-scramble-hover",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/FancyScrambleHover.jsx",
+      "target": "FancyScrambleHover.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "lw-rolling-text3d",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwRollingText3d.tsx",
+      "target": "LwRollingText3d.tsx"
+    }
+  ]
+}

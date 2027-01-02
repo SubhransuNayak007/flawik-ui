@@ -1,0 +1,12 @@
+{
+  "name": "animata-algolia-blue-button",
+  "category": "buttons",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataAlgoliaBlueButton.jsx",
+      "target": "AnimataAlgoliaBlueButton.jsx"
+    }
+  ]
+}

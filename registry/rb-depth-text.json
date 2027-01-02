@@ -1,0 +1,12 @@
+{
+  "name": "rb-depth-text",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbDepthText.jsx",
+      "target": "RbDepthText.jsx"
+    }
+  ]
+}

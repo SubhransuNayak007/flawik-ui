@@ -1,0 +1,19 @@
+{
+  "name": "lw-terminal-card",
+  "category": "cards",
+  "npmDependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwTerminalCard.tsx",
+      "target": "LwTerminalCard.tsx"
+    },
+    {
+      "source": "src/components/ui/lw/cn.js",
+      "target": "lw/cn.js"
+    }
+  ]
+}

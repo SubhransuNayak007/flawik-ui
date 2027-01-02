@@ -1,0 +1,12 @@
+{
+  "name": "smooth-helpful-pulse",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothHelpfulPulseShowcase.jsx",
+      "target": "SmoothHelpfulPulseShowcase.jsx"
+    }
+  ]
+}

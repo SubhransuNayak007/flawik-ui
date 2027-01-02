@@ -1,0 +1,15 @@
+{
+  "name": "paper-mesh-gradient",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion",
+    "@paper-design/shaders-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/PaperMeshGradient.jsx",
+      "target": "PaperMeshGradient.jsx"
+    }
+  ]
+}

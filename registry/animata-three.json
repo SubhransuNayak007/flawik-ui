@@ -1,0 +1,14 @@
+{
+  "name": "animata-three",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataThree.jsx",
+      "target": "AnimataThree.jsx"
+    }
+  ]
+}

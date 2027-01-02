@@ -1,0 +1,12 @@
+{
+  "name": "smooth-transfer-dial",
+  "category": "toggles",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothTransferDialShowcase.jsx",
+      "target": "SmoothTransferDialShowcase.jsx"
+    }
+  ]
+}

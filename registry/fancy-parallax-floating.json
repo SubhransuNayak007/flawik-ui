@@ -1,0 +1,14 @@
+{
+  "name": "fancy-parallax-floating",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/FancyParallaxFloating.jsx",
+      "target": "FancyParallaxFloating.jsx"
+    }
+  ]
+}

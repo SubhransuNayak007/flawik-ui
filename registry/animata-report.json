@@ -1,0 +1,12 @@
+{
+  "name": "animata-report",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataReport.jsx",
+      "target": "AnimataReport.jsx"
+    }
+  ]
+}

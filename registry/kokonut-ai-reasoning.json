@@ -1,0 +1,14 @@
+{
+  "name": "kokonut-ai-reasoning",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutAiReasoning.jsx",
+      "target": "KokonutAiReasoning.jsx"
+    }
+  ]
+}

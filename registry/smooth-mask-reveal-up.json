@@ -1,0 +1,12 @@
+{
+  "name": "smooth-mask-reveal-up",
+  "category": "text-effects",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothMaskRevealUpShowcase.jsx",
+      "target": "SmoothMaskRevealUpShowcase.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "ac-infinite-moving",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AcInfiniteMoving.jsx",
+      "target": "AcInfiniteMoving.jsx"
+    }
+  ]
+}

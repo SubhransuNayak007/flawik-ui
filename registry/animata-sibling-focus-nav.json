@@ -1,0 +1,12 @@
+{
+  "name": "animata-sibling-focus-nav",
+  "category": "navbars",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataSiblingFocusNav.jsx",
+      "target": "AnimataSiblingFocusNav.jsx"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "lw-input-otp",
+  "category": "toggles",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwInputOtp.tsx",
+      "target": "LwInputOtp.tsx"
+    },
+    {
+      "source": "src/components/ui/lw/cn.js",
+      "target": "lw/cn.js"
+    }
+  ]
+}

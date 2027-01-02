@@ -1,0 +1,12 @@
+{
+  "name": "interactive-boxes-grid",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/InteractiveBoxesGrid.tsx",
+      "target": "InteractiveBoxesGrid.tsx"
+    }
+  ]
+}

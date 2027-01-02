@@ -1,0 +1,12 @@
+{
+  "name": "cult-neumorph-eyebrow",
+  "category": "text-effects",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultNeumorphEyebrow.jsx",
+      "target": "CultNeumorphEyebrow.jsx"
+    }
+  ]
+}

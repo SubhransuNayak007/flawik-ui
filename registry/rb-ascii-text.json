@@ -1,0 +1,12 @@
+{
+  "name": "rb-ascii-text",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbASCIIText.jsx",
+      "target": "RbASCIIText.jsx"
+    }
+  ]
+}

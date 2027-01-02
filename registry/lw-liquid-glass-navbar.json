@@ -1,0 +1,14 @@
+{
+  "name": "lw-liquid-glass-navbar",
+  "category": "liquid-glass",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwLiquidGlassNavbar.tsx",
+      "target": "LwLiquidGlassNavbar.tsx"
+    }
+  ]
+}

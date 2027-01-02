@@ -1,0 +1,14 @@
+{
+  "name": "cult-illustration-comment-bubble",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultIllustrationCommentBubble.jsx",
+      "target": "CultIllustrationCommentBubble.jsx"
+    }
+  ]
+}

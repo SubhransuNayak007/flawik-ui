@@ -1,0 +1,14 @@
+{
+  "name": "animata-images-reveal",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataImagesReveal.jsx",
+      "target": "AnimataImagesReveal.jsx"
+    }
+  ]
+}

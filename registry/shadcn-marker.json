@@ -1,0 +1,12 @@
+{
+  "name": "shadcn-marker",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ShadcnMarker.jsx",
+      "target": "ShadcnMarker.jsx"
+    }
+  ]
+}

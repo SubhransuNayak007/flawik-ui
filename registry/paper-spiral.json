@@ -1,0 +1,15 @@
+{
+  "name": "paper-spiral",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion",
+    "@paper-design/shaders-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/PaperSpiral.jsx",
+      "target": "PaperSpiral.jsx"
+    }
+  ]
+}

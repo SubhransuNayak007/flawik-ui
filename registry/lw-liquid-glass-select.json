@@ -1,0 +1,12 @@
+{
+  "name": "lw-liquid-glass-select",
+  "category": "liquid-glass",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwLiquidGlassSelect.tsx",
+      "target": "LwLiquidGlassSelect.tsx"
+    }
+  ]
+}

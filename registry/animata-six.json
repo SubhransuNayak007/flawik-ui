@@ -1,0 +1,12 @@
+{
+  "name": "animata-six",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataSix.jsx",
+      "target": "AnimataSix.jsx"
+    }
+  ]
+}

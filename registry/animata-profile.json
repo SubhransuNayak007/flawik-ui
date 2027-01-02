@@ -1,0 +1,14 @@
+{
+  "name": "animata-profile",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataProfile.jsx",
+      "target": "AnimataProfile.jsx"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "lw-animated-veil",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwAnimatedVeil.tsx",
+      "target": "LwAnimatedVeil.tsx"
+    }
+  ]
+}

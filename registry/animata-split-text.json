@@ -1,0 +1,12 @@
+{
+  "name": "animata-split-text",
+  "category": "text-effects",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataSplitText.jsx",
+      "target": "AnimataSplitText.jsx"
+    }
+  ]
+}

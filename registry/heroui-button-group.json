@@ -1,0 +1,16 @@
+{
+  "name": "heroui-button-group",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiButtonGroup.jsx",
+      "target": "HeroUiButtonGroup.jsx"
+    },
+    {
+      "source": "src/components/ui/HeroUiButton.jsx",
+      "target": "HeroUiButton.jsx"
+    }
+  ]
+}

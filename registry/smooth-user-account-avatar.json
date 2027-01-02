@@ -1,0 +1,20 @@
+{
+  "name": "smooth-user-account-avatar",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothUserAccountAvatarShowcase.jsx",
+      "target": "SmoothUserAccountAvatarShowcase.jsx"
+    },
+    {
+      "source": "src/components/ui/smooth-data/people.js",
+      "target": "smooth-data/people.js"
+    },
+    {
+      "source": "src/components/ui/smooth-data/cast.js",
+      "target": "smooth-data/cast.js"
+    }
+  ]
+}

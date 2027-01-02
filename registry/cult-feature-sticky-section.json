@@ -1,0 +1,12 @@
+{
+  "name": "cult-feature-sticky-section",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultFeatureStickySection.jsx",
+      "target": "CultFeatureStickySection.jsx"
+    }
+  ]
+}

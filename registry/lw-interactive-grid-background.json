@@ -1,0 +1,12 @@
+{
+  "name": "lw-interactive-grid-background",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwInteractiveGridBackground.tsx",
+      "target": "LwInteractiveGridBackground.tsx"
+    }
+  ]
+}

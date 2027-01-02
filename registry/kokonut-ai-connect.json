@@ -1,0 +1,14 @@
+{
+  "name": "kokonut-ai-connect",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutAiConnect.jsx",
+      "target": "KokonutAiConnect.jsx"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "rb-sticker-peel",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbStickerPeel.jsx",
+      "target": "RbStickerPeel.jsx"
+    }
+  ]
+}

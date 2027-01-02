@@ -1,0 +1,16 @@
+{
+  "name": "animata-riso-print",
+  "category": "cards",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataRisoPrint.jsx",
+      "target": "AnimataRisoPrint.jsx"
+    },
+    {
+      "source": "src/components/ui/AnimataShaderSurface.jsx",
+      "target": "AnimataShaderSurface.jsx"
+    }
+  ]
+}

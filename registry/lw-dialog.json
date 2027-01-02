@@ -1,0 +1,19 @@
+{
+  "name": "lw-dialog",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwDialog.tsx",
+      "target": "LwDialog.tsx"
+    },
+    {
+      "source": "src/components/ui/lw/cn.js",
+      "target": "lw/cn.js"
+    }
+  ]
+}

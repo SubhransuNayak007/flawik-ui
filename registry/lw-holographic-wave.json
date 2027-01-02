@@ -1,0 +1,16 @@
+{
+  "name": "lw-holographic-wave",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwHolographicWave.tsx",
+      "target": "LwHolographicWave.tsx"
+    },
+    {
+      "source": "src/components/ui/lw/oglShim.js",
+      "target": "lw/oglShim.js"
+    }
+  ]
+}

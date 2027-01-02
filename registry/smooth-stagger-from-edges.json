@@ -1,0 +1,12 @@
+{
+  "name": "smooth-stagger-from-edges",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothStaggerFromEdgesShowcase.jsx",
+      "target": "SmoothStaggerFromEdgesShowcase.jsx"
+    }
+  ]
+}

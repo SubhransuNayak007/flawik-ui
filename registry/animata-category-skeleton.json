@@ -1,0 +1,16 @@
+{
+  "name": "animata-category-skeleton",
+  "category": "loaders",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataCategorySkeleton.jsx",
+      "target": "AnimataCategorySkeleton.jsx"
+    },
+    {
+      "source": "src/components/ui/AnimataCategoryGlyphs.jsx",
+      "target": "AnimataCategoryGlyphs.jsx"
+    }
+  ]
+}

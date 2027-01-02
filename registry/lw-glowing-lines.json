@@ -1,0 +1,12 @@
+{
+  "name": "lw-glowing-lines",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwGlowingLines.tsx",
+      "target": "LwGlowingLines.tsx"
+    }
+  ]
+}

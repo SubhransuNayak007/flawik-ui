@@ -1,0 +1,12 @@
+{
+  "name": "smooth-contour-nav",
+  "category": "navbars",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothContourNavShowcase.jsx",
+      "target": "SmoothContourNavShowcase.jsx"
+    }
+  ]
+}

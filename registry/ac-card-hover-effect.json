@@ -1,0 +1,14 @@
+{
+  "name": "ac-card-hover-effect",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AcCardHoverEffect.jsx",
+      "target": "AcCardHoverEffect.jsx"
+    }
+  ]
+}

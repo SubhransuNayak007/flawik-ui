@@ -1,0 +1,18 @@
+{
+  "name": "smooth-pixel-delta",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothPixelDeltaShowcase.jsx",
+      "target": "SmoothPixelDeltaShowcase.jsx"
+    },
+    {
+      "source": "src/components/ui/smooth-examples/demo-options.jsx",
+      "target": "smooth-examples/demo-options.jsx"
+    }
+  ]
+}

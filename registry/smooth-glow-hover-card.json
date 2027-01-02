@@ -1,0 +1,14 @@
+{
+  "name": "smooth-glow-hover-card",
+  "category": "cards",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothGlowHoverCardShowcase.jsx",
+      "target": "SmoothGlowHoverCardShowcase.jsx"
+    }
+  ]
+}

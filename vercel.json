@@ -34,8 +34,16 @@
       "destination": "/api/clip?key=$1"
     },
     {
-      "source": "/styles/:host",
-      "destination": "/styles"
+      "source": "/blood/:slug",
+      "destination": "/blood"
+    },
+    {
+      "source": "/mobile/library/:id",
+      "destination": "/mobile"
+    },
+    {
+      "source": "/mobile/:tab",
+      "destination": "/mobile"
     }
   ],
   "headers": [
@@ -58,7 +66,7 @@
       ]
     },
     {
-      "source": "/(robots\\.txt|sitemap\\.xml|llms\\.txt|llms-full\\.txt)",
+      "source": "/(robots\\.txt|sitemap\\.xml|llms\\.txt|llms-components\\.txt|llms-styles\\.txt|llms-mobile\\.txt|llms-full\\.txt|mcp\\.md|icons\\.md)",
       "headers": [
         {
           "key": "Cache-Control",

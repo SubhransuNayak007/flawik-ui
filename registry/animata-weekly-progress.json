@@ -1,0 +1,14 @@
+{
+  "name": "animata-weekly-progress",
+  "category": "loaders",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataWeeklyProgress.jsx",
+      "target": "AnimataWeeklyProgress.jsx"
+    }
+  ]
+}

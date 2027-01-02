@@ -1,0 +1,12 @@
+{
+  "name": "lw-liquid-glass-slider",
+  "category": "liquid-glass",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwLiquidGlassSlider.tsx",
+      "target": "LwLiquidGlassSlider.tsx"
+    }
+  ]
+}

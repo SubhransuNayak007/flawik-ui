@@ -1,0 +1,15 @@
+{
+  "name": "animata-hover-interaction",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataHoverInteraction.jsx",
+      "target": "AnimataHoverInteraction.jsx"
+    }
+  ]
+}

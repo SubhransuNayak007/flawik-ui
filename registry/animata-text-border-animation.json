@@ -1,0 +1,12 @@
+{
+  "name": "animata-text-border-animation",
+  "category": "text-effects",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataTextBorderAnimation.jsx",
+      "target": "AnimataTextBorderAnimation.jsx"
+    }
+  ]
+}

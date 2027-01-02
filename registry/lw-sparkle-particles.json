@@ -1,0 +1,12 @@
+{
+  "name": "lw-sparkle-particles",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwSparkleParticles.tsx",
+      "target": "LwSparkleParticles.tsx"
+    }
+  ]
+}

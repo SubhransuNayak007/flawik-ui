@@ -1,0 +1,12 @@
+{
+  "name": "smooth-parallax-layers",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothParallaxLayersShowcase.jsx",
+      "target": "SmoothParallaxLayersShowcase.jsx"
+    }
+  ]
+}

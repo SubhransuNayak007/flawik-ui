@@ -1,0 +1,14 @@
+{
+  "name": "coss-calendar",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CossCalendar.jsx",
+      "target": "CossCalendar.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "magic-bento-spotlight",
+  "category": "cards",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/MagicBentoSpotlight.tsx",
+      "target": "MagicBentoSpotlight.tsx"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "lw-infinite-drift-2",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwInfiniteDrift2.tsx",
+      "target": "LwInfiniteDrift2.tsx"
+    }
+  ]
+}

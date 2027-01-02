@@ -1,0 +1,14 @@
+{
+  "name": "cult-onboarding",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultOnboarding.jsx",
+      "target": "CultOnboarding.jsx"
+    }
+  ]
+}

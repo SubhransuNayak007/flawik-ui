@@ -1,0 +1,12 @@
+{
+  "name": "shadcn-field",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ShadcnField.jsx",
+      "target": "ShadcnField.jsx"
+    }
+  ]
+}

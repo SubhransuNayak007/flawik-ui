@@ -1,0 +1,14 @@
+{
+  "name": "collapsible-rail-nav",
+  "category": "navbars",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CollapsibleRailNav.tsx",
+      "target": "CollapsibleRailNav.tsx"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "lw-users-circle",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwUsersCircle.tsx",
+      "target": "LwUsersCircle.tsx"
+    }
+  ]
+}

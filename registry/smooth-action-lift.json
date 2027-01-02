@@ -1,0 +1,15 @@
+{
+  "name": "smooth-action-lift",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothActionLift.jsx",
+      "target": "SmoothActionLift.jsx"
+    }
+  ]
+}

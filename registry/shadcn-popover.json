@@ -1,0 +1,12 @@
+{
+  "name": "shadcn-popover",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ShadcnPopover.jsx",
+      "target": "ShadcnPopover.jsx"
+    }
+  ]
+}

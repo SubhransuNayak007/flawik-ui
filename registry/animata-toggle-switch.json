@@ -1,0 +1,12 @@
+{
+  "name": "animata-toggle-switch",
+  "category": "toggles",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataToggleSwitch.jsx",
+      "target": "AnimataToggleSwitch.jsx"
+    }
+  ]
+}

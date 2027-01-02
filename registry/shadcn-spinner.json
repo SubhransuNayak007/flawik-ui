@@ -1,0 +1,14 @@
+{
+  "name": "shadcn-spinner",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ShadcnSpinner.jsx",
+      "target": "ShadcnSpinner.jsx"
+    }
+  ]
+}

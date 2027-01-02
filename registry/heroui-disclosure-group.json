@@ -1,0 +1,12 @@
+{
+  "name": "heroui-disclosure-group",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiDisclosureGroup.jsx",
+      "target": "HeroUiDisclosureGroup.jsx"
+    }
+  ]
+}

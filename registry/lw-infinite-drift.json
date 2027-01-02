@@ -1,0 +1,16 @@
+{
+  "name": "lw-infinite-drift",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwInfiniteDrift.tsx",
+      "target": "LwInfiniteDrift.tsx"
+    },
+    {
+      "source": "src/components/ui/lw/cn.js",
+      "target": "lw/cn.js"
+    }
+  ]
+}

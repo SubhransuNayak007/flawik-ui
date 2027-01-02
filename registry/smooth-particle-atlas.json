@@ -1,0 +1,12 @@
+{
+  "name": "smooth-particle-atlas",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothParticleAtlasShowcase.jsx",
+      "target": "SmoothParticleAtlasShowcase.jsx"
+    }
+  ]
+}

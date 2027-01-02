@@ -1,0 +1,14 @@
+{
+  "name": "smooth-fluid-hover-highlight",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothFluidHoverHighlight.jsx",
+      "target": "SmoothFluidHoverHighlight.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "cult-file-icons",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultFileIcons.jsx",
+      "target": "CultFileIcons.jsx"
+    }
+  ]
+}

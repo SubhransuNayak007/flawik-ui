@@ -1,0 +1,12 @@
+{
+  "name": "smooth-ticker-drop",
+  "category": "text-effects",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothTickerDropShowcase.jsx",
+      "target": "SmoothTickerDropShowcase.jsx"
+    }
+  ]
+}

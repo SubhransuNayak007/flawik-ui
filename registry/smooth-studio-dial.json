@@ -1,0 +1,12 @@
+{
+  "name": "smooth-studio-dial",
+  "category": "toggles",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothStudioDialShowcase.jsx",
+      "target": "SmoothStudioDialShowcase.jsx"
+    }
+  ]
+}

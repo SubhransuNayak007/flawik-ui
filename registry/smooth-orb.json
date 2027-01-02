@@ -1,0 +1,12 @@
+{
+  "name": "smooth-orb",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothOrbShowcase.jsx",
+      "target": "SmoothOrbShowcase.jsx"
+    }
+  ]
+}

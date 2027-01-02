@@ -1,0 +1,14 @@
+{
+  "name": "lw-sparkle-navbar",
+  "category": "navbars",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwSparkleNavbar.tsx",
+      "target": "LwSparkleNavbar.tsx"
+    }
+  ]
+}

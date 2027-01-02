@@ -1,0 +1,46 @@
+import React from "react";
+"use client";
+import DustAway from "./smooth/dust-away";
+import { useState } from "react";
+import { DemoOptionButton, DemoOptionsPanel } from "./smooth-examples/demo-options";
+import { GALLERY_ART } from "./smooth-examples/shared/gallery-art";
+const fullCanvas = true;
+function DustAwayDemo() {
+  const [active, setActive] = useState(false);
+  const [finished, setFinished] = useState(false);
+  return <div className="grid min-h-[var(--demo-stage-height,20rem)] w-full place-items-center overflow-clip px-6 py-5">
+      <button
+    aria-disabled={active}
+    aria-label="Dissolve image"
+    className="focus-ring block w-full max-w-56 cursor-pointer rounded-2xl outline-none aria-disabled:cursor-default"
+    onClick={() => {
+      if (!active) {
+        setActive(true);
+      }
+    }}
+    type="button"
+  >
+        <DustAway
+    active={active}
+    className="aspect-square rounded-2xl"
+    onComplete={() => setFinished(true)}
+    {...GALLERY_ART.striatedDunes}
+  />
+      </button>
+      <DemoOptionsPanel>
+        <DemoOptionButton
+    disabled={!finished}
+    onClick={() => {
+      setFinished(false);
+      setActive(false);
+    }}
+  >
+          Restore image
+        </DemoOptionButton>
+      </DemoOptionsPanel>
+    </div>;
+}
+export {
+  DustAwayDemo as default,
+  fullCanvas
+};

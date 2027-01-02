@@ -1,0 +1,12 @@
+{
+  "name": "smooth-scrub-value",
+  "category": "toggles",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothScrubValueShowcase.jsx",
+      "target": "SmoothScrubValueShowcase.jsx"
+    }
+  ]
+}

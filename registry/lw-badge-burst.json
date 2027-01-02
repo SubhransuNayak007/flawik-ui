@@ -1,0 +1,14 @@
+{
+  "name": "lw-badge-burst",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwBadgeBurst.tsx",
+      "target": "LwBadgeBurst.tsx"
+    }
+  ]
+}

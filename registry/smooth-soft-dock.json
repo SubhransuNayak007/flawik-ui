@@ -1,0 +1,14 @@
+{
+  "name": "smooth-soft-dock",
+  "category": "navbars",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothSoftDockShowcase.jsx",
+      "target": "SmoothSoftDockShowcase.jsx"
+    }
+  ]
+}

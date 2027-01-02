@@ -1,0 +1,16 @@
+{
+  "name": "lw-woofy-hover-image",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwWoofyHoverImage.tsx",
+      "target": "LwWoofyHoverImage.tsx"
+    },
+    {
+      "source": "src/components/ui/lw/cn.js",
+      "target": "lw/cn.js"
+    }
+  ]
+}

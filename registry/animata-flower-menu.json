@@ -1,0 +1,14 @@
+{
+  "name": "animata-flower-menu",
+  "category": "navbars",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataFlowerMenu.jsx",
+      "target": "AnimataFlowerMenu.jsx"
+    }
+  ]
+}

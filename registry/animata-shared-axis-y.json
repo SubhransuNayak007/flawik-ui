@@ -1,0 +1,18 @@
+{
+  "name": "animata-shared-axis-y",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataSharedAxisY.jsx",
+      "target": "AnimataSharedAxisY.jsx"
+    },
+    {
+      "source": "src/components/ui/AnimataTextAnimator.jsx",
+      "target": "AnimataTextAnimator.jsx"
+    }
+  ]
+}

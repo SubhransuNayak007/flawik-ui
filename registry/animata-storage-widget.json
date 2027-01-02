@@ -1,0 +1,14 @@
+{
+  "name": "animata-storage-widget",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataStorageWidget.jsx",
+      "target": "AnimataStorageWidget.jsx"
+    }
+  ]
+}

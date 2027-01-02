@@ -1,0 +1,12 @@
+{
+  "name": "heroui-menu-section",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiMenuSection.jsx",
+      "target": "HeroUiMenuSection.jsx"
+    }
+  ]
+}

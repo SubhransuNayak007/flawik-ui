@@ -1,0 +1,564 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2027-01-01T15:00:00Z",
+  "title": "Design System: Flawik",
+  "extensions": {
+    "colorMeta": {
+      "neutral-1000": {
+        "role": "neutral",
+        "displayName": "Pure Black",
+        "canonical": "#000000",
+        "tonalRamp": [
+          "#000000",
+          "#171717",
+          "#262626",
+          "#404040",
+          "#525252",
+          "#737373",
+          "#A3A3A3",
+          "#E5E5E5"
+        ]
+      },
+      "neutral-950": {
+        "role": "neutral",
+        "displayName": "Ink Black",
+        "canonical": "#0A0A0A",
+        "tonalRamp": [
+          "#0A0A0A",
+          "#171717",
+          "#262626",
+          "#404040",
+          "#525252",
+          "#737373",
+          "#A3A3A3",
+          "#F5F5F5"
+        ]
+      },
+      "neutral-900": {
+        "role": "neutral",
+        "displayName": "Charcoal",
+        "canonical": "#171717",
+        "tonalRamp": [
+          "#0A0A0A",
+          "#171717",
+          "#262626",
+          "#404040",
+          "#525252",
+          "#737373",
+          "#D4D4D4",
+          "#FAFAFA"
+        ]
+      },
+      "neutral-800": {
+        "role": "neutral",
+        "displayName": "Dark Border",
+        "canonical": "#262626",
+        "tonalRamp": [
+          "#0A0A0A",
+          "#171717",
+          "#262626",
+          "#404040",
+          "#525252",
+          "#737373",
+          "#D4D4D4",
+          "#FAFAFA"
+        ]
+      },
+      "neutral-700": {
+        "role": "neutral",
+        "displayName": "Strong Grey",
+        "canonical": "#404040",
+        "tonalRamp": [
+          "#0A0A0A",
+          "#171717",
+          "#262626",
+          "#404040",
+          "#525252",
+          "#737373",
+          "#D4D4D4",
+          "#FAFAFA"
+        ]
+      },
+      "neutral-600": {
+        "role": "neutral",
+        "displayName": "Secondary Ink",
+        "canonical": "#525252",
+        "tonalRamp": [
+          "#0A0A0A",
+          "#171717",
+          "#262626",
+          "#404040",
+          "#525252",
+          "#737373",
+          "#D4D4D4",
+          "#FAFAFA"
+        ]
+      },
+      "neutral-500": {
+        "role": "neutral",
+        "displayName": "Subtle Ink",
+        "canonical": "#737373",
+        "tonalRamp": [
+          "#0A0A0A",
+          "#171717",
+          "#262626",
+          "#404040",
+          "#525252",
+          "#737373",
+          "#D4D4D4",
+          "#FAFAFA"
+        ]
+      },
+      "neutral-400": {
+        "role": "neutral",
+        "displayName": "Dark Secondary",
+        "canonical": "#A3A3A3",
+        "tonalRamp": [
+          "#171717",
+          "#262626",
+          "#404040",
+          "#525252",
+          "#737373",
+          "#A3A3A3",
+          "#D4D4D4",
+          "#F5F5F5"
+        ]
+      },
+      "neutral-300": {
+        "role": "neutral",
+        "displayName": "Strong Hairline",
+        "canonical": "#D4D4D4",
+        "tonalRamp": [
+          "#171717",
+          "#262626",
+          "#404040",
+          "#737373",
+          "#A3A3A3",
+          "#D4D4D4",
+          "#E5E5E5",
+          "#FAFAFA"
+        ]
+      },
+      "neutral-200": {
+        "role": "neutral",
+        "displayName": "Hairline Border",
+        "canonical": "#E5E5E5",
+        "tonalRamp": [
+          "#262626",
+          "#404040",
+          "#737373",
+          "#A3A3A3",
+          "#D4D4D4",
+          "#E5E5E5",
+          "#F5F5F5",
+          "#FFFFFF"
+        ]
+      },
+      "neutral-100": {
+        "role": "neutral",
+        "displayName": "Sunken Surface",
+        "canonical": "#F5F5F5",
+        "tonalRamp": [
+          "#262626",
+          "#525252",
+          "#737373",
+          "#A3A3A3",
+          "#D4D4D4",
+          "#E5E5E5",
+          "#F5F5F5",
+          "#FFFFFF"
+        ]
+      },
+      "neutral-50": {
+        "role": "neutral",
+        "displayName": "Elevated White",
+        "canonical": "#FAFAFA",
+        "tonalRamp": [
+          "#262626",
+          "#525252",
+          "#737373",
+          "#A3A3A3",
+          "#D4D4D4",
+          "#E5E5E5",
+          "#F5F5F5",
+          "#FAFAFA"
+        ]
+      },
+      "neutral-0": {
+        "role": "neutral",
+        "displayName": "Pure White",
+        "canonical": "#FFFFFF",
+        "tonalRamp": [
+          "#262626",
+          "#525252",
+          "#737373",
+          "#A3A3A3",
+          "#D4D4D4",
+          "#E5E5E5",
+          "#FAFAFA",
+          "#FFFFFF"
+        ]
+      },
+      "dark-surface": {
+        "role": "neutral",
+        "displayName": "Dark Surface",
+        "canonical": "#121212",
+        "tonalRamp": [
+          "#000000",
+          "#0A0A0A",
+          "#121212",
+          "#1A1A1A",
+          "#262626",
+          "#3A3A3A",
+          "#737373",
+          "#A3A3A3"
+        ]
+      },
+      "dark-elevated": {
+        "role": "neutral",
+        "displayName": "Dark Elevated",
+        "canonical": "#1A1A1A",
+        "tonalRamp": [
+          "#0A0A0A",
+          "#121212",
+          "#1A1A1A",
+          "#262626",
+          "#3A3A3A",
+          "#525252",
+          "#737373",
+          "#D4D4D4"
+        ]
+      },
+      "dark-border-strong": {
+        "role": "neutral",
+        "displayName": "Dark Strong Border",
+        "canonical": "#3A3A3A",
+        "tonalRamp": [
+          "#121212",
+          "#1A1A1A",
+          "#262626",
+          "#3A3A3A",
+          "#525252",
+          "#737373",
+          "#A3A3A3",
+          "#E5E5E5"
+        ]
+      },
+      "stage-light": {
+        "role": "neutral",
+        "displayName": "Glass Stage Light",
+        "canonical": "#EAEAEA",
+        "tonalRamp": [
+          "#404040",
+          "#737373",
+          "#A3A3A3",
+          "#D4D4D4",
+          "#E5E5E5",
+          "#EAEAEA",
+          "#F5F5F5",
+          "#FFFFFF"
+        ]
+      },
+      "stage-dark": {
+        "role": "neutral",
+        "displayName": "Glass Stage Dark",
+        "canonical": "#181818",
+        "tonalRamp": [
+          "#000000",
+          "#0A0A0A",
+          "#121212",
+          "#181818",
+          "#262626",
+          "#3A3A3A",
+          "#737373",
+          "#A3A3A3"
+        ]
+      },
+      "component-accent-light": {
+        "role": "primary",
+        "displayName": "System Signal Blue",
+        "canonical": "#007AFF",
+        "tonalRamp": [
+          "#002855",
+          "#004494",
+          "#005EC4",
+          "#0071EB",
+          "#007AFF",
+          "#4DA3FF",
+          "#99CCFF",
+          "#E5F2FF"
+        ]
+      },
+      "component-accent-dark": {
+        "role": "primary",
+        "displayName": "Dark Signal Blue",
+        "canonical": "#4DA3FF",
+        "tonalRamp": [
+          "#002855",
+          "#004494",
+          "#005EC4",
+          "#0071EB",
+          "#298FFF",
+          "#4DA3FF",
+          "#99CCFF",
+          "#E5F2FF"
+        ]
+      },
+      "component-accent-fill": {
+        "role": "primary",
+        "displayName": "Contrast Blue Fill",
+        "canonical": "#0071EB",
+        "tonalRamp": [
+          "#00234D",
+          "#003D80",
+          "#0057B8",
+          "#0071EB",
+          "#1A86FF",
+          "#4DA3FF",
+          "#99CCFF",
+          "#E5F2FF"
+        ]
+      },
+      "obsidian-bg": {
+        "role": "neutral",
+        "displayName": "Obsidian Ground",
+        "canonical": "#07080a",
+        "tonalRamp": [
+          "#07080a",
+          "#0e1014",
+          "#14171d",
+          "#191c22",
+          "#232730",
+          "#475467",
+          "#9aa7ba",
+          "#f7f8f8"
+        ]
+      },
+      "obsidian-card": {
+        "role": "neutral",
+        "displayName": "Obsidian Card",
+        "canonical": "#0e1014",
+        "tonalRamp": [
+          "#07080a",
+          "#0e1014",
+          "#14171d",
+          "#191c22",
+          "#232730",
+          "#475467",
+          "#9aa7ba",
+          "#f7f8f8"
+        ]
+      },
+      "obsidian-raised": {
+        "role": "neutral",
+        "displayName": "Obsidian Raised",
+        "canonical": "#14171d",
+        "tonalRamp": [
+          "#07080a",
+          "#0e1014",
+          "#14171d",
+          "#191c22",
+          "#232730",
+          "#475467",
+          "#9aa7ba",
+          "#f7f8f8"
+        ]
+      },
+      "pearl-bg": {
+        "role": "neutral",
+        "displayName": "Pearl Ground",
+        "canonical": "#f4f7fc",
+        "tonalRamp": [
+          "#1f2937",
+          "#374151",
+          "#64748b",
+          "#94a3b8",
+          "#cbd5e1",
+          "#e2e8f0",
+          "#eef4fc",
+          "#f9fbff"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Landing hero headline."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Workspace and reading-view page titles."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Section headings with trailing hairline rules."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Default prose and UI copy."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Navigation links, buttons, chips, and tabs."
+      },
+      "mono": {
+        "displayName": "Mono",
+        "purpose": "CLI snippets, code cards, inline tokens, and tabular counters."
+      }
+    },
+    "shadows": [
+      {
+        "name": "shadow-sm",
+        "value": "0 1px 3px rgba(0,0,0,0.04), 0 2px 8px rgba(0,0,0,0.03)",
+        "purpose": "Subtle resting lift on light cards."
+      },
+      {
+        "name": "shadow-md",
+        "value": "0 4px 16px rgba(0,0,0,0.06), 0 2px 6px rgba(0,0,0,0.04)",
+        "purpose": "Active cards and popovers."
+      },
+      {
+        "name": "shadow-lg",
+        "value": "0 10px 40px rgba(0,0,0,0.08), 0 4px 14px rgba(0,0,0,0.05)",
+        "purpose": "Floating toolbars and drawers."
+      },
+      {
+        "name": "shadow-xl",
+        "value": "0 20px 60px rgba(0,0,0,0.1), 0 8px 24px rgba(0,0,0,0.06)",
+        "purpose": "Modal overlays."
+      },
+      {
+        "name": "fh-bevel",
+        "value": "0 0 0 1px rgba(0,0,0,0.22), inset 0 1px 0 rgba(255,255,255,0.05), inset 0 0 0 1px rgba(253,253,255,0.035)",
+        "purpose": "Machined inner edge on obsidian cards."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.23, 1, 0.32, 1)",
+        "purpose": "Snappy liquid-glass entrances and hover settlements."
+      },
+      {
+        "name": "ease-in-out",
+        "value": "cubic-bezier(0.77, 0, 0.175, 1)",
+        "purpose": "Camera and symmetric panel transitions."
+      },
+      {
+        "name": "ease-drawer",
+        "value": "cubic-bezier(0.32, 0.72, 0, 1)",
+        "purpose": "Sheet and drawer glides."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Blue Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Primary pill action clearing WCAG 4.5:1 with white label on contrast blue fill.",
+      "html": "<button class=\"ds-btn-primary\" type=\"button\">Browse UI elements</button>",
+      "css": ".ds-btn-primary { display:inline-flex; align-items:center; justify-content:center; height:44px; padding:0 24px; border:0; border-radius:999px; background:var(--component-accent-fill,#0071eb); color:#fff; font:600 14px/1 'SF Pro',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif; letter-spacing:-0.01em; cursor:pointer; transition:transform 160ms cubic-bezier(0.23,1,0.32,1), opacity 160ms ease; } .ds-btn-primary:hover { opacity:0.94; transform:translateY(-1px); } .ds-btn-primary:active { transform:scale(0.98); } .ds-btn-primary:focus-visible { outline:2px solid var(--component-accent,#007aff); outline-offset:2px; }"
+    },
+    {
+      "name": "Ink Pill Button",
+      "kind": "button",
+      "refersTo": "button-ink",
+      "description": "High-contrast monochrome primary pill for workspace chrome.",
+      "html": "<button class=\"ds-btn-ink\" type=\"button\">Copy source</button>",
+      "css": ".ds-btn-ink { display:inline-flex; align-items:center; justify-content:center; height:48px; padding:0 24px; border:1px solid rgba(0,0,0,0.9); border-radius:999px; background:var(--neutral-950,#0a0a0a); color:#fff; font:600 14.5px/1 'SF Pro',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif; letter-spacing:-0.01em; cursor:pointer; transition:transform 140ms cubic-bezier(0.23,1,0.32,1), background-color 140ms ease; } .ds-btn-ink:hover { background:#262626; transform:translateY(-1px); } .ds-btn-ink:active { transform:translateY(1px); } .ds-btn-ink:focus-visible { outline:2px solid var(--component-accent,#007aff); outline-offset:2px; }"
+    },
+    {
+      "name": "Ghost Pill Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Secondary bordered pill button.",
+      "html": "<button class=\"ds-btn-ghost\" type=\"button\">Browse icons</button>",
+      "css": ".ds-btn-ghost { display:inline-flex; align-items:center; justify-content:center; height:48px; padding:0 24px; border:1px solid var(--border-strong,#d4d4d4); border-radius:999px; background:var(--surface,#fff); color:var(--text-primary,#0a0a0a); font:600 14.5px/1 'SF Pro',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif; cursor:pointer; transition:border-color 160ms ease, transform 140ms cubic-bezier(0.23,1,0.32,1); } .ds-btn-ghost:hover { border-color:#0a0a0a; transform:translateY(-1px); } .ds-btn-ghost:active { transform:translateY(0); } .ds-btn-ghost:focus-visible { outline:2px solid var(--component-accent,#007aff); outline-offset:2px; }"
+    },
+    {
+      "name": "Obsidian Card",
+      "kind": "card",
+      "refersTo": "card-obsidian",
+      "description": "Landing spotlight surface with machined inner top highlight.",
+      "html": "<div class=\"ds-card-obs\"><div class=\"ds-card-title\">Flawik UI</div><div class=\"ds-card-sub\">4,185 live elements</div></div>",
+      "css": ".ds-card-obs { padding:20px; border-radius:16px; background:#0e1014; color:#f7f8f8; box-shadow:0 0 0 1px rgba(0,0,0,0.22), inset 0 1px 0 rgba(255,255,255,0.06); font-family:'SF Pro',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif; } .ds-card-title { font-size:16px; font-weight:600; letter-spacing:-0.015em; } .ds-card-sub { margin-top:4px; font-size:13px; color:#9aa7ba; font-variant-numeric:tabular-nums; }"
+    },
+    {
+      "name": "Active Pill Chip",
+      "kind": "chip",
+      "refersTo": "chip-active",
+      "description": "Selected tab or filter chip carrying the single blue accent.",
+      "html": "<button class=\"ds-chip-active\" type=\"button\">Overview</button>",
+      "css": ".ds-chip-active { display:inline-flex; align-items:center; padding:6px 14px; border:0; border-radius:999px; background:var(--component-accent-fill,#0071eb); color:#fff; font:600 13px/1 'SF Pro',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif; cursor:pointer; } .ds-chip-active:hover { opacity:0.92; } .ds-chip-active:active { transform:scale(0.97); } .ds-chip-active:focus-visible { outline:2px solid var(--component-accent,#007aff); outline-offset:2px; }"
+    },
+    {
+      "name": "Glass Nav Capsule",
+      "kind": "nav",
+      "refersTo": "nav-pill",
+      "description": "Floating pill navigation header used on the landing page.",
+      "html": "<nav class=\"ds-nav-pill\"><span class=\"ds-nav-brand\">Flawik</span><span class=\"ds-nav-link\">Elements</span><span class=\"ds-nav-link\">Icons</span><span class=\"ds-nav-link\">Styles</span></nav>",
+      "css": ".ds-nav-pill { display:inline-flex; align-items:center; gap:14px; height:54px; padding:0 18px; border-radius:999px; background:rgba(14,16,20,0.88); color:#f7f8f8; border:1px solid rgba(255,255,255,0.12); backdrop-filter:blur(24px); font-family:'SF Pro',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif; font-size:13.5px; } .ds-nav-brand { font-weight:600; color:#fff; margin-right:6px; } .ds-nav-link { color:#9aa7ba; font-weight:500; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Optical Instrument Room",
+    "overview": "Flawik keeps its workspace shell monochrome and disciplined so interactive components, optical WebGL2 liquid glass, icons, and measured brand specimens carry all visual weight. Every surface sits on an exact neutral ramp (`R = G = B` inside the docs shell and workspaces), interrupted only by a single functional blue (`#007AFF` light, `#4DA3FF` dark, `#0071EB` fill under white text) that signals active state, focus, progress, or primary action.\n\nThe public landing page (`src/styles/flawik-home.css`, `.flw-home`) extends the same restraint into an obsidian spotlight showcase (`#07080a` / `#0e1014` dark, `#f4f7fc` pearl light) with liquid-glass motion curves, pointer-tilting marks, and a Bayer-dithered valley footer. An older light-locked `.rw-gallery` token scope remains allowlisted in `src/styles/gallery.css`.",
+    "keyCharacteristics": [
+      "Pure neutral chrome (`R = G = B`) across `/components`, `/icons`, and `/styles` enforced by `npm run check:colour`.",
+      "One blue accent for semantic meaning only — never decorative secondary hues inside UI widgets.",
+      "SF Pro Regular as site default and SF Pro Semibold strictly for headings, labels, buttons, and emphasis.",
+      "Optical physics and crisp hairlines instead of heavy drop shadows or tinted halos."
+    ],
+    "rules": [
+      {
+        "name": "The Monochrome Chrome Rule",
+        "body": "Every hex, `rgb()`, `hsl()`, or shader `vec3` outside `scripts/check-monochrome.mjs`'s allowlist keeps equal RGB channels (`R = G = B`) except the single blue accent (`hue 202–222`).",
+        "section": "colors"
+      },
+      {
+        "name": "The One-Blue Rule",
+        "body": "Blue marks one active thing per widget — active state, primary action, progress, focus ring, or one chart series — never decorative backgrounds or multi-hue status pills.",
+        "section": "colors"
+      },
+      {
+        "name": "The Scoped Landing Exception Rule",
+        "body": "Obsidian (`#07080a`) and pearl (`#f4f7fc`) landing tokens live strictly inside `.flw-home` and never leak into `/components`, `/icons`, or `/styles`.",
+        "section": "colors"
+      },
+      {
+        "name": "The Low-Alpha Ink Shadow Rule",
+        "body": "All UI elevation uses black or white at low alpha; tinted glows belong exclusively to components whose subject is color or optical refraction.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do source every color from CSS custom properties (`--bg`, `--surface`, `--border`, `--text-primary`, `--component-accent`, `--component-accent-fill`) and run `npm run check:colour`.",
+      "Do use `SF Pro` Regular (`400`) by default and Semibold (`600`) for headings, nav items, labels, and buttons.",
+      "Do keep `overflow-x: clip` on `html` and `body`, instant `:focus-visible` outlines, and `prefers-reduced-motion: reduce` fallbacks on all keyframe loops.",
+      "Do pull catalog numbers from `src/lib/catalogStats.js` rather than hardcoding stale README figures."
+    ],
+    "donts": [
+      "Don't mix Inter, Geist sans, or arbitrary Google Fonts into UI chrome (only `Geist Mono` is allowed for code).",
+      "Don't hardcode hex colors inside component code (Canvas/WebGL/shader contexts are the sole documented exception).",
+      "Don't communicate success, warning, or error using green/amber/red chrome — use icon, label, and weight instead.",
+      "Don't fabricate user metrics, testimonials, logos, or case studies.",
+      "Don't introduce secondary hues, purple-to-blue gradients, or tinted glow halos inside UI widgets."
+    ]
+  },
+  "designMdFingerprint": {
+    "algorithm": "sha256",
+    "normalization": "lf-v1",
+    "digest": "8ae5584af4b1890e871a5d62460b95315181a81a470ab29423233d877dab388a"
+  }
+}

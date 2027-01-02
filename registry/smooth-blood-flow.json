@@ -1,0 +1,26 @@
+{
+  "name": "smooth-blood-flow",
+  "category": "bgs",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothBloodFlowShowcase.jsx",
+      "target": "SmoothBloodFlowShowcase.jsx"
+    },
+    {
+      "source": "src/components/ui/smooth-examples/demo-options.jsx",
+      "target": "smooth-examples/demo-options.jsx"
+    },
+    {
+      "source": "src/components/ui/smooth-examples/shared/blood-source.jsx",
+      "target": "smooth-examples/shared/blood-source.jsx"
+    },
+    {
+      "source": "src/components/ui/smooth-lib/utils.js",
+      "target": "smooth-lib/utils.js"
+    }
+  ]
+}

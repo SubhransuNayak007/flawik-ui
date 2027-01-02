@@ -1,0 +1,14 @@
+{
+  "name": "context-dock-strip",
+  "category": "navbars",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ContextDockStrip.tsx",
+      "target": "ContextDockStrip.tsx"
+    }
+  ]
+}

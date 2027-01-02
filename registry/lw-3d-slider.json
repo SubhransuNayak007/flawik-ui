@@ -1,0 +1,12 @@
+{
+  "name": "lw-3d-slider",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/Lw3dSlider.tsx",
+      "target": "Lw3dSlider.tsx"
+    }
+  ]
+}

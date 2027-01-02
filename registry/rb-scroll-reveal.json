@@ -1,0 +1,14 @@
+{
+  "name": "rb-scroll-reveal",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "gsap"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbScrollReveal.jsx",
+      "target": "RbScrollReveal.jsx"
+    }
+  ]
+}

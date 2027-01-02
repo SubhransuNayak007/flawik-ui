@@ -1,0 +1,14 @@
+{
+  "name": "smooth-facet-drift",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothFacetDrift.jsx",
+      "target": "SmoothFacetDrift.jsx"
+    }
+  ]
+}

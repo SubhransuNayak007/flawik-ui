@@ -1,0 +1,12 @@
+{
+  "name": "lw-globe",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwGlobe.tsx",
+      "target": "LwGlobe.tsx"
+    }
+  ]
+}

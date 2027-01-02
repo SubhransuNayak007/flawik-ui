@@ -1,0 +1,12 @@
+{
+  "name": "animata-fibonacci-lines",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataFibonacciLines.jsx",
+      "target": "AnimataFibonacciLines.jsx"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "paper-smoke-ring",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion",
+    "@paper-design/shaders-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/PaperSmokeRing.jsx",
+      "target": "PaperSmokeRing.jsx"
+    }
+  ]
+}

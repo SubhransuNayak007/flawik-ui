@@ -1,0 +1,12 @@
+{
+  "name": "heroui-toggle-button",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiToggleButton.jsx",
+      "target": "HeroUiToggleButton.jsx"
+    }
+  ]
+}

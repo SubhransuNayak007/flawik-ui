@@ -1,0 +1,12 @@
+{
+  "name": "lw-particles-cursor",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwParticlesCursor.tsx",
+      "target": "LwParticlesCursor.tsx"
+    }
+  ]
+}

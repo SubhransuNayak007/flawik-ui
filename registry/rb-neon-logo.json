@@ -1,0 +1,12 @@
+{
+  "name": "rb-neon-logo",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbNeonLogo.jsx",
+      "target": "RbNeonLogo.jsx"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "interactive-lens-card",
+  "category": "cards",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/InteractiveLensCard.tsx",
+      "target": "InteractiveLensCard.tsx"
+    }
+  ]
+}

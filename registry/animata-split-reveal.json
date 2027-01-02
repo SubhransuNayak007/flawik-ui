@@ -1,0 +1,64 @@
+{
+  "name": "animata-split-reveal",
+  "category": "text-effects",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataSplitReveal.jsx",
+      "target": "AnimataSplitReveal.jsx"
+    },
+    {
+      "source": "src/components/ui/animata-split-reveal/index.jsx",
+      "target": "animata-split-reveal/index.jsx"
+    },
+    {
+      "source": "src/components/ui/animata-split-reveal/images.jsx",
+      "target": "animata-split-reveal/images.jsx"
+    },
+    {
+      "source": "src/components/ui/animata-split-reveal/overlay.jsx",
+      "target": "animata-split-reveal/overlay.jsx"
+    },
+    {
+      "source": "src/components/ui/animata-split-reveal/progress.jsx",
+      "target": "animata-split-reveal/progress.jsx"
+    },
+    {
+      "source": "src/components/ui/animata-split-reveal/progress-count.jsx",
+      "target": "animata-split-reveal/progress-count.jsx"
+    },
+    {
+      "source": "src/components/ui/animata-split-reveal/progress-slot.jsx",
+      "target": "animata-split-reveal/progress-slot.jsx"
+    },
+    {
+      "source": "src/components/ui/animata-split-reveal/progress-track.jsx",
+      "target": "animata-split-reveal/progress-track.jsx"
+    },
+    {
+      "source": "src/components/ui/animata-split-reveal/root.jsx",
+      "target": "animata-split-reveal/root.jsx"
+    },
+    {
+      "source": "src/components/ui/animata-split-reveal/shutter.jsx",
+      "target": "animata-split-reveal/shutter.jsx"
+    },
+    {
+      "source": "src/components/ui/animata-split-reveal/task.jsx",
+      "target": "animata-split-reveal/task.jsx"
+    },
+    {
+      "source": "src/components/ui/animata-split-reveal/context.jsx",
+      "target": "animata-split-reveal/context.jsx"
+    },
+    {
+      "source": "src/components/ui/animata-split-reveal/execute-task.jsx",
+      "target": "animata-split-reveal/execute-task.jsx"
+    },
+    {
+      "source": "src/components/ui/animata-split-reveal/preload-images.jsx",
+      "target": "animata-split-reveal/preload-images.jsx"
+    }
+  ]
+}

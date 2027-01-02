@@ -1,0 +1,14 @@
+{
+  "name": "animata-image-carousel",
+  "category": "cards",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataImageCarousel.jsx",
+      "target": "AnimataImageCarousel.jsx"
+    }
+  ]
+}

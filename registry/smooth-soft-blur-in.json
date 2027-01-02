@@ -1,0 +1,12 @@
+{
+  "name": "smooth-soft-blur-in",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothSoftBlurInShowcase.jsx",
+      "target": "SmoothSoftBlurInShowcase.jsx"
+    }
+  ]
+}

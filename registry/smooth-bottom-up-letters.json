@@ -1,0 +1,14 @@
+{
+  "name": "smooth-bottom-up-letters",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothBottomUpLetters.jsx",
+      "target": "SmoothBottomUpLetters.jsx"
+    }
+  ]
+}

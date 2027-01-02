@@ -1,0 +1,18 @@
+{
+  "name": "animata-shared-axis-z",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataSharedAxisZ.jsx",
+      "target": "AnimataSharedAxisZ.jsx"
+    },
+    {
+      "source": "src/components/ui/AnimataTextAnimator.jsx",
+      "target": "AnimataTextAnimator.jsx"
+    }
+  ]
+}

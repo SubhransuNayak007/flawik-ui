@@ -1,0 +1,14 @@
+{
+  "name": "pulse-progress-ring",
+  "category": "loaders",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/PulseProgressRing.tsx",
+      "target": "PulseProgressRing.tsx"
+    }
+  ]
+}

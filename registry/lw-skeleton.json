@@ -1,0 +1,16 @@
+{
+  "name": "lw-skeleton",
+  "category": "loaders",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwSkeleton.tsx",
+      "target": "LwSkeleton.tsx"
+    },
+    {
+      "source": "src/components/ui/lw/cn.js",
+      "target": "lw/cn.js"
+    }
+  ]
+}

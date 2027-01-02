@@ -1,0 +1,15 @@
+{
+  "name": "rb-bell-toggle",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbBellToggle.jsx",
+      "target": "RbBellToggle.jsx"
+    }
+  ]
+}

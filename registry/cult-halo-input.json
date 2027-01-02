@@ -1,0 +1,12 @@
+{
+  "name": "cult-halo-input",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultHaloInput.jsx",
+      "target": "CultHaloInput.jsx"
+    }
+  ]
+}

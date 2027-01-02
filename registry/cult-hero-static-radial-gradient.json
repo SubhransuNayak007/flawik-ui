@@ -1,0 +1,14 @@
+{
+  "name": "cult-hero-static-radial-gradient",
+  "category": "bgs",
+  "npmDependencies": [
+    "@paper-design/shaders-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultHeroStaticRadialGradient.jsx",
+      "target": "CultHeroStaticRadialGradient.jsx"
+    }
+  ]
+}

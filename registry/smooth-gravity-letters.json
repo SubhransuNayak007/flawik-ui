@@ -1,0 +1,12 @@
+{
+  "name": "smooth-gravity-letters",
+  "category": "text-effects",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothGravityLettersShowcase.jsx",
+      "target": "SmoothGravityLettersShowcase.jsx"
+    }
+  ]
+}

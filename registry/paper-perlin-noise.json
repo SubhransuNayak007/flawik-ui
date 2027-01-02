@@ -1,0 +1,15 @@
+{
+  "name": "paper-perlin-noise",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion",
+    "@paper-design/shaders-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/PaperPerlinNoise.jsx",
+      "target": "PaperPerlinNoise.jsx"
+    }
+  ]
+}

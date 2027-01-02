@@ -1,0 +1,14 @@
+{
+  "name": "rb-fluid-glass",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbFluidGlass.jsx",
+      "target": "RbFluidGlass.jsx"
+    }
+  ]
+}

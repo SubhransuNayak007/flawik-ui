@@ -1,0 +1,12 @@
+{
+  "name": "smooth-float-input",
+  "category": "search-bars",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothFloatInput.jsx",
+      "target": "SmoothFloatInput.jsx"
+    }
+  ]
+}

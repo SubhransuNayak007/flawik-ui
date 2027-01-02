@@ -1,0 +1,14 @@
+{
+  "name": "smooth-field-passport",
+  "category": "search-bars",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothFieldPassport.jsx",
+      "target": "SmoothFieldPassport.jsx"
+    }
+  ]
+}

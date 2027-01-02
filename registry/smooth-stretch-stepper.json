@@ -1,0 +1,12 @@
+{
+  "name": "smooth-stretch-stepper",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothStretchStepperShowcase.jsx",
+      "target": "SmoothStretchStepperShowcase.jsx"
+    }
+  ]
+}

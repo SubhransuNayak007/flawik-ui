@@ -1,0 +1,12 @@
+{
+  "name": "animata-web-hooks-card",
+  "category": "cards",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataWebHooksCard.jsx",
+      "target": "AnimataWebHooksCard.jsx"
+    }
+  ]
+}

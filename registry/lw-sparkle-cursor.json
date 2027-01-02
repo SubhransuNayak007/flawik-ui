@@ -1,0 +1,12 @@
+{
+  "name": "lw-sparkle-cursor",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwSparkleCursor.tsx",
+      "target": "LwSparkleCursor.tsx"
+    }
+  ]
+}

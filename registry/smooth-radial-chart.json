@@ -1,0 +1,22 @@
+{
+  "name": "smooth-radial-chart",
+  "category": "toggles",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothRadialChartShowcase.jsx",
+      "target": "SmoothRadialChartShowcase.jsx"
+    },
+    {
+      "source": "src/components/ui/smooth-examples/demo-options.jsx",
+      "target": "smooth-examples/demo-options.jsx"
+    },
+    {
+      "source": "src/components/ui/smooth-examples/shared/chart-effects.jsx",
+      "target": "smooth-examples/shared/chart-effects.jsx"
+    }
+  ]
+}

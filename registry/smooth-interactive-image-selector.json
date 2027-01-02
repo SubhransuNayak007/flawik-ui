@@ -1,0 +1,16 @@
+{
+  "name": "smooth-interactive-image-selector",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothInteractiveImageSelectorShowcase.jsx",
+      "target": "SmoothInteractiveImageSelectorShowcase.jsx"
+    },
+    {
+      "source": "src/components/ui/smooth-data/cast.js",
+      "target": "smooth-data/cast.js"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "lw-liquid-glass-alert-dialog",
+  "category": "liquid-glass",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwLiquidGlassAlertDialog.tsx",
+      "target": "LwLiquidGlassAlertDialog.tsx"
+    }
+  ]
+}

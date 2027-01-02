@@ -1,0 +1,14 @@
+{
+  "name": "chrome-pill-cta",
+  "category": "buttons",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ChromePillCta.tsx",
+      "target": "ChromePillCta.tsx"
+    }
+  ]
+}

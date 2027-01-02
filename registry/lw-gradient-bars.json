@@ -1,0 +1,12 @@
+{
+  "name": "lw-gradient-bars",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwGradientBars.tsx",
+      "target": "LwGradientBars.tsx"
+    }
+  ]
+}

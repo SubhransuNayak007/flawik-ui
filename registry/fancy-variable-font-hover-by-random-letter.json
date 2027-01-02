@@ -1,0 +1,14 @@
+{
+  "name": "fancy-variable-font-hover-by-random-letter",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/FancyVariableFontHoverByRandomLetter.jsx",
+      "target": "FancyVariableFontHoverByRandomLetter.jsx"
+    }
+  ]
+}

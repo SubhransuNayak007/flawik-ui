@@ -1,0 +1,14 @@
+{
+  "name": "cult-svg-shapes-animated",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultSvgShapesAnimated.jsx",
+      "target": "CultSvgShapesAnimated.jsx"
+    }
+  ]
+}

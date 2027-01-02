@@ -1,0 +1,14 @@
+{
+  "name": "animata-survey-card",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataSurveyCard.jsx",
+      "target": "AnimataSurveyCard.jsx"
+    }
+  ]
+}

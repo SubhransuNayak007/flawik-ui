@@ -1,0 +1,14 @@
+{
+  "name": "fancy-scroll-and-swap-text",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/FancyScrollAndSwapText.jsx",
+      "target": "FancyScrollAndSwapText.jsx"
+    }
+  ]
+}

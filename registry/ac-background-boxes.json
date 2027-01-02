@@ -1,0 +1,14 @@
+{
+  "name": "ac-background-boxes",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AcBackgroundBoxes.jsx",
+      "target": "AcBackgroundBoxes.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "lw-3d-marquee-with-custom-components",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/Lw3dMarqueeWithCustomComponents.tsx",
+      "target": "Lw3dMarqueeWithCustomComponents.tsx"
+    }
+  ]
+}

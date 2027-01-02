@@ -1,0 +1,14 @@
+{
+  "name": "lw-scroll-trigger-carousel",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwScrollTriggerCarousel.tsx",
+      "target": "LwScrollTriggerCarousel.tsx"
+    }
+  ]
+}

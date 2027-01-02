@@ -1,0 +1,14 @@
+{
+  "name": "cult-gateway-svg-illustration",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultGatewaySvgIllustration.jsx",
+      "target": "CultGatewaySvgIllustration.jsx"
+    }
+  ]
+}

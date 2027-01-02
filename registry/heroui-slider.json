@@ -1,0 +1,12 @@
+{
+  "name": "heroui-slider",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiSlider.jsx",
+      "target": "HeroUiSlider.jsx"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "smooth-gooey-filter",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothGooeyFilterShowcase.jsx",
+      "target": "SmoothGooeyFilterShowcase.jsx"
+    }
+  ]
+}

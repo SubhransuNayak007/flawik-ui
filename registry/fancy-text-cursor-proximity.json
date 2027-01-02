@@ -1,0 +1,14 @@
+{
+  "name": "fancy-text-cursor-proximity",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/FancyTextCursorProximity.jsx",
+      "target": "FancyTextCursorProximity.jsx"
+    }
+  ]
+}

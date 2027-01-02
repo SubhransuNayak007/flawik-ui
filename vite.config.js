@@ -35,9 +35,21 @@ export default defineConfig(({ command }) => {
       clips(),
       sources(),
     ],
+    optimizeDeps: {
+      entries: ['index.html'],
+      include: ['react', 'react-dom', 'react-router-dom', 'framer-motion', 'lucide-react'],
+    },
     server: {
       watch: {
-        ignored: ['**/icons-d2/**', '**/public/icons-data/**', '**/dist/**'],
+        ignored: [
+          '**/vendor-sources/**',
+          '**/icons-d2/**',
+          '**/public/icons-data/**',
+          '**/dist/**',
+          '**/registry/**',
+          '**/cli/**',
+          '**/mcp/**',
+        ],
       },
     },
     build: {

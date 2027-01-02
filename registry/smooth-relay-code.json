@@ -1,0 +1,12 @@
+{
+  "name": "smooth-relay-code",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothRelayCodeShowcase.jsx",
+      "target": "SmoothRelayCodeShowcase.jsx"
+    }
+  ]
+}

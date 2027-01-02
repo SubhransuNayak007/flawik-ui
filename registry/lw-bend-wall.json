@@ -1,0 +1,12 @@
+{
+  "name": "lw-bend-wall",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwBendWall.tsx",
+      "target": "LwBendWall.tsx"
+    }
+  ]
+}

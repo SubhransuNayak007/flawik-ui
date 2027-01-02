@@ -1,0 +1,12 @@
+{
+  "name": "animata-underline-hover-text",
+  "category": "text-effects",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataUnderlineHoverText.jsx",
+      "target": "AnimataUnderlineHoverText.jsx"
+    }
+  ]
+}

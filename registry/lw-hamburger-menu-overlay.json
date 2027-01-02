@@ -1,0 +1,18 @@
+{
+  "name": "lw-hamburger-menu-overlay",
+  "category": "navbars",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwHamburgerMenuOverlay.tsx",
+      "target": "LwHamburgerMenuOverlay.tsx"
+    },
+    {
+      "source": "src/components/ui/lw/cn.js",
+      "target": "lw/cn.js"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "animata-line-by-line-slide",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataLineByLineSlide.jsx",
+      "target": "AnimataLineByLineSlide.jsx"
+    },
+    {
+      "source": "src/components/ui/AnimataTextAnimator.jsx",
+      "target": "AnimataTextAnimator.jsx"
+    }
+  ]
+}

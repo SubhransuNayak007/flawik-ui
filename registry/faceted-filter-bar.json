@@ -1,0 +1,14 @@
+{
+  "name": "faceted-filter-bar",
+  "category": "charts",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/FacetedFilterBar.tsx",
+      "target": "FacetedFilterBar.tsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "animata-transition-list",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataTransitionList.jsx",
+      "target": "AnimataTransitionList.jsx"
+    }
+  ]
+}

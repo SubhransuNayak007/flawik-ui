@@ -1,0 +1,14 @@
+{
+  "name": "line-indicator-sidebar",
+  "category": "navbars",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LineIndicatorSidebar.tsx",
+      "target": "LineIndicatorSidebar.tsx"
+    }
+  ]
+}

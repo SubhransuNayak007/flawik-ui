@@ -1,0 +1,14 @@
+{
+  "name": "lw-3d-arc-carousel",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/Lw3dArcCarousel.tsx",
+      "target": "Lw3dArcCarousel.tsx"
+    }
+  ]
+}

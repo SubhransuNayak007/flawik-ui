@@ -1,0 +1,12 @@
+{
+  "name": "animata-roll-text",
+  "category": "text-effects",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataRollText.jsx",
+      "target": "AnimataRollText.jsx"
+    }
+  ]
+}

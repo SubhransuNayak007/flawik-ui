@@ -1,0 +1,12 @@
+{
+  "name": "shadcn-drawer",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ShadcnDrawer.jsx",
+      "target": "ShadcnDrawer.jsx"
+    }
+  ]
+}

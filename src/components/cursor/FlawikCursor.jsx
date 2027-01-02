@@ -80,7 +80,18 @@ const INV_SUPERSAMPLE = 1 / SUPERSAMPLE;
 // Exact concave-tail arrowhead from `SidebarNav.jsx`, shifted so nose apex = (0, 0).
 const ARROW_PATH = 'M -12.6 -7.2 L 0 0 L -12.6 7.2 Q -10 0 -12.6 -7.2 Z';
 const REST_ANGLE = -128; // Up-left ergonomic macOS angle
-const MAX_LEAN = 10;
+
+// 3-Axis Peak Gyroscope Constants (3x richer banking + true pitch/roll gimbals)
+const MAX_YAW_LEAN = 28; // degrees (3x previous ±10° lean)
+const MAX_PITCH = 22;    // rotateX degrees (nose dip on vertical travel)
+const MAX_ROLL = 24;     // rotateY degrees (wing bank on horizontal travel)
+const SPRING_K = 240;    // critically-damped gimbal stiffness
+const SPRING_D = 26;     // silky damping with subtle gyroscopic settle (no jitter)
+
+// Shortest signed angular delta (-180..180]
+function shortestAngleDelta(current, target) {
+  return ((((target - current) % 360) + 540) % 360) - 180;
+}
 
 // macOS "Shake mouse pointer to locate" detection constants
 const SHAKE_MIN_SPEED = 420; // px/s horizontal flick speed to register a direction
@@ -112,6 +123,8 @@ function isDisabledElement(el) {
 
 export default function FlawikCursor() {
   const arrowRef = useRef(null);
+  const shadowRef = useRef(null);
+  const glintRef = useRef(null);
   const ibeamRef = useRef(null);
   const checkRef = useRef(null);
   const extRef = useRef(null);
@@ -164,11 +177,22 @@ export default function FlawikCursor() {
     let px = -120;
     let py = -120;
     let prevPx = -120;
+    let prevPy = -120;
     let prevMoveTs = 0;
 
-    // Unconditionally stable lean smoothing
-    let lean = 0;
-    let targetLean = 0;
+    // 3-axis coupled gyroscope state (yaw = Z, pitch = X, roll = Y) with velocities
+    let yaw = 0;
+    let yawVel = 0;
+    let targetYaw = 0;
+    let pitch = 0;
+    let pitchVel = 0;
+    let targetPitch = 0;
+    let roll = 0;
+    let rollVel = 0;
+    let targetRoll = 0;
+    let smVx = 0;
+    let smVy = 0;
+    let gyroBurst = 0;
 
     // Scale state for tactile press/hover feel + MacBook Shake-to-Locate
     let scale = 1;
@@ -263,15 +287,57 @@ export default function FlawikCursor() {
       const dt = Number.isFinite(rawDt) ? Math.min(0.05, Math.max(0.001, rawDt)) : 0.016;
       lastTs = ts;
 
-      // Decay lean target quickly when pointer stops moving
-      if (ts - prevMoveTs > 45) {
-        targetLean = 0;
+      // Decay 3-axis targets gracefully when pointer settles for crisp click aiming
+      const idleMs = ts - prevMoveTs;
+      if (idleMs > 38) {
+        const decay = Math.exp(-10 * dt);
+        smVx *= decay;
+        smVy *= decay;
+        if (Math.hypot(smVx, smVy) < 18) {
+          smVx = 0;
+          smVy = 0;
+          targetYaw = 0;
+          targetPitch = 0;
+          targetRoll = 0;
+        } else {
+          const spd = Math.hypot(smVx, smVy);
+          const heading = (Math.atan2(smVy, smVx) * 180) / Math.PI;
+          const relDelta = shortestAngleDelta(REST_ANGLE, heading);
+          const blend = clamp((spd - 70) / 1400, 0, 1);
+          targetYaw = clamp(relDelta * 0.38 * blend + smVx * 0.012, -MAX_YAW_LEAN, MAX_YAW_LEAN);
+          targetPitch = clamp(-smVy * 0.014, -MAX_PITCH, MAX_PITCH);
+          targetRoll = clamp(smVx * 0.016, -MAX_ROLL, MAX_ROLL);
+        }
       }
 
-      // Unconditionally stable exponential smoothing (zero overshoot/shaking)
-      const leanBlend = 1 - Math.exp(-18 * dt);
-      lean += (targetLean - lean) * leanBlend;
-      if (Math.abs(lean) < 0.05 && targetLean === 0) lean = 0;
+      // Semi-implicit Euler 2nd-order damped gimbal spring (sub-stepped for 30-240 Hz stability)
+      const subSteps = dt > 0.02 ? 2 : 1;
+      const sdt = dt / subSteps;
+      for (let i = 0; i < subSteps; i += 1) {
+        yawVel += ((targetYaw - yaw) * SPRING_K - yawVel * SPRING_D) * sdt;
+        yaw += yawVel * sdt;
+
+        pitchVel += ((targetPitch - pitch) * (SPRING_K * 0.92) - pitchVel * (SPRING_D * 0.95)) * sdt;
+        pitch += pitchVel * sdt;
+
+        rollVel += ((targetRoll - roll) * (SPRING_K * 0.95) - rollVel * (SPRING_D * 0.96)) * sdt;
+        roll += rollVel * sdt;
+      }
+
+      if (Math.abs(yaw) < 0.04 && Math.abs(yawVel) < 0.2 && targetYaw === 0) {
+        yaw = 0; yawVel = 0;
+      }
+      if (Math.abs(pitch) < 0.04 && Math.abs(pitchVel) < 0.2 && targetPitch === 0) {
+        pitch = 0; pitchVel = 0;
+      }
+      if (Math.abs(roll) < 0.04 && Math.abs(rollVel) < 0.2 && targetRoll === 0) {
+        roll = 0; rollVel = 0;
+      }
+
+      // Smooth specular ridge energy proportional to 3D tilt magnitude
+      const targetBurst = clamp(Math.hypot(pitch, roll) / 22, 0, 1);
+      gyroBurst += (targetBurst - gyroBurst) * (1 - Math.exp(-14 * dt));
+      if (gyroBurst < 0.005 && targetBurst === 0) gyroBurst = 0;
 
       // MacBook Shake-to-Locate smooth exponential zoom & settle
       const isShakingNow = ts < shakeActiveUntil;
@@ -287,17 +353,33 @@ export default function FlawikCursor() {
 
       const totalScale = scale * shakeScale;
 
+      // 3-Axis depth-true transform pivoted strictly around exact (0, 0) nose apex
       const arrowEl = arrowRef.current;
       if (arrowEl) {
-        const angle = REST_ANGLE + lean;
-        // Scale down from 4x supersampled texture so GPU never upscales past 1:1
-        arrowEl.style.transform = `translate3d(${px}px, ${py}px, 0) rotate(${angle.toFixed(2)}deg) scale(${(totalScale * INV_SUPERSAMPLE).toFixed(4)})`;
+        const angle = REST_ANGLE + yaw;
+        const pressDip = pressed ? -8 : 0;
+        arrowEl.style.transform = `translate3d(${px}px, ${py}px, 0) perspective(520px) rotateX(${(pitch + pressDip).toFixed(2)}deg) rotateY(${roll.toFixed(2)}deg) rotateZ(${angle.toFixed(2)}deg) scale(${(totalScale * INV_SUPERSAMPLE).toFixed(4)})`;
+      }
+
+      // Dynamic cast-shadow parallax: shadow drifts opposite bank angle for physical lift
+      const shadowEl = shadowRef.current;
+      if (shadowEl) {
+        const sx = -roll * 0.095;
+        const sy = pitch * 0.095 + gyroBurst * 0.65;
+        shadowEl.setAttribute('transform', `translate(${sx.toFixed(2)}, ${sy.toFixed(2)})`);
+      }
+
+      // Machined anodized specular sheen intensifies as cursor banks in 3D
+      const glintEl = glintRef.current;
+      if (glintEl) {
+        glintEl.style.opacity = (0.34 + gyroBurst * 0.62).toFixed(2);
       }
 
       const ibeamEl = ibeamRef.current;
       if (ibeamEl) {
         const sy = (pressed ? 0.9 : 1) * (1 + (shakeScale - 1) * 0.45);
-        ibeamEl.style.transform = `translate3d(${px}px, ${py}px, 0) scale(${(sy * INV_SUPERSAMPLE).toFixed(4)})`;
+        const beamTilt = clamp(roll * 0.35, -8, 8);
+        ibeamEl.style.transform = `translate3d(${px}px, ${py}px, 0) rotate(${beamTilt.toFixed(2)}deg) scale(${(sy * INV_SUPERSAMPLE).toFixed(4)})`;
       }
 
       const checkEl = checkRef.current;
@@ -311,8 +393,16 @@ export default function FlawikCursor() {
       }
 
       const stillSettling =
-        Math.abs(lean) >= 0.05 ||
-        Math.abs(targetLean) > 0 ||
+        Math.abs(yaw) >= 0.04 ||
+        Math.abs(yawVel) >= 0.2 ||
+        Math.abs(pitch) >= 0.04 ||
+        Math.abs(pitchVel) >= 0.2 ||
+        Math.abs(roll) >= 0.04 ||
+        Math.abs(rollVel) >= 0.2 ||
+        Math.abs(targetYaw) > 0 ||
+        Math.abs(targetPitch) > 0 ||
+        Math.abs(targetRoll) > 0 ||
+        gyroBurst >= 0.005 ||
         Math.abs(baseScale - scale) >= 0.003 ||
         Math.abs(targetShake - shakeScale) >= 0.008 ||
         isShakingNow;
@@ -340,8 +430,10 @@ export default function FlawikCursor() {
       inverted = false;
       disabled = false;
       isExternal = false;
-      lean = 0;
-      targetLean = 0;
+      yaw = 0; yawVel = 0; targetYaw = 0;
+      pitch = 0; pitchVel = 0; targetPitch = 0;
+      roll = 0; rollVel = 0; targetRoll = 0;
+      smVx = 0; smVy = 0; gyroBurst = 0;
       shakeScale = 1;
       shakeDir = 0;
       shakeFlips = [];
@@ -372,6 +464,7 @@ export default function FlawikCursor() {
       if (!active) {
         active = true;
         prevPx = nextX;
+        prevPy = nextY;
         prevMoveTs = now;
         root.classList.add('fw-has-cursor');
       }
@@ -379,11 +472,26 @@ export default function FlawikCursor() {
       const dtMs = now - prevMoveTs;
       if (dtMs > 2) {
         const vx = ((nextX - prevPx) / dtMs) * 1000; // px/s
-        // Quiet deadzone so slow precision aiming stays rock-steady at 0 lean
-        if (Math.abs(vx) > 95) {
-          targetLean = clamp(vx * 0.0085, -MAX_LEAN, MAX_LEAN);
+        const vy = ((nextY - prevPy) / dtMs) * 1000; // px/s
+        // Smooth velocity vector so mouse sensor jitter never perturbs the gimbal
+        const vBlend = 1 - Math.exp(-(dtMs / 1000) * 28);
+        smVx += (vx - smVx) * vBlend;
+        smVy += (vy - smVy) * vBlend;
+        const speed = Math.hypot(smVx, smVy);
+
+        // Quiet deadzone so slow precision aiming stays rock-steady
+        if (speed > 75) {
+          const heading = (Math.atan2(smVy, smVx) * 180) / Math.PI;
+          const relDelta = shortestAngleDelta(REST_ANGLE, heading);
+          const blend = clamp((speed - 75) / 1350, 0, 1);
+          // 3x richer yaw banking + coupled pitch/roll 3D perspective
+          targetYaw = clamp(relDelta * 0.42 * blend + smVx * 0.014, -MAX_YAW_LEAN, MAX_YAW_LEAN);
+          targetPitch = clamp(-smVy * 0.0155, -MAX_PITCH, MAX_PITCH);
+          targetRoll = clamp(smVx * 0.0175, -MAX_ROLL, MAX_ROLL);
         } else {
-          targetLean = 0;
+          targetYaw = 0;
+          targetPitch = 0;
+          targetRoll = 0;
         }
 
         // MacBook "Shake mouse pointer to locate" detector
@@ -406,6 +514,7 @@ export default function FlawikCursor() {
         }
 
         prevPx = nextX;
+        prevPy = nextY;
         prevMoveTs = now;
       }
 
@@ -465,8 +574,10 @@ export default function FlawikCursor() {
       visible = false;
       pressed = false;
       inIframe = false;
-      lean = 0;
-      targetLean = 0;
+      yaw = 0; yawVel = 0; targetYaw = 0;
+      pitch = 0; pitchVel = 0; targetPitch = 0;
+      roll = 0; rollVel = 0; targetRoll = 0;
+      smVx = 0; smVy = 0; gyroBurst = 0;
       applyAttrs();
     };
 
@@ -552,43 +663,45 @@ export default function FlawikCursor() {
             </clipPath>
           </defs>
 
-          {/* 4-step smooth ambient + contact shadow (zero CSS blur, zero DPI tearing) */}
-          <path
-            d={ARROW_PATH}
-            transform="translate(-1.9, 2.2)"
-            fill="rgba(0,0,0,0.05)"
-            stroke="rgba(0,0,0,0.045)"
-            strokeWidth="3.8"
-            strokeLinejoin="round"
-            strokeLinecap="round"
-          />
-          <path
-            d={ARROW_PATH}
-            transform="translate(-1.35, 1.55)"
-            fill="rgba(0,0,0,0.07)"
-            stroke="rgba(0,0,0,0.065)"
-            strokeWidth="3.0"
-            strokeLinejoin="round"
-            strokeLinecap="round"
-          />
-          <path
-            d={ARROW_PATH}
-            transform="translate(-0.85, 0.98)"
-            fill="rgba(0,0,0,0.1)"
-            stroke="rgba(0,0,0,0.09)"
-            strokeWidth="2.3"
-            strokeLinejoin="round"
-            strokeLinecap="round"
-          />
-          <path
-            d={ARROW_PATH}
-            transform="translate(-0.4, 0.48)"
-            fill="rgba(0,0,0,0.13)"
-            stroke="rgba(0,0,0,0.11)"
-            strokeWidth="1.7"
-            strokeLinejoin="round"
-            strokeLinecap="round"
-          />
+          {/* Dynamic parallax 4-step ambient + contact shadow (zero CSS blur, zero DPI tearing) */}
+          <g ref={shadowRef}>
+            <path
+              d={ARROW_PATH}
+              transform="translate(-1.9, 2.2)"
+              fill="rgba(0,0,0,0.05)"
+              stroke="rgba(0,0,0,0.045)"
+              strokeWidth="3.8"
+              strokeLinejoin="round"
+              strokeLinecap="round"
+            />
+            <path
+              d={ARROW_PATH}
+              transform="translate(-1.35, 1.55)"
+              fill="rgba(0,0,0,0.07)"
+              stroke="rgba(0,0,0,0.065)"
+              strokeWidth="3.0"
+              strokeLinejoin="round"
+              strokeLinecap="round"
+            />
+            <path
+              d={ARROW_PATH}
+              transform="translate(-0.85, 0.98)"
+              fill="rgba(0,0,0,0.1)"
+              stroke="rgba(0,0,0,0.09)"
+              strokeWidth="2.3"
+              strokeLinejoin="round"
+              strokeLinecap="round"
+            />
+            <path
+              d={ARROW_PATH}
+              transform="translate(-0.4, 0.48)"
+              fill="rgba(0,0,0,0.13)"
+              stroke="rgba(0,0,0,0.11)"
+              strokeWidth="1.7"
+              strokeLinejoin="round"
+              strokeLinecap="round"
+            />
+          </g>
 
           {/* Ultra-crisp pure contour edge */}
           <path
@@ -622,12 +735,22 @@ export default function FlawikCursor() {
               fill="rgba(0, 32, 92, 0.14)"
               className="fw-cursor-shade"
             />
-            {/* Center razor-sharp specular nose ridge */}
+            {/* Center razor-sharp specular nose ridge (dynamically intensifies with 3D bank) */}
             <path
-              d="M -10.2 0 L -0.45 0"
+              ref={glintRef}
+              d="M -10.8 0 L -0.4 0"
               fill="none"
-              stroke="rgba(255,255,255,0.34)"
-              strokeWidth="0.45"
+              stroke="rgba(255,255,255,0.68)"
+              strokeWidth="0.55"
+              strokeLinecap="round"
+              style={{ opacity: 0.34 }}
+            />
+            {/* Machined precision hairline ribs along the inner fuselage */}
+            <path
+              d="M -9.2 -2.6 L -3.4 -0.9 M -9.2 2.6 L -3.4 0.9"
+              fill="none"
+              stroke="rgba(255,255,255,0.2)"
+              strokeWidth="0.34"
               strokeLinecap="round"
             />
             {/* Inner leading-edge catchlight */}

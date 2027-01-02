@@ -1,0 +1,14 @@
+{
+  "name": "rb-logo-loop",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbLogoLoop.jsx",
+      "target": "RbLogoLoop.jsx"
+    }
+  ]
+}

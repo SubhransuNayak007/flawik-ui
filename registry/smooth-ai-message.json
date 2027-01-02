@@ -1,0 +1,14 @@
+{
+  "name": "smooth-ai-message",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothAiMessage.jsx",
+      "target": "SmoothAiMessage.jsx"
+    }
+  ]
+}

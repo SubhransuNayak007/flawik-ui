@@ -1,0 +1,12 @@
+{
+  "name": "shadcn-collapsible",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ShadcnCollapsible.jsx",
+      "target": "ShadcnCollapsible.jsx"
+    }
+  ]
+}

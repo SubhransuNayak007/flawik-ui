@@ -1,0 +1,12 @@
+{
+  "name": "shadcn-badge",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ShadcnBadge.jsx",
+      "target": "ShadcnBadge.jsx"
+    }
+  ]
+}

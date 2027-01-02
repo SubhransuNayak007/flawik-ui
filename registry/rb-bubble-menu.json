@@ -1,0 +1,14 @@
+{
+  "name": "rb-bubble-menu",
+  "category": "navbars",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbBubbleMenu.jsx",
+      "target": "RbBubbleMenu.jsx"
+    }
+  ]
+}

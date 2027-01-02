@@ -1,0 +1,14 @@
+{
+  "name": "rb-star-border",
+  "category": "buttons",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbStarBorder.jsx",
+      "target": "RbStarBorder.jsx"
+    }
+  ]
+}

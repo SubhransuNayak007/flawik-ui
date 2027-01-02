@@ -1,0 +1,14 @@
+{
+  "name": "animata-staggered-letter",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataStaggeredLetter.jsx",
+      "target": "AnimataStaggeredLetter.jsx"
+    }
+  ]
+}

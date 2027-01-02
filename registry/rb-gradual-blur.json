@@ -1,0 +1,12 @@
+{
+  "name": "rb-gradual-blur",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbGradualBlur.jsx",
+      "target": "RbGradualBlur.jsx"
+    }
+  ]
+}

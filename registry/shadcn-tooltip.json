@@ -1,0 +1,12 @@
+{
+  "name": "shadcn-tooltip",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ShadcnTooltip.jsx",
+      "target": "ShadcnTooltip.jsx"
+    }
+  ]
+}

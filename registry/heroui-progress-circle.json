@@ -1,0 +1,12 @@
+{
+  "name": "heroui-progress-circle",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiProgressCircle.jsx",
+      "target": "HeroUiProgressCircle.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "shadcn-sidebar",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ShadcnSidebar.jsx",
+      "target": "ShadcnSidebar.jsx"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "lw-radio-group",
+  "category": "toggles",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwRadioGroup.tsx",
+      "target": "LwRadioGroup.tsx"
+    },
+    {
+      "source": "src/components/ui/lw/cn.js",
+      "target": "lw/cn.js"
+    }
+  ]
+}

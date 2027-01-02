@@ -1,0 +1,18 @@
+{
+  "name": "smooth-magnetic-field",
+  "category": "search-bars",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothMagneticFieldShowcase.jsx",
+      "target": "SmoothMagneticFieldShowcase.jsx"
+    },
+    {
+      "source": "src/components/ui/smooth-examples/demo-options.jsx",
+      "target": "smooth-examples/demo-options.jsx"
+    }
+  ]
+}

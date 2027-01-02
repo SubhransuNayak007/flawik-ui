@@ -1,0 +1,15 @@
+{
+  "name": "lw-copy-button",
+  "category": "buttons",
+  "npmDependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwCopyButton.tsx",
+      "target": "LwCopyButton.tsx"
+    }
+  ]
+}

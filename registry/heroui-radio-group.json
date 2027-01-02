@@ -1,0 +1,12 @@
+{
+  "name": "heroui-radio-group",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiRadioGroup.jsx",
+      "target": "HeroUiRadioGroup.jsx"
+    }
+  ]
+}

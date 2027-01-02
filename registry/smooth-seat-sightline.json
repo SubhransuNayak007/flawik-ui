@@ -1,0 +1,12 @@
+{
+  "name": "smooth-seat-sightline",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothSeatSightlineShowcase.jsx",
+      "target": "SmoothSeatSightlineShowcase.jsx"
+    }
+  ]
+}

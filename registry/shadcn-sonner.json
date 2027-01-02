@@ -1,0 +1,14 @@
+{
+  "name": "shadcn-sonner",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ShadcnSonner.jsx",
+      "target": "ShadcnSonner.jsx"
+    }
+  ]
+}

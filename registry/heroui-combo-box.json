@@ -1,0 +1,14 @@
+{
+  "name": "heroui-combo-box",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiComboBox.jsx",
+      "target": "HeroUiComboBox.jsx"
+    }
+  ]
+}

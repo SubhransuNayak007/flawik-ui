@@ -1,0 +1,14 @@
+{
+  "name": "lw-ai-sidebar",
+  "category": "ai-ui",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwAiSidebar.tsx",
+      "target": "LwAiSidebar.tsx"
+    }
+  ]
+}

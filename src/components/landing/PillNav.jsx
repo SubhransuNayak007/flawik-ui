@@ -6,6 +6,7 @@ import { ICON_COUNT } from '../../lib/catalogStats';
 import { FlawikMark } from '../brand/FlawikMark';
 import { prefetchComponentsWorkspace, prefetchIconsWorkspace } from '../icons/iconCache';
 import { prefetchStylesWorkspace } from '../styles/stylesCache';
+import { prefetchBloodWorkspace } from '../blood/bloodCache';
 
 /* ═══════════════════════════════════════════════════════════════════
    Floating pill nav - sticky macOS frosted liquid-glass capsule with
@@ -32,6 +33,12 @@ const LINKS = [
     to: '/styles',
     hint: '409 measured DESIGN.md styles',
     prefetch: prefetchStylesWorkspace,
+  },
+  {
+    label: 'Blood',
+    to: '/blood',
+    hint: '1,041 Blood UI language modules',
+    prefetch: prefetchBloodWorkspace,
   },
   {
     label: 'Docs',

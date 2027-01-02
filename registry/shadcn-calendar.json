@@ -1,0 +1,14 @@
+{
+  "name": "shadcn-calendar",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ShadcnCalendar.jsx",
+      "target": "ShadcnCalendar.jsx"
+    }
+  ]
+}

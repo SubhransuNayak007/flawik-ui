@@ -1,0 +1,14 @@
+{
+  "name": "fancy-animated-gradient-with-svg",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/FancyAnimatedGradientWithSvg.jsx",
+      "target": "FancyAnimatedGradientWithSvg.jsx"
+    }
+  ]
+}

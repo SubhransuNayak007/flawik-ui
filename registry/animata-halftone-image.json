@@ -1,0 +1,16 @@
+{
+  "name": "animata-halftone-image",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataHalftoneImage.jsx",
+      "target": "AnimataHalftoneImage.jsx"
+    },
+    {
+      "source": "src/components/ui/AnimataShaderSurface.jsx",
+      "target": "AnimataShaderSurface.jsx"
+    }
+  ]
+}

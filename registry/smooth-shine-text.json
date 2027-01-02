@@ -1,0 +1,14 @@
+{
+  "name": "smooth-shine-text",
+  "category": "text-effects",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothShineTextShowcase.jsx",
+      "target": "SmoothShineTextShowcase.jsx"
+    }
+  ]
+}

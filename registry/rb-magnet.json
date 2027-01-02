@@ -1,0 +1,12 @@
+{
+  "name": "rb-magnet",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbMagnet.jsx",
+      "target": "RbMagnet.jsx"
+    }
+  ]
+}

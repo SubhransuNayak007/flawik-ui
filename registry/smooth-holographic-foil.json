@@ -1,0 +1,26 @@
+{
+  "name": "smooth-holographic-foil",
+  "category": "charts",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothHolographicFoilShowcase.jsx",
+      "target": "SmoothHolographicFoilShowcase.jsx"
+    },
+    {
+      "source": "src/components/ui/smooth-examples/demo-options.jsx",
+      "target": "smooth-examples/demo-options.jsx"
+    },
+    {
+      "source": "src/components/ui/smooth-examples/shared/holographic-foil-card.js",
+      "target": "smooth-examples/shared/holographic-foil-card.js"
+    },
+    {
+      "source": "src/components/ui/smooth-data/scenes.js",
+      "target": "smooth-data/scenes.js"
+    }
+  ]
+}

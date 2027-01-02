@@ -1,0 +1,15 @@
+{
+  "name": "ac-floating-dock",
+  "category": "navbars",
+  "npmDependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AcFloatingDock.jsx",
+      "target": "AcFloatingDock.jsx"
+    }
+  ]
+}

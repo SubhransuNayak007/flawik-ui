@@ -1,0 +1,12 @@
+{
+  "name": "rb-halftone-reveal",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbHalftoneReveal.jsx",
+      "target": "RbHalftoneReveal.jsx"
+    }
+  ]
+}

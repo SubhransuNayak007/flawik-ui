@@ -1,0 +1,12 @@
+{
+  "name": "smooth-number-flow",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothNumberFlowShowcase.jsx",
+      "target": "SmoothNumberFlowShowcase.jsx"
+    }
+  ]
+}

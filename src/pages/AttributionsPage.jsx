@@ -85,12 +85,12 @@ const REPOS = [
   {
     name: 'Liquid Glass, Motion UI, Shaders, App Widgets & Animated Icons',
     role: `${COMPONENT_COUNT} live interactive React & WebGL components`,
-    author: 'StarKnightt, rdev, bilalgursen, liquefy-ui, enabled404, ruucm, ibelick, magicuidesign, nolly-studio, kokonut-labs, shadcnblocks, codse, educlopez, michellesijiama, fuma-nama, serafimcloud, pqoqubbw & Avijit07x',
-    license: 'MIT License',
+    author: 'StarKnightt, rdev, bilalgursen, liquefy-ui, enabled404, ruucm, ibelick, magicuidesign, nolly-studio, kokonut-labs, danielpetho, paper-design, kibo-ui, codse, educlopez, michellesijiama, fuma-nama, serafimcloud, pqoqubbw & Avijit07x',
+    license: 'MIT / Apache-2.0',
     url: 'https://github.com/ibelick/motion-primitives',
     licenseUrl: 'https://opensource.org/licenses/MIT',
     notes:
-      'Live React components adapted from Magic UI, Motion Primitives, Cult UI, Kokonut UI, Kibo UI, Animata, SmoothUI, Atomic Motion UI, Fumadocs UI, 21st, startercn, Shader Gradient, pqoqubbw/icons, and AnimateIcons into Flawik’s monochrome + blue token system.',
+      'Live React components adapted from Magic UI, Motion Primitives, Cult UI, Kokonut UI, Fancy Components (danielpetho/fancy, MIT), Paper Shaders (@paper-design/shaders-react, Apache-2.0), Kibo UI, Animata (codse/animata, MIT), SmoothUI (educlopez/smoothui, MIT), Atomic Motion UI, Fumadocs UI, 21st, startercn, Shader Gradient, pqoqubbw/icons, and AnimateIcons into Flawik’s monochrome + blue token system. React Bits and Aceternity UI entries are clean-room Flawik MIT equivalents with zero copied restricted source code.',
   },
   {
     name: 'Sitepeel DESIGN.md Library',
@@ -101,6 +101,16 @@ const REPOS = [
     licenseUrl: 'https://creativecommons.org/licenses/by/4.0/',
     notes:
       '409 live-measured DESIGN.md style guides powering Flawik’s /styles page with live previews, color/typography/radius/spacing tokens, CSS variables, and downloadable DESIGN.md files. Brand names and trademarks belong to their respective owners.',
+  },
+  {
+    name: 'Mobile Design Systems Hub (/mobile)',
+    role: 'iOS, Android, React Native, Flutter excerpts, W3C DTCG tokens & 800 mobile DESIGN.md specs',
+    author: 'meliwat, Transmission, Pow, PopupView, Inferno, Exyte, Compose Unstyled, Haze, AndroidLiquidGlass, Reorderable, Calendar, MaterialKolor, True Sheet, Callstack, Burnt, Zeego, Wolt & upstream contributors',
+    license: 'MIT / Apache-2.0 / BSD-2/3-Clause',
+    url: 'https://github.com/meliwat/awesome-ios-design-md',
+    licenseUrl: 'https://opensource.org/licenses/MIT',
+    notes:
+      'Every excerpt displayed in /mobile records exact repository, file path, GitHub source URL, and SPDX license. Commercial, proprietary, GPL, and unlicensed sources remain link-only references. See THIRD-PARTY-NOTICES.md and docs/MOBILE-SOURCES-AUDIT.md.',
   },
 ];
 

@@ -1,0 +1,14 @@
+{
+  "name": "animata-trailing-image",
+  "category": "navbars",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataTrailingImage.jsx",
+      "target": "AnimataTrailingImage.jsx"
+    }
+  ]
+}

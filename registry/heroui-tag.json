@@ -1,0 +1,14 @@
+{
+  "name": "heroui-tag",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiTag.jsx",
+      "target": "HeroUiTag.jsx"
+    }
+  ]
+}

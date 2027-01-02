@@ -1,0 +1,14 @@
+{
+  "name": "coss-popover",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CossPopover.jsx",
+      "target": "CossPopover.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "rb-flowing-menu",
+  "category": "navbars",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbFlowingMenu.jsx",
+      "target": "RbFlowingMenu.jsx"
+    }
+  ]
+}

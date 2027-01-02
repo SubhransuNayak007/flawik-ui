@@ -1,0 +1,18 @@
+{
+  "name": "lw-scroll-video-player",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwScrollVideoPlayer.tsx",
+      "target": "LwScrollVideoPlayer.tsx"
+    },
+    {
+      "source": "src/components/ui/lw/cn.js",
+      "target": "lw/cn.js"
+    }
+  ]
+}

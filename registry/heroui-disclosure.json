@@ -1,0 +1,14 @@
+{
+  "name": "heroui-disclosure",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiDisclosure.jsx",
+      "target": "HeroUiDisclosure.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "animata-hero-section-text-hover",
+  "category": "text-effects",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataHeroSectionTextHover.jsx",
+      "target": "AnimataHeroSectionTextHover.jsx"
+    }
+  ]
+}

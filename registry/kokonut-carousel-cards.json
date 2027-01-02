@@ -1,0 +1,14 @@
+{
+  "name": "kokonut-carousel-cards",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutCarouselCards.jsx",
+      "target": "KokonutCarouselCards.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "coss-button",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CossButton.jsx",
+      "target": "CossButton.jsx"
+    }
+  ]
+}

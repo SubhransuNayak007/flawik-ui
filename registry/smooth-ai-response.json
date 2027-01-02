@@ -1,0 +1,14 @@
+{
+  "name": "smooth-ai-response",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothAiResponse.jsx",
+      "target": "SmoothAiResponse.jsx"
+    }
+  ]
+}

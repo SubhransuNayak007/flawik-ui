@@ -49,6 +49,10 @@ export default function GyroscopeCursor({
     prevX: 0,
     prevY: 0,
     angle: 0,
+    angleVel: 0,
+    pitch: 0,
+    roll: 0,
+    gimbalSpin: 0,
     scaleY: 1,
     pressed: false,
     visible: false,
@@ -70,12 +74,13 @@ export default function GyroscopeCursor({
       const pressScale = state.pressed ? 0.84 : 1;
       const stretch = state.scaleY * pressScale;
       const squash = (1 / Math.sqrt(Math.max(0.8, state.scaleY))) * pressScale;
-      el.style.transform = `translate3d(${state.x}px, ${state.y}px, 0) translate(-50%, -50%) rotate(${state.angle}deg) scale(${squash.toFixed(3)}, ${stretch.toFixed(3)})`;
+      // True 3-axis perspective gimbal transform pivoted around center
+      el.style.transform = `translate3d(${state.x}px, ${state.y}px, 0) translate(-50%, -50%) perspective(480px) rotateX(${state.pitch.toFixed(2)}deg) rotateY(${state.roll.toFixed(2)}deg) rotateZ(${state.angle.toFixed(2)}deg) scale(${squash.toFixed(3)}, ${stretch.toFixed(3)})`;
       el.style.opacity = state.visible ? '1' : '0';
 
       if (badgeRef.current) {
         const heading = ((Math.round(state.angle) % 360) + 360) % 360;
-        badgeRef.current.style.transform = `translate3d(${state.x + size * 0.85}px, ${state.y + size * 0.65}px, 0)`;
+        badgeRef.current.style.transform = `translate3d(${state.x + size * 0.95}px, ${state.y + size * 0.72}px, 0)`;
         badgeRef.current.style.opacity = state.visible ? '1' : '0';
         badgeRef.current.textContent = `${String(heading).padStart(3, '0')}°`;
       }
@@ -91,11 +96,23 @@ export default function GyroscopeCursor({
 
         if (speed >= minSpeed) {
           const targetAngle = (Math.atan2(vy, vx) * 180) / Math.PI + 90;
-          state.angle += shortestAngleDelta(state.angle, targetAngle) * rotEase;
+          const delta = shortestAngleDelta(state.angle, targetAngle);
+          // 3x responsive damped angular spring with natural banking inertia
+          state.angleVel = state.angleVel * 0.62 + delta * Math.min(0.85, rotEase * 2.1);
+          state.angle += state.angleVel;
+        } else {
+          state.angleVel *= 0.72;
+          state.angle += state.angleVel;
         }
 
-        const targetStretch = Math.min(1.22, 1 + speed * 0.012);
-        state.scaleY += (targetStretch - state.scaleY) * 0.16;
+        // True pitch & roll derived from instantaneous velocity vector
+        const targetPitch = Math.max(-24, Math.min(24, -vy * 1.45));
+        const targetRoll = Math.max(-24, Math.min(24, vx * 1.45));
+        state.pitch += (targetPitch - state.pitch) * 0.22;
+        state.roll += (targetRoll - state.roll) * 0.22;
+
+        const targetStretch = Math.min(1.26, 1 + speed * 0.015);
+        state.scaleY += (targetStretch - state.scaleY) * 0.18;
 
         state.prevX = state.x;
         state.prevY = state.y;
@@ -199,12 +216,30 @@ export default function GyroscopeCursor({
           xmlns="http://www.w3.org/2000/svg"
           className="block h-full w-full drop-shadow-[0_2px_6px_rgba(0,0,0,0.28)]"
         >
+          {/* Subtle outer gimbal reticle ring */}
+          <circle
+            cx="14"
+            cy="14"
+            r="12.2"
+            stroke="var(--border-strong, #a3a3a3)"
+            strokeWidth="0.8"
+            strokeDasharray="3 4"
+            opacity="0.5"
+          />
           <path
             d="M14 2.5L23.2 23.8L14 18.6L4.8 23.8L14 2.5Z"
             fill="var(--text-primary, #0a0a0a)"
             stroke="var(--surface, #ffffff)"
             strokeWidth="1.6"
             strokeLinejoin="round"
+          />
+          {/* Machined spine ridge for crisp 3D depth */}
+          <path
+            d="M14 3.8V18.1"
+            stroke="var(--surface, #ffffff)"
+            strokeWidth="0.9"
+            strokeLinecap="round"
+            opacity="0.38"
           />
           {accentTip && (
             <path

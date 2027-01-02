@@ -1,0 +1,12 @@
+{
+  "name": "smooth-svg-draw-on-scroll",
+  "category": "text-effects",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothSvgDrawOnScrollShowcase.jsx",
+      "target": "SmoothSvgDrawOnScrollShowcase.jsx"
+    }
+  ]
+}

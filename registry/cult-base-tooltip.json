@@ -1,0 +1,14 @@
+{
+  "name": "cult-base-tooltip",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultBaseTooltip.jsx",
+      "target": "CultBaseTooltip.jsx"
+    }
+  ]
+}

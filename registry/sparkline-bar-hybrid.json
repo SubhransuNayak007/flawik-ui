@@ -1,0 +1,12 @@
+{
+  "name": "sparkline-bar-hybrid",
+  "category": "charts",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SparklineBarHybrid.tsx",
+      "target": "SparklineBarHybrid.tsx"
+    }
+  ]
+}

@@ -1,0 +1,1070 @@
+{
+  "updatedAt": "2027-01-01T06:39:29.272Z",
+  "source": "Apple iTunes Search API (official App Store CDN links)",
+  "totalGuides": 200,
+  "totalMatched": 71,
+  "apps": {
+    "productivity-asana": {
+      "appName": "Asana: Work Management",
+      "artist": "Asana, Inc.",
+      "appStoreUrl": "https://apps.apple.com/us/app/asana-work-management/id489969512?uo=4",
+      "rating": 4.7,
+      "ratingCount": 15699,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e4/3b/56/e43b56bd-176b-6039-8c00-13690fbf406e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/18/44/38/1844383c-06e3-ef33-5c9f-d1a5f8ed9768/0_APP_IPHONE_67_0.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/df/5e/4d/df5e4df8-230a-e5ea-5a96-1069dbb61bc8/1_APP_IPHONE_67_1.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5b/7b/8f/5b7b8f40-e0a8-6cea-231b-bcc31c3dfe93/2_APP_IPHONE_67_2.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0b/e3/11/0be311a5-8625-9350-1aaf-35c0912ee8a8/3_APP_IPHONE_67_3.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3c/ed/03/3ced0318-d471-6d6d-fa6e-45c67b56455c/4_APP_IPHONE_67_4.png/460x0w.webp"
+      ]
+    },
+    "dating-bumble": {
+      "appName": "Bumble Dating App: Meet & Date",
+      "artist": "Bumble Holding Limited",
+      "appStoreUrl": "https://apps.apple.com/us/app/bumble-dating-app-meet-date/id930441707?uo=4",
+      "rating": 4.3,
+      "ratingCount": 1779079,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e4/60/df/e460df37-cb71-4d02-edfd-5ec8ac075421/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2a/6b/10/2a6b1082-cc24-a387-f67b-accf5f5776f7/0_APP_IPHONE_55_0.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2f/2d/83/2f2d830d-8f8c-b846-a7f3-b412b9c37b99/1_APP_IPHONE_55_1.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3d/28/33/3d2833e9-4698-c735-89e6-fd086c30d67c/2_APP_IPHONE_55_2.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/61/46/4d/61464d08-75a4-4636-2db4-0b06fb1e09fc/3_APP_IPHONE_55_3.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/58/18/a9/5818a999-14b7-131c-f280-63406e3a3805/4_APP_IPHONE_55_4.png/460x0w.webp"
+      ]
+    },
+    "fitness-headspace": {
+      "appName": "Headspace: Sleep & Meditation",
+      "artist": "Headspace Inc.",
+      "appStoreUrl": "https://apps.apple.com/us/app/headspace-sleep-meditation/id493145008?uo=4",
+      "rating": 4.8,
+      "ratingCount": 973645,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1a/92/84/1a9284ec-5f70-3a30-62be-4df293434d66/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/72/5a/ec/725aec3b-ce7e-04e5-3fb2-c3eddd568959/6edb2838-55b4-46d0-b166-358beae09bf2_1242x2208bb__U002832_U0029.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/17/aa/29/17aa2961-e804-11d8-d196-58c486554ffe/7cfe3748-bd48-4629-8716-8735363c19b2_1242x2208bb__U002833_U0029.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/32/c2/9d/32c29ddf-48c3-99a3-1f38-e05fa2a739f5/4e362280-094d-45b5-9b86-4c93af24d424_1242x2208bb__U002834_U0029.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a7/70/b5/a770b5dd-1741-024e-7114-146bf77199e9/f32e2b88-f1b7-4170-86fc-0128b356a610_1242x2208bb__U002835_U0029.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/db/40/f3/db40f353-9106-7edf-1c8b-66521fbfe1c4/d751a414-cfe4-4f1c-962b-1504a6d5b8de_1242x2208bb__U002836_U0029.png/460x0w.webp"
+      ]
+    },
+    "social-vero": {
+      "appName": "VERO",
+      "artist": "Vero Labs Inc",
+      "appStoreUrl": "https://apps.apple.com/us/app/vero/id971055041?uo=4",
+      "rating": 4.2,
+      "ratingCount": 1539,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b0/28/0d/b0280ddb-f321-422f-b428-6dee0a3bac8e/AppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c2/f6/73/c2f673e0-328a-4e85-796a-d4406c288178/app_store_screenshot_iphone_1179_U200a_U00d7_U200a2556_01.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8a/a6/fd/8aa6fd8d-5ce4-6ef2-4d69-b3cf9a098511/app_store_screenshot_iphone_1179_U200a_U00d7_U200a2556_02.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6d/fa/ba/6dfabac4-0609-a900-0b5a-30e42813c1c0/app_store_screenshot_iphone_1179_U200a_U00d7_U200a2556_03.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/68/f1/73/68f173ec-4a07-44dc-ee75-1258279fd404/app_store_screenshot_iphone_1179_U200a_U00d7_U200a2556_04.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/44/0d/99/440d99a9-0f01-6f7a-5046-dca34f679922/app_store_screenshot_iphone_1179_U200a_U00d7_U200a2556_05.jpg/460x0w.webp"
+      ]
+    },
+    "messaging-threema": {
+      "appName": "Threema. The Secure Messenger",
+      "artist": "Threema GmbH",
+      "appStoreUrl": "https://apps.apple.com/us/app/threema-the-secure-messenger/id578665578?uo=4",
+      "rating": 4.2,
+      "ratingCount": 741,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/51/78/98/517898df-593f-5717-c4bf-0e54fcb9cad3/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bd/38/63/bd38637f-d43b-4c18-1da8-931fe0626c71/ios-6.9-7.1-en_us-01-promo.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/67/1e/b6/671eb6e3-7442-3bde-689d-ebb77484bce9/ios-6.9-7.1-en_us-02-promo.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2a/ed/61/2aed6109-a3b3-d1fe-6fb1-8329a4526d41/ios-6.9-7.1-en_us-03-promo.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0b/03/cf/0b03cfd8-dbbb-0ca7-5e67-7ac44143a597/ios-6.9-7.1-en_us-04-promo.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/01/f5/9a/01f59af0-8b51-3c30-1a88-bde386fa0cd1/ios-6.9-7.1-en_us-05-promo.png/460x0w.webp"
+      ]
+    },
+    "productivity-bear": {
+      "appName": "Bear Markdown Notes & Journal",
+      "artist": "Shiny Frog Ltd.",
+      "appStoreUrl": "https://apps.apple.com/us/app/bear-markdown-notes-journal/id1016366447?uo=4",
+      "rating": 4.7,
+      "ratingCount": 6890,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cf/8c/b3/cf8cb353-368e-3ee7-0bd0-b4dcfdef7248/AppIcon-26-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/06/f4/84/06f484d8-a4ba-7b82-93a8-7c84c903df3c/Cover.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c4/4f/c4/c44fc439-8f00-b1c0-7ec2-ee368abce2ea/Markdown.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3d/ac/1c/3dac1c59-c8cf-f922-5483-911d6243620d/Keyboard.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/70/2d/28/702d28f2-42c1-114d-025a-8a72dce83d89/Marmaid__U0026_Mathjax.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/33/81/dc/3381dc18-2595-ddf5-9aa8-ccf98c5d72a7/Sketcher.png/460x0w.webp"
+      ]
+    },
+    "dating-coffee-meets-bagel": {
+      "appName": "Coffee Meets Bagel: Dating App",
+      "artist": "Coffee Meets Bagel, Inc",
+      "appStoreUrl": "https://apps.apple.com/us/app/coffee-meets-bagel-dating-app/id6502307144?uo=4",
+      "rating": 4.3,
+      "ratingCount": 23001,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c1/ad/c7/c1adc745-6cf5-d5fa-3b52-3698526b8835/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a1/8e/09/a18e0985-3b3e-13bc-b518-b03e4c2d266d/Screen1-5dot5.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/51/03/c2/5103c259-de93-866d-cdf2-c19115f76bd9/Screen2-5dot5.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2b/b2/28/2bb2283d-e6b0-c7a4-eb6f-6f84df01112f/Screen3-5dot5.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6a/7e/97/6a7e9773-796b-7de4-5642-f725eccb42f8/Screen4-5dot5.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7a/a8/14/7aa814ea-f527-54f2-4a2a-a80ea007cda7/Screen5-5dot5.jpg/460x0w.webp"
+      ]
+    },
+    "social-vimeo": {
+      "appName": "Vimeo",
+      "artist": "Vimeo.com, Inc.",
+      "appStoreUrl": "https://apps.apple.com/us/app/vimeo/id425194759?uo=4",
+      "rating": 4.4,
+      "ratingCount": 11888,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8f/8a/9b/8f8a9b41-5910-013d-5053-4c3c2e985d85/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6d/a7/c1/6da7c186-f0a1-9af2-782a-86176c4c4689/f5aff808-6eef-4a6b-b990-935e8c2c27e3_0.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c4/32/2b/c4322b4c-cfb7-9db9-170c-fc25e5832c4b/b99fda28-dc88-4ab8-a139-fda072f30c76_1.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5e/81/46/5e81464d-600c-5c4f-fd14-e7cbe16f1f7d/bc0e76d5-76ea-4f11-af4e-b03ac708245a_2.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b4/b0/9c/b4b09ca9-0e3c-05af-3efd-56daa915b2bd/17c73da6-c8be-4335-b306-d44e46c3b913_3.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dc/ae/a2/dcaea228-5a65-af87-8d0c-4d13a7a5ebd1/dd5f1e1c-6cf1-42e2-8ee1-51bcc459ecc8_4.png/460x0w.webp"
+      ]
+    },
+    "messaging-viber": {
+      "appName": "Rakuten Viber Messenger",
+      "artist": "Viber Media SARL.",
+      "appStoreUrl": "https://apps.apple.com/us/app/rakuten-viber-messenger/id382617920?uo=4",
+      "rating": 4.6,
+      "ratingCount": 831146,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/63/d2/4a/63d24a8d-983f-bb33-701d-442049839155/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/60/61/d4/6061d428-5d45-1006-10b1-124ab71579ce/34e2262c-bd73-4c44-9b2e-52e4910285a1_Viber_AS_English_1242x2208_Screen1.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1b/5a/ef/1b5aefb6-77bb-a91a-b404-a5b67a1f695e/b5b18f8f-a611-44a4-9c98-29379e78ddd5_4.2__U00285.5_U0029.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/8b/96/e68b9653-5791-49f2-15cf-2870da7481b0/8c57ded5-074c-40d3-a2e3-db8fa7e94ea1_4.3__U00285.5_U0029.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c6/a9/d0/c6a9d023-eb72-fcd1-2831-42bacadaa04e/9ea5dfcf-ef0d-4e5e-a606-ed3f0265fdbf_4.4__U00285.5_U0029.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c8/76/90/c8769019-ecc0-5882-fff4-b673223b8299/bb91df5e-a2d9-43bf-8a6c-a3e78a3f1899_4.5__U00285.5_U0029.png/460x0w.webp"
+      ]
+    },
+    "fitness-hevy": {
+      "appName": "Hevy - Workout Tracker Gym Log",
+      "artist": "Hevy Studios S.L.",
+      "appStoreUrl": "https://apps.apple.com/us/app/hevy-workout-tracker-gym-log/id1458862350?uo=4",
+      "rating": 4.9,
+      "ratingCount": 112172,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3a/9c/57/3a9c5738-27af-58f6-1f63-97e77a9dd59d/AppIcon-0-0-1x_U007emarketing-0-7-0-sRGB-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3c/9c/cc/3c9ccc5d-eedd-3577-58b7-0345bba60460/4f85acc6-9488-4d7b-bbc5-96ef1b35a303_screenshot0__U00281_U0029.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b0/9a/c3/b09ac35e-6470-9d13-7766-4cecbf1e9f12/a66b427f-5742-4ef6-9f1f-7fb2aeb5f927_screenshot1.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b1/d0/7d/b1d07d11-df60-5088-8969-767aab690bb2/15d44ec2-d98c-4504-960c-21f2b11a84c6_screenshot2.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8b/82/75/8b8275a5-ef3d-065d-1f6b-05b5ec5fc057/bf8818d8-55ee-4f72-9d86-00dd2b5a18bd_screenshot3.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/98/0d/b6/980db653-f4a9-613b-826c-5c779efbbac6/46a87f62-fda1-4604-a17a-7bf89cba6be4_screenshot4.png/460x0w.webp"
+      ]
+    },
+    "productivity-canva": {
+      "appName": "Canva: AI Video & Photo Editor",
+      "artist": "Canva",
+      "appStoreUrl": "https://apps.apple.com/us/app/canva-ai-video-photo-editor/id897446215?uo=4",
+      "rating": 4.9,
+      "ratingCount": 3684380,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a2/0e/67/a20e67d1-f489-26da-9adf-dc6aafae93df/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d1/59/fb/d159fb0a-06bc-a5c3-80ba-16c64de3e3e4/0.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/db/d3/5b/dbd35b30-5a4d-ee77-0905-56ff98202883/1.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e7/cf/f4/e7cff428-5586-5eff-a6bf-05e8d3e203ff/2.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d0/c3/f1/d0c3f123-3ed5-ac4c-c062-5fb3b03f17d5/3.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cf/2e/96/cf2e961e-dfce-3ded-e86e-a6e1bdd4b8e1/4.png/460x0w.webp"
+      ]
+    },
+    "fitness-myfitnesspal": {
+      "appName": "MyFitnessPal: Calorie Counter",
+      "artist": "MyFitnessPal, Inc.",
+      "appStoreUrl": "https://apps.apple.com/us/app/myfitnesspal-calorie-counter/id341232718?uo=4",
+      "rating": 4.7,
+      "ratingCount": 2409441,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f4/19/d2/f419d212-1cd3-234f-d43f-bd6ad14be39a/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bd/31/71/bd3171af-0cff-4e97-fc02-2514a524f41f/Screen_1.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9d/6e/ef/9d6eef13-b455-c20c-7e08-63e8feccfe02/Screen_2.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d9/ae/ad/d9aead0d-7974-0ae1-6fd1-5073d02b519e/Screen_5.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/dd/e5/bc/dde5bce8-e9ce-08b4-65fa-bfc586932d9f/Screen_3.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e3/d6/e2/e3d6e2fc-4a85-7051-89a3-8b386c039aa3/Screen_4.jpg/460x0w.webp"
+      ]
+    },
+    "social-vsco": {
+      "appName": "VSCO: Photo & Video Editor",
+      "artist": "Visual Supply Company",
+      "appStoreUrl": "https://apps.apple.com/us/app/vsco-photo-video-editor/id588013838?uo=4",
+      "rating": 4.7,
+      "ratingCount": 279469,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/98/b6/e1/98b6e1b3-39e6-cdba-006b-66d702f042d5/app-icon-production-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0a/bf/57/0abf570d-3aaa-3bf5-c5b9-b9076d4b5d11/Slate_1.2d.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9e/cf/05/9ecf054e-8f4e-3257-0937-1cc104ad5a08/VSCO-US-iOS-Screenshots-260819_02.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9f/b5/a0/9fb5a099-adf9-4933-6634-28e2b06a2671/Slate_3d.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/91/a8/97/91a897e6-8593-4e4b-8d76-79855d1c7205/Slate_4d.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/86/48/01/8648019b-4240-40ec-e631-669bbccef31d/Slate_5d.png/460x0w.webp"
+      ]
+    },
+    "dating-feeld": {
+      "appName": "Feeld: Open & Curious Dating",
+      "artist": "Feeld Ltd",
+      "appStoreUrl": "https://apps.apple.com/us/app/feeld-open-curious-dating/id887914690?uo=4",
+      "rating": 4.3,
+      "ratingCount": 105266,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6f/0d/67/6f0d671d-4c77-6d91-7706-c3df5d5ee33c/AppIcon-0-0-1x_U007ephone-0-12-0-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b5/eb/d1/b5ebd160-43df-0edd-05bc-470e4cd10668/BeOpen_SS1_Apple_1242x2688.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/0b/43/8d0b43de-f3ae-ab09-ae04-1de8941da6c7/Slide_02.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e7/f8/0e/e7f80ee8-160c-71c9-7469-9a3bd9911249/Slide_03.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/27/a0/14/27a014d4-24c2-76ab-e5f8-fe5f57dc3c0f/Slide_04.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a2/00/97/a200971e-c141-ffaf-8a46-f2839725acdb/ENM_Apple_English.jpg/460x0w.webp"
+      ]
+    },
+    "productivity-clickup": {
+      "appName": "ClickUp: Tasks, Chat, Docs, AI",
+      "artist": "Mango Technologies, Inc.",
+      "appStoreUrl": "https://apps.apple.com/us/app/clickup-tasks-chat-docs-ai/id1535098836?uo=4",
+      "rating": 4.7,
+      "ratingCount": 10340,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/36/26/a2/3626a25c-78fc-5467-6fab-2d82dc79a6cb/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/91/8f/79/918f7982-caee-a8d0-d9c9-92144e3d172d/cu-apple-1.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f6/0d/49/f60d4914-0e30-8b2f-4b51-45d2dcec91b5/cu-apple-2.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f2/82/55/f282559a-6cc1-fc25-fdfd-36a9d2a55f86/cu-apple-3.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8f/38/49/8f38499e-44f4-a899-991b-5849608f2b66/cu-apple-4.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f6/f3/12/f6f312e4-1011-8da9-d26f-d3e7253b1f8f/cu-apple-5.png/460x0w.webp"
+      ]
+    },
+    "fitness-nike-run-club": {
+      "appName": "Nike Run Club: Running Coach",
+      "artist": "Nike, Inc",
+      "appStoreUrl": "https://apps.apple.com/us/app/nike-run-club-running-coach/id387771637?uo=4",
+      "rating": 4.8,
+      "ratingCount": 421381,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a8/69/99/a8699996-b454-c72e-9736-496143873495/AppIconProd-0-0-1x_U007ephone-0-1-0-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/90/38/48/9038487c-ddbd-aacc-18fe-8228ccb58e1d/47fa696f-9075-44b2-8f62-2e4dc7474f09_Nike_NikeRunClub_en-US_iOS_5.5_ScreenshotMockup_240820_01.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/87/6d/66/876d6689-41a7-d287-1e91-5111f2a336c0/97b95fd1-005f-4c9a-b8f9-bc1352ef194a_Nike_NikeRunClub_en-US_iOS_5.5_ScreenshotMockup_240820_02.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ee/a6/4c/eea64c55-f5d4-804f-3d93-6a9ffdd48b1c/d6da238e-d1e7-45cd-8da6-d67602d2abce_Nike_NikeRunClub_en-US_iOS_5.5_ScreenshotMockup_240820_03.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b2/35/58/b2355857-0a66-4d73-69b2-be2fbb77c23e/7d4be36c-0008-48b3-a398-c799004fae41_Nike_NikeRunClub_en-US_iOS_5.5_ScreenshotMockup_240820_04.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/86/d4/35/86d43555-8498-b90a-71df-ab1ab5b2c9e1/68f3d3a7-8aec-4913-be76-4ec2060e8ca6_Nike_NikeRunClub_en-US_iOS_5.5_ScreenshotMockup_240820_05.png/460x0w.webp"
+      ]
+    },
+    "messaging-wechat": {
+      "appName": "WeChat",
+      "artist": "WeChat",
+      "appStoreUrl": "https://apps.apple.com/us/app/wechat/id414478124?uo=4",
+      "rating": 3.9,
+      "ratingCount": 82305,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/40/1f/f3401fb5-9ad1-23f8-4494-ab4cdf7931dc/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-0-0-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/09/a8/ba/09a8bacf-82b8-714f-64ba-4f88aaa09f3e/1_U6d88_U606f_U5217_U8868_ios_1242_U00d72208.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/55/28/63/55286332-4c62-61cd-56bf-584cbaa18989/2_U7fa4_U804a_ios_1242_U00d72208.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ef/01/f4/ef01f4f9-22e9-8be7-e40c-92a8a5231ab1/3_U89c6_U9891_U901a_U8bdd_ios_1242_U00d72208.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/89/9e/5d/899e5dad-bb09-b320-a6cb-e60a23367c50/4_U670b_U53cb_U5708_ios_1242_U00d72208.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/07/87/c3/0787c326-0bce-cf1e-2881-4092ef050ccf/5_U9752_U5c11_U5e74_U6a21_U5f0f_ios_1242_U00d72208.png/460x0w.webp"
+      ]
+    },
+    "dating-grindr": {
+      "appName": "Grindr - Gay Dating & Chat",
+      "artist": "Grindr LLC",
+      "appStoreUrl": "https://apps.apple.com/us/app/grindr-gay-dating-chat/id319881193?uo=4",
+      "rating": 4.4,
+      "ratingCount": 392414,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/68/9a/cf/689acfbe-e366-2709-9c3a-4c3ef27b6e80/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/43/d6/90/43d69018-78a3-10ad-2963-853305bed497/GRINDR_IPHONE_holidays-1-ENG.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b8/f8/29/b8f829af-09f0-a629-7700-82d5f81c6777/GRINDR_IPHONE_holidays-2-ENG.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d3/2e/98/d32e9885-0eb2-7c66-3607-a653452ca318/GRINDR_IPHONE_holidays-3-ENG.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fe/e7/df/fee7dfc3-9f50-f840-3140-97259e55635b/GRINDR_IPHONE_holidays-4-ENG.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/dc/b0/34/dcb034fd-3086-da41-d24c-01ad17f6933c/GRINDR_IPHONE_holidays-5-ENG.jpg/460x0w.webp"
+      ]
+    },
+    "social-x-twitter": {
+      "appName": "X",
+      "artist": "X Corp.",
+      "appStoreUrl": "https://apps.apple.com/us/app/x/id333903271?uo=4",
+      "rating": 4.6,
+      "ratingCount": 11307947,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d3/48/49/d3484936-afa9-2221-710e-468a8ce83cc0/ProductionAppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/16/e9/09/16e909f1-08a8-2c5d-e2ad-473c4faac937/X_SS1__U0028App_Store_U0029.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/98/94/27/98942781-7ecd-7c65-c99c-dff29688cfe0/X_SS2__U0028App_Store_U0029.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/35/13/ff/3513ff35-8b71-169a-6a60-a5a95d12a1a0/X_SS3__U0028App_Store_U0029.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e2/34/bf/e234bf6f-c740-4645-c896-a4e3a6e38d13/X_SS4__U0028App_Store_U0029.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ff/46/7e/ff467ed1-94d6-38d6-1aef-2a014ababa85/X_SS5__U0028App_Store_U0029.jpg/460x0w.webp"
+      ]
+    },
+    "productivity-craft": {
+      "appName": "Craft: Notes, Docs & Tasks",
+      "artist": "Craft Docs Limited",
+      "appStoreUrl": "https://apps.apple.com/us/app/craft-notes-docs-tasks/id1487937127?uo=4",
+      "rating": 4.8,
+      "ratingCount": 6686,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/25/83/77/25837778-7ee2-0cbc-ba38-3f50c75ec974/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/89/4b/05/894b057f-96cf-b7df-7291-6040d615d029/iPhone_01__U00b7_Docs_so_good_you_U2019ll_want_to_write_in_them.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d6/11/88/d611883c-6e8d-0e5a-1015-48b682aa7c37/iPhone_02__U00b7_Write_offline._Sync_instantly..jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c6/cc/f9/c6ccf9e5-2046-da2a-9f1e-07c0a204dede/iPhone_03__U00b7_Notes_and_to-dos_U002c_finally_together.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0e/fc/1f/0efc1fec-6412-7325-e37d-f553eaf10125/iPhone_04__U00b7_From_note_to_webpage_in_a_second.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/76/6f/34/766f34c6-88e5-bb18-b7af-176b6a61852d/iPhone_05__U00b7_Craft_beautiful_documents.jpg/460x0w.webp"
+      ]
+    },
+    "fitness-noom": {
+      "appName": "Noom Weight Loss, Food Tracker",
+      "artist": "Noom, Inc.",
+      "appStoreUrl": "https://apps.apple.com/us/app/noom-weight-loss-food-tracker/id634598719?uo=4",
+      "rating": 4.7,
+      "ratingCount": 875827,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9c/fd/50/9cfd50ff-5f0c-2066-3faf-c21e251f123c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/88/d7/04/88d704fb-19bc-8b1b-94c8-69fb20866fea/5.5_1.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7c/0d/ce/7c0dce91-29f7-3fde-f83a-0426a5ef40bb/5.5_2.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a8/2f/ee/a82fee48-ed7b-81ae-4c3e-1ff090dc2cb3/5.5_3.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/db/9b/38db9b5f-9485-3baa-f4fb-b9ceef6c1ab9/5.5_4.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/44/fb/ac/44fbac9b-bf90-00bd-91ae-cb3920307c6a/5.5_5.jpg/460x0w.webp"
+      ]
+    },
+    "productivity-dropbox": {
+      "appName": "Dropbox: Cloud Storage Backup",
+      "artist": "Dropbox, Inc.",
+      "appStoreUrl": "https://apps.apple.com/us/app/dropbox-cloud-storage-backup/id327630330?uo=4",
+      "rating": 4.8,
+      "ratingCount": 957332,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/9d/6d/e19d6d33-1136-9099-83b5-671a270a9bf2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/27/02/75/27027583-c837-19c9-296b-09869f14e036/Dropbox_2026_iOS_Screens_6_U002c9__1290x2796_Dropbox_liquid-glass-ui_01.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/01/94/56/019456e8-ec3a-1d59-c4df-b82530a39812/Dropbox_2026_iOS_Screens_6_U002c9__1290x2796_Dropbox_liquid-glass-ui_02.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1c/39/fb/1c39fb29-8644-b471-30df-613758e663e0/Dropbox_2026_iOS_Screens_6_U002c9__1290x2796_Dropbox_liquid-glass-ui_03.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b8/1b/0d/b81b0d11-eeda-5c1d-d3c5-45cbd0026911/Dropbox_2026_iOS_Screens_6_U002c9__1290x2796_Dropbox_liquid-glass-ui_04.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f2/8b/d4/f28bd493-a071-5dcf-9e1f-b6e425145846/Dropbox_2026_iOS_Screens_6_U002c9__1290x2796_Dropbox_liquid-glass-ui_05.jpg/460x0w.webp"
+      ]
+    },
+    "messaging-whatsapp": {
+      "appName": "WhatsApp",
+      "artist": "WhatsApp Inc.",
+      "appStoreUrl": "https://apps.apple.com/us/app/whatsapp/id310633997?uo=4",
+      "rating": 4.7,
+      "ratingCount": 19247372,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/2f/43/232f435a-134a-6d3c-19c4-89b50bf25852/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/59/68/07/59680746-33d1-542e-5c43-1845813e74e2/6.9__Display_1-en_US.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/19/02/fb/1902fbb6-44b3-937d-f4f2-279af6a7f68c/6.9__Display_2-en_US.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a5/70/66/a57066d2-6b29-1805-524f-1d2133ab2398/6.9__Display_3-en_US.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5c/44/7c/5c447c79-c33d-18dc-824d-bc2dd5b4c26b/6.9__Display_4-en_US.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/8a/c5/7d8ac551-f6d6-99e0-afe0-87021c8ea23a/6.9__Display_5-en_US.png/460x0w.webp"
+      ]
+    },
+    "dating-happn": {
+      "appName": "happn: dating app",
+      "artist": "HAPPN SAS",
+      "appStoreUrl": "https://apps.apple.com/us/app/happn-dating-app/id489185828?uo=4",
+      "rating": 4.3,
+      "ratingCount": 49671,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2c/c3/46/2cc346d7-bec4-4f55-fec4-0dcea5a6a1a1/AppIcon-Black-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d2/e1/c2/d2e1c2ca-436a-8989-1483-12a925cd9877/01_-_Dating_for_locals.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e4/c8/58/e4c8587c-c0fa-16a5-1616-d4af9b6b705d/02_-_Spot.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0a/42/ee/0a42ee70-4caf-6b6a-3391-d2a11ec489c7/03_-_Crossing.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ec/2d/f2/ec2df201-3705-2d94-3af5-142729d998df/04_-_Safe_and_sound.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ca/e5/66/cae56654-7262-3f94-da41-c0077e0cfdaa/05_-_Personnality.png/460x0w.webp"
+      ]
+    },
+    "fitness-oura": {
+      "appName": "Oura",
+      "artist": "Oura Health Oy",
+      "appStoreUrl": "https://apps.apple.com/us/app/oura/id1043837948?uo=4",
+      "rating": 4.9,
+      "ratingCount": 340970,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e2/fc/48/e2fc4862-7d03-4e52-2ab9-2907cf21bef0/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5b/fe/41/5bfe410b-f7ee-fac9-b256-c4d2505d9593/02_-_AS_-_EN_-__1284x2778_-_Home_view_-_Morning.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f2/a2/5e/f2a25ec0-d7d1-6fe3-d0d8-1e5041fd90fd/03_-_AS_-_EN_-__1284x2778_-_Vitals_-_Activity.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cd/bd/b1/cdbdb1f9-5fa1-c3c2-2cc8-b80c994cc8ea/04_-_AS_-_EN_-__1284x2778_-_My_health.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/de/e4/91/dee491fb-71b6-f161-6ec7-12fd5eb6e6b7/05_-_AS_-_EN_-__1284x2778_-_Sleep_details.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f0/4a/c8/f04ac8af-acf3-89f1-2957-829c988332d0/06_-_AS_-_EN_-__1284x2778_-_Heart_Health_view.jpg/460x0w.webp"
+      ]
+    },
+    "travel-airbnb": {
+      "appName": "Airbnb",
+      "artist": "Airbnb, Inc.",
+      "appStoreUrl": "https://apps.apple.com/us/app/airbnb/id401626263?uo=4",
+      "rating": 4.8,
+      "ratingCount": 703760,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/27/a7/00/27a70009-118a-fa8a-6dbd-680dfd4eafc4/AppIcon-0-0-1x_U007epad-0-1-0-0-0-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7a/5d/cc/7a5dcc0a-c262-75a0-606a-3a28398aa460/01_AppStore_iPhone_en-US.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e3/c0/cd/e3c0cde1-c06a-4032-1935-ecb38b66b68d/02_AppStore_iPhone_en-US.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/32/a3/ad/32a3ad08-0fa9-c0a5-dd63-d994bcbdd8f2/03_AppStore_iPhone_en-US.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/95/cc/52/95cc522d-174c-34a9-982a-e9a7e3b2b1f3/04_AppStore_iPhone_en-US.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a9/b4/89/a9b489c2-fe90-c655-7002-3e64275db3a4/05_AppStore_iPhone_en-US.jpg/460x0w.webp"
+      ]
+    },
+    "productivity-evernote": {
+      "appName": "Evernote Scannable",
+      "artist": "Evernote Corporation",
+      "appStoreUrl": "https://apps.apple.com/us/app/evernote-scannable/id883338188?uo=4",
+      "rating": 4.9,
+      "ratingCount": 417859,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/42/a5/93/42a593a0-3390-5682-cf71-a45b7fa69fee/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/23/50/b2/2350b25c-cdcc-83d4-44e9-60e94294c4b3/mzl.kyuutolh.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/c1/3f/72/c13f72f4-9561-fede-34bf-919bca35a9bc/mzl.znfsvlig.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/d7/48/6a/d7486af7-d629-1c17-3b91-d5b48deffa7f/mzl.ptulvigy.jpg/460x0w.webp"
+      ]
+    },
+    "messaging-zalo": {
+      "appName": "Zalo",
+      "artist": "Zalo Group",
+      "appStoreUrl": "https://apps.apple.com/us/app/zalo/id579523206?uo=4",
+      "rating": 4.7,
+      "ratingCount": 597,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/23/1d/6c231dbf-b4bb-7f2a-7120-34adc71e59f3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d2/b6/db/d2b6db6a-f5ec-9d10-34ca-f825f46ae118/c87ec889-3e3a-445f-8769-f0b529fe2a41_1.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f9/8b/c0/f98bc0e1-417b-7f10-1ff0-b91a162ca885/a75aee13-8e50-4537-9a63-9a9de2d4da97_2.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1f/85/e3/1f85e363-213c-43d8-c5ed-51e71e9f2f71/f036d530-051d-444d-bfab-b68bb0fed5b8_3.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f4/46/b7/f446b7fb-f8d1-3d26-6e65-1760bd60a3b4/d5856f8b-1b5e-45a8-8e24-89b5b74272b7_4.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/53/02/f8/5302f874-b6b5-e35c-70cf-46aae0fe7191/179fe7b0-794f-40e7-81fe-80651f1b10b8_5.jpg/460x0w.webp"
+      ]
+    },
+    "dating-hinge": {
+      "appName": "Hinge Dating App: Match & Date",
+      "artist": "Hinge, Inc.",
+      "appStoreUrl": "https://apps.apple.com/us/app/hinge-dating-app-match-date/id595287172?uo=4",
+      "rating": 4.4,
+      "ratingCount": 1157202,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1e/b4/60/1eb46040-2a15-2406-9ef0-f0b035a02db0/AppIcon-0-0-1x_U007emarketing-0-6-0-0-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/5c/50/7d5c503e-02fd-ead0-cf7f-ecc5133b9c7f/Hinge_Phase_1_Variant_C_CORE_Screen_1_iOS_5.5_1242x2208.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bb/df/d4/bbdfd497-fe62-e7b8-afe1-118a2a9e6f25/Hinge_Phase_1_Variant_C_CORE_Screen_2_iOS_5.5_1242x2208.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f0/4e/1f/f04e1f0f-50ef-1591-ee0a-93388f3ac3fc/Hinge_Phase_1_Variant_C_CORE_Screen_3_iOS_5.5_1242x2208.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/53/1f/82/531f8245-414d-662d-5b6a-7d67fa1f9697/Default_V1_-_Screen_4_-_Subtitles_-_iOS_5.5__1242x2208__U00284_U0029.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b4/4c/e4/b44ce48c-0831-98c0-a6ca-17a4c207e0af/Default_V1_-_Screen_5_-_Subtitles_-_iOS_5.5__1290x2796.png/460x0w.webp"
+      ]
+    },
+    "misc-amazon": {
+      "appName": "Amazon Music: Songs & Podcasts",
+      "artist": "AMZN Mobile LLC",
+      "appStoreUrl": "https://apps.apple.com/us/app/amazon-music-songs-podcasts/id510855668?uo=4",
+      "rating": 4.7,
+      "ratingCount": 3476304,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9b/28/31/9b2831d5-36cd-f50d-9059-ebc8d746347f/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a1/2b/7a/a12b7a02-6c8c-7ed6-4abc-05edea6fb867/en-US_1290x2796_1.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2a/79/57/2a7957f4-95cd-e35f-6236-e444be176d14/en-US_1290x2796_2.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f2/39/c2/f239c25b-20df-8b42-917f-a42902a43a09/en-US_1290x2796_3.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0b/ab/7b/0bab7b9c-7c60-f3ff-d712-ca9040b1dc80/en-US_1290x2796_4.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c1/4a/17/c14a171f-333c-0f51-7feb-a5cc03f57d79/en-US_1290x2796_5.png/460x0w.webp"
+      ]
+    },
+    "fitness-peloton": {
+      "appName": "Peloton: Fitness & Workouts",
+      "artist": "Peloton Interactive, Inc.",
+      "appStoreUrl": "https://apps.apple.com/us/app/peloton-fitness-workouts/id792750948?uo=4",
+      "rating": 4.9,
+      "ratingCount": 821365,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b5/31/c3/b531c37d-65c2-8057-7dd6-53e3fbf00dbb/peloton-white-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/aa/1e/84/aa1e84ca-c5c4-05ee-00ba-8cfbee85d4c0/agnostic_1.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a4/dd/c3/a4ddc37e-9137-f800-031c-1ea6575c3f47/agnostic_2.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/23/4a/63/234a6343-850c-c605-2761-a55083fe3258/agnostic_3.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a7/8a/fe/a78afe56-bb34-fd85-1e1a-de6a1fad6e91/agnostic_4.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/04/c7/b3/04c7b34c-bf88-5319-bbc7-1c5089002885/agnostic_5.png/460x0w.webp"
+      ]
+    },
+    "travel-apple-maps": {
+      "appName": "Apple Maps",
+      "artist": "Apple",
+      "appStoreUrl": "https://apps.apple.com/us/app/apple-maps/id915056765?uo=4",
+      "rating": 2.2,
+      "ratingCount": 65728,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/98/53/2e/98532ed4-879d-02f7-5021-84082f28593e/mapsCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/90/45/a6/9045a6db-1c09-65f4-44b3-5591227d078c/Maps-iPhone6p9-RaveA-USEN-Wrapper1.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/01/a5/d3/01a5d3a5-1b68-ab0d-7c3d-cc45cc6e99b5/Maps-iPhone6p9-RaveA-USEN-Wrapper2.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6a/5f/f2/6a5ff20f-6b68-44f5-fb75-7286475458de/Maps-iPhone6p9-RaveA-USEN-Wrapper3.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1f/23/44/1f23443f-82e5-4bc4-6f6b-ce67dee4fc63/Maps-iPhone6p9-RaveA-USEN-Wrapper4.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f4/76/cd/f476cd2f-6c61-7d36-87e9-bd42790de485/Maps-iPhone6p9-RaveA-USEN-Wrapper5.png/460x0w.webp"
+      ]
+    },
+    "fitness-runna": {
+      "appName": "Runna: Running Plans & Coach",
+      "artist": "Strava, Inc.",
+      "appStoreUrl": "https://apps.apple.com/us/app/runna-running-plans-coach/id1594204443?uo=4",
+      "rating": 4.8,
+      "ratingCount": 36985,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/99/23/19/99231970-5acd-9c0a-7b77-cd97be8deb66/AppIcon-0-0-1x_U007epad-0-1-0-P3-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4e/0c/c5/4e0cc51d-6b46-7778-a2af-9ffe91855863/7ab714fd-4560-498b-820d-d9987f364025_1.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/12/94/61/129461ad-e134-a0f2-7f96-f12635b78887/3d99739b-9437-49f8-858b-5c4702e4b8ef_2.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/92/90/79/92907924-a59a-c9e9-7fa7-2813f1a9331f/0a6a86ec-2987-4c8c-85ba-6cba200b44cf_3.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/58/a1/4f/58a14fdb-3638-5551-0e22-b9d0241e0d92/4564501d-53f9-4a04-8b81-311e2602726c_6.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a0/66/79/a0667952-1e03-b158-289a-11e57425e583/81fe71af-c293-4dfe-9ed5-830872f51b98_4.jpg/460x0w.webp"
+      ]
+    },
+    "productivity-figma": {
+      "appName": "Figma",
+      "artist": "Figma Inc.",
+      "appStoreUrl": "https://apps.apple.com/us/app/figma/id1152747299?uo=4",
+      "rating": 4.6,
+      "ratingCount": 21372,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/73/bb/4e/73bb4ef5-61ca-4a8f-af0c-ef02a95fbb0c/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0b/8d/e9/0b8de95d-924f-5135-ea8a-21360a1e4506/0_APP_IPHONE_65_0.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3b/57/84/3b57849c-51a7-200f-5731-9a639c2650e3/1_APP_IPHONE_65_1.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/48/9d/c1/489dc138-4f4b-b8ab-17ec-69192790262b/2_APP_IPHONE_65_2.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d4/35/80/d43580fe-eae8-51d8-4674-48c71d879958/3_APP_IPHONE_65_3.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7b/54/a0/7b54a0d6-5070-916f-f0e3-7987a68398fb/4_APP_IPHONE_65_4.png/460x0w.webp"
+      ]
+    },
+    "dating-match": {
+      "appName": "Match Dating App: Chat & Meet",
+      "artist": "Match Group Americas, LLC",
+      "appStoreUrl": "https://apps.apple.com/us/app/match-dating-app-chat-meet/id305939712?uo=4",
+      "rating": 3.9,
+      "ratingCount": 250366,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3e/20/0d/3e200d57-da97-bc1a-fa1f-ef902ab41cee/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c3/37/38/c3373864-5287-c5f7-0b05-73551e17c704/1.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4b/7c/d6/4b7cd6cd-1ddf-0546-c922-c665a06813ee/2.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/02/f4/cd/02f4cdbb-8f4b-2d1f-0d85-5fbc2f5e1f65/3.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ae/9c/2f/ae9c2f25-8305-087a-bd69-d154d500fbad/4.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bb/9c/16/bb9c16d9-d485-317f-d69a-44bec8f7e721/5.jpg/460x0w.webp"
+      ]
+    },
+    "misc-cal-ai": {
+      "appName": "Cal AI - Calorie Tracker",
+      "artist": "Viral Development LLC",
+      "appStoreUrl": "https://apps.apple.com/us/app/cal-ai-calorie-tracker/id6480417616?uo=4",
+      "rating": 4.8,
+      "ratingCount": 381861,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/43/2d/c4/432dc433-67a6-3703-6841-439a07e014ea/AppIcon-0-0-1x_U007ephone-0-1-85-220.jpeg/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e1/fc/b1/e1fcb1c7-de22-86c6-5ccd-ca6ec0571482/28f8bc10-b990-4c88-be57-5003ba5d6483_SS1Small__U00281_U0029.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/90/0a/50/900a5005-b478-3e61-5362-62733dbd610d/e93b538a-fce8-4568-94db-b2b5f69644e2_SS2Small__U00282_U0029.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c8/07/48/c80748ea-a517-60e2-5e09-fc3a87d25b22/06c53f71-a783-49ef-aeb8-2716c4a2e083_SS3Small__U00281_U0029.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d2/a7/83/d2a783c4-4c83-3f92-043a-4076f863f25d/4ff1e0d2-b596-4b09-a8c0-99accd0d5c85_SS2Small__U00283_U0029.png/460x0w.webp"
+      ]
+    },
+    "travel-booking": {
+      "appName": "Booking.com: Hotels & Travel",
+      "artist": "Booking.com",
+      "appStoreUrl": "https://apps.apple.com/us/app/booking-com-hotels-travel/id367003839?uo=4",
+      "rating": 4.8,
+      "ratingCount": 2284068,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/6e/13/4a6e133c-9419-45a3-259c-b780527f0b97/AppIcon-0-0-1x_U007epad-0-9-0-85-220.jpeg/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/de/02/f1/de02f108-b9bf-827b-c308-6bdd9192dbe7/0_APP_IPHONE_55_0.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b4/cb/42/b4cb4297-f32a-f81f-abce-d62e6b9d995d/1_APP_IPHONE_55_1.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2e/eb/68/2eeb6857-d8ec-4e9d-422d-f71bfc959757/2_APP_IPHONE_55_2.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6b/cd/cf/6bcdcfbf-7c60-96c0-bf6e-a31f1e37d620/3_APP_IPHONE_55_3.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f1/d7/93/f1d793da-0449-36d9-38fb-08272eb024bc/4_APP_IPHONE_55_4.png/460x0w.webp"
+      ]
+    },
+    "fitness-sleep-cycle": {
+      "appName": "Sleep Cycle - Tracker & Sounds",
+      "artist": "Sleep Cycle AB",
+      "appStoreUrl": "https://apps.apple.com/us/app/sleep-cycle-tracker-sounds/id320606217?uo=4",
+      "rating": 4.7,
+      "ratingCount": 33863,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a3/a4/96/a3a49647-233f-157a-fa85-46e109493d91/AppIconSleepCycle-0-0-1x_U007epad-0-1-0-0-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/44/60/a5/4460a53e-70c2-27ce-440e-bc6d9b8aa0dc/6.9__Non-EN_Master_ASO_iPhone_Screen_1.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/28/69/bb/2869bb65-b84c-d4d4-5003-712330d24627/6.9__Non-EN_Master_ASO_iPhone_Screen_2.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dc/a0/78/dca0786a-bf36-d063-1d93-dcd040f39e32/6.9__Non-EN_Master_ASO_iPhone_Screen_3.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/72/de/c3/72dec3b5-b504-7bf4-e192-560d53cb8e72/6.9__Non-EN_Master_ASO_iPhone_Screen_4.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bf/11/f9/bf11f9a4-cb2b-f1cd-99cc-b53b0ccfb34e/6.9__Non-EN_Master_ASO_iPhone_Screen_5.jpg/460x0w.webp"
+      ]
+    },
+    "productivity-google-calendar": {
+      "appName": "Google Calendar: Get Organized",
+      "artist": "Google",
+      "appStoreUrl": "https://apps.apple.com/us/app/google-calendar-get-organized/id909319292?uo=4",
+      "rating": 4.5,
+      "ratingCount": 133401,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/90/21/15/9021150d-fd09-9f00-6824-bb2f356c95fc/calendar_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3f/f7/8c/3ff78cf3-b3d7-d0ed-e3bc-12879b7714a0/APP_IPHONE_65-0.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f0/b9/25/f0b925c2-7cb0-b73e-03d5-1774b5ab1212/APP_IPHONE_65-1.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e2/72/e3/e272e31d-29cc-bbd2-1ca4-eed465e26191/APP_IPHONE_65-2.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9b/6a/5f/9b6a5fba-dff6-61bb-582e-535f04cc5cd2/APP_IPHONE_65-3.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/df/03/d7/df03d7b8-5fda-372a-0504-b9b43bc08f82/APP_IPHONE_65-4.png/460x0w.webp"
+      ]
+    },
+    "misc-character-ai": {
+      "appName": "Character AI: Chat, Talk, Text",
+      "artist": "Character.AI",
+      "appStoreUrl": "https://apps.apple.com/us/app/character-ai-chat-talk-text/id1671705818?uo=4",
+      "rating": 4.3,
+      "ratingCount": 564406,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b2/e6/a6/b2e6a6a8-cd3e-5f09-c19a-da0186b7ead7/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/be/e8/c7/bee8c767-b12f-06d9-1263-3fa88da99f7e/1_6.9__ASO__U00281290x2796_U0029.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f5/f2/b6/f5f2b66e-9368-c2ec-b88a-41421d30885b/2_6.9__ASO__U00281290x2796_U0029.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1f/7a/e9/1f7ae932-8865-8424-4d3a-86814c9c16a6/3_6.9__ASO__U00281290x2796_U0029.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/98/c0/80/98c08033-3d1a-a187-dc97-daafc7ff8860/4_6.9__ASO__U00281290x2796_U0029.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/13/6a/95/136a95ab-50e3-cd43-0d66-abe782652b40/5_6.9__ASO__U00281290x2796_U0029.png/460x0w.webp"
+      ]
+    },
+    "dating-okcupid": {
+      "appName": "OkCupid Dating: Date Singles",
+      "artist": "Match Group Americas, LLC",
+      "appStoreUrl": "https://apps.apple.com/us/app/okcupid-dating-date-singles/id338701294?uo=4",
+      "rating": 4.3,
+      "ratingCount": 290585,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f2/60/72/f26072b0-6870-4c39-fdd1-70c1eb7c1f61/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/de/4d/24/de4d2499-5948-87eb-0cd1-4839fc368f94/0_APP_IPHONE_55_0.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/78/23/9b/78239b2d-9450-2350-dbaa-552bdfaaba49/1_APP_IPHONE_55_1.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cf/a7/70/cfa770e9-5ad9-363b-9b19-b6531f9f4ca2/2_APP_IPHONE_55_2.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fc/6c/50/fc6c50f6-c532-210d-485d-7a06580d893b/3_APP_IPHONE_55_3.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/54/d4/2b/54d42b1b-7285-3f07-45e8-488f8a9ef5aa/4_APP_IPHONE_55_4.png/460x0w.webp"
+      ]
+    },
+    "travel-citymapper": {
+      "appName": "Citymapper: All Live Transit",
+      "artist": "Citymapper Limited",
+      "appStoreUrl": "https://apps.apple.com/us/app/citymapper-all-live-transit/id469463298?uo=4",
+      "rating": 4.9,
+      "ratingCount": 112782,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/91/56/49/9156490f-ddde-76a1-689e-5d0665b5909c/AppIcon-Release-0-0-1x_U007ephone-0-1-0-0-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ad/c4/d6/adc4d6ee-596f-e012-0ea2-f059a180127b/5.5in_1_AppStore-us.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3c/7f/f4/3c7ff4d2-7428-c1e6-94e3-ec27d96afc8c/818949db-8d29-426e-88aa-0f6ca4baeff6_5.5in_2_AppStore-us.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a2/1c/77/a21c772e-6ef4-74e5-38b3-c8fc6b21533c/d15a6411-69dd-4a10-af3f-b3a875205454_5.5in_3_AppStore-us.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/12/25/80/12258013-b39f-c9e0-7816-a4b33538253a/d65e404c-1966-4cc1-ba0f-7036f6e4f263_5.5in_4_AppStore-us.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6e/f6/3e/6ef63ec7-dc25-bfa9-9520-0b8ea85b4bb9/fc8bd536-5d85-4db4-a9f1-336f2e556bd0_5.5in_5_AppStore-us.png/460x0w.webp"
+      ]
+    },
+    "productivity-grammarly": {
+      "appName": "Grammarly: AI Keyboard & Voice",
+      "artist": "Superhuman Platform Inc",
+      "appStoreUrl": "https://apps.apple.com/us/app/grammarly-ai-keyboard-voice/id1158877342?uo=4",
+      "rating": 4.7,
+      "ratingCount": 232034,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cb/07/67/cb0767b1-5d63-b981-ab12-ef3c88df5a36/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6e/d5/b0/6ed5b08e-e376-5e07-7197-14efcceb709d/iphone55_01.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1b/1b/17/1b1b17c3-48a0-8d8a-6524-d11dd20b306e/iphone55_02.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3b/b7/fc/3bb7fcad-85fa-6a90-f8e2-61862b00d1ad/iphone55_03.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/36/ad/a3/36ada3c2-6063-11a3-a63a-c621f9d38f7c/iphone55_04.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8e/ba/5c/8eba5cea-96f5-98c1-b691-63100cfd4010/iphone55_05.jpg/460x0w.webp"
+      ]
+    },
+    "fitness-strava": {
+      "appName": "Strava: Run, Bike, Walk",
+      "artist": "Strava, Inc.",
+      "appStoreUrl": "https://apps.apple.com/gb/app/strava-run-bike-walk/id426826309?uo=4",
+      "rating": 4.7,
+      "ratingCount": 129580,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e9/d1/ff/e9d1ff8c-920b-1aa0-e045-cad599adbde3/AppIcon-Primary-0-0-1x_U007ephone-0-1-0-0-sRGB-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ba/8a/c4/ba8ac4d7-e6e2-51eb-351e-fee68bf0eaf8/AppStore-TodayTab-5.5-en-US.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/63/8c/8b/638c8bbf-4d18-5e02-d2fb-919d2dfae685/05ASO-5.5-Community-en-US-CopyA.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dc/b6/b9/dcb6b9a3-940e-157b-84be-d9a7f77a3368/01ASO-5.5-Track_Workouts-en-US.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6f/d7/17/6fd71719-d5ea-f362-8c1f-509d616737b0/10ASO-5.5-StickerStats-en-US.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/05/a0/e3/05a0e341-febb-0098-9a3f-86462e5a8b22/12-ASO-5.5-Hiking.jpg/460x0w.webp"
+      ]
+    },
+    "dating-plenty-of-fish": {
+      "appName": "Plenty of Fish : Dating App",
+      "artist": "PlentyOfFish",
+      "appStoreUrl": "https://apps.apple.com/us/app/plenty-of-fish-dating-app/id389638243?uo=4",
+      "rating": 4.3,
+      "ratingCount": 1810056,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/40/f1/d1/40f1d14f-6385-0ea8-4139-102fca953db2/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5e/a9/6d/5ea96d08-8673-2047-cd5c-a1863a372b06/1242x2208_OPTIONS.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fd/c8/4c/fdc84c2a-2df9-d75b-f5c1-61cdff1756c7/1242x2208_SAFETY.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/22/5f/18/225f18e4-6c61-17ef-cc19-946df527c2d9/1242x2208_LIKES_NEW.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/71/5a/bf/715abff7-dabf-d699-00ce-293b3c9f55a7/1242x2208_CONNECT.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/20/94/41/20944165-1f0c-ab5c-fd50-cb1ff8fd27bd/1242x2208_MATCHES.png/460x0w.webp"
+      ]
+    },
+    "travel-delta": {
+      "appName": "Delta - Game Emulator",
+      "artist": "Testut Tech",
+      "appStoreUrl": "https://apps.apple.com/us/app/delta-game-emulator/id1048524688?uo=4",
+      "rating": 4.8,
+      "ratingCount": 28531,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/47/d2/7b47d263-8727-aa88-2c5a-bfe3fbe457a3/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/52/59/04/52590474-c7d6-3993-9f35-cd39e89728e1/Delta2.0_DS.PNG/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/24/c4/24/24c4248c-96db-7de3-d8f8-7c9884d07f23/Delta2.0_N64.PNG/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/73/f2/5e/73f25ed8-2be2-45dc-0fea-8344018b7e90/Delta2.0_Pause_Games.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/9d/c5/7d9dc52b-9ecd-a563-62bc-55af0cf8d435/Delta2.0Pause.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/38/11/71/381171b9-d472-6d28-5c15-2a14f3b67a28/Delta2.0_GBA.PNG/460x0w.webp"
+      ]
+    },
+    "productivity-jira": {
+      "appName": "Jira Cloud by Atlassian",
+      "artist": "Atlassian",
+      "appStoreUrl": "https://apps.apple.com/us/app/jira-cloud-by-atlassian/id1006972087?uo=4",
+      "rating": 4.7,
+      "ratingCount": 41771,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c6/5b/8f/c65b8f5d-cca5-37db-2987-cd3e5ec8746f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/67/5a/e5/675ae558-d9a7-7326-2de2-40c05f533eac/82cd19de-93a6-4455-84b6-2a48a1d57b75_1.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/12/f2/fe/12f2fe9a-f0bd-2b3c-a4a6-4007c562bfb7/90344beb-3f63-41b5-b72a-f448ebbd862c_2.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6a/f2/79/6af27929-7f24-748f-1fc9-872ec8d0ef67/f50ec98c-9f60-4f72-9632-162093b1906c_3.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/76/bc/cf/76bccff0-51af-6d9b-5256-ac81440adc65/25d682b3-253f-4485-bd74-f09b0d87f6d5_4.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/10/6c/d0/106cd079-0299-19a9-8a0d-0d9f5f413c3c/f8265aee-1378-4445-9a11-d19f83c1ce93_5.png/460x0w.webp"
+      ]
+    },
+    "misc-chatgpt": {
+      "appName": "ChatGPT",
+      "artist": "OpenAI OpCo, LLC",
+      "appStoreUrl": "https://apps.apple.com/gb/app/chatgpt/id6448311069?uo=4",
+      "rating": 4.8,
+      "ratingCount": 1685294,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/79/d5/73/79d57389-3bdc-2667-60a5-bdbfe128f6a5/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f3/46/46/f346468e-d751-e5ad-3421-649ce7912fbf/1_iPhone.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/88/89/12/88891277-0fd7-bf92-08e1-97563cc9fee2/2_iPhone.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a9/cc/ed/a9ccedaa-b241-de9c-b7ab-f7c48f2a924b/3_iPhone.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cf/ef/d8/cfefd8e9-73cd-6588-66e5-54eb61d7130d/4_iPhone.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4f/7e/82/4f7e827b-c4c2-7839-5e07-713c4cbddc34/5_iPhone.jpg/460x0w.webp"
+      ]
+    },
+    "fitness-strong": {
+      "appName": "Strong Workout Tracker Gym Log",
+      "artist": "Strong Fitness PTE Limited",
+      "appStoreUrl": "https://apps.apple.com/us/app/strong-workout-tracker-gym-log/id464254577?uo=4",
+      "rating": 4.9,
+      "ratingCount": 108586,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c5/5c/58/c55c581b-70c2-d790-d81b-e9158edc470c/AppIcon_PROD-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1e/11/95/1e11958f-697e-56f2-afad-aadf3b2b52b6/261be85e-403c-46b2-a7b9-fffcf72fde11_three-million-small-dis.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/7f/1e/1c7f1e91-708e-606b-bfb0-c010610945e2/mzl.qtzamdcd.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2a/5f/a2/2a5fa2c3-3416-5835-8bf7-8912c19f7d81/mzl.kjgbprif.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c2/e0/e6/c2e0e654-ccee-bcf7-e12d-aa318e3b9287/mzl.qjubujpq.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6a/56/9e/6a569e5d-4181-b3fa-d66e-ceb3bcb1a9f5/mzl.csytjdkx.png/460x0w.webp"
+      ]
+    },
+    "fitness-whoop": {
+      "appName": "WHOOP",
+      "artist": "WHOOP",
+      "appStoreUrl": "https://apps.apple.com/us/app/whoop/id933944389?uo=4",
+      "rating": 4.8,
+      "ratingCount": 105790,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d2/a4/6b/d2a46bd0-939e-1031-bc04-a0f07f3ffbad/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-0-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/82/56/75/825675c8-53c7-cc64-4168-a6a34c57f1db/EN-iOS-6.9-1320x2868-Vertical-Frame-01.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/54/3f/3b/543f3b8c-01b3-ffae-390a-df8b14598c34/iOS-6.9-1320x2868-Vertical-Frame_02-SLEEP.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/28/eb/52/28eb52fd-4e38-2b4c-8495-5b0d0331e1c4/iOS-6.9-1320x2868-Vertical-Frame_03-RECOVERY.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/34/32/dc/3432dc64-8924-011e-213e-03a8f8d7f7a5/iOS-6.9-1320x2868-Vertical-Frame_04-STRAIN.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a2/d3/8c/a2d38ce4-f2ad-a5f7-0a2f-886c669a1a15/iOS-6.9-1320x2868-Vertical-Frame_05-HEALTHSPAN.png/460x0w.webp"
+      ]
+    },
+    "productivity-linear": {
+      "appName": "Linear Mobile",
+      "artist": "Linear",
+      "appStoreUrl": "https://apps.apple.com/us/app/linear-mobile/id1645587184?uo=4",
+      "rating": 4.8,
+      "ratingCount": 2524,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/31/a0/0b/31a00bb4-0cdc-1a2e-6db4-a2e72e654d49/Linear-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/48/51/85/48518554-130d-d9f9-4de1-367dc530f6a0/initiatives.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7f/ee/d8/7feed884-5d24-9a29-4850-a1301f0f761a/inbox.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a8/f6/5e/a8f65e4f-b0e7-c142-cd2e-38d4b295391f/agent.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/42/e1/c3/42e1c354-8a85-1c79-82ff-03a2a3f4f190/issues.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/69/f0/f0/69f0f075-ea8f-4e7b-4037-ba50a9f2f03a/notifications.png/460x0w.webp"
+      ]
+    },
+    "misc-claude": {
+      "appName": "Claude by Anthropic",
+      "artist": "Anthropic PBC",
+      "appStoreUrl": "https://apps.apple.com/us/app/claude-by-anthropic/id6473753684?uo=4",
+      "rating": 4.8,
+      "ratingCount": 404320,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c0/b3/d4/c0b3d4bb-9a5d-5eac-e53d-a957dfa9e49f/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9e/3a/de/9e3ade63-f0af-3bdb-0137-2407dfe3ab87/Hero.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5c/05/79/5c057955-dd51-8b70-9a67-167b9d8b3ba7/Useful_answers.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2e/5c/28/2e5c280b-f842-c80f-6af3-09fce0107634/Voice_Mode.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b8/b2/99/b8b29919-4701-93b0-cb6e-757e6316c71e/Tools.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f8/c7/14/f8c7145e-4855-3d7d-b419-89ed79c48086/Build_App.png/460x0w.webp"
+      ]
+    },
+    "dating-the-league": {
+      "appName": "The League: Intelligent Dating",
+      "artist": "The League App, Inc",
+      "appStoreUrl": "https://apps.apple.com/us/app/the-league-intelligent-dating/id893653132?uo=4",
+      "rating": 4.2,
+      "ratingCount": 57536,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/42/95/624295c2-629f-0d31-4b79-1d3d682789fe/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.jpeg/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/39/45/38/39453862-fe3b-8060-8a12-6f5bdda5ca72/5.5-1a.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5b/d7/11/5bd711b2-d7ce-cbf5-2244-c2c187b249a9/5.5-2.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c4/7e/ef/c47eef3f-e0d1-ebc7-6a8b-a3ae7b766c0c/5.5-3.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2c/9a/06/2c9a0655-7ef0-5c6d-d81c-07be7a75da7c/5.5-4.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8e/2a/1d/8e2a1df4-e1e9-da7d-6967-f2ef1bf48605/5.5-5.jpg/460x0w.webp"
+      ]
+    },
+    "productivity-microsoft-teams": {
+      "appName": "Microsoft Teams",
+      "artist": "Microsoft Corporation",
+      "appStoreUrl": "https://apps.apple.com/us/app/microsoft-teams/id1113153706?uo=4",
+      "rating": 4.8,
+      "ratingCount": 3392685,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/66/3d/0b/663d0b8b-cb2c-927a-79c4-2881b6c06717/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/77/9f/93/779f93b6-aacc-e853-aa52-bd0ab613fa9d/0_APP_IPHONE.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7b/be/f3/7bbef344-5640-eae6-36eb-7cc3bd84e0a5/1_APP_IPHONE.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f2/71/f0/f271f057-4b09-a424-50f6-16220306d97d/2_APP_IPHONE.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/94/df/8e/94df8e59-792d-2f1c-81a5-a570be44383c/3_APP_IPHONE.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/99/05/43/990543c4-1304-13eb-1dd1-11dbd9f18d18/4_APP_IPHONE.png/460x0w.webp"
+      ]
+    },
+    "misc-copilot": {
+      "appName": "Microsoft Copilot",
+      "artist": "Microsoft Corporation",
+      "appStoreUrl": "https://apps.apple.com/us/app/microsoft-copilot/id541164041?uo=4",
+      "rating": 4.7,
+      "ratingCount": 1422879,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9b/54/62/9b546240-d94f-f6e6-e79e-033179604e99/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/33/01/13/3301130b-6385-c27a-b0eb-c1b6729e119b/iphone_1_1320x2868.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3c/5d/d9/3c5dd96b-042f-5818-eee8-6364eb268336/Screen_02_1320x2868.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7a/66/79/7a667968-a8b1-1bfc-1350-e7401f9a83cc/Screen_03_1320x2868.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ab/34/f1/ab34f188-e41f-1340-bf99-73880c94bf1c/iphone_4_1320x2868.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b2/8b/cf/b28bcfe0-3f51-ab4e-0cb2-ef97b52895f8/sceenshot_05.png/460x0w.webp"
+      ]
+    },
+    "food-chipotle": {
+      "appName": "Chipotle",
+      "artist": "Chipotle Mexican Grill",
+      "appStoreUrl": "https://apps.apple.com/us/app/chipotle/id327228455?uo=4",
+      "rating": 4.7,
+      "ratingCount": 2016707,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a0/e7/31/a0e731aa-a302-5690-6422-3bdf186e7d65/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource115/v4/d6/8b/d2/d68bd21e-5499-c017-c2ad-8f1c930a8b80/0b952264-7a7c-4ce9-9ca1-362c8467bddf_CA-5.5-1.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource115/v4/83/dc/a4/83dca438-35fc-5135-3e51-26c3dc7c7d97/c610d8c8-27bb-4516-82c2-60307b87e402_CA-5.5-2.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource125/v4/ba/ee/bb/baeebb2a-7ec9-24cb-a1f0-baa63cfa9d40/6f57a147-6553-4e77-83cf-77a20ce12545_CA-5.5-3.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource115/v4/12/a2/fb/12a2fba0-3e84-50fe-7e64-ecf57dcc7fd9/ef2ac46a-f2ba-4ce1-8fcd-44c64196cc16_CA-5.5-4.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource115/v4/a7/7f/20/a77f20ee-016b-55d4-fb15-c4df9a496f31/03ebc344-6d4d-4e91-ae3f-61aecfe03470_CA-5.5-5.png/460x0w.webp"
+      ]
+    },
+    "travel-flighty": {
+      "appName": "Flighty – Live Flight Tracker",
+      "artist": "Flighty LLC",
+      "appStoreUrl": "https://apps.apple.com/gb/app/flighty-live-flight-tracker/id1358823008?uo=4",
+      "rating": 4.8,
+      "ratingCount": 20451,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f8/63/65/f863653f-3f78-e56b-e114-de3b938c5ba5/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a1/87/60/a1876054-aa12-72de-1f23-a599b0b017c6/Passport_2026_Promo_1.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/51/8e/e3/518ee3f6-f755-9e7c-9f83-e278b8a58ece/Title_6.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/35/94/0c/35940c8c-c500-e166-4335-d767988b8a0c/Title_2.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d5/61/61/d56161f8-84de-04a9-369c-975b83e270ac/Live_Activities.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/19/05/2a/19052a4b-ee13-7e24-bb44-50be8a2c7cd3/Where_U0027s_My_Plane.png/460x0w.webp"
+      ]
+    },
+    "productivity-miro": {
+      "appName": "Miro: your visual workspace",
+      "artist": "RealtimeBoard Inc.",
+      "appStoreUrl": "https://apps.apple.com/us/app/miro-your-visual-workspace/id1180074773?uo=4",
+      "rating": 4.7,
+      "ratingCount": 5930,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7c/e1/0d/7ce10dc7-76eb-e9c9-cda2-9a28f909aa62/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1e/23/a9/1e23a92f-03fa-9af6-00ab-d43034f6c69a/Mobile_Apple_1_-_6.9.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e9/3e/0b/e93e0be6-df8a-24ab-2603-bea318442374/Mobile_Apple_2_-_6.9.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/27/79/3b/27793b09-0013-bd7c-c87b-cc5bec2285ef/Mobile_Apple_3_-_6.9.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f8/32/60/f8326083-0ff0-d8cf-ff9c-b66aaff74304/Mobile_Apple_5_-_6.9.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cc/87/0b/cc870b17-16be-adbc-a1b7-f954dd6ffa2b/Mobile_Apple_4_-_6.9.png/460x0w.webp"
+      ]
+    },
+    "dating-tinder": {
+      "appName": "Tinder Dating App: Meet & Date",
+      "artist": "Tinder LLC",
+      "appStoreUrl": "https://apps.apple.com/gb/app/tinder-dating-app-meet-date/id547702041?uo=4",
+      "rating": 4.2,
+      "ratingCount": 276980,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/67/5c/fe/675cfe47-8279-31a8-fc25-b4429e92862c/AppIcon-BrandFlame-0-0-1x_U007ephone-0-1-0-0-sRGB-0-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/df/4a/73/df4a7379-151e-8d6f-3d5f-7746aaad1d02/01_On-Brand_iOS-1320x2868px_EN-US.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/57/db/64/57db64f7-3beb-3f1e-253c-c34666a5396b/02_On-Brand_iOS-1320x2868px_EN-US.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/db/a3/39/dba33909-5a47-d0bc-818d-d6d8a37e3978/03_On-Brand_iOS-1320x2868px_EN-US.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f7/02/cc/f702cc2b-7fc1-13a3-fa0a-f4eec48099f1/04_On-Brand_iOS-1320x2868px_EN-US.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/25/91/8e/25918ed9-24e8-eb26-454c-b00d9bcbe9d7/05_On-Brand_iOS-1320x2868px_EN-US.jpg/460x0w.webp"
+      ]
+    },
+    "productivity-monday": {
+      "appName": "monday.com - AI Work Platform",
+      "artist": "monday.com Ltd.",
+      "appStoreUrl": "https://apps.apple.com/us/app/monday-com-ai-work-platform/id1290128888?uo=4",
+      "rating": 4.8,
+      "ratingCount": 48901,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b9/be/61/b9be6185-0ede-08cd-a93a-7912475b08bd/AppIcon-Monday-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/45/1b/f2/451bf299-b97f-538f-ffeb-a34542353b3b/1db6c730-6a7b-46c3-a271-4f8314db76fc_1242x2208_1.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/99/36/27/99362786-9716-0a20-b1cd-a69f3f38d231/051cd8f0-f7a2-404a-8cc7-ad5c774f1f67_1242x2208_2.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f9/a8/aa/f9a8aae3-1e29-ac60-c42c-4cdcdaf64c37/cd5182bd-f296-4add-8fb0-67b2e63ca036_1242x2208_3.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b3/70/08/b370082f-44e1-ba75-6694-ac4dea9b24aa/38489e98-a685-44f0-9153-52d963636cd5_1242x2208_4.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2f/a6/d9/2fa6d94e-dd17-69fb-f0ee-a6d32205565f/1f719cbd-d840-43b0-8aa0-dceaed065f4b_1242x2208_5.png/460x0w.webp"
+      ]
+    },
+    "finance-acorns": {
+      "appName": "Acorns: Save & Invest Money",
+      "artist": "Acorns Grow Incorporated",
+      "appStoreUrl": "https://apps.apple.com/us/app/acorns-save-invest-money/id883324671?uo=4",
+      "rating": 4.7,
+      "ratingCount": 962574,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f9/bb/f9/f9bbf9a2-1e7f-1f02-161c-91906c49aa71/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/dc/a1/e7/dca1e7a5-f364-c1e8-58be-c6ec7928b67d/1.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c0/2f/f1/c02ff1d9-7aaa-84ea-23a3-5db8475c27e2/2.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b9/c0/3b/b9c03b7e-a845-5384-4653-3ed56df69bf2/3.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/57/14/d9/5714d9fb-9e2c-90b6-38cb-058c873485da/4.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/28/98/fd/2898fd99-df26-c294-0d74-e98c862a7977/5.jpg/460x0w.webp"
+      ]
+    },
+    "misc-duolingo": {
+      "appName": "Duolingo: Learn Languages",
+      "artist": "Duolingo",
+      "appStoreUrl": "https://apps.apple.com/us/app/duolingo-learn-languages/id570060128?uo=4",
+      "rating": 4.7,
+      "ratingCount": 5737868,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/12/75/94/127594ad-5261-7242-aa9f-1b8bddcec173/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d3/07/93/d307939e-2439-5535-e258-c56e6fd05a56/01__U00281_U0029.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2a/b8/98/2ab89876-ed27-710e-47fd-6201c14004e3/V2_iOS6.5_02.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f1/f5/09/f1f50980-9d40-18e4-05aa-9971c0026737/V2_iOS6.5_03.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/16/46/cc/1646ccc8-12da-bc06-b3ea-29ab8ae23dcb/V2_iOS6.5_04.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/86/c6/b0/86c6b0da-246f-64fe-e75d-b58f200da70e/V2_iOS6.5_05.jpg/460x0w.webp"
+      ]
+    },
+    "finance-binance": {
+      "appName": "Binance: Buy Bitcoin & Crypto",
+      "artist": "Binance Switzerland AG",
+      "appStoreUrl": "https://apps.apple.com/gb/app/binance-buy-bitcoin-crypto/id1436799971?uo=4",
+      "rating": 4.7,
+      "ratingCount": 122807,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/18/d1/6a/18d16a4c-5fa0-9b2d-bc91-99e4a00ce1d2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9d/b3/8b/9db38b12-e92b-a24b-7c0c-8ba9a8f9b295/1242_2688.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/39/03/64390320-5ab7-ef35-5732-d438db84c7e4/1242_2688-1.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/31/ab/c8/31abc8b1-4f77-e3df-1a5e-d836e9bf9f43/1242_2688-4.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dc/a2/7f/dca27fe7-37a7-b2e6-2187-e2f30159b831/1242_2688-5.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7f/f5/ed/7ff5ed75-c51c-985e-2a96-f6de417cb9d4/1242_2688-3.jpg/460x0w.webp"
+      ]
+    },
+    "productivity-todoist": {
+      "appName": "Todoist: To Do List & Calendar",
+      "artist": "Todoist Inc.",
+      "appStoreUrl": "https://apps.apple.com/us/app/todoist-to-do-list-calendar/id572688855?uo=4",
+      "rating": 4.8,
+      "ratingCount": 132125,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a7/19/6a/a7196a37-d5ca-76d8-fe82-052664b790cb/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/28/4c/20/284c2082-3343-8756-20b9-baf7b65f8986/1_iphone_capture.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/69/ea/ca/69eaca74-974e-5f7e-5f3a-cc9dafd53380/2_iphone_tasks.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/18/ae/ee/18aeeefd-8c14-1768-669b-aa2328c32b11/3_iphone_project.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/52/32/41/523241b2-24f6-565e-b2c3-e85cab79ec09/4_iphone_workspace.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/92/cd/dc/92cddcef-31f7-6de4-807a-25c64b77097c/5_iphone_views.png/460x0w.webp"
+      ]
+    },
+    "travel-uber": {
+      "appName": "Uber - Rides, Eats, Hotels",
+      "artist": "Uber Technologies, Inc.",
+      "appStoreUrl": "https://apps.apple.com/us/app/uber-rides-eats-hotels/id368677368?uo=4",
+      "rating": 4.9,
+      "ratingCount": 17598759,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/6c/d4/d36cd42b-b8be-1228-2ab4-e5593ca8ab8f/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/24/94/c7/2494c7d7-6acf-addf-5432-33ce5fc88de2/6cf2abb7-d8c1-49e0-96f5-88dc3b1bdc20_SS01.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ae/bb/4d/aebb4d37-5fe0-96f9-69b7-8cea7896f01c/5921dcb5-b558-4369-b72c-85c22f89742d_SS02.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cc/4f/a5/cc4fa5ad-3856-92d0-a719-6cfa8ef0ff63/ca2de83c-8c8e-4887-94f4-3ae11c83d7cc_SS03.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ab/48/2e/ab482ec4-af94-e191-958b-b72d56347e42/6278c7a5-d250-447d-98a0-bf04f99466d2_SS04-1.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/46/c5/3b/46c53b59-1665-3f87-4bf5-c7bdc64fb3dc/b84851b2-17bd-42b1-85c7-a2088fbf7daa_SS04.png/460x0w.webp"
+      ]
+    },
+    "messaging-discord": {
+      "appName": "Discord - Talk, Play, Hang Out",
+      "artist": "Discord Inc.",
+      "appStoreUrl": "https://apps.apple.com/us/app/discord-talk-play-hang-out/id985746746?uo=4",
+      "rating": 4.7,
+      "ratingCount": 3630743,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8c/c4/64/8cc464b3-39ae-5fdc-6b72-3011f0305781/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/17/6b/df/176bdf6b-a84a-97e9-2234-8e1a1294870b/1242x2208_-_1_GroupChat.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/aa/f8/b0/aaf8b04d-aeaf-0c0a-400c-ccfb4814bd8e/1242x2208_-_2_Stream.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7e/ff/6b/7eff6b74-cd45-783d-6916-c5e5d78b9344/1242x2208_-_3_SeeWhos.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ac/f4/5d/acf45d38-0458-fe1a-fad2-ac27eda22f5b/1242x2208_-_4_HopIn.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/10/e4/8a/10e48a77-0e5b-94b8-35d5-2227676b48dc/1242x2208_-_5_ToDos.png/460x0w.webp"
+      ]
+    },
+    "social-linkedin": {
+      "appName": "LinkedIn: Job Search & Career",
+      "artist": "LinkedIn Corporation",
+      "appStoreUrl": "https://apps.apple.com/us/app/linkedin-job-search-career/id288429040?uo=4",
+      "rating": 4.8,
+      "ratingCount": 655020,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/8e/e7/8d8ee7e0-5de7-7991-77c6-d1cd93c919f1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b2/b0/48/b2b04875-90fe-f042-0041-808b7ed923b8/LinkedIn_LinkedIn_iOS_6.7_US_Screenshots_260317_V2B_01a__U00281_U0029.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8a/68/de/8a68de1f-e24d-a1f9-881b-e7a861d81adb/LinkedIn_LinkedIn_iOS_6.7_US_Screenshots_260317_V2B_02.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b7/d6/9b/b7d69bf1-d43a-697f-dc76-0b28f8e7108e/LinkedIn_LinkedIn_iOS_6.7_US_Screenshots_260317_V2B_03.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/07/35/b7/0735b73d-3540-daa3-cc69-b55aa3ceb038/LinkedIn_LinkedIn_iOS_6.7_US_Screenshots_260317_V2B_04.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c9/a4/c4/c9a4c45b-6089-6c46-e773-0849febdfd97/LinkedIn_LinkedIn_iOS_6.7_US_Screenshots_260317_V2B_05.png/460x0w.webp"
+      ]
+    },
+    "social-reddit": {
+      "appName": "Reddit",
+      "artist": "REDDIT, INC.",
+      "appStoreUrl": "https://apps.apple.com/us/app/reddit/id1064216828?uo=4",
+      "rating": 4.8,
+      "ratingCount": 3547565,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/5b/6d/e55b6d86-23c9-7992-737a-b56a9f591a58/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c4/47/95/c4479553-2e99-a3a4-e787-54ace161bbe3/375c47d8-0adc-4e6d-8b1f-63cad0fd81cd_Reddit_SS_Brand_Update_Colorful_Set_5.5_1.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/34/ce/ad/34ceadaf-e0d0-7dbd-4ef6-08b858ea991b/b58a74df-0fe7-4816-be96-153438344906_Reddit_SS_Brand_Update_Colorful_Set_5.5_2.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c0/09/94/c009944e-5b47-54c7-2656-c6999e538df7/aa03a0e1-d00d-42ae-ba45-f419bbc04c70_Reddit_SS_Brand_Update_Colorful_Set_5.5_3.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3c/4c/0a/3c4c0aee-8e3f-e730-2d94-e9dcda2cab30/c754066e-6338-43b4-8b15-b995646437f9_Reddit_SS_Brand_Update_Colorful_Set_5.5_4.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/42/14/f4/4214f47e-3e90-3b67-cf67-893bd14bbf8e/a73f6e8d-ba7d-4d90-b411-acab9fb721ac_Reddit_SS_Brand_Update_Colorful_Set_5.5_5.jpg/460x0w.webp"
+      ]
+    },
+    "social-snapchat": {
+      "appName": "Snapchat",
+      "artist": "Snap, Inc.",
+      "appStoreUrl": "https://apps.apple.com/us/app/snapchat/id447188370?uo=4",
+      "rating": 4.5,
+      "ratingCount": 6205955,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/93/55/a0/9355a08e-d413-1f85-3ab7-2364f8a19abc/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bb/4e/cf/bb4ecf68-b806-767b-170d-43b39cf32dbe/762b1643-82ac-445a-8500-c4c4f86102b1_Screenshot1_Snap_USA_Apple_1242x2208.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a2/21/64/a22164a1-84a1-3622-e2db-b6767ebd0304/370a4e0e-0bcb-42b9-a20c-7aea1c32c1b4_Screenshot2_Chat_USA_Apple_1242x2208.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/31/4b/3c/314b3c6f-be9d-ab4f-01f5-bef71ad121bf/1d1c3b41-98d2-4d02-aaa9-7c958a66f5ad_Screenshot3_Lenses_USA_Apple_1242x2208.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c3/5e/9b/c35e9b78-5162-6603-4c76-bfad12d76778/8e07cbc2-17c5-4f43-98ea-ad105904f7c2_Screenshot4_Stories_USA_Apple_1242x2208.jpg/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d7/41/52/d741521a-4b00-8eee-bf3b-04d5c785c48e/611291f2-5d78-402c-a2fd-05feb9d2a5d2_Screenshot5_Spotlight_USA_Apple_1242x2208.jpg/460x0w.webp"
+      ]
+    },
+    "messaging-slack": {
+      "appName": "Slack",
+      "artist": "Slack Technologies, Inc.",
+      "appStoreUrl": "https://apps.apple.com/us/app/slack/id618783545?uo=4",
+      "rating": 4.2,
+      "ratingCount": 57534,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c1/05/5e/c1055e6e-6cd8-e1fc-e8b0-7e31436f0381/slack_icon_prod-0-0-1x_U007epad-0-1-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/78/e1/b4/78e1b4e3-b819-5f59-9c6a-c0a8200b215b/93f78483-ed6a-4f45-bf05-4308c2ecb92f_iOS-iPhone6.5-Screenshot01.en-GB@3x-1.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3f/35/47/3f3547b7-c3a2-edd6-9199-21a4da9c41f0/9776126f-a44a-4ecb-aa3e-ac35f8128ba0_iOS-iPhone5.5-Screenshot02.en-GB@3x.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7d/09/7f/7d097fe3-4666-4367-a9da-e368f9b3ee33/b56b1f8b-323c-44c7-a6ce-f1b8c497af8c_iOS-iPhone5.5-Screenshot03.en-GB@3x.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/77/ee/69/77ee6938-9030-6c1f-f40b-ac894107c0de/b977cd3f-9493-4561-a830-2ddf2ce776ec_iOS-iPhone5.5-Screenshot04.en-GB@3x.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/40/24/05/4024058b-793d-99d2-566c-c79e386e7408/c493e707-8eb8-4153-bb33-651b128e7a55_iOS-iPhone5.5-Screenshot05.en-GB@3x.png/460x0w.webp"
+      ]
+    },
+    "music-spotify": {
+      "appName": "Spotify: Music and Podcasts",
+      "artist": "Spotify",
+      "appStoreUrl": "https://apps.apple.com/us/app/spotify-music-and-podcasts/id324684580?uo=4",
+      "rating": 4.8,
+      "ratingCount": 44000626,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/7e/e9/b67ee97c-2d08-5e8d-b010-730e05436421/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/256x256bb.webp",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7a/19/9d/7a199d58-be0e-4ffb-2b02-3925792502ee/IOS_-_6.9_U201d_-__S01_-_EN_U0028US_U0029__U00281_U0029.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/22/cd/77/22cd77c0-749a-bc7e-d368-e4649863cc53/IOS_-_6.9_U201d_-__S02_-_EN_U0028US_U0029.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/16/31/45/16314539-f1df-97ad-9983-ad30c3f82505/IOS_-_6.9_U201d_-__S03_-_EN_U0028US_U0029.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d4/2a/f7/d42af7f9-abcf-e5bc-d4c3-c2d5e21fa66c/IOS_-_6.9_U201d_-__S04_-_EN_U0028US_U0029.png/460x0w.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fc/a1/e7/fca1e7b6-5030-f47a-9e2f-e56a2c938d8c/IOS_-_6.9_U201d_-__S05_-_EN_U0028US_U0029.png/460x0w.webp"
+      ]
+    }
+  }
+}

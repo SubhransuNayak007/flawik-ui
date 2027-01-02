@@ -1,0 +1,14 @@
+{
+  "name": "lw-focused-3d-marquee",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwFocused3dMarquee.tsx",
+      "target": "LwFocused3dMarquee.tsx"
+    }
+  ]
+}

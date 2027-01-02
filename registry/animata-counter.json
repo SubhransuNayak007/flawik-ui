@@ -1,0 +1,14 @@
+{
+  "name": "animata-counter",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataCounter.jsx",
+      "target": "AnimataCounter.jsx"
+    }
+  ]
+}

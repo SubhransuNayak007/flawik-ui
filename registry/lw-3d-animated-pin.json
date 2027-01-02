@@ -1,0 +1,14 @@
+{
+  "name": "lw-3d-animated-pin",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/Lw3dAnimatedPin.tsx",
+      "target": "Lw3dAnimatedPin.tsx"
+    }
+  ]
+}

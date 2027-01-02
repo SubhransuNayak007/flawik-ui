@@ -1,0 +1,12 @@
+{
+  "name": "heroui-skeleton",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiSkeleton.jsx",
+      "target": "HeroUiSkeleton.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "shadcn-radio-group",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ShadcnRadioGroup.jsx",
+      "target": "ShadcnRadioGroup.jsx"
+    }
+  ]
+}

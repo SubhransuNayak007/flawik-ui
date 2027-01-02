@@ -1,0 +1,18 @@
+{
+  "name": "heroui-calendar-year-picker",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiCalendarYearPicker.jsx",
+      "target": "HeroUiCalendarYearPicker.jsx"
+    },
+    {
+      "source": "src/components/ui/HeroUiCalendar.jsx",
+      "target": "HeroUiCalendar.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "smooth-aurora-curtain",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothAuroraCurtain.jsx",
+      "target": "SmoothAuroraCurtain.jsx"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "rb-pulse-heart",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbPulseHeart.jsx",
+      "target": "RbPulseHeart.jsx"
+    }
+  ]
+}

@@ -1,0 +1,268 @@
+import React from "react";
+"use client";
+import SmoothButton from "../smooth-button";
+import { cn } from "../../smooth-lib/utils";
+import {
+  PopoverContent,
+  Popover as PopoverRoot,
+  PopoverTrigger
+} from "@ui-sdk/react/popover";
+import { Eye, Package, User } from "lucide-react";
+import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
+import { useState } from "react";
+import { EASE_OUT } from "../../smooth-lib/animation";
+import Input from "../input/input.ui-sdk";
+const mockOrders = [
+  { date: "2023-03-15", id: "ORD001", progress: 100, status: "delivered" },
+  { date: "2023-03-20", id: "ORD002", progress: 66, status: "shipped" }
+];
+function UserAccountAvatar({
+  user,
+  orders = mockOrders,
+  onProfileSave,
+  onOrderView,
+  className = "",
+  inline = false
+}) {
+  const [activeSection, setActiveSection] = useState(null);
+  const [userData, setUserData] = useState(user);
+  const shouldReduceMotion = useReducedMotion();
+  const handleSectionClick = (section) => {
+    setActiveSection(activeSection === section ? null : section);
+  };
+  const handleProfileSave = (e) => {
+    e.preventDefault();
+    const formData = new FormData(e.currentTarget);
+    const updatedUser = {
+      ...userData,
+      email: formData.get("email"),
+      name: formData.get("name")
+    };
+    setUserData(updatedUser);
+    if (onProfileSave) {
+      onProfileSave(updatedUser);
+    }
+    setActiveSection(null);
+  };
+  const renderEditProfile = () => <form className="flex flex-col gap-3 p-4" onSubmit={handleProfileSave}>
+      <div className="flex flex-col gap-1.5">
+        <label className="font-medium text-sm" htmlFor="name">
+          Name
+        </label>
+        <Input
+    autoComplete="name"
+    defaultValue={userData.name}
+    id="name"
+    name="name"
+    placeholder="Enter your name"
+    type="text"
+  />
+      </div>
+      <div className="flex flex-col gap-1.5">
+        <label className="font-medium text-sm" htmlFor="email">
+          Email
+        </label>
+        <Input
+    autoComplete="email"
+    defaultValue={userData.email}
+    id="email"
+    name="email"
+    placeholder="Enter your email"
+    required
+    type="email"
+  />
+      </div>
+
+      <SmoothButton
+    className="mt-2"
+    color="accent"
+    type="submit"
+    variant="solid"
+  >
+        Save Changes
+      </SmoothButton>
+    </form>;
+  const getStatusColor = (status) => {
+    if (status === "processing") {
+      return "bg-info";
+    }
+    if (status === "shipped") {
+      return "bg-warning";
+    }
+    return "bg-success";
+  };
+  const renderLastOrders = () => <div className="flex flex-col gap-3 p-4">
+      {orders.map((order) => <div
+    className="flex flex-col gap-3 rounded-lg border border-border bg-muted/30 p-3 transition-colors hover:bg-muted/50"
+    key={order.id}
+  >
+          <div className="flex items-center justify-between">
+            <div className="font-semibold text-sm">{order.id}</div>
+            <div className="text-muted-foreground text-xs">{order.date}</div>
+          </div>
+          <div className="flex items-center gap-3">
+            <div className="flex-1 space-y-2">
+              <div className="flex items-center justify-between text-xs">
+                <span className="font-medium text-foreground capitalize">
+                  {order.status}
+                </span>
+                <span className="text-muted-foreground">{order.progress}%</span>
+              </div>
+              <div className="h-1.5 w-full overflow-hidden rounded-full bg-muted">
+                <motion.div
+    animate={{
+      scaleX: Math.min(1, Math.max(0, order.progress / 100))
+    }}
+    className={cn(
+      "h-full origin-left rounded-full",
+      getStatusColor(order.status)
+    )}
+    initial={shouldReduceMotion ? false : { scaleX: 0 }}
+    transition={shouldReduceMotion ? { duration: 0 } : {
+      damping: 30,
+      duration: 0.4,
+      stiffness: 300,
+      type: "spring"
+    }}
+  />
+              </div>
+            </div>
+            <SmoothButton
+    aria-label="View Order"
+    className="shrink-0 text-muted-foreground"
+    onClick={() => {
+      onOrderView?.(order.id);
+    }}
+    size="icon-sm"
+    type="button"
+    variant="outline"
+  >
+              <Eye size={16} />
+            </SmoothButton>
+          </div>
+        </div>)}
+    </div>;
+  return <PopoverRoot>
+      <PopoverTrigger
+    render={<SmoothButton
+      className={cn("h-auto gap-2 p-0", className)}
+      shape="pill"
+      type="button"
+      variant="outline"
+    >
+            <img
+      alt="User Avatar"
+      className="size-12 rounded-full object-cover"
+      draggable={false}
+      height={48}
+      src={userData.avatar}
+      width={48}
+    />
+          </SmoothButton>}
+  />
+      <PopoverContent
+    className="overlay-surface z-50 w-64 overflow-hidden rounded-(--sui-panel-radius) border border-border bg-popover text-popover-foreground"
+    initialFocus="none"
+    inline={inline}
+    sideOffset={8}
+    style={{ pointerEvents: "auto" }}
+  >
+        <div style={{ pointerEvents: "auto" }}>
+          <div
+    className="flex flex-col divide-y divide-border"
+    style={{ pointerEvents: "auto" }}
+  >
+            <SmoothButton
+    className={cn(
+      "h-auto w-full justify-start rounded-lg px-3 py-2.5 font-medium",
+      activeSection === "profile" ? "bg-primary text-primary-foreground hover:bg-primary" : "text-foreground"
+    )}
+    onClick={() => {
+      handleSectionClick("profile");
+    }}
+    type="button"
+    variant="ghost"
+  >
+              <User className="shrink-0" size={16} />
+              Edit Profile
+            </SmoothButton>
+            <AnimatePresence initial={false}>
+              {activeSection === "profile" && <motion.div
+    animate={shouldReduceMotion ? { gridTemplateRows: "1fr", opacity: 1 } : {
+      filter: "blur(0px)",
+      gridTemplateRows: "1fr",
+      opacity: 1
+    }}
+    className="grid overflow-hidden"
+    exit={shouldReduceMotion ? {
+      gridTemplateRows: "0fr",
+      opacity: 0,
+      transition: { duration: 0 }
+    } : {
+      filter: "blur(10px)",
+      gridTemplateRows: "0fr",
+      opacity: 0
+    }}
+    initial={shouldReduceMotion ? { gridTemplateRows: "0fr", opacity: 0 } : {
+      filter: "blur(10px)",
+      gridTemplateRows: "0fr",
+      opacity: 0
+    }}
+    transition={shouldReduceMotion ? { duration: 0 } : { duration: 0.25, ease: EASE_OUT }}
+  >
+                  <div className="min-h-0 overflow-hidden">
+                    {renderEditProfile()}
+                  </div>
+                </motion.div>}
+            </AnimatePresence>
+            <SmoothButton
+    className={cn(
+      "h-auto w-full justify-start rounded-lg px-3 py-2.5 font-medium",
+      activeSection === "orders" ? "bg-primary text-primary-foreground hover:bg-primary" : "text-foreground"
+    )}
+    onClick={() => {
+      handleSectionClick("orders");
+    }}
+    type="button"
+    variant="ghost"
+  >
+              <Package className="shrink-0" size={16} />
+              Last Orders
+            </SmoothButton>
+            <AnimatePresence initial={false}>
+              {activeSection === "orders" && <motion.div
+    animate={shouldReduceMotion ? { gridTemplateRows: "1fr", opacity: 1 } : {
+      filter: "blur(0px)",
+      gridTemplateRows: "1fr",
+      opacity: 1
+    }}
+    className="grid overflow-hidden"
+    exit={shouldReduceMotion ? {
+      gridTemplateRows: "0fr",
+      opacity: 0,
+      transition: { duration: 0 }
+    } : {
+      filter: "blur(10px)",
+      gridTemplateRows: "0fr",
+      opacity: 0
+    }}
+    initial={shouldReduceMotion ? { gridTemplateRows: "0fr", opacity: 0 } : {
+      filter: "blur(10px)",
+      gridTemplateRows: "0fr",
+      opacity: 0
+    }}
+    transition={shouldReduceMotion ? { duration: 0 } : { duration: 0.25, ease: EASE_OUT }}
+  >
+                  <div className="min-h-0 overflow-hidden">
+                    {renderLastOrders()}
+                  </div>
+                </motion.div>}
+            </AnimatePresence>
+          </div>
+        </div>
+      </PopoverContent>
+    </PopoverRoot>;
+}
+export {
+  UserAccountAvatar as default
+};

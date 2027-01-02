@@ -1,0 +1,27 @@
+{
+  "name": "smooth-blood-transition",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothBloodTransitionShowcase.jsx",
+      "target": "SmoothBloodTransitionShowcase.jsx"
+    },
+    {
+      "source": "src/components/ui/smooth-examples/transition-demo-frame.jsx",
+      "target": "smooth-examples/transition-demo-frame.jsx"
+    },
+    {
+      "source": "src/components/ui/smooth-examples/demo-options.jsx",
+      "target": "smooth-examples/demo-options.jsx"
+    },
+    {
+      "source": "src/components/ui/smooth-examples/shared/gallery-art.js",
+      "target": "smooth-examples/shared/gallery-art.js"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "lw-satin-flow",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwSatinFlow.tsx",
+      "target": "LwSatinFlow.tsx"
+    }
+  ]
+}

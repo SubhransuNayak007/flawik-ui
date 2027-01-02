@@ -1,0 +1,14 @@
+{
+  "name": "ac-glowing-stars",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AcGlowingStars.jsx",
+      "target": "AcGlowingStars.jsx"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "smooth-sparkline",
+  "category": "charts",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothSparklineShowcase.jsx",
+      "target": "SmoothSparklineShowcase.jsx"
+    },
+    {
+      "source": "src/components/ui/smooth-examples/demo-options.jsx",
+      "target": "smooth-examples/demo-options.jsx"
+    }
+  ]
+}

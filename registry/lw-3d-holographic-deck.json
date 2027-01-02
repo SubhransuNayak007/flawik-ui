@@ -1,0 +1,14 @@
+{
+  "name": "lw-3d-holographic-deck",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/Lw3dHolographicDeck.tsx",
+      "target": "Lw3dHolographicDeck.tsx"
+    }
+  ]
+}

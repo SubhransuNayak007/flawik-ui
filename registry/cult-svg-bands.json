@@ -1,0 +1,14 @@
+{
+  "name": "cult-svg-bands",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultSvgBands.jsx",
+      "target": "CultSvgBands.jsx"
+    }
+  ]
+}

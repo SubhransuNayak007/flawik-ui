@@ -1,0 +1,12 @@
+{
+  "name": "lw-liquid-glass-card",
+  "category": "liquid-glass",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwLiquidGlassCard.tsx",
+      "target": "LwLiquidGlassCard.tsx"
+    }
+  ]
+}

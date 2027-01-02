@@ -1,0 +1,12 @@
+{
+  "name": "lw-smoke-fire-background",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwSmokeFireBackground.tsx",
+      "target": "LwSmokeFireBackground.tsx"
+    }
+  ]
+}

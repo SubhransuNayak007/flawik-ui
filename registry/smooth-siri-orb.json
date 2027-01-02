@@ -1,0 +1,12 @@
+{
+  "name": "smooth-siri-orb",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothSiriOrbShowcase.jsx",
+      "target": "SmoothSiriOrbShowcase.jsx"
+    }
+  ]
+}

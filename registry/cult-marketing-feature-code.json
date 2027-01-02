@@ -1,0 +1,14 @@
+{
+  "name": "cult-marketing-feature-code",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultMarketingFeatureCode.jsx",
+      "target": "CultMarketingFeatureCode.jsx"
+    }
+  ]
+}

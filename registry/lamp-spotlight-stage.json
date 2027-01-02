@@ -1,0 +1,14 @@
+{
+  "name": "lamp-spotlight-stage",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LampSpotlightStage.tsx",
+      "target": "LampSpotlightStage.tsx"
+    }
+  ]
+}

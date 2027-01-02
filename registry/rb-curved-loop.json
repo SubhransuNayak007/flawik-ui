@@ -1,0 +1,14 @@
+{
+  "name": "rb-curved-loop",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbCurvedLoop.jsx",
+      "target": "RbCurvedLoop.jsx"
+    }
+  ]
+}

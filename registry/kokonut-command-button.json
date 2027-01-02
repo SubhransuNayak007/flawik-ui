@@ -1,0 +1,14 @@
+{
+  "name": "kokonut-command-button",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutCommandButton.jsx",
+      "target": "KokonutCommandButton.jsx"
+    }
+  ]
+}

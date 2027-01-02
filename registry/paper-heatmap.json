@@ -1,0 +1,15 @@
+{
+  "name": "paper-heatmap",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion",
+    "@paper-design/shaders-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/PaperHeatmap.jsx",
+      "target": "PaperHeatmap.jsx"
+    }
+  ]
+}

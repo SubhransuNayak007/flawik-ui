@@ -1,0 +1,14 @@
+{
+  "name": "shadcn-select",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ShadcnSelect.jsx",
+      "target": "ShadcnSelect.jsx"
+    }
+  ]
+}

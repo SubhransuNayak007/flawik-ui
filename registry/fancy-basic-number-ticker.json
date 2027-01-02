@@ -1,0 +1,14 @@
+{
+  "name": "fancy-basic-number-ticker",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/FancyBasicNumberTicker.jsx",
+      "target": "FancyBasicNumberTicker.jsx"
+    }
+  ]
+}

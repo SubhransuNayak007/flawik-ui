@@ -1,0 +1,12 @@
+{
+  "name": "shadcn-separator",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ShadcnSeparator.jsx",
+      "target": "ShadcnSeparator.jsx"
+    }
+  ]
+}

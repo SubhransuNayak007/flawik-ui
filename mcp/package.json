@@ -1,7 +1,8 @@
 {
   "name": "flawik-mcp-server",
+  "mcpName": "io.github.SubhransuNayak007/flawik",
   "version": "1.0.0",
-  "description": "Unified MCP server for Flawik: 518 React UI components, 3,144 community HTML/CSS elements, 409 brand design systems & DESIGN.md guides, 55,417 icons across 24 sets, and 1,979 animated icons.",
+  "description": "Unified MCP server for Flawik: 2,100 React UI components, 3,144 community HTML/CSS elements, 409 brand design systems & DESIGN.md guides, 55,417 icons across 24 sets, and 1,969 animated pack icons + 10 Solar WAAPI motions.",
   "license": "MIT",
   "type": "module",
   "bin": {

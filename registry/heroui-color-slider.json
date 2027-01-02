@@ -1,0 +1,12 @@
+{
+  "name": "heroui-color-slider",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiColorSlider.jsx",
+      "target": "HeroUiColorSlider.jsx"
+    }
+  ]
+}

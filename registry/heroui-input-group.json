@@ -1,0 +1,12 @@
+{
+  "name": "heroui-input-group",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiInputGroup.jsx",
+      "target": "HeroUiInputGroup.jsx"
+    }
+  ]
+}

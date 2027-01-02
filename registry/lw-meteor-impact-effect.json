@@ -1,0 +1,12 @@
+{
+  "name": "lw-meteor-impact-effect",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwMeteorImpactEffect.tsx",
+      "target": "LwMeteorImpactEffect.tsx"
+    }
+  ]
+}

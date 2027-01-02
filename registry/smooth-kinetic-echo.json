@@ -1,0 +1,12 @@
+{
+  "name": "smooth-kinetic-echo",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothKineticEchoShowcase.jsx",
+      "target": "SmoothKineticEchoShowcase.jsx"
+    }
+  ]
+}

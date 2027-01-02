@@ -1,0 +1,14 @@
+{
+  "name": "diff-patch-viewer",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/DiffPatchViewer.tsx",
+      "target": "DiffPatchViewer.tsx"
+    }
+  ]
+}

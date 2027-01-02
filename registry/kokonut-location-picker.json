@@ -1,0 +1,14 @@
+{
+  "name": "kokonut-location-picker",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutLocationPicker.jsx",
+      "target": "KokonutLocationPicker.jsx"
+    }
+  ]
+}

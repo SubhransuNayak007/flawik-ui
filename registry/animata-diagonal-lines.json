@@ -1,0 +1,12 @@
+{
+  "name": "animata-diagonal-lines",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataDiagonalLines.jsx",
+      "target": "AnimataDiagonalLines.jsx"
+    }
+  ]
+}

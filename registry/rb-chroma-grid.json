@@ -1,0 +1,14 @@
+{
+  "name": "rb-chroma-grid",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbChromaGrid.jsx",
+      "target": "RbChromaGrid.jsx"
+    }
+  ]
+}

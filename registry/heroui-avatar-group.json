@@ -1,0 +1,16 @@
+{
+  "name": "heroui-avatar-group",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiAvatarGroup.jsx",
+      "target": "HeroUiAvatarGroup.jsx"
+    },
+    {
+      "source": "src/components/ui/HeroUiAvatar.jsx",
+      "target": "HeroUiAvatar.jsx"
+    }
+  ]
+}

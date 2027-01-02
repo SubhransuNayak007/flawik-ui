@@ -1,0 +1,12 @@
+{
+  "name": "cult-illustration-card-grid",
+  "category": "cards",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultIllustrationCardGrid.jsx",
+      "target": "CultIllustrationCardGrid.jsx"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "kokonut-cart-button",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutCartButton.jsx",
+      "target": "KokonutCartButton.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "terminal-stream-panel",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/TerminalStreamPanel.tsx",
+      "target": "TerminalStreamPanel.tsx"
+    }
+  ]
+}

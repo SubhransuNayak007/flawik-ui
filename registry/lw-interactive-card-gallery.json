@@ -1,0 +1,16 @@
+{
+  "name": "lw-interactive-card-gallery",
+  "category": "cards",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwInteractiveCardGallery.tsx",
+      "target": "LwInteractiveCardGallery.tsx"
+    },
+    {
+      "source": "src/components/ui/lw/cn.js",
+      "target": "lw/cn.js"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "smooth-print-drum",
+  "category": "cards",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothPrintDrumShowcase.jsx",
+      "target": "SmoothPrintDrumShowcase.jsx"
+    },
+    {
+      "source": "src/components/ui/smooth-examples/shared/demo-art.js",
+      "target": "smooth-examples/shared/demo-art.js"
+    }
+  ]
+}

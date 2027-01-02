@@ -1,0 +1,12 @@
+{
+  "name": "animata-four",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataFour.jsx",
+      "target": "AnimataFour.jsx"
+    }
+  ]
+}

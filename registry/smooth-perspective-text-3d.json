@@ -1,0 +1,12 @@
+{
+  "name": "smooth-perspective-text-3d",
+  "category": "text-effects",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothPerspectiveText3dShowcase.jsx",
+      "target": "SmoothPerspectiveText3dShowcase.jsx"
+    }
+  ]
+}

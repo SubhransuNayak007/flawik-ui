@@ -1,0 +1,12 @@
+{
+  "name": "smooth-cloth-drape",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothClothDrapeShowcase.jsx",
+      "target": "SmoothClothDrapeShowcase.jsx"
+    }
+  ]
+}

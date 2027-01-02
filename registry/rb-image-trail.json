@@ -1,0 +1,14 @@
+{
+  "name": "rb-image-trail",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "gsap"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbImageTrail.jsx",
+      "target": "RbImageTrail.jsx"
+    }
+  ]
+}

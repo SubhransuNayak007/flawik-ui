@@ -1,0 +1,12 @@
+{
+  "name": "smooth-hinged-photo",
+  "category": "cards",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothHingedPhotoShowcase.jsx",
+      "target": "SmoothHingedPhotoShowcase.jsx"
+    }
+  ]
+}

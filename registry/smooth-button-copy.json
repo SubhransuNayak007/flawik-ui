@@ -1,0 +1,15 @@
+{
+  "name": "smooth-button-copy",
+  "category": "buttons",
+  "npmDependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothButtonCopy.jsx",
+      "target": "SmoothButtonCopy.jsx"
+    }
+  ]
+}

@@ -12,6 +12,7 @@ import {
   Search,
   RotateCw,
   Download,
+  Droplet,
   Sun,
   Moon,
   Menu,
@@ -20,21 +21,28 @@ import {
   Heart,
   Github,
   Info,
-  Pointer
+  Pointer,
+  ChevronLeft,
+  ChevronRight,
+  Sparkles
 } from 'lucide-react';
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom';
 import { categories, findComponentBySlug } from '../docsRegistry';
+import { getCachedBloodManifest, loadBloodManifest, loadBloodSource } from '../blood/bloodCache';
 import SidebarNav from './SidebarNav';
+import QuickJumpModal from './QuickJumpModal';
 import WorkspaceSwitch from '../WorkspaceSwitch';
 import { FlawikMark } from '../brand/FlawikMark';
 import CommunityElementPreview from './CommunityElementPreview';
 import {
   buildCommunityPrompt,
   getCachedElementsManifest,
+  getCachedElementsShard,
   getCategoryForCommunitySlug,
   isCommunitySlug,
   loadCommunityElementBySlug,
   loadElementsManifest,
+  loadElementsShard,
 } from './elementsCache';
 import { getSiteTheme, setSiteTheme, SITE_THEME_EVENT } from '../../lib/siteTheme';
 import ErrorBoundary from '../ui/ErrorBoundary';
@@ -73,7 +81,7 @@ function loadSourceManifest() {
       sourceJsSet = new Set();
       sourceCssSet = new Set();
       for (const rel of files) {
-        const key = `../ui/${rel}`;
+        const key = rel.startsWith('liquid-glass/') ? `../${rel}` : `../ui/${rel}`;
         if (rel.endsWith('.css')) sourceCssSet.add(key);
         else sourceJsSet.add(key);
       }
@@ -88,7 +96,9 @@ function loadSourceManifest() {
 
 function fetchRawSource(key) {
   if (sourceTextCache.has(key)) return Promise.resolve(sourceTextCache.get(key));
-  const rel = key.replace(/^\.\.\/ui\//, '');
+  const rel = key.startsWith('../liquid-glass/')
+    ? key.replace(/^\.\.\//, '')
+    : key.replace(/^\.\.\/ui\//, '');
   return fetch(`/source-data/files/${rel}.txt`)
     .then((res) => {
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
@@ -102,6 +112,20 @@ function fetchRawSource(key) {
       sourceTextCache.set(key, txt);
       return txt;
     });
+}
+
+function resolveRelativeKey(currentPath, spec) {
+  const dirParts = currentPath.slice(0, currentPath.lastIndexOf('/')).split('/');
+  const relParts = spec.split('/');
+  for (const seg of relParts) {
+    if (!seg || seg === '.') continue;
+    if (seg === '..') {
+      if (dirParts.length > 1) dirParts.pop();
+    } else {
+      dirParts.push(seg);
+    }
+  }
+  return dirParts.join('/');
 }
 
 // Robust resolver for /source-data/ keys in Vite dev and production build
@@ -173,21 +197,19 @@ function resolveRawPath(entry, slug, jsSet) {
 }
 
 // Any additional local component file the showcase itself imports (e.g. a
-// Showcase wraps a separate `./ui/RealComponent`), so the code view isn't just
-// the thin showcase wrapper.
+// Showcase wraps a separate `./RealComponent` or `../liquid-glass/...`), so
+// the code view isn't just the thin showcase wrapper.
 function extractLocalImportPaths(source, currentPath) {
   if (!source || typeof source !== 'string') return [];
-  const dir = currentPath.slice(0, currentPath.lastIndexOf('/'));
-  const matches = [...source.matchAll(/from\s+['"](\.\/[^'"]+)['"]/g)];
+  const matches = [...source.matchAll(/from\s+['"](\.{1,2}\/[^'"]+)['"]/g)];
   /* GraphKitFrame and StatusDemoFrame are docs-only staging around the real
      component - the registry never installs them - so keep them out of the
      code view, or the first thing a reader copies is scaffolding. */
   const ignoreList = ['Source', 'Prompt', 'Skeleton', 'ErrorBoundary', 'GraphKitFrame', 'StatusDemoFrame'];
-  const paths = matches
-    .map((m) => m[1])
+  return matches
+    .map((m) => m[1].split('?')[0])
     .filter((p) => !ignoreList.some((ign) => p.includes(ign)))
-    .map((p) => `${dir}/${p.replace(/^\.\//, '')}`);
-  return paths;
+    .map((p) => resolveRelativeKey(currentPath, p));
 }
 
 // Extract *Source file imports from a showcase file's raw text
@@ -297,11 +319,13 @@ function NotFound() {
   );
 }
 
-export default function FlawikShowcase({ missing = false }) {
+export default function FlawikShowcase({ missing = false, mode = 'react' }) {
+  const isBloodMode = mode === 'blood';
+  const basePath = isBloodMode ? '/blood' : '/components';
   const { slug } = useParams();
   const [searchParams] = useSearchParams();
   const navigate = useNavigate();
-  const isCommunityView = !missing && isCommunitySlug(slug);
+  const isCommunityView = !missing && !isBloodMode && isCommunitySlug(slug);
 
   const [elementsManifest, setElementsManifest] = useState(() => getCachedElementsManifest());
   const [communityState, setCommunityState] = useState({ slug: '', element: null, loading: false });
@@ -338,7 +362,7 @@ export default function FlawikShowcase({ missing = false }) {
 
   // Derived from the route, not mirrored in state: every selection navigates,
   // so the URL is the single source of truth for which component is shown.
-  const activeSlug = missing ? 'not-found' : slug || 'soft-aurora';
+  const activeSlug = missing ? 'not-found' : slug || (isBloodMode ? 'liquid-glass-card' : 'soft-aurora');
   const [theme, setTheme] = useState(() => getSiteTheme());
   const [copiedCode, setCopiedCode] = useState(false);
   const [codeDrawerOpen, setCodeDrawerOpen] = useState(false);
@@ -367,7 +391,7 @@ export default function FlawikShowcase({ missing = false }) {
   // Derived: is any side panel open? Used to scale down the canvas component.
   // Only a component has code and a description. On the gallery, the docs and
   // the not-found page an open drawer steps aside, and returns with the next one.
-  const hasPanels = !missing && slug !== 'documentation' && Boolean(slug && (findComponentBySlug(slug) || isCommunityView));
+  const hasPanels = !missing && slug !== 'documentation' && Boolean((isBloodMode && activeSlug && findComponentBySlug(activeSlug)) || (slug && (findComponentBySlug(slug) || isCommunityView)));
   const panelOpen = hasPanels && (codeDrawerOpen || descDrawerOpen);
 
   // Close overlays on Escape without collapsing the persistent desktop sidebar.
@@ -396,10 +420,15 @@ export default function FlawikShowcase({ missing = false }) {
     return () => window.removeEventListener(SITE_THEME_EVENT, handleExternalChange);
   }, []);
 
-  const totalComponentCount = useMemo(() => {
-    const core = categories.reduce((sum, cat) => sum + cat.components.length, 0);
-    return core + (elementsManifest?.totalElements || 0);
-  }, [elementsManifest]);
+  const reactComponentCount = useMemo(
+    () => categories.reduce((sum, cat) => sum + cat.components.length, 0),
+    []
+  );
+
+  const totalComponentCount = useMemo(
+    () => reactComponentCount + (elementsManifest?.totalElements || 0),
+    [reactComponentCount, elementsManifest]
+  );
 
   /* The sidebar is the documentation page's rail now, at the owner's
      instruction: the same grouped list, the same search, in this shell.
@@ -420,7 +449,7 @@ export default function FlawikShowcase({ missing = false }) {
   }, [query]);
 
   const handleSelectComponent = (next) => {
-    navigate(next ? `/components/${next}` : '/components');
+    navigate(next ? `${basePath}/${next}` : basePath);
     if (typeof window !== 'undefined' && window.innerWidth < 768) {
       setSidebarCollapsed(true);
     }
@@ -474,7 +503,69 @@ export default function FlawikShowcase({ missing = false }) {
       loading: false,
     };
   }, [communityElement, communityLoading]);
-  const sourceInfo = isDocsView ? EMPTY_SOURCE : isCommunityView ? communitySource : loadedSource;
+  const [bloodSource, setBloodSource] = useState({ slug: '', code: '', loading: false, bloodPath: '', tier: 1 });
+
+  useEffect(() => {
+    if (!isBloodMode || !activeSlug) return undefined;
+    let alive = true;
+    setBloodSource((prev) => (prev.slug === activeSlug && prev.code ? prev : { slug: activeSlug, code: '', loading: true, bloodPath: '', tier: 1 }));
+    loadBloodManifest()
+      .then(async (manifest) => {
+        const entry = manifest?.items?.find((it) => it.slug === activeSlug);
+        if (!entry) {
+          if (alive) {
+            setBloodSource({
+              slug: activeSlug,
+              code: `// Blood module not yet generated for "${activeSlug}".`,
+              loading: false,
+              bloodPath: `blood-ui/components/${activeSlug}.blood`,
+              tier: 1,
+            });
+          }
+          return;
+        }
+        const code = await loadBloodSource(entry.category, entry.slug);
+        if (alive) {
+          setBloodSource({
+            slug: activeSlug,
+            code,
+            loading: false,
+            bloodPath: entry.bloodPath,
+            tier: entry.tier,
+          });
+        }
+      })
+      .catch(() => {
+        if (alive) {
+          setBloodSource({
+            slug: activeSlug,
+            code: '// Could not load Blood source file.',
+            loading: false,
+            bloodPath: `blood-ui/components/${activeSlug}.blood`,
+            tier: 1,
+          });
+        }
+      });
+    return () => { alive = false; };
+  }, [isBloodMode, activeSlug]);
+
+  const bloodSourceInfo = useMemo(() => {
+    const modIdent = activeSlug.replace(/[^a-zA-Z0-9]+/g, '_');
+    const cached = getCachedBloodManifest()?.items?.find((it) => it.slug === activeSlug);
+    const tier = cached?.tier || bloodSource.tier || 1;
+    const bloodPath = cached?.bloodPath || bloodSource.bloodPath || `blood-ui/components/${activeSlug}.blood`;
+    return {
+      code: bloodSource.slug === activeSlug ? bloodSource.code : '',
+      css: '',
+      usage: `// Run with Blood v0.0.30 (pkg/ui + ui.web)\nblood pkg add ui --allow-ffi --allow-callback blood_ui_live_relayout_cb\nblood check ${bloodPath}\nblood test ${bloodPath}\nblood build --target wasm32-unknown ${bloodPath}`,
+      dependencies: ['ui', 'ui.web', `tier-${tier}`],
+      fileName: `${activeSlug}.blood`,
+      loading: bloodSource.slug !== activeSlug || bloodSource.loading,
+      prompt: `Build the "${modIdent}" UI component in Blood v0.0.30 using pkg/ui Elm architecture (State + Msg + draw + on).`,
+    };
+  }, [activeSlug, bloodSource]);
+
+  const sourceInfo = isDocsView ? EMPTY_SOURCE : isBloodMode ? bloodSourceInfo : isCommunityView ? communitySource : loadedSource;
 
   // Reset the code drawer's tab when the component changes. Adjusting state
   // during render (React's documented pattern) rather than in an effect, so
@@ -492,7 +583,7 @@ export default function FlawikShowcase({ missing = false }) {
      running at once in a grid, rather than whichever one happens to be
      first in the registry. Picking one from the sidebar or a tile sets
      a slug and the canvas takes over again. */
-  const isGalleryView = !slug && !missing;
+  const isGalleryView = !slug && !missing && !isBloodMode;
 
   // Find active component for canvas
   const currentFound = useMemo(() => {
@@ -537,7 +628,7 @@ export default function FlawikShowcase({ missing = false }) {
     // The documentation view has no component source to load; sourceInfo is
     // derived as EMPTY_SOURCE for it, so there is nothing to reset here.
     // Nor is the source fetched before a drawer asks for it.
-    if (isDocsView || isCommunityView || !panelOpen || loadedFor.current === activeSlug) return;
+    if (isDocsView || isCommunityView || isBloodMode || !panelOpen || loadedFor.current === activeSlug) return;
     const entry = currentFound?.entry;
     let cancelled = false;
     setLoadedSource((prev) => ({ ...prev, loading: true }));
@@ -568,12 +659,46 @@ export default function FlawikShowcase({ missing = false }) {
         // 1. Load the actual reusable component files (not the Showcase wrapper)
         const localSources = [];
         const localFiles = [];
+        const seenFiles = new Set([mainPath]);
+        const resolveCandidate = (rawRel) =>
+          [
+            `${rawRel}.jsx`,
+            `${rawRel}.tsx`,
+            `${rawRel}.js`,
+            `${rawRel}.ts`,
+            `${rawRel}/index.tsx`,
+            `${rawRel}/index.ts`,
+            `${rawRel}/index.jsx`,
+            `${rawRel}/index.js`,
+            rawRel,
+          ].find((p) => jsSet.has(p));
+
         for (const rawRel of localPaths) {
-          const candidates = [`${rawRel}.jsx`, `${rawRel}.tsx`, `${rawRel}.js`, `${rawRel}.ts`, rawRel];
-          const match = candidates.find((p) => jsSet.has(p));
-          if (match) {
-            localSources.push(await fetchRawSource(match));
-            localFiles.push(match);
+          const match = resolveCandidate(rawRel);
+          if (match && !seenFiles.has(match)) {
+            seenFiles.add(match);
+            const txt = await fetchRawSource(match);
+            // When a showcase wraps a thin liquid-glass demo, also pull in its primary implementation file(s).
+            if (match.includes('/liquid-glass/demos/')) {
+              const nestedPaths = extractLocalImportPaths(txt, match);
+              let loadedNested = false;
+              for (const nRel of nestedPaths) {
+                const nMatch = resolveCandidate(nRel);
+                if (nMatch && !seenFiles.has(nMatch) && !nMatch.endsWith('/liquid-glass/index.ts')) {
+                  seenFiles.add(nMatch);
+                  localSources.push(await fetchRawSource(nMatch));
+                  localFiles.push(nMatch);
+                  loadedNested = true;
+                }
+              }
+              if (!loadedNested) {
+                localSources.push(txt);
+                localFiles.push(match);
+              }
+            } else {
+              localSources.push(txt);
+              localFiles.push(match);
+            }
           }
         }
 
@@ -663,11 +788,114 @@ export default function FlawikShowcase({ missing = false }) {
     })();
 
     return () => { cancelled = true; };
-  }, [activeSlug, currentFound, isDocsView, isCommunityView, panelOpen]);
+  }, [activeSlug, currentFound, isDocsView, isCommunityView, isBloodMode, panelOpen]);
 
   // A brief that has an AI build this component from nothing. The construction
   // notes for all fifty are a large file, so they load when a drawer opens.
   const [buildPrompt, setBuildPrompt] = useState(null);
+  const [copiedPromptBar, setCopiedPromptBar] = useState(false);
+  const [quickJumpOpen, setQuickJumpOpen] = useState(false);
+  const [recentSlugs, setRecentSlugs] = useState(() => {
+    try {
+      const raw = localStorage.getItem('flawik_recent_components');
+      const parsed = raw ? JSON.parse(raw) : [];
+      return Array.isArray(parsed) ? parsed.slice(0, 6) : [];
+    } catch {
+      return [];
+    }
+  });
+  const [communityShardItems, setCommunityShardItems] = useState([]);
+
+  // Record recently viewed React components for SidebarNav & QuickJump.
+  useEffect(() => {
+    if (isGalleryView || isDocsView || isCommunityView || isBloodMode || !activeSlug) return;
+    if (!currentFound?.entry?.slug) return;
+    setRecentSlugs((prev) => {
+      const next = [activeSlug, ...prev.filter((s) => s !== activeSlug)].slice(0, 6);
+      try {
+        localStorage.setItem('flawik_recent_components', JSON.stringify(next));
+      } catch {
+        // ignore storage quota errors
+      }
+      return next;
+    });
+  }, [activeSlug, isGalleryView, isDocsView, isCommunityView, isBloodMode, currentFound]);
+
+  useEffect(() => {
+    if (!isCommunityView || !activeCommunityCat) {
+      setCommunityShardItems([]);
+      return undefined;
+    }
+    const cached = getCachedElementsShard(activeCommunityCat);
+    if (cached) {
+      setCommunityShardItems(cached);
+      return undefined;
+    }
+    let alive = true;
+    loadElementsShard(activeCommunityCat)
+      .then((items) => {
+        if (alive && Array.isArray(items)) setCommunityShardItems(items);
+      })
+      .catch(() => {});
+    return () => { alive = false; };
+  }, [isCommunityView, activeCommunityCat]);
+
+  const neighborNav = useMemo(() => {
+    if (isGalleryView || isDocsView || missing) {
+      return { prev: null, next: null, index: -1, total: 0 };
+    }
+    if (isCommunityView) {
+      if (!communityShardItems.length) return { prev: null, next: null, index: -1, total: 0 };
+      const idx = communityShardItems.findIndex((it) => it.slug === activeSlug);
+      if (idx === -1) return { prev: null, next: null, index: -1, total: communityShardItems.length };
+      return {
+        prev: idx > 0 ? { slug: communityShardItems[idx - 1].slug, title: communityShardItems[idx - 1].title } : null,
+        next: idx < communityShardItems.length - 1 ? { slug: communityShardItems[idx + 1].slug, title: communityShardItems[idx + 1].title } : null,
+        index: idx + 1,
+        total: communityShardItems.length,
+      };
+    }
+    const cat = currentFound?.category;
+    const list = cat?.components || [];
+    if (!list.length) return { prev: null, next: null, index: -1, total: 0 };
+    const idx = list.findIndex((c) => c.slug === activeSlug);
+    if (idx === -1) return { prev: null, next: null, index: -1, total: list.length };
+    return {
+      prev: idx > 0 ? { slug: list[idx - 1].slug, title: list[idx - 1].title } : null,
+      next: idx < list.length - 1 ? { slug: list[idx + 1].slug, title: list[idx + 1].title } : null,
+      index: idx + 1,
+      total: list.length,
+    };
+  }, [isGalleryView, isDocsView, missing, isCommunityView, communityShardItems, currentFound, activeSlug]);
+
+  // Scoped keyboard shortcuts: ⌘K / Ctrl+K quick jump, [ / ] prev/next, C toggle code.
+  useEffect(() => {
+    const onKeyDown = (e) => {
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        setQuickJumpOpen((prev) => !prev);
+        return;
+      }
+      if (quickJumpOpen || e.metaKey || e.ctrlKey || e.altKey) return;
+      const tag = document.activeElement?.tagName;
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || document.activeElement?.isContentEditable) return;
+      if (hasPanels) {
+        if (e.key === '[' && neighborNav.prev) {
+          e.preventDefault();
+          handleSelectComponent(neighborNav.prev.slug);
+        } else if (e.key === ']' && neighborNav.next) {
+          e.preventDefault();
+          handleSelectComponent(neighborNav.next.slug);
+        } else if (e.key.toLowerCase() === 'c') {
+          e.preventDefault();
+          handleToggleCode();
+        }
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  });
+
   useEffect(() => {
     if (!panelOpen || buildPrompt || isCommunityView) return undefined;
     let cancelled = false;
@@ -679,6 +907,51 @@ export default function FlawikShowcase({ missing = false }) {
   const prompt = isCommunityView
     ? buildCommunityPrompt(communityElement)
     : buildPrompt?.({ slug: activeSlug, title: currentFound?.entry?.title, doc: activeDoc }) || '';
+
+  const copyTextToClipboard = async (text) => {
+    if (!text) return false;
+    let ok = false;
+    try {
+      await navigator.clipboard?.writeText(text);
+      ok = Boolean(navigator.clipboard?.writeText);
+    } catch {
+      ok = false;
+    }
+    if (!ok) {
+      const field = document.createElement('textarea');
+      field.value = text;
+      field.style.cssText = 'position:fixed;top:0;opacity:0';
+      document.body.appendChild(field);
+      field.select();
+      try {
+        ok = document.execCommand('copy');
+      } catch {
+        ok = false;
+      } finally {
+        field.remove();
+      }
+    }
+    return ok;
+  };
+
+  const handleCopyPrompt = async () => {
+    let text = prompt;
+    if (!text && !isCommunityView && !isBloodMode) {
+      try {
+        const m = await import('../componentPrompts');
+        setBuildPrompt(() => m.buildComponentPrompt);
+        text = m.buildComponentPrompt({ slug: activeSlug, title: currentFound?.entry?.title, doc: activeDoc });
+      } catch {
+        text = '';
+      }
+    } else if (!text && isBloodMode) {
+      text = bloodSourceInfo.prompt || '';
+    }
+    const ok = await copyTextToClipboard(text);
+    if (!ok) return;
+    setCopiedPromptBar(true);
+    setTimeout(() => setCopiedPromptBar(false), 1800);
+  };
 
   useEffect(() => {
     const entry = currentFound.entry;
@@ -703,6 +976,7 @@ export default function FlawikShowcase({ missing = false }) {
 
   const renderSidebarInner = (isMobile = false) => (
     <div
+      data-nosnippet
       className={`w-full h-full flex flex-col justify-between shrink-0 overflow-hidden ${
         isMobile
           ? 'pt-[max(0.75rem,env(safe-area-inset-top))] pb-[max(0.75rem,env(safe-area-inset-bottom))] pl-[max(0.75rem,env(safe-area-inset-left))] pr-2'
@@ -756,7 +1030,7 @@ export default function FlawikShowcase({ missing = false }) {
       {/* Clean separation between UI Elements and Icons */}
       <div className="pb-1">
         <WorkspaceSwitch
-          active="components"
+          active={isBloodMode ? 'blood' : 'components'}
           onNavigate={() => {
             if (isMobile) setSidebarCollapsed(true);
           }}
@@ -802,9 +1076,12 @@ export default function FlawikShowcase({ missing = false }) {
           setQuery={setQuery}
           groups={groups}
           componentCount={totalComponentCount}
+          reactComponentCount={reactComponentCount}
           communityCategories={elementsManifest?.categories || []}
           activeCommunityCategory={activeCommunityCat}
           onSelectCommunityCategory={handleSelectCommunityCategory}
+          recentSlugs={recentSlugs}
+          onOpenQuickJump={() => setQuickJumpOpen(true)}
         />
       </div>
     </div>
@@ -844,14 +1121,12 @@ export default function FlawikShowcase({ missing = false }) {
         )}
       </AnimatePresence>
 
-      {/* Desktop Persistent Sidebar (Zero remounts, 60fps CSS transition) */}
+      {/* Desktop Persistent Sidebar (Zero remounts, no width animation) */}
       <aside
-        className="hidden md:flex flex-col h-full shrink-0 overflow-hidden border-r md:border-r-0 border-[var(--border)] bg-[var(--shell-bg)] transition-[width,opacity] duration-250 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none"
-        style={{
-          width: sidebarCollapsed ? 0 : 280,
-          opacity: sidebarCollapsed ? 0 : 1,
-          pointerEvents: sidebarCollapsed ? 'none' : 'auto',
-        }}
+        className={`hidden md:flex flex-col h-full shrink-0 overflow-hidden border-r md:border-r-0 border-[var(--border)] bg-[var(--shell-bg)] transition-opacity duration-200 motion-reduce:transition-none ${
+          sidebarCollapsed ? 'w-0 opacity-0 pointer-events-none' : 'w-[280px] opacity-100 pointer-events-auto'
+        }`}
+        aria-hidden={sidebarCollapsed || undefined}
       >
         {renderSidebarInner(false)}
       </aside>
@@ -909,17 +1184,17 @@ export default function FlawikShowcase({ missing = false }) {
         </button>
       </header>
 
-      {/* Floating Re-Open Button when sidebar is collapsed (Desktop only) */}
+      {/* Floating Re-Open Button when sidebar is collapsed on non-component views (Desktop only; component views put this inside the stage top bar) */}
       <AnimatePresence>
-        {sidebarCollapsed && (
+        {sidebarCollapsed && !hasPanels && (
           <motion.button
             key="reopen-sidebar"
-            initial={{ opacity: 0, scale: 0.85, x: -6 }}
+            initial={{ opacity: 0, scale: 0.9, x: -6 }}
             animate={{ opacity: 1, scale: 1, x: 0 }}
-            exit={{ opacity: 0, scale: 0.85, x: -6 }}
-            transition={{ duration: 0.18, ease: 'easeOut' }}
+            exit={{ opacity: 0, scale: 0.9, x: -6 }}
+            transition={{ duration: 0.16, ease: 'easeOut' }}
             onClick={() => setSidebarCollapsed(false)}
-            className="hidden md:flex absolute top-[39px] left-[39px] z-30 w-8 h-8 rounded-xl bg-[var(--surface)] border border-[var(--border)] items-center justify-center text-neutral-500 hover:text-neutral-900 dark:hover:text-white transition-colors shadow-md cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--component-accent,#007aff)]"
+            className="hidden md:flex absolute top-5 left-5 z-30 w-9 h-9 rounded-xl bg-[var(--surface)]/95 backdrop-blur-md border border-[var(--border)] items-center justify-center text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors shadow-sm cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--component-accent,#007aff)]"
             title="Open sidebar"
             aria-label="Open sidebar"
           >
@@ -933,80 +1208,284 @@ export default function FlawikShowcase({ missing = false }) {
 
       {/* ── 2. Main Content Area - Canvas + Side Panel Split ── */}
       <div className="flex-1 h-full flex gap-2.5 overflow-hidden relative">
-        {/* Canvas Stage - shrinks on desktop when a panel is open, stays full width on mobile/tablet */}
+        {/* Canvas Stage - shares row with side panel on desktop, stays full width on mobile/tablet */}
         <div
-          className="h-full rounded-[22px] sm:rounded-[36px] relative overflow-hidden flex items-center justify-center bg-[var(--stage-bg)] transition-[flex-basis] duration-250 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none"
+          className="h-full flex-1 rounded-[22px] sm:rounded-[32px] relative overflow-hidden flex flex-col bg-[var(--stage-bg)]"
           style={{
-            flex: isDesktop && panelOpen ? '1 1 54%' : '1 1 100%',
             minWidth: 0,
             boxShadow: theme === 'light'
               ? 'inset 0 1px 2px rgba(0,0,0,0.04)'
               : 'inset 0 1px 2px rgba(255,255,255,0.04)'
           }}
         >
-          {/* Liquid Glass Dock: horizontal bottom-center on mobile, vertical right rail from sm+ (not shown in Documentation view) */}
-          {!isDocsView && (
-            <div className="absolute z-30 flex items-center justify-center pointer-events-none inset-x-0 bottom-[max(0.75rem,env(safe-area-inset-bottom))] px-3 sm:px-0 sm:inset-x-auto sm:bottom-auto sm:right-3 md:right-5 sm:top-1/2 sm:-translate-y-1/2">
-              <div
-                className="pointer-events-auto max-w-[calc(100%-8px)] sm:max-w-full overflow-x-auto no-scrollbar sm:overflow-visible flex flex-row sm:flex-col items-center gap-2 sm:gap-3 rounded-[24px] sm:rounded-[26px] px-2.5 py-1.5 sm:px-2 sm:py-3.5 backdrop-blur-md border"
-                style={{
-                  background: theme === 'light'
-                    ? 'linear-gradient(180deg, rgba(255,255,255,0.75) 0%, rgba(255,255,255,0.45) 100%)'
-                    : 'linear-gradient(180deg, rgba(255,255,255,0.14) 0%, rgba(255,255,255,0.05) 100%)',
-                  borderColor: theme === 'light' ? 'rgba(255,255,255,0.6)' : 'rgba(255,255,255,0.14)',
-                  boxShadow: theme === 'light'
-                    ? '0 12px 32px rgba(0,0,0,0.10), inset 0 1px 1px rgba(255,255,255,0.8)'
-                    : '0 12px 32px rgba(0,0,0,0.45), inset 0 1px 1px rgba(255,255,255,0.12)',
-                }}
-              >
-                {hasPanels && (<>
-                {!isCommunityView && (
-                <DockIcon
-                  label="Install"
-                  onClick={handleOpenInstall}
-                  theme={theme}
-                  active={codeDrawerOpen && codeTab === 'install'}
-                >
-                  <Download className="w-4 h-4 sm:w-[18px] sm:h-[18px]" />
-                </DockIcon>
+          {/* Theme toggle now lives inline inside ComponentGallery header — zero overlap on cards */}
+
+          {/* Calm Unified Top Stage Bar on Desktop (Component Showcase views) */}
+          {hasPanels && (() => {
+            const compactBar = codeDrawerOpen || descDrawerOpen;
+            return (
+            <div className="hidden md:flex shrink-0 items-center justify-between gap-2.5 px-4 lg:px-5 h-14 border-b border-[var(--border)] bg-[var(--surface)]/80 backdrop-blur-md z-20 overflow-hidden">
+              {/* Left: Sidebar toggle (when collapsed) + Breadcrumb */}
+              <div className="flex flex-1 items-center gap-2 min-w-0 overflow-hidden">
+                {sidebarCollapsed && (
+                  <button
+                    type="button"
+                    onClick={() => setSidebarCollapsed(false)}
+                    className="w-8 h-8 rounded-lg bg-[var(--elevated)] border border-[var(--border)] flex items-center justify-center text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors cursor-pointer shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--component-accent,#007aff)]"
+                    title="Open sidebar"
+                    aria-label="Open sidebar"
+                  >
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                      <rect width="18" height="18" x="3" y="3" rx="2" />
+                      <path d="M9 3v18" />
+                    </svg>
+                  </button>
                 )}
 
-                <DockIcon
-                  label="Code"
-                  onClick={handleToggleCode}
-                  theme={theme}
-                  active={codeDrawerOpen && codeTab !== 'install'}
-                >
-                  <Code2 className="w-4 h-4 sm:w-[18px] sm:h-[18px]" />
-                </DockIcon>
+                <nav aria-label="Breadcrumb" className="flex items-center gap-1.5 min-w-0 overflow-hidden text-[13px]">
+                  {!compactBar && (
+                    <>
+                      <button
+                        type="button"
+                        onClick={() => navigate(basePath)}
+                        className="shrink-0 text-[var(--text-subtle)] hover:text-[var(--text-primary)] transition-colors cursor-pointer rounded px-1 py-0.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--component-accent,#007aff)]"
+                      >
+                        All
+                      </button>
+                      {(isCommunityView ? communityElement?.categoryLabel : currentFound?.category?.name) && (
+                        <>
+                          <span aria-hidden="true" className="text-[var(--text-subtle)] select-none shrink-0">/</span>
+                          <button
+                            type="button"
+                            onClick={() =>
+                              isCommunityView && communityElement?.category
+                                ? navigate(`/components?set=${communityElement.category}`)
+                                : navigate(basePath)
+                            }
+                            className="shrink-0 max-w-[140px] truncate text-[var(--text-subtle)] hover:text-[var(--text-primary)] transition-colors cursor-pointer rounded px-1 py-0.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--component-accent,#007aff)]"
+                          >
+                            {isCommunityView ? communityElement.categoryLabel : currentFound.category.name}
+                          </button>
+                        </>
+                      )}
+                      <span aria-hidden="true" className="text-[var(--text-subtle)] select-none shrink-0">/</span>
+                    </>
+                  )}
+                  <h1 className="min-w-0 truncate font-semibold tracking-[-0.015em] text-[var(--text-primary)] text-[14px]">
+                    {currentFound?.entry?.title || 'Component'}
+                  </h1>
+                </nav>
+              </div>
 
-                <DockIcon
-                  label="Description"
+              {/* Right: Traversal + Clear Action Group + Theme Utility */}
+              <div className="flex items-center gap-1 shrink-0">
+                {/* Prev / Next Category Traversal */}
+                {neighborNav.total > 1 && (
+                  <>
+                    <div className="flex items-center gap-0.5 rounded-lg border border-[var(--border)] bg-[var(--elevated)]/60 p-0.5">
+                      <button
+                        type="button"
+                        disabled={!neighborNav.prev}
+                        onClick={() => neighborNav.prev && handleSelectComponent(neighborNav.prev.slug)}
+                        aria-label={neighborNav.prev ? `Previous component: ${neighborNav.prev.title}` : 'No previous component'}
+                        title={neighborNav.prev ? `Previous: ${neighborNav.prev.title} ([)` : 'First in category'}
+                        className="w-7 h-7 rounded-md flex items-center justify-center text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:bg-[var(--surface)] disabled:opacity-35 disabled:cursor-not-allowed transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-[var(--component-accent,#007aff)]"
+                      >
+                        <ChevronLeft className="w-4 h-4" />
+                      </button>
+                      {!compactBar && (
+                        <span className="px-1.5 text-[11px] font-medium tabular-nums text-[var(--text-subtle)] select-none">
+                          {neighborNav.index}/{neighborNav.total}
+                        </span>
+                      )}
+                      <button
+                        type="button"
+                        disabled={!neighborNav.next}
+                        onClick={() => neighborNav.next && handleSelectComponent(neighborNav.next.slug)}
+                        aria-label={neighborNav.next ? `Next component: ${neighborNav.next.title}` : 'No next component'}
+                        title={neighborNav.next ? `Next: ${neighborNav.next.title} (])` : 'Last in category'}
+                        className="w-7 h-7 rounded-md flex items-center justify-center text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:bg-[var(--surface)] disabled:opacity-35 disabled:cursor-not-allowed transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-[var(--component-accent,#007aff)]"
+                      >
+                        <ChevronRight className="w-4 h-4" />
+                      </button>
+                    </div>
+                    <span aria-hidden="true" className="mx-0.5 h-4 w-px bg-[var(--border)]" />
+                  </>
+                )}
+
+                {/* Secondary Actions */}
+                {!isCommunityView && !compactBar && (
+                  <button
+                    type="button"
+                    onClick={handleOpenInstall}
+                    aria-pressed={codeDrawerOpen && codeTab === 'install'}
+                    title="Install command"
+                    className={`hidden xl:inline-flex items-center gap-1.5 h-8 px-2.5 rounded-lg text-[12.5px] font-semibold transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--component-accent,#007aff)] ${
+                      codeDrawerOpen && codeTab === 'install'
+                        ? 'bg-[var(--accent-soft)] text-[var(--component-accent,#007aff)]'
+                        : 'text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:bg-[var(--elevated)]'
+                    }`}
+                  >
+                    <Download className="w-3.5 h-3.5" aria-hidden="true" />
+                    <span>Install</span>
+                  </button>
+                )}
+
+                <button
+                  type="button"
+                  onClick={handleCopyPrompt}
+                  title="Copy AI build prompt"
+                  aria-label={copiedPromptBar ? 'Prompt copied' : 'Copy AI prompt'}
+                  className={`inline-flex items-center gap-1.5 h-8 ${compactBar ? 'w-8 justify-center px-0' : 'px-2.5'} rounded-lg text-[12.5px] font-semibold transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--component-accent,#007aff)] ${
+                    copiedPromptBar
+                      ? 'bg-[var(--elevated)] text-[var(--component-accent,#007aff)]'
+                      : 'text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:bg-[var(--elevated)]'
+                  }`}
+                >
+                  {copiedPromptBar ? (
+                    <Check className="w-3.5 h-3.5" aria-hidden="true" />
+                  ) : (
+                    <Sparkles className="w-3.5 h-3.5" aria-hidden="true" />
+                  )}
+                  {!compactBar && <span className="hidden lg:inline">{copiedPromptBar ? 'Copied' : 'Prompt'}</span>}
+                </button>
+
+                <button
+                  type="button"
                   onClick={handleToggleDescription}
-                  theme={theme}
-                  active={descDrawerOpen}
+                  aria-pressed={descDrawerOpen}
+                  aria-label="Component details"
+                  title="Details & props"
+                  className={`inline-flex items-center gap-1.5 h-8 ${compactBar ? 'w-8 justify-center px-0' : 'px-2.5'} rounded-lg text-[12.5px] font-semibold transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--component-accent,#007aff)] ${
+                    descDrawerOpen
+                      ? 'bg-[var(--elevated)] text-[var(--component-accent,#007aff)]'
+                      : 'text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:bg-[var(--elevated)]'
+                  }`}
                 >
-                  <Info className="w-4 h-4 sm:w-[18px] sm:h-[18px]" />
-                </DockIcon>
-                </>)}
+                  <Info className="w-3.5 h-3.5" aria-hidden="true" />
+                  {!compactBar && <span className="hidden xl:inline">Details</span>}
+                </button>
 
-                <DockIcon
-                  label={theme === 'dark' ? 'Light mode' : 'Dark mode'}
-                  onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}
-                  theme={theme}
+                {!isBloodMode && !isCommunityView && activeSlug && !compactBar && (
+                  <button
+                    type="button"
+                    onClick={() => navigate(`/blood/${activeSlug}`)}
+                    aria-label="Open Blood version"
+                    title="Open Blood version"
+                    className="w-8 h-8 rounded-lg flex items-center justify-center text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:bg-[var(--elevated)] transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--component-accent,#007aff)]"
+                  >
+                    <Droplet className="w-3.5 h-3.5" aria-hidden="true" />
+                  </button>
+                )}
+
+                {/* Primary Action: Code */}
+                <button
+                  type="button"
+                  onClick={handleToggleCode}
+                  aria-pressed={codeDrawerOpen && codeTab !== 'install'}
+                  title="Toggle code drawer (C)"
+                  className={`ml-0.5 inline-flex items-center gap-1.5 h-8 ${compactBar ? 'px-2.5' : 'px-3'} rounded-lg text-[12.5px] font-semibold whitespace-nowrap transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--component-accent,#007aff)] ${
+                    codeDrawerOpen && codeTab !== 'install'
+                      ? 'bg-[var(--accent)] text-[var(--accent-contrast)]'
+                      : 'bg-[var(--component-accent-fill,#0071eb)] text-white hover:opacity-90'
+                  }`}
                 >
-                  <AnimatePresence mode="wait" initial={false}>
-                    {theme === 'dark' ? (
-                      <motion.span key="sun" initial={{ rotate: -90, opacity: 0 }} animate={{ rotate: 0, opacity: 1 }} exit={{ rotate: 90, opacity: 0 }} transition={{ duration: 0.2 }}>
-                        <Sun className="w-4 h-4 sm:w-[18px] sm:h-[18px]" />
-                      </motion.span>
-                    ) : (
-                      <motion.span key="moon" initial={{ rotate: 90, opacity: 0 }} animate={{ rotate: 0, opacity: 1 }} exit={{ rotate: 90, opacity: 0 }} transition={{ duration: 0.2 }}>
-                        <Moon className="w-4 h-4 sm:w-[18px] sm:h-[18px]" />
-                      </motion.span>
-                    )}
-                  </AnimatePresence>
-                </DockIcon>
+                  <Code2 className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                  <span>{codeDrawerOpen && codeTab !== 'install' ? 'Hide' : 'Code'}</span>
+                </button>
+
+                <span aria-hidden="true" className="mx-0.5 h-4 w-px bg-[var(--border)]" />
+
+                {/* Isolated Theme Toggle */}
+                <button
+                  type="button"
+                  onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}
+                  aria-label={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}
+                  title={theme === 'dark' ? 'Light mode' : 'Dark mode'}
+                  className="w-8 h-8 shrink-0 rounded-lg flex items-center justify-center text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:bg-[var(--elevated)] transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--component-accent,#007aff)]"
+                >
+                  {theme === 'dark' ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
+                </button>
+              </div>
+            </div>
+            );
+          })()}
+
+          {/* Mobile Bottom Action Bar (Component Showcase views) */}
+          {hasPanels && (
+            <div className="md:hidden absolute z-30 inset-x-0 bottom-[max(0.75rem,env(safe-area-inset-bottom))] flex justify-center px-3 pointer-events-none">
+              <div
+                className="pointer-events-auto flex items-center gap-1 rounded-2xl border border-[var(--border)] bg-[var(--surface)]/95 backdrop-blur-xl px-1.5 py-1.5 shadow-lg max-w-full"
+              >
+                <button
+                  type="button"
+                  disabled={!neighborNav.prev}
+                  onClick={() => neighborNav.prev && handleSelectComponent(neighborNav.prev.slug)}
+                  aria-label={neighborNav.prev ? `Previous component: ${neighborNav.prev.title}` : 'No previous component'}
+                  className="w-9 h-9 rounded-xl flex items-center justify-center text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:bg-[var(--elevated)] disabled:opacity-35 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--component-accent,#007aff)]"
+                >
+                  <ChevronLeft className="w-4 h-4" />
+                </button>
+
+                <button
+                  type="button"
+                  onClick={handleToggleCode}
+                  aria-pressed={codeDrawerOpen && codeTab !== 'install'}
+                  className={`inline-flex items-center gap-1.5 h-9 px-3 rounded-xl text-[12.5px] font-semibold cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--component-accent,#007aff)] ${
+                    codeDrawerOpen && codeTab !== 'install'
+                      ? 'bg-[var(--accent)] text-[var(--accent-contrast)]'
+                      : 'bg-[var(--component-accent-fill,#0071eb)] text-white'
+                  }`}
+                >
+                  <Code2 className="w-3.5 h-3.5" aria-hidden="true" />
+                  <span>Code</span>
+                </button>
+
+                <button
+                  type="button"
+                  onClick={handleCopyPrompt}
+                  aria-label={copiedPromptBar ? 'Prompt copied' : 'Copy AI prompt'}
+                  className={`w-9 h-9 rounded-xl flex items-center justify-center cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--component-accent,#007aff)] ${
+                    copiedPromptBar
+                      ? 'bg-[var(--elevated)] text-[var(--component-accent,#007aff)]'
+                      : 'text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:bg-[var(--elevated)]'
+                  }`}
+                >
+                  {copiedPromptBar ? <Check className="w-4 h-4" /> : <Sparkles className="w-4 h-4" />}
+                </button>
+
+                <button
+                  type="button"
+                  onClick={handleToggleDescription}
+                  aria-label="Component details"
+                  aria-pressed={descDrawerOpen}
+                  className={`w-9 h-9 rounded-xl flex items-center justify-center cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--component-accent,#007aff)] ${
+                    descDrawerOpen
+                      ? 'bg-[var(--elevated)] text-[var(--component-accent,#007aff)]'
+                      : 'text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:bg-[var(--elevated)]'
+                  }`}
+                >
+                  <Info className="w-4 h-4" />
+                </button>
+
+                <button
+                  type="button"
+                  onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}
+                  aria-label={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}
+                  className="w-9 h-9 rounded-xl flex items-center justify-center text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:bg-[var(--elevated)] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--component-accent,#007aff)]"
+                >
+                  {theme === 'dark' ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
+                </button>
+
+                <button
+                  type="button"
+                  disabled={!neighborNav.next}
+                  onClick={() => neighborNav.next && handleSelectComponent(neighborNav.next.slug)}
+                  aria-label={neighborNav.next ? `Next component: ${neighborNav.next.title}` : 'No next component'}
+                  className="w-9 h-9 rounded-xl flex items-center justify-center text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:bg-[var(--elevated)] disabled:opacity-35 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--component-accent,#007aff)]"
+                >
+                  <ChevronRight className="w-4 h-4" />
+                </button>
               </div>
             </div>
           )}
@@ -1021,6 +1500,7 @@ export default function FlawikShowcase({ missing = false }) {
               <Suspense fallback={<LoadingDots />}>
               <ComponentGallery
                 theme={theme}
+                onToggleTheme={() => setTheme(theme === 'dark' ? 'light' : 'dark')}
                 query={query}
                 communityCategory={activeCommunityCat}
                 onSelectCommunityCategory={handleSelectCommunityCategory}
@@ -1075,23 +1555,23 @@ export default function FlawikShowcase({ missing = false }) {
               </div>
             </div>
           ) : (
-            <div className={`w-full h-full flex items-center p-2 pt-[max(72px,calc(env(safe-area-inset-top)+60px))] pb-28 sm:p-6 sm:pr-20 sm:pb-6 lg:p-10 lg:pr-24 overflow-y-auto overflow-x-hidden no-scrollbar relative ${isCommunityView ? 'flex-col justify-start sm:flex-row sm:justify-center' : 'justify-center'}`}>
-              {currentFound.entry.slug && (
+            <div className={`w-full flex-1 min-h-0 flex items-center p-2 pt-[max(72px,calc(env(safe-area-inset-top)+60px))] pb-24 md:pt-6 md:p-6 lg:p-10 md:pb-10 overflow-y-auto overflow-x-hidden no-scrollbar relative ${isCommunityView ? 'flex-col justify-start md:flex-row md:justify-center' : 'justify-center'}`}>
+              {currentFound.entry.slug && !hasPanels && (
                 <div className="sr-only">
-                  <h1>{currentFound.entry.title}</h1>
+                  <p>{currentFound.entry.title}</p>
                   <p>{activeDoc?.description}</p>
                 </div>
               )}
               {isCommunityView && communityElement && (
-                <div className="pointer-events-none relative z-20 mb-2 flex w-full max-w-full shrink-0 items-center gap-2 px-1 sm:absolute sm:left-5 sm:top-5 sm:mb-0 sm:w-auto sm:max-w-[calc(100%-100px)] sm:gap-2.5 sm:px-0">
+                <div className="md:hidden pointer-events-none relative z-20 mb-2 flex w-full max-w-full shrink-0 items-center gap-2 px-1">
                   <button
                     type="button"
                     onClick={() => navigate(`/components?set=${communityElement.category}`)}
-                    className="pointer-events-auto shrink-0 cursor-pointer rounded-full border border-[var(--border)] bg-[var(--surface)]/90 px-3 py-1.5 sm:py-1 text-[12px] font-medium text-[var(--text-secondary)] backdrop-blur-md transition-colors hover:text-[var(--text-primary)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--component-accent,#007aff)]"
+                    className="pointer-events-auto shrink-0 cursor-pointer rounded-full border border-[var(--border)] bg-[var(--surface)]/90 px-3 py-1 text-[12px] font-semibold text-[var(--text-secondary)] backdrop-blur-md transition-colors hover:text-[var(--text-primary)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--component-accent,#007aff)]"
                   >
                     {communityElement.categoryLabel}
                   </button>
-                  <span className="min-w-0 truncate text-[13px] sm:text-[14px] font-semibold tracking-[-0.015em] text-[var(--text-primary)]">
+                  <span className="min-w-0 truncate text-[13px] font-semibold tracking-[-0.015em] text-[var(--text-primary)]">
                     {communityElement.title}
                   </span>
                 </div>
@@ -1200,12 +1680,12 @@ export default function FlawikShowcase({ missing = false }) {
         <AnimatePresence>
           {hasPanels && codeDrawerOpen && (
             <motion.div
-              initial={{ width: isDesktop ? 0 : undefined, x: isDesktop ? 0 : 40, opacity: 0 }}
-              animate={{ width: isDesktop ? '46%' : undefined, x: 0, opacity: 1 }}
-              exit={{ width: isDesktop ? 0 : undefined, x: isDesktop ? 0 : 40, opacity: 0 }}
-              transition={{ type: 'spring', stiffness: 350, damping: 32 }}
+              initial={{ x: isDesktop ? 24 : 40, opacity: 0 }}
+              animate={{ x: 0, opacity: 1 }}
+              exit={{ x: isDesktop ? 24 : 40, opacity: 0 }}
+              transition={{ type: 'spring', stiffness: 380, damping: 34 }}
               className={`h-full overflow-hidden flex flex-col shrink-0 ${
-                isDesktop ? '' : 'fixed top-[max(0.5rem,env(safe-area-inset-top))] bottom-[max(0.5rem,env(safe-area-inset-bottom))] right-[max(0.5rem,env(safe-area-inset-right))] z-50 w-[min(500px,calc(100%-16px))]'
+                isDesktop ? 'w-[46%]' : 'fixed top-[max(0.5rem,env(safe-area-inset-top))] bottom-[max(0.5rem,env(safe-area-inset-bottom))] right-[max(0.5rem,env(safe-area-inset-right))] z-50 w-[min(500px,calc(100%-16px))]'
               }`}
               style={{ minWidth: 0 }}
             >
@@ -1217,14 +1697,15 @@ export default function FlawikShowcase({ missing = false }) {
               <CodeBlock
                 key={`${activeSlug}-${codeTab}`}
                 pureHtml={isCommunityView}
+                bloodOnly={isBloodMode}
                 initialTab={codeTab === 'install' ? 'Install' : 'Component'}
                 filename={sourceInfo.fileName || `${(currentFound?.entry?.title || 'Component').replace(/\s+/g, '')}.tsx`}
                 source={sourceInfo.code || (sourceInfo.loading ? '// Fetching the source…' : '// Source unavailable for this component')}
                 usage={sourceInfo.usage}
                 styles={sourceInfo.css || undefined}
-                prompt={prompt || undefined}
+                prompt={isBloodMode ? sourceInfo.prompt : (prompt || undefined)}
                 packages={sourceInfo.dependencies}
-                slug={isDocsView || isCommunityView ? undefined : activeSlug}
+                slug={isDocsView || isCommunityView || isBloodMode ? undefined : activeSlug}
                 theme={theme}
                 onClose={() => setCodeDrawerOpen(false)}
                 height="100%"
@@ -1238,13 +1719,13 @@ export default function FlawikShowcase({ missing = false }) {
         <AnimatePresence>
           {hasPanels && descDrawerOpen && (
             <motion.div
-              initial={{ width: isDesktop ? 0 : undefined, x: isDesktop ? 0 : 40, opacity: 0 }}
-              animate={{ width: isDesktop ? '46%' : undefined, x: 0, opacity: 1 }}
-              exit={{ width: isDesktop ? 0 : undefined, x: isDesktop ? 0 : 40, opacity: 0 }}
-              transition={{ type: 'spring', stiffness: 350, damping: 32 }}
+              initial={{ x: isDesktop ? 24 : 40, opacity: 0 }}
+              animate={{ x: 0, opacity: 1 }}
+              exit={{ x: isDesktop ? 24 : 40, opacity: 0 }}
+              transition={{ type: 'spring', stiffness: 380, damping: 34 }}
               className={`h-full overflow-hidden flex flex-col shrink-0 border backdrop-blur-2xl ${
                 isDesktop
-                  ? 'rounded-[22px] sm:rounded-[24px]'
+                  ? 'w-[46%] rounded-[22px] sm:rounded-[24px]'
                   : 'fixed top-[max(0.5rem,env(safe-area-inset-top))] bottom-[max(0.5rem,env(safe-area-inset-bottom))] right-[max(0.5rem,env(safe-area-inset-right))] z-50 w-[min(500px,calc(100%-16px))] rounded-[22px] shadow-2xl'
               } ${
                 theme === 'light' ? 'text-neutral-900' : 'text-white'
@@ -1279,35 +1760,17 @@ export default function FlawikShowcase({ missing = false }) {
                     <button
                       type="button"
                       onClick={async () => {
-                        let ok = false;
-                        try {
-                          await navigator.clipboard?.writeText(prompt);
-                          ok = Boolean(navigator.clipboard?.writeText);
-                        } catch {
-                          ok = false;
-                        }
-                        if (!ok) {
-                          const field = document.createElement('textarea');
-                          field.value = prompt;
-                          field.style.cssText = 'position:fixed;top:0;opacity:0';
-                          document.body.appendChild(field);
-                          field.select();
-                          try {
-                            ok = document.execCommand('copy');
-                          } catch {
-                            ok = false;
-                          } finally {
-                            field.remove();
-                          }
-                        }
+                        const ok = await copyTextToClipboard(prompt);
                         if (!ok) return;
                         setCopiedCode(true);
                         setTimeout(() => setCopiedCode(false), 2000);
                       }}
-                      className={`flex items-center gap-1.5 min-h-[36px] px-3 py-1.5 rounded-xl text-xs font-medium cursor-pointer transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--component-accent,#007aff)] ${
-                        theme === 'light'
-                          ? 'bg-neutral-100 hover:bg-neutral-200 text-neutral-700'
-                          : 'bg-white/[0.06] hover:bg-white/[0.12] text-neutral-300'
+                      className={`flex items-center gap-1.5 min-h-[36px] px-3 py-1.5 rounded-xl text-xs font-semibold cursor-pointer transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--component-accent,#007aff)] ${
+                        copiedCode
+                          ? 'bg-[var(--elevated)] text-[var(--component-accent,#007aff)]'
+                          : theme === 'light'
+                            ? 'bg-neutral-100 hover:bg-neutral-200 text-neutral-700'
+                            : 'bg-white/[0.06] hover:bg-white/[0.12] text-neutral-300'
                       }`}
                       title="Copy a prompt that has your AI build this component from scratch"
                     >
@@ -1412,6 +1875,16 @@ export default function FlawikShowcase({ missing = false }) {
         </AnimatePresence>
 
       </div>
+
+      <QuickJumpModal
+        open={quickJumpOpen}
+        onClose={() => setQuickJumpOpen(false)}
+        categories={categories}
+        communityCategories={elementsManifest?.categories || []}
+        recentSlugs={recentSlugs}
+        onSelectComponent={handleSelectComponent}
+        onSelectCommunityCategory={handleSelectCommunityCategory}
+      />
     </div>
   );
 }

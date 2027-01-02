@@ -1,0 +1,14 @@
+{
+  "name": "drift-wall-mosaic",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/DriftWallMosaic.tsx",
+      "target": "DriftWallMosaic.tsx"
+    }
+  ]
+}

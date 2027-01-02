@@ -1,0 +1,12 @@
+{
+  "name": "coss-tooltip",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CossTooltip.jsx",
+      "target": "CossTooltip.jsx"
+    }
+  ]
+}

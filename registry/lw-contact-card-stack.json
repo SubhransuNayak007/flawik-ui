@@ -1,0 +1,14 @@
+{
+  "name": "lw-contact-card-stack",
+  "category": "cards",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwContactCardStack.tsx",
+      "target": "LwContactCardStack.tsx"
+    }
+  ]
+}

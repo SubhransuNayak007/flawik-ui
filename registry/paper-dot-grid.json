@@ -1,0 +1,14 @@
+{
+  "name": "paper-dot-grid",
+  "category": "bgs",
+  "npmDependencies": [
+    "@paper-design/shaders-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/PaperDotGrid.jsx",
+      "target": "PaperDotGrid.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "animata-hero-section",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataHeroSection.jsx",
+      "target": "AnimataHeroSection.jsx"
+    }
+  ]
+}

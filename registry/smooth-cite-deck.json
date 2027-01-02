@@ -1,0 +1,12 @@
+{
+  "name": "smooth-cite-deck",
+  "category": "cards",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothCiteDeckShowcase.jsx",
+      "target": "SmoothCiteDeckShowcase.jsx"
+    }
+  ]
+}

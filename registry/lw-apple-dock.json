@@ -1,0 +1,14 @@
+{
+  "name": "lw-apple-dock",
+  "category": "navbars",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwAppleDock.tsx",
+      "target": "LwAppleDock.tsx"
+    }
+  ]
+}

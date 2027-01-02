@@ -1,0 +1,12 @@
+{
+  "name": "smooth-scroll-reveal-paragraph",
+  "category": "charts",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothScrollRevealParagraphShowcase.jsx",
+      "target": "SmoothScrollRevealParagraphShowcase.jsx"
+    }
+  ]
+}

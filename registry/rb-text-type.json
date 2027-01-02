@@ -1,0 +1,14 @@
+{
+  "name": "rb-text-type",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbTextType.jsx",
+      "target": "RbTextType.jsx"
+    }
+  ]
+}

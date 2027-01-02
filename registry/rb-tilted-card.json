@@ -1,0 +1,14 @@
+{
+  "name": "rb-tilted-card",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbTiltedCard.jsx",
+      "target": "RbTiltedCard.jsx"
+    }
+  ]
+}

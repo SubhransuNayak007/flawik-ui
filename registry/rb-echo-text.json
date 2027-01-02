@@ -1,0 +1,12 @@
+{
+  "name": "rb-echo-text",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbEchoText.jsx",
+      "target": "RbEchoText.jsx"
+    }
+  ]
+}

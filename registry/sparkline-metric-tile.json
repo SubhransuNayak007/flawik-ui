@@ -1,0 +1,14 @@
+{
+  "name": "sparkline-metric-tile",
+  "category": "charts",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SparklineMetricTile.tsx",
+      "target": "SparklineMetricTile.tsx"
+    }
+  ]
+}

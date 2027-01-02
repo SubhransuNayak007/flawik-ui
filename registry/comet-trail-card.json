@@ -1,0 +1,15 @@
+{
+  "name": "comet-trail-card",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CometTrailCard.tsx",
+      "target": "CometTrailCard.tsx"
+    }
+  ]
+}

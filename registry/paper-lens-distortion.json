@@ -1,0 +1,14 @@
+{
+  "name": "paper-lens-distortion",
+  "category": "bgs",
+  "npmDependencies": [
+    "@paper-design/shaders-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/PaperLensDistortion.jsx",
+      "target": "PaperLensDistortion.jsx"
+    }
+  ]
+}

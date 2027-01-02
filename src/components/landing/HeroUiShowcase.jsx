@@ -10,6 +10,7 @@ import ShimmerButton from '../ui/ShimmerButton';
 import GlassStatus from '../ui/GlassStatus';
 import { COMPONENT_COUNT, ICON_COUNT } from '../../lib/catalogStats';
 import { prefetchComponentsWorkspace, prefetchIconsWorkspace } from '../icons/iconCache';
+import { warmThemeTurn } from '../../lib/liquidThemeTurn';
 
 const HTML_COUNT = 3144;
 const TOTAL_ELEMENTS = COMPONENT_COUNT + HTML_COUNT;
@@ -63,12 +64,19 @@ export default function HeroUiShowcase({ isLight, onToggleTheme }) {
     <section aria-label="Live interactive UI elements" className="flw-hero-showcase">
       <div className="flw-hero-bento">
         {/* 1. Theme-synced canvas toggle */}
-        <div className="flw-hero-tile flw-hero-tile--toggle">
+        <div
+          className="flw-hero-tile flw-hero-tile--toggle"
+          onPointerEnter={warmThemeTurn}
+          onFocus={warmThemeTurn}
+        >
           <div className="flw-hero-tile-stage">
             <DitherToggle
               checked={isLight}
               onCheckedChange={(day) => {
-                if (day !== isLight) onToggleTheme?.();
+                if (day !== isLight) {
+                  const target = document.querySelector('.flw-hero-tile--toggle button, .flw-hero-tile--toggle [role="switch"]') || document.querySelector('.flw-hero-tile--toggle');
+                  onToggleTheme?.(target);
+                }
               }}
               width={106}
               label="Toggle light mode"

@@ -1,0 +1,12 @@
+{
+  "name": "smooth-short-slide-right",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothShortSlideRightShowcase.jsx",
+      "target": "SmoothShortSlideRightShowcase.jsx"
+    }
+  ]
+}

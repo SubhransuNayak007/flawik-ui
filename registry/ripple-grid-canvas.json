@@ -1,0 +1,12 @@
+{
+  "name": "ripple-grid-canvas",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RippleGridCanvas.tsx",
+      "target": "RippleGridCanvas.tsx"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "smooth-pixel-cascade",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothPixelCascadeShowcase.jsx",
+      "target": "SmoothPixelCascadeShowcase.jsx"
+    }
+  ]
+}

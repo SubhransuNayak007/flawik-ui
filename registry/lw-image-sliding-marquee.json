@@ -1,0 +1,14 @@
+{
+  "name": "lw-image-sliding-marquee",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwImageSlidingMarquee.tsx",
+      "target": "LwImageSlidingMarquee.tsx"
+    }
+  ]
+}

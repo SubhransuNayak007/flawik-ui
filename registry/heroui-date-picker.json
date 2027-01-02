@@ -1,0 +1,14 @@
+{
+  "name": "heroui-date-picker",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiDatePicker.jsx",
+      "target": "HeroUiDatePicker.jsx"
+    }
+  ]
+}

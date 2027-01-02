@@ -1,0 +1,12 @@
+{
+  "name": "animata-work-button",
+  "category": "buttons",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataWorkButton.jsx",
+      "target": "AnimataWorkButton.jsx"
+    }
+  ]
+}

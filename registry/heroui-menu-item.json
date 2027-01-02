@@ -1,0 +1,18 @@
+{
+  "name": "heroui-menu-item",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiMenuItem.jsx",
+      "target": "HeroUiMenuItem.jsx"
+    },
+    {
+      "source": "src/components/ui/HeroUiMenu.jsx",
+      "target": "HeroUiMenu.jsx"
+    }
+  ]
+}

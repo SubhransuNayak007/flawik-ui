@@ -1,0 +1,16 @@
+{
+  "name": "animata-scatter-image",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataScatterImage.jsx",
+      "target": "AnimataScatterImage.jsx"
+    },
+    {
+      "source": "src/components/ui/AnimataShaderSurface.jsx",
+      "target": "AnimataShaderSurface.jsx"
+    }
+  ]
+}

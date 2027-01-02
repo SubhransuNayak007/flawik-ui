@@ -1,0 +1,12 @@
+{
+  "name": "lw-liquid-glass-input",
+  "category": "liquid-glass",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwLiquidGlassInput.tsx",
+      "target": "LwLiquidGlassInput.tsx"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "animata-confirmation-message",
+  "category": "buttons",
+  "npmDependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataConfirmationMessage.jsx",
+      "target": "AnimataConfirmationMessage.jsx"
+    }
+  ]
+}

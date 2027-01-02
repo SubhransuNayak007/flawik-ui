@@ -1,0 +1,18 @@
+{
+  "name": "animata-kinetic-center-build",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataKineticCenterBuild.jsx",
+      "target": "AnimataKineticCenterBuild.jsx"
+    },
+    {
+      "source": "src/components/ui/AnimataTextAnimator.jsx",
+      "target": "AnimataTextAnimator.jsx"
+    }
+  ]
+}

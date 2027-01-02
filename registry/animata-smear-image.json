@@ -1,0 +1,16 @@
+{
+  "name": "animata-smear-image",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataSmearImage.jsx",
+      "target": "AnimataSmearImage.jsx"
+    },
+    {
+      "source": "src/components/ui/AnimataShaderSurface.jsx",
+      "target": "AnimataShaderSurface.jsx"
+    }
+  ]
+}

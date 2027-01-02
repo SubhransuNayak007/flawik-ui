@@ -1,0 +1,12 @@
+{
+  "name": "rb-crystalized-ball",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbCrystalizedBall.jsx",
+      "target": "RbCrystalizedBall.jsx"
+    }
+  ]
+}

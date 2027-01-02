@@ -1,0 +1,16 @@
+{
+  "name": "lw-animated-bubble-particles",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwAnimatedBubbleParticles.tsx",
+      "target": "LwAnimatedBubbleParticles.tsx"
+    },
+    {
+      "source": "src/components/ui/lw/cn.js",
+      "target": "lw/cn.js"
+    }
+  ]
+}

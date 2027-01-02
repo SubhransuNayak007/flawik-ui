@@ -1,0 +1,14 @@
+{
+  "name": "heroui-dropdown",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiDropdown.jsx",
+      "target": "HeroUiDropdown.jsx"
+    }
+  ]
+}

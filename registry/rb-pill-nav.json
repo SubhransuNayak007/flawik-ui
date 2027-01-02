@@ -1,0 +1,14 @@
+{
+  "name": "rb-pill-nav",
+  "category": "navbars",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbPillNav.jsx",
+      "target": "RbPillNav.jsx"
+    }
+  ]
+}

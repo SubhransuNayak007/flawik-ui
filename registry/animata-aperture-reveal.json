@@ -1,0 +1,14 @@
+{
+  "name": "animata-aperture-reveal",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataApertureReveal.jsx",
+      "target": "AnimataApertureReveal.jsx"
+    }
+  ]
+}

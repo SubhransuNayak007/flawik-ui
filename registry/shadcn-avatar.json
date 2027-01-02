@@ -1,0 +1,12 @@
+{
+  "name": "shadcn-avatar",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ShadcnAvatar.jsx",
+      "target": "ShadcnAvatar.jsx"
+    }
+  ]
+}

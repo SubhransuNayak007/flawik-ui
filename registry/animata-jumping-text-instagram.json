@@ -1,0 +1,14 @@
+{
+  "name": "animata-jumping-text-instagram",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataJumpingTextInstagram.jsx",
+      "target": "AnimataJumpingTextInstagram.jsx"
+    }
+  ]
+}

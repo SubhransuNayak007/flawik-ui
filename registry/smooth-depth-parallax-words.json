@@ -1,0 +1,12 @@
+{
+  "name": "smooth-depth-parallax-words",
+  "category": "text-effects",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothDepthParallaxWordsShowcase.jsx",
+      "target": "SmoothDepthParallaxWordsShowcase.jsx"
+    }
+  ]
+}

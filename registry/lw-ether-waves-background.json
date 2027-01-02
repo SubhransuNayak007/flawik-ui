@@ -1,0 +1,15 @@
+{
+  "name": "lw-ether-waves-background",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion",
+    "three"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwEtherWavesBackground.tsx",
+      "target": "LwEtherWavesBackground.tsx"
+    }
+  ]
+}

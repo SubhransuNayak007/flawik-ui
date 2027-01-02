@@ -1,0 +1,14 @@
+{
+  "name": "animata-alarm-clock",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataAlarmClock.jsx",
+      "target": "AnimataAlarmClock.jsx"
+    }
+  ]
+}

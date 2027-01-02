@@ -1,0 +1,12 @@
+{
+  "name": "cult-halo-badge",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultHaloBadge.jsx",
+      "target": "CultHaloBadge.jsx"
+    }
+  ]
+}

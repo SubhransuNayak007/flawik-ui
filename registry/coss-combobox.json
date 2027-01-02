@@ -1,0 +1,14 @@
+{
+  "name": "coss-combobox",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CossCombobox.jsx",
+      "target": "CossCombobox.jsx"
+    }
+  ]
+}

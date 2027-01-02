@@ -1,0 +1,19 @@
+{
+  "name": "animata-gradient",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataGradient.jsx",
+      "target": "AnimataGradient.jsx"
+    },
+    {
+      "source": "src/components/ui/AnimataMovingGradient.jsx",
+      "target": "AnimataMovingGradient.jsx"
+    }
+  ]
+}

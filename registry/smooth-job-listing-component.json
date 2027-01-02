@@ -1,0 +1,12 @@
+{
+  "name": "smooth-job-listing-component",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothJobListingComponentShowcase.jsx",
+      "target": "SmoothJobListingComponentShowcase.jsx"
+    }
+  ]
+}

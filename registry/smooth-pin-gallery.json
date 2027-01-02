@@ -1,0 +1,20 @@
+{
+  "name": "smooth-pin-gallery",
+  "category": "cards",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothPinGalleryShowcase.jsx",
+      "target": "SmoothPinGalleryShowcase.jsx"
+    },
+    {
+      "source": "src/components/ui/smooth-data/scenes.js",
+      "target": "smooth-data/scenes.js"
+    },
+    {
+      "source": "src/components/ui/smooth-data/cast.js",
+      "target": "smooth-data/cast.js"
+    }
+  ]
+}

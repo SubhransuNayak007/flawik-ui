@@ -1,0 +1,12 @@
+{
+  "name": "lw-feedback-widget",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwFeedbackWidget.tsx",
+      "target": "LwFeedbackWidget.tsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "lw-exclusive-tab",
+  "category": "navbars",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwExclusiveTab.tsx",
+      "target": "LwExclusiveTab.tsx"
+    }
+  ]
+}

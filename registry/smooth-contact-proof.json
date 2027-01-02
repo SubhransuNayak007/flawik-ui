@@ -1,0 +1,12 @@
+{
+  "name": "smooth-contact-proof",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothContactProofShowcase.jsx",
+      "target": "SmoothContactProofShowcase.jsx"
+    }
+  ]
+}

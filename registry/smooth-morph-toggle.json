@@ -1,0 +1,14 @@
+{
+  "name": "smooth-morph-toggle",
+  "category": "toggles",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothMorphToggleShowcase.jsx",
+      "target": "SmoothMorphToggleShowcase.jsx"
+    }
+  ]
+}

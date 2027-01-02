@@ -1,0 +1,14 @@
+{
+  "name": "animata-interactive-grid",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataInteractiveGrid.jsx",
+      "target": "AnimataInteractiveGrid.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "lw-fall-beam-background",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwFallBeamBackground.tsx",
+      "target": "LwFallBeamBackground.tsx"
+    }
+  ]
+}

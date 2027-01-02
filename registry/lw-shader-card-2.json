@@ -1,0 +1,12 @@
+{
+  "name": "lw-shader-card-2",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwShaderCard2.tsx",
+      "target": "LwShaderCard2.tsx"
+    }
+  ]
+}

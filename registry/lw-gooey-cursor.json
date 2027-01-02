@@ -1,0 +1,12 @@
+{
+  "name": "lw-gooey-cursor",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwGooeyCursor.tsx",
+      "target": "LwGooeyCursor.tsx"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "lw-parallax-scroll",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwParallaxScroll.tsx",
+      "target": "LwParallaxScroll.tsx"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "rb-pixel-swap",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbPixelSwap.jsx",
+      "target": "RbPixelSwap.jsx"
+    }
+  ]
+}

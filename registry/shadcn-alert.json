@@ -1,0 +1,12 @@
+{
+  "name": "shadcn-alert",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ShadcnAlert.jsx",
+      "target": "ShadcnAlert.jsx"
+    }
+  ]
+}

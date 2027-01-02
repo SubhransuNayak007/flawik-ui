@@ -1,0 +1,19 @@
+{
+  "name": "lw-sidebar",
+  "category": "navbars",
+  "npmDependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwSidebar.tsx",
+      "target": "LwSidebar.tsx"
+    },
+    {
+      "source": "src/components/ui/lw/cn.js",
+      "target": "lw/cn.js"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "smooth-crystal-lettering",
+  "category": "text-effects",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothCrystalLetteringShowcase.jsx",
+      "target": "SmoothCrystalLetteringShowcase.jsx"
+    }
+  ]
+}

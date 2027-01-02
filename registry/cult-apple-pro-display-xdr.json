@@ -1,0 +1,12 @@
+{
+  "name": "cult-apple-pro-display-xdr",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultAppleProDisplayXdr.jsx",
+      "target": "CultAppleProDisplayXdr.jsx"
+    }
+  ]
+}

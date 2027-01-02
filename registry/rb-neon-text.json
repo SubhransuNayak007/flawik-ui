@@ -1,0 +1,12 @@
+{
+  "name": "rb-neon-text",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbNeonText.jsx",
+      "target": "RbNeonText.jsx"
+    }
+  ]
+}

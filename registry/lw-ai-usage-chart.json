@@ -1,0 +1,12 @@
+{
+  "name": "lw-ai-usage-chart",
+  "category": "ai-ui",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwAiUsageChart.tsx",
+      "target": "LwAiUsageChart.tsx"
+    }
+  ]
+}

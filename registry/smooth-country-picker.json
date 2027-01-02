@@ -1,0 +1,12 @@
+{
+  "name": "smooth-country-picker",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothCountryPickerShowcase.jsx",
+      "target": "SmoothCountryPickerShowcase.jsx"
+    }
+  ]
+}

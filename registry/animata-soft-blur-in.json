@@ -1,0 +1,18 @@
+{
+  "name": "animata-soft-blur-in",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataSoftBlurIn.jsx",
+      "target": "AnimataSoftBlurIn.jsx"
+    },
+    {
+      "source": "src/components/ui/AnimataTextAnimator.jsx",
+      "target": "AnimataTextAnimator.jsx"
+    }
+  ]
+}

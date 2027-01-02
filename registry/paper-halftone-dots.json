@@ -1,0 +1,14 @@
+{
+  "name": "paper-halftone-dots",
+  "category": "bgs",
+  "npmDependencies": [
+    "@paper-design/shaders-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/PaperHalftoneDots.jsx",
+      "target": "PaperHalftoneDots.jsx"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "smooth-expandable-cards",
+  "category": "cards",
+  "npmDependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothExpandableCards.jsx",
+      "target": "SmoothExpandableCards.jsx"
+    }
+  ]
+}

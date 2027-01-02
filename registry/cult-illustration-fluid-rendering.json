@@ -1,0 +1,12 @@
+{
+  "name": "cult-illustration-fluid-rendering",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultIllustrationFluidRendering.jsx",
+      "target": "CultIllustrationFluidRendering.jsx"
+    }
+  ]
+}

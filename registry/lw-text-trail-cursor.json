@@ -1,0 +1,12 @@
+{
+  "name": "lw-text-trail-cursor",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwTextTrailCursor.tsx",
+      "target": "LwTextTrailCursor.tsx"
+    }
+  ]
+}

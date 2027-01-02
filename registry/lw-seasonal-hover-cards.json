@@ -1,0 +1,16 @@
+{
+  "name": "lw-seasonal-hover-cards",
+  "category": "cards",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwSeasonalHoverCards.tsx",
+      "target": "LwSeasonalHoverCards.tsx"
+    },
+    {
+      "source": "src/components/ui/lw/cn.js",
+      "target": "lw/cn.js"
+    }
+  ]
+}

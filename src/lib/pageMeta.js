@@ -79,7 +79,7 @@ export const iconsMeta = (setLabel, count = 55417, setSlug = undefined, setDetai
       ? `${setLabel} Icons - Multi-Platform SVG & React | Flawik`
       : `${Number(count).toLocaleString()} Free Icons - ${setCount} Open-Source Sets | Flawik`;
   const description = isAnimated
-    ? 'Browse 1,979 animated icons across Solar WAAPI motions, Lucide Animated, AnimateIcons Lucide, and AnimateIcons Huge. Copy SVG, React, Vue, Svelte, SwiftUI, Flutter, or Android snippets.'
+    ? 'Browse 1,969 animated pack icons across Lucide Animated, AnimateIcons Lucide, and AnimateIcons Huge, plus 10 Solar WAAPI motions. Copy SVG, React, Vue, Svelte, SwiftUI, Flutter, or Android snippets.'
     : setLabel && setDetails
       ? `Browse ${Number(setDetails.total).toLocaleString()} ${setLabel} icons across ${setDetails.styles} ${setDetails.styles === 1 ? 'style' : 'styles'} (${setDetails.license}). Copy SVG, React, Vue, Svelte, Angular, SwiftUI, Flutter, or Android snippets.`
       : `Browse ${Number(count).toLocaleString()} free icons across ${setCount} open-source sets including Solar, Lucide, Heroicons, Tabler, Phosphor, Hugeicons, Lucide Animated, AnimateIcons, Bootstrap Icons, Iconoir, Ionicons, Octicons, and Flag Icons.`;
@@ -91,15 +91,68 @@ export const iconsMeta = (setLabel, count = 55417, setSlug = undefined, setDetai
   };
 };
 
-export const stylesMeta = (brandName = null, host = null, count = 409) => ({
-  path: host ? `/styles/${host}` : '/styles',
-  ogType: 'website',
-  title: brandName
+export const stylesMeta = (brandName = null, host = null, count = 409) => {
+  const fullTitle = brandName
     ? `${brandName} DESIGN.md & Style Tokens | Flawik`
-    : `${count} Design Styles & DESIGN.md Library | Flawik`,
-  description: brandName
-    ? `Live style guide, measured color tokens, typography scale, radii, CSS variables, and downloadable DESIGN.md for ${brandName} (${host}).`
-    : `Explore ${count} measured design systems with live previews, color tokens, typography scales, CSS variables, and downloadable DESIGN.md files.`,
+    : `${count} Design Styles & DESIGN.md Library | Flawik`;
+  return {
+    path: host ? `/styles/${host}` : '/styles',
+    ogType: 'website',
+    title: fullTitle.length <= 65 ? fullTitle : `${brandName} DESIGN.md | Flawik`,
+    description: summarise(
+      brandName
+        ? `Live style guide, measured color tokens, typography scale, radii, CSS variables, and downloadable DESIGN.md for ${brandName} (${host}).`
+        : `Explore ${count} measured design systems with live previews, color tokens, typography scales, CSS variables, and downloadable DESIGN.md files.`,
+      160,
+    ),
+  };
+};
+
+export const mobileMeta = (counts = null) => ({
+  path: '/mobile',
+  ogType: 'website',
+  title: 'Mobile Design Systems - iOS & Android | Flawik',
+  description: summarise(
+    counts
+      ? `Explore ${counts.totalSources} audited iOS, Android, React Native, and Flutter sources, ${counts.patterns} interactive phone-frame web twins, ${counts.snippets} native code excerpts, ${counts.guideFiles} mobile DESIGN.md files, and W3C DTCG tokens.`
+      : 'Interactive iOS Liquid Glass and Android Material 3 Expressive web twins paired with SwiftUI, Compose, React Native, Flutter excerpts, W3C DTCG tokens, and mobile DESIGN.md specs.',
+    160,
+  ),
+});
+
+export const mcpMeta = (componentCount = 2100, elementCount = 3144, iconCount = 55417, styleCount = 409) => ({
+  path: '/mcp',
+  ogType: 'website',
+  title: 'Flawik MCP Server - UI, Icons & DESIGN.md for AI Agents',
+  description: summarise(
+    `Connect Claude Code, Cursor, Windsurf, or Claude Desktop to ${Number(componentCount).toLocaleString()} React components, ${Number(elementCount).toLocaleString()} HTML & CSS elements, ${Number(iconCount).toLocaleString()} icons, ${styleCount} DESIGN.md brand systems, and mobile specs via 19 MCP tools.`,
+    160,
+  ),
+});
+
+export const liquidGlassMeta = (count = 87) => ({
+  path: '/liquid-glass',
+  ogType: 'website',
+  title: 'WebGL2 Liquid Glass React Components - Flawik',
+  description: summarise(
+    `Explore ${count} open-source Liquid Glass React components powered by real WebGL2 ray-bent optical refraction, accessible @ui-sdk primitives, and automatic light/dark adaptation. MIT licensed.`,
+    160,
+  ),
+});
+
+export const compareMeta = () => ({
+  path: '/compare',
+  ogType: 'website',
+  title: 'Flawik vs shadcn/ui, Aceternity, Magic UI & React Bits',
+  description: 'Side-by-side factual comparison of open-source React UI libraries: source ownership, WebGL2 liquid glass, HTML & CSS elements, icons, DESIGN.md systems, and MCP support.',
+});
+
+export const bloodMeta = (count = 1041) => ({
+  path: '/blood',
+  ogType: 'website',
+  robots: 'noindex, follow',
+  title: 'Flawik Blood UI Mirror | Flawik',
+  description: `Blood DSL target mirror of ${Number(count).toLocaleString()} Flawik React components across static CSS, interactive SVG, and WebGL tiers.`,
 });
 
 export const attributionsMeta = () => ({
@@ -109,9 +162,24 @@ export const attributionsMeta = () => ({
   description: 'Open-source credits, upstream inspiration, modifications, and MIT, ISC, CC0-1.0, and CC BY 4.0 license notices for Flawik UI elements and icons.',
 });
 
+function defaultMarkdownPath(path) {
+  if (!path) return `${SITE_URL}/llms.txt`;
+  if (path === '/icons') return `${SITE_URL}/icons.md`;
+  if (path.startsWith('/icons/')) return `${SITE_URL}${path}.md`;
+  if (path.startsWith('/styles/')) return `${SITE_URL}${path}.md`;
+  if (path === '/mcp') return `${SITE_URL}/mcp.md`;
+  if (path.startsWith('/components/') && path !== '/components/documentation') return `${SITE_URL}${path}.md`;
+  return `${SITE_URL}/llms.txt`;
+}
+
 /** Point the document at a page. Used on route changes in the app. */
-export function applyMeta({ path, title, description, ogType = 'website', image, imageAlt, markdownPath }) {
+export function applyMeta({ path, title, description, ogType = 'website', image, imageAlt, markdownPath, robots }) {
   const set = (selector, attribute, value) => document.head.querySelector(selector)?.setAttribute(attribute, value);
+  const canonicalEl = document.head.querySelector('link[rel="canonical"]');
+  const currentCanonical = canonicalEl?.getAttribute('href') || '';
+  const nextCanonical = path ? SITE_URL + path : '';
+  const sameRoute = Boolean(path && currentCanonical === nextCanonical);
+
   document.title = title;
   set('meta[name="description"]', 'content', description);
   set('meta[property="og:type"]', 'content', ogType);
@@ -119,18 +187,29 @@ export function applyMeta({ path, title, description, ogType = 'website', image,
   set('meta[property="og:description"]', 'content', description);
   set('meta[name="twitter:title"]', 'content', title);
   set('meta[name="twitter:description"]', 'content', description);
-  const ogImage = image || `${SITE_URL}/og/flawik.jpg`;
+
+  // Preserve pre-rendered per-page unique og:image / twitter:image when hydrating
+  // or staying on the same canonical route without an explicit image override.
+  const existingOg = document.head.querySelector('meta[property="og:image"]')?.getAttribute('content');
+  const ogImage = image || (sameRoute && existingOg ? existingOg : `${SITE_URL}/og/flawik.jpg`);
   set('meta[property="og:image"]', 'content', ogImage);
   set('meta[name="twitter:image"]', 'content', ogImage);
   if (imageAlt) {
     set('meta[property="og:image:alt"]', 'content', imageAlt);
     set('meta[name="twitter:image:alt"]', 'content', imageAlt);
+  } else if (!sameRoute) {
+    const defaultAlt = 'Flawik - free animated React components, HTML & CSS elements, and multi-platform icons';
+    set('meta[property="og:image:alt"]', 'content', defaultAlt);
+    set('meta[name="twitter:image:alt"]', 'content', defaultAlt);
   }
-  const mdHref = markdownPath || (path && path.startsWith('/components/') && path !== '/components/documentation' ? `${SITE_URL}${path}.md` : `${SITE_URL}/llms.txt`);
+
+  const mdHref = markdownPath
+    ? (markdownPath.startsWith('http') ? markdownPath : SITE_URL + markdownPath)
+    : defaultMarkdownPath(path);
   set('link[rel="alternate"][type="text/markdown"]', 'href', mdHref);
-  set('meta[name="robots"]', 'content', path ? 'index, follow, max-image-preview:large, max-snippet:-1' : 'noindex, follow');
+  set('meta[name="robots"]', 'content', robots || (path ? 'index, follow, max-image-preview:large, max-snippet:-1' : 'noindex, follow'));
   if (path) {
-    set('link[rel="canonical"]', 'href', SITE_URL + path);
-    set('meta[property="og:url"]', 'content', SITE_URL + path);
+    set('link[rel="canonical"]', 'href', nextCanonical);
+    set('meta[property="og:url"]', 'content', nextCanonical);
   }
 }

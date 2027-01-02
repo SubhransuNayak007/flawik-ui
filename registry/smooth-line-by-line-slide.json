@@ -1,0 +1,12 @@
+{
+  "name": "smooth-line-by-line-slide",
+  "category": "charts",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothLineByLineSlideShowcase.jsx",
+      "target": "SmoothLineByLineSlideShowcase.jsx"
+    }
+  ]
+}

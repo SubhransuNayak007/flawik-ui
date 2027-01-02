@@ -1,0 +1,18 @@
+{
+  "name": "lw-marquee-menu",
+  "category": "navbars",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwMarqueeMenu.tsx",
+      "target": "LwMarqueeMenu.tsx"
+    },
+    {
+      "source": "src/components/ui/lw/cn.js",
+      "target": "lw/cn.js"
+    }
+  ]
+}

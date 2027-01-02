@@ -1,0 +1,14 @@
+{
+  "name": "lw-volt-rating",
+  "category": "toggles",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwVoltRating.tsx",
+      "target": "LwVoltRating.tsx"
+    }
+  ]
+}

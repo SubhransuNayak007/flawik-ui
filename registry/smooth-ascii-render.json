@@ -1,0 +1,14 @@
+{
+  "name": "smooth-ascii-render",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothAsciiRender.jsx",
+      "target": "SmoothAsciiRender.jsx"
+    }
+  ]
+}

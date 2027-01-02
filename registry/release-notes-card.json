@@ -1,0 +1,14 @@
+{
+  "name": "release-notes-card",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ReleaseNotesCard.tsx",
+      "target": "ReleaseNotesCard.tsx"
+    }
+  ]
+}

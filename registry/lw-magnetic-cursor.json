@@ -1,0 +1,12 @@
+{
+  "name": "lw-magnetic-cursor",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwMagneticCursor.tsx",
+      "target": "LwMagneticCursor.tsx"
+    }
+  ]
+}

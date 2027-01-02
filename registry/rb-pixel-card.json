@@ -1,0 +1,14 @@
+{
+  "name": "rb-pixel-card",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbPixelCard.jsx",
+      "target": "RbPixelCard.jsx"
+    }
+  ]
+}

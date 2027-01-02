@@ -1,0 +1,12 @@
+{
+  "name": "star-orbit-button",
+  "category": "buttons",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/StarOrbitButton.tsx",
+      "target": "StarOrbitButton.tsx"
+    }
+  ]
+}

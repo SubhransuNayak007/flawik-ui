@@ -1,0 +1,16 @@
+{
+  "name": "animata-shattered-glass",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataShatteredGlass.jsx",
+      "target": "AnimataShatteredGlass.jsx"
+    },
+    {
+      "source": "src/components/ui/AnimataShaderSurface.jsx",
+      "target": "AnimataShaderSurface.jsx"
+    }
+  ]
+}

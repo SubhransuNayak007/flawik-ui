@@ -1,0 +1,14 @@
+{
+  "name": "heroui-date-range-picker",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiDateRangePicker.jsx",
+      "target": "HeroUiDateRangePicker.jsx"
+    }
+  ]
+}

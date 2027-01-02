@@ -1,0 +1,14 @@
+{
+  "name": "animata-shape-shifter",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataShapeShifter.jsx",
+      "target": "AnimataShapeShifter.jsx"
+    }
+  ]
+}

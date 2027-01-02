@@ -1,0 +1,14 @@
+{
+  "name": "kokonut-loader",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutLoader.jsx",
+      "target": "KokonutLoader.jsx"
+    }
+  ]
+}

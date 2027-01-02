@@ -1,0 +1,14 @@
+{
+  "name": "animata-swap-card",
+  "category": "cards",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataSwapCard.jsx",
+      "target": "AnimataSwapCard.jsx"
+    }
+  ]
+}

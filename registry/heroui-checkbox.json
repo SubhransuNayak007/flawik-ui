@@ -1,0 +1,14 @@
+{
+  "name": "heroui-checkbox",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiCheckbox.jsx",
+      "target": "HeroUiCheckbox.jsx"
+    }
+  ]
+}

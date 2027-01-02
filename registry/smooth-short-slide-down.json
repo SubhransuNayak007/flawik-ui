@@ -1,0 +1,12 @@
+{
+  "name": "smooth-short-slide-down",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothShortSlideDownShowcase.jsx",
+      "target": "SmoothShortSlideDownShowcase.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "infinite-orbit-menu",
+  "category": "navbars",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/InfiniteOrbitMenu.tsx",
+      "target": "InfiniteOrbitMenu.tsx"
+    }
+  ]
+}

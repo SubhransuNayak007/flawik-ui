@@ -1,0 +1,14 @@
+{
+  "name": "smooth-animated-file-upload",
+  "category": "loaders",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothAnimatedFileUpload.jsx",
+      "target": "SmoothAnimatedFileUpload.jsx"
+    }
+  ]
+}

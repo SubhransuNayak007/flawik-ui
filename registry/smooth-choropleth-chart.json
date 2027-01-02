@@ -1,0 +1,26 @@
+{
+  "name": "smooth-choropleth-chart",
+  "category": "charts",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothChoroplethChartShowcase.jsx",
+      "target": "SmoothChoroplethChartShowcase.jsx"
+    },
+    {
+      "source": "src/components/ui/smooth-examples/demo-options.jsx",
+      "target": "smooth-examples/demo-options.jsx"
+    },
+    {
+      "source": "src/components/ui/smooth-examples/shared/chart-effects.jsx",
+      "target": "smooth-examples/shared/chart-effects.jsx"
+    },
+    {
+      "source": "src/components/ui/smooth-examples/shared/world-countries.js",
+      "target": "smooth-examples/shared/world-countries.js"
+    }
+  ]
+}

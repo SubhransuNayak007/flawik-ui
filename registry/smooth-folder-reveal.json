@@ -1,0 +1,14 @@
+{
+  "name": "smooth-folder-reveal",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothFolderReveal.jsx",
+      "target": "SmoothFolderReveal.jsx"
+    }
+  ]
+}

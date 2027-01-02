@@ -1,0 +1,14 @@
+{
+  "name": "rb-accordion-gallery",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "gsap"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbAccordionGallery.jsx",
+      "target": "RbAccordionGallery.jsx"
+    }
+  ]
+}

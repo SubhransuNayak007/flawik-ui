@@ -1,0 +1,12 @@
+{
+  "name": "lw-beam-flow",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwBeamFlow.tsx",
+      "target": "LwBeamFlow.tsx"
+    }
+  ]
+}

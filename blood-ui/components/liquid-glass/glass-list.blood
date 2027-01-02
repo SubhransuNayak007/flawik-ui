@@ -1,0 +1,69 @@
+/// Flawik UI component: Glass List
+/// Category: liquid-glass | Tier: 3 (webgl-glass-shader)
+/// Source: src/components/ui/GlassList.jsx
+/// Detected: Glass=true | WebGL=false | Canvas=false
+/// Native glass uses ui.Glass.Surface + frost; browser builds pair with ui.web WebGPU/WGSL.
+namespace flawik.liquid_glass.glass_list
+
+@derive(Copy, Eq, Show)
+pub enum Msg { ToggleLens, Reset }
+
+@derive(Copy)
+pub struct State {
+    dark: bool = false,
+    elevated: bool = true,
+    frost: f32 = 1.0,
+}
+
+pub fn draw(s: State, mut v: ui.View<Msg>) {
+    let p = flawik.tokens.palette_for(if s.dark { .Dark } else { .Light })
+    let lens = ui.Style {
+        radius: 26.0,
+        squircle: true,
+        overlay: true,
+        frost: if s.elevated { s.frost } else { 0.0 },
+        glass: ui.Glass.Surface,
+        border: .Some(p.border_strong),
+        border_w: 1.0,
+        pad: ui.Insets.all(20.0),
+    }
+    v.stack("glass-list", ui.Box { w: .Fixed { pt: 320.0 }, h: .Fixed { pt: 160.0 } }) { v =>
+        v.canvas("glass-list-shader", ui.Size { w: 320.0, h: 160.0 }) { mut c, _ =>
+            let glow = ui.canvas.StrokeStyle {
+                width: 3.0,
+                ink: p.component_accent,
+                caps: ui.CAP_ROUND,
+                drift: ui.canvas.Drift.Spin { rad_per_s: 1.8 },
+            }
+            c.arc(ui.canvas.Pt.new(160.0, 80.0), 48.0, 0.0, 4.4, glow)
+        }
+        v.col("glass-list-glass", ui.Box { style: v.style(lens), gap: 6.0 }) { v =>
+            v.text("glass-list-title", "Glass List", v.style(ui.Style {
+                color: .Some(p.text_primary),
+                font: ui.Font { scale: 1.2, face: ui.FACE_USER },
+            }))
+            v.text("glass-list-sub", "Optical GPU surface via ui.Glass & ui.canvas", v.style(ui.Style {
+                color: .Some(p.text_secondary),
+            }))
+        }
+    }
+}
+
+pub fn on(mut s: State, move msg: Msg, move cmds: ui.Cmds<Msg>) -> ui.Cmds<Msg> {
+    match msg {
+        .ToggleLens => { s.elevated = !s.elevated }
+        .Reset => {
+            s.elevated = true
+            s.frost = 1.0
+        }
+    }
+    cmds
+}
+
+test "glass_list_lens_toggle" {
+    let s = State {}
+    let _ = on(mut s, move Msg.ToggleLens, move ui.Cmds.new())
+    assert(s.elevated == false)
+    let _ = on(mut s, move Msg.Reset, move ui.Cmds.new())
+    assert(s.elevated == true)
+}

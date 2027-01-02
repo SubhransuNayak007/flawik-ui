@@ -1,0 +1,12 @@
+{
+  "name": "shadcn-label",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ShadcnLabel.jsx",
+      "target": "ShadcnLabel.jsx"
+    }
+  ]
+}

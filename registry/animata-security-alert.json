@@ -1,0 +1,14 @@
+{
+  "name": "animata-security-alert",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataSecurityAlert.jsx",
+      "target": "AnimataSecurityAlert.jsx"
+    }
+  ]
+}

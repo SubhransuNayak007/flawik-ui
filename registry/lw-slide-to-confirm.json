@@ -1,0 +1,19 @@
+{
+  "name": "lw-slide-to-confirm",
+  "category": "buttons",
+  "npmDependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwSlideToConfirm.tsx",
+      "target": "LwSlideToConfirm.tsx"
+    },
+    {
+      "source": "src/components/ui/lw/cn.js",
+      "target": "lw/cn.js"
+    }
+  ]
+}

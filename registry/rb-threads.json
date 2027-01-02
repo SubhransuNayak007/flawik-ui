@@ -1,0 +1,18 @@
+{
+  "name": "rb-threads",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbThreads.jsx",
+      "target": "RbThreads.jsx"
+    },
+    {
+      "source": "src/components/ui/RbCanvasStage.jsx",
+      "target": "RbCanvasStage.jsx"
+    }
+  ]
+}

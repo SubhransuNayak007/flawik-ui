@@ -1,0 +1,14 @@
+{
+  "name": "paper-paper-texture",
+  "category": "bgs",
+  "npmDependencies": [
+    "@paper-design/shaders-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/PaperPaperTexture.jsx",
+      "target": "PaperPaperTexture.jsx"
+    }
+  ]
+}

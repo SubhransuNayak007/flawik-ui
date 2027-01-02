@@ -1,0 +1,12 @@
+{
+  "name": "moving-dot-field",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/MovingDotField.tsx",
+      "target": "MovingDotField.tsx"
+    }
+  ]
+}

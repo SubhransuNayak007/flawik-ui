@@ -1,0 +1,22 @@
+{
+  "name": "smooth-glass-card",
+  "category": "cards",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothGlassCardShowcase.jsx",
+      "target": "SmoothGlassCardShowcase.jsx"
+    },
+    {
+      "source": "src/components/ui/smooth-data/scenes.js",
+      "target": "smooth-data/scenes.js"
+    },
+    {
+      "source": "src/components/ui/smooth-data/cast.js",
+      "target": "smooth-data/cast.js"
+    }
+  ]
+}

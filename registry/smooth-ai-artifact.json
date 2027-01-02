@@ -1,0 +1,15 @@
+{
+  "name": "smooth-ai-artifact",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothAiArtifact.jsx",
+      "target": "SmoothAiArtifact.jsx"
+    }
+  ]
+}

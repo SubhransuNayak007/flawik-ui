@@ -1,0 +1,14 @@
+{
+  "name": "fancy-css-box",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/FancyCssBox.jsx",
+      "target": "FancyCssBox.jsx"
+    }
+  ]
+}

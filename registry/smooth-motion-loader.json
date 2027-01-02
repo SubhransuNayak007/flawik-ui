@@ -1,0 +1,12 @@
+{
+  "name": "smooth-motion-loader",
+  "category": "loaders",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothMotionLoaderShowcase.jsx",
+      "target": "SmoothMotionLoaderShowcase.jsx"
+    }
+  ]
+}

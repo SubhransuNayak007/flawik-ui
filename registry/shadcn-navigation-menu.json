@@ -1,0 +1,14 @@
+{
+  "name": "shadcn-navigation-menu",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ShadcnNavigationMenu.jsx",
+      "target": "ShadcnNavigationMenu.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "rb-staggered-menu",
+  "category": "navbars",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbStaggeredMenu.jsx",
+      "target": "RbStaggeredMenu.jsx"
+    }
+  ]
+}

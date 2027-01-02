@@ -1,0 +1,12 @@
+{
+  "name": "lw-meteors-flow",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwMeteorsFlow.tsx",
+      "target": "LwMeteorsFlow.tsx"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "lw-smart-radio-group",
+  "category": "toggles",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwSmartRadioGroup.tsx",
+      "target": "LwSmartRadioGroup.tsx"
+    }
+  ]
+}

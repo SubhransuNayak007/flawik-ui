@@ -1,0 +1,12 @@
+{
+  "name": "coss-textarea",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CossTextarea.jsx",
+      "target": "CossTextarea.jsx"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "heroui-color-input-group",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiColorInputGroup.jsx",
+      "target": "HeroUiColorInputGroup.jsx"
+    }
+  ]
+}

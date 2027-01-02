@@ -1,0 +1,12 @@
+{
+  "name": "lw-electro-background",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwElectroBackground.tsx",
+      "target": "LwElectroBackground.tsx"
+    }
+  ]
+}

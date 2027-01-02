@@ -1,0 +1,14 @@
+{
+  "name": "rb-infinite-menu",
+  "category": "navbars",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbInfiniteMenu.jsx",
+      "target": "RbInfiniteMenu.jsx"
+    }
+  ]
+}

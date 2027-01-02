@@ -1,0 +1,14 @@
+{
+  "name": "shadcn-resizable",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ShadcnResizable.jsx",
+      "target": "ShadcnResizable.jsx"
+    }
+  ]
+}

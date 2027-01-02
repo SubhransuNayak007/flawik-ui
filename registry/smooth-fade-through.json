@@ -1,0 +1,14 @@
+{
+  "name": "smooth-fade-through",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothFadeThrough.jsx",
+      "target": "SmoothFadeThrough.jsx"
+    }
+  ]
+}

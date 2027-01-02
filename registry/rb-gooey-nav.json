@@ -1,0 +1,14 @@
+{
+  "name": "rb-gooey-nav",
+  "category": "navbars",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbGooeyNav.jsx",
+      "target": "RbGooeyNav.jsx"
+    }
+  ]
+}

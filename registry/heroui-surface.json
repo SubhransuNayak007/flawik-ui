@@ -1,0 +1,12 @@
+{
+  "name": "heroui-surface",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiSurface.jsx",
+      "target": "HeroUiSurface.jsx"
+    }
+  ]
+}

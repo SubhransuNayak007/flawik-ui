@@ -1,0 +1,14 @@
+{
+  "name": "lw-card-stack",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwCardStack.tsx",
+      "target": "LwCardStack.tsx"
+    }
+  ]
+}

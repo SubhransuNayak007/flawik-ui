@@ -1,0 +1,12 @@
+{
+  "name": "smooth-top-down-letters",
+  "category": "text-effects",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothTopDownLettersShowcase.jsx",
+      "target": "SmoothTopDownLettersShowcase.jsx"
+    }
+  ]
+}

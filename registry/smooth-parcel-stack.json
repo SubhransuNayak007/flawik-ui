@@ -1,0 +1,18 @@
+{
+  "name": "smooth-parcel-stack",
+  "category": "cards",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothParcelStackShowcase.jsx",
+      "target": "SmoothParcelStackShowcase.jsx"
+    },
+    {
+      "source": "src/components/ui/smooth-examples/demo-options.jsx",
+      "target": "smooth-examples/demo-options.jsx"
+    }
+  ]
+}

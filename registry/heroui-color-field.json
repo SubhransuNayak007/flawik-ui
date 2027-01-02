@@ -1,0 +1,12 @@
+{
+  "name": "heroui-color-field",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiColorField.jsx",
+      "target": "HeroUiColorField.jsx"
+    }
+  ]
+}

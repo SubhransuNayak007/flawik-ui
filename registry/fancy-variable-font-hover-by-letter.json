@@ -1,0 +1,14 @@
+{
+  "name": "fancy-variable-font-hover-by-letter",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/FancyVariableFontHoverByLetter.jsx",
+      "target": "FancyVariableFontHoverByLetter.jsx"
+    }
+  ]
+}

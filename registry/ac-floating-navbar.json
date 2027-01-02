@@ -1,0 +1,14 @@
+{
+  "name": "ac-floating-navbar",
+  "category": "navbars",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AcFloatingNavbar.jsx",
+      "target": "AcFloatingNavbar.jsx"
+    }
+  ]
+}

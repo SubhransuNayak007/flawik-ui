@@ -1,0 +1,14 @@
+{
+  "name": "animata-pricing",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataPricing.jsx",
+      "target": "AnimataPricing.jsx"
+    }
+  ]
+}

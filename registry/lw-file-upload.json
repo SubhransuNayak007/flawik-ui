@@ -1,0 +1,14 @@
+{
+  "name": "lw-file-upload",
+  "category": "toggles",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwFileUpload.tsx",
+      "target": "LwFileUpload.tsx"
+    }
+  ]
+}

@@ -20,6 +20,8 @@ export type CodeBlockProps = {
   slug?: string;
   /** True for pure HTML+CSS elements (shows HTML/CSS/Single file/Prompt tabs). */
   pureHtml?: boolean;
+  /** True for Blood UI elements (shows only Blood code, Blood CLI, and Prompt). */
+  bloodOnly?: boolean;
   defaultTheme?: Theme;
   theme?: Theme;
   onThemeChange?: (theme:Theme)=>void;
@@ -46,7 +48,7 @@ const CodeLines = React.memo(function CodeLines({text,plain}:{text:string;plain?
 
 export default function CodeBlock({
   filename="HyperspeedWarp.tsx", source=sample, usage=example, styles, prompt, slug,
-  pureHtml=false,
+  pureHtml=false, bloodOnly=false,
   packages=["react","react-dom"], defaultTheme="light", theme, onClose,
   height="min(710px, 90dvh)", initialTab="Component"
 }:CodeBlockProps){
@@ -58,7 +60,11 @@ export default function CodeBlock({
   const id=React.useId();
   const timeout=React.useRef<number|undefined>(undefined);
   const dark=(theme??mode)==="dark";
-  const tabs=React.useMemo(()=> pureHtml ? [
+  const tabs=React.useMemo(()=> bloodOnly ? [
+    {name:"Blood CLI",language:"Shell",kind:"code" as const,text:usage},
+    {name:"Blood",language:"Blood",kind:"code" as const,text:source},
+    ...(prompt?[{name:"Prompt",language:"Markdown",kind:"prompt" as const,text:prompt}]:[]),
+  ] : pureHtml ? [
     {name:"HTML",language:"HTML",kind:"code" as const,text:source},
     ...(styles?[{name:"CSS",language:"CSS",kind:"code" as const,text:styles}]:[]),
     {name:"Single file",language:"HTML",kind:"code" as const,text:usage},
@@ -73,7 +79,7 @@ export default function CodeBlock({
     ...(styles?[{name:"Styles",language:"CSS",kind:"code" as const,text:styles}]:[]),
     ...(prompt?[{name:"Prompt",language:"Markdown",kind:"prompt" as const,text:prompt}]:[]),
     {name:"Packages",language:"Packages",kind:"packages" as const,text:packages.join("\n")},
-  ],[pureHtml,manager,packages,source,usage,styles,prompt,slug]);
+  ],[bloodOnly,pureHtml,manager,packages,source,usage,styles,prompt,slug]);
   const current=tabs[Math.min(active,tabs.length-1)];
   const text=current.text;
   const language=current.language;

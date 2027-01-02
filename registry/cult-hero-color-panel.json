@@ -1,0 +1,15 @@
+{
+  "name": "cult-hero-color-panel",
+  "category": "bgs",
+  "npmDependencies": [
+    "@paper-design/shaders-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultHeroColorPanel.jsx",
+      "target": "CultHeroColorPanel.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "lw-circular-carousel",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwCircularCarousel.tsx",
+      "target": "LwCircularCarousel.tsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "lw-scroll-velocity-container",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwScrollVelocityContainer.tsx",
+      "target": "LwScrollVelocityContainer.tsx"
+    }
+  ]
+}

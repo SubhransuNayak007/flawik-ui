@@ -1,0 +1,12 @@
+{
+  "name": "shadcn-toggle",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ShadcnToggle.jsx",
+      "target": "ShadcnToggle.jsx"
+    }
+  ]
+}

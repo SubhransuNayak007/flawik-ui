@@ -1,0 +1,15 @@
+{
+  "name": "animata-calendar-widget",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataCalendarWidget.jsx",
+      "target": "AnimataCalendarWidget.jsx"
+    }
+  ]
+}

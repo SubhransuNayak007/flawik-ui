@@ -1,0 +1,12 @@
+{
+  "name": "lw-scroll-para3d",
+  "category": "text-effects",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwScrollPara3d.tsx",
+      "target": "LwScrollPara3d.tsx"
+    }
+  ]
+}

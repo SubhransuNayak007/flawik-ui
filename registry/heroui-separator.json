@@ -1,0 +1,12 @@
+{
+  "name": "heroui-separator",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiSeparator.jsx",
+      "target": "HeroUiSeparator.jsx"
+    }
+  ]
+}

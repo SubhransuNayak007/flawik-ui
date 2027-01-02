@@ -1,0 +1,15 @@
+{
+  "name": "paper-swirl",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion",
+    "@paper-design/shaders-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/PaperSwirl.jsx",
+      "target": "PaperSwirl.jsx"
+    }
+  ]
+}

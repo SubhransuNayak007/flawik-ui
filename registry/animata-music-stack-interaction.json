@@ -1,0 +1,15 @@
+{
+  "name": "animata-music-stack-interaction",
+  "category": "cards",
+  "npmDependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataMusicStackInteraction.jsx",
+      "target": "AnimataMusicStackInteraction.jsx"
+    }
+  ]
+}

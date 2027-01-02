@@ -1,0 +1,23 @@
+import React from "react";
+"use client";
+import HoverImageList from "./smooth/hover-image-list";
+import { castPeople } from "./smooth-data/cast";
+const items = castPeople.slice(0, 4).map((image) => ({
+  alt: image.alt,
+  id: image.id,
+  image: image.src,
+  meta: image.role,
+  title: image.name
+}));
+const fullCanvas = true;
+function HoverImageListDemo() {
+  return <HoverImageList
+    className="in-[#poster-root]:mx-auto h-[var(--demo-stage-height,100dvh)] in-[#poster-root]:h-80 in-[#poster-root]:max-w-xl"
+    imageSize={220}
+    items={items}
+  />;
+}
+export {
+  HoverImageListDemo as default,
+  fullCanvas
+};

@@ -1,0 +1,12 @@
+{
+  "name": "animata-nine",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataNine.jsx",
+      "target": "AnimataNine.jsx"
+    }
+  ]
+}

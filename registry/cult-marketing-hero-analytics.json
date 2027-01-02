@@ -1,0 +1,12 @@
+{
+  "name": "cult-marketing-hero-analytics",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultMarketingHeroAnalytics.jsx",
+      "target": "CultMarketingHeroAnalytics.jsx"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "shadcn-switch",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ShadcnSwitch.jsx",
+      "target": "ShadcnSwitch.jsx"
+    }
+  ]
+}

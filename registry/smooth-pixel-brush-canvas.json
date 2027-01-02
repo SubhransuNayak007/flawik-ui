@@ -1,0 +1,12 @@
+{
+  "name": "smooth-pixel-brush-canvas",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothPixelBrushCanvasShowcase.jsx",
+      "target": "SmoothPixelBrushCanvasShowcase.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "direction-hover-card",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/DirectionHoverCard.tsx",
+      "target": "DirectionHoverCard.tsx"
+    }
+  ]
+}

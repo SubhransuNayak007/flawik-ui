@@ -1,0 +1,14 @@
+{
+  "name": "lw-3d-image-pageflip",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/Lw3dImagePageflip.tsx",
+      "target": "Lw3dImagePageflip.tsx"
+    }
+  ]
+}

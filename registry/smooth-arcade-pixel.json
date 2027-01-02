@@ -1,0 +1,14 @@
+{
+  "name": "smooth-arcade-pixel",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothArcadePixel.jsx",
+      "target": "SmoothArcadePixel.jsx"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "heroui-kbd",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiKbd.jsx",
+      "target": "HeroUiKbd.jsx"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "lw-electro-border",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwElectroBorder.tsx",
+      "target": "LwElectroBorder.tsx"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "rb-gradient-text",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbGradientText.jsx",
+      "target": "RbGradientText.jsx"
+    }
+  ]
+}

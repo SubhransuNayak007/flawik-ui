@@ -1,0 +1,14 @@
+{
+  "name": "paper-fluted-glass",
+  "category": "bgs",
+  "npmDependencies": [
+    "@paper-design/shaders-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/PaperFlutedGlass.jsx",
+      "target": "PaperFlutedGlass.jsx"
+    }
+  ]
+}

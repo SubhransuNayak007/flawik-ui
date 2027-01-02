@@ -1,0 +1,12 @@
+{
+  "name": "shadcn-skeleton",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ShadcnSkeleton.jsx",
+      "target": "ShadcnSkeleton.jsx"
+    }
+  ]
+}

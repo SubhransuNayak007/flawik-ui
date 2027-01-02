@@ -1,0 +1,54 @@
+/// Flawik UI component: Lw Gradient Button
+/// Category: buttons | Tier: 1 (static-css)
+/// Source: src/components/ui/LwGradientButton.tsx
+namespace flawik.buttons.lw_gradient_button
+
+@derive(Copy, Eq, Show)
+pub enum Msg { Select }
+
+@derive(Copy)
+pub struct State {
+    dark: bool = false,
+    selected: bool = false,
+}
+
+pub fn draw(s: State, mut v: ui.View<Msg>) {
+    let p = flawik.tokens.palette_for(if s.dark { .Dark } else { .Light })
+    let card = ui.Style {
+        bg: .Some(p.surface),
+        border: .Some(if s.selected { p.component_accent } else { p.border }),
+        border_w: 1.0,
+        radius: 16.0,
+        squircle: true,
+        pad: ui.Insets.all(16.0),
+    }
+    v.col("lw-gradient-button", ui.Box { style: v.style(card), gap: 8.0 }) { v =>
+        v.text("lw-gradient-button-title", "Lw Gradient Button", v.style(ui.Style {
+            color: .Some(p.text_primary),
+            font: ui.Font { scale: 1.1, face: ui.FACE_USER },
+        }))
+        v.text("lw-gradient-button-body", "Static monochrome surface via ui.Box & ui.Style", v.style(ui.Style {
+            color: .Some(p.text_secondary),
+        }))
+        v.row("lw-gradient-button-meta", ui.Box { h: .Hug, gap: 8.0 }) { v =>
+            v.rect("lw-gradient-button-badge", ui.Box {
+                style: v.style(flawik.tokens.badge_style(p)),
+                h: .Hug,
+            })
+        }
+    }
+}
+
+pub fn on(mut s: State, move msg: Msg, move cmds: ui.Cmds<Msg>) -> ui.Cmds<Msg> {
+    match msg {
+        .Select => { s.selected = !s.selected }
+    }
+    cmds
+}
+
+test "lw_gradient_button_toggles_selected" {
+    let s = State {}
+    let cmds = on(mut s, move Msg.Select, move ui.Cmds.new())
+    let _ = cmds
+    assert(s.selected == true)
+}

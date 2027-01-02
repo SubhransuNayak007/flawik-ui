@@ -1,0 +1,26 @@
+{
+  "name": "lw-typewriter-input",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwTypewriterInput.tsx",
+      "target": "LwTypewriterInput.tsx"
+    },
+    {
+      "source": "src/components/ui/lw/cn.js",
+      "target": "lw/cn.js"
+    },
+    {
+      "source": "src/components/ui/LwInput.tsx",
+      "target": "LwInput.tsx"
+    },
+    {
+      "source": "src/components/ui/LwBorderBeam.tsx",
+      "target": "LwBorderBeam.tsx"
+    }
+  ]
+}

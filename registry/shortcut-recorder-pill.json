@@ -1,0 +1,14 @@
+{
+  "name": "shortcut-recorder-pill",
+  "category": "buttons",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ShortcutRecorderPill.tsx",
+      "target": "ShortcutRecorderPill.tsx"
+    }
+  ]
+}

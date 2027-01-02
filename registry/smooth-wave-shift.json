@@ -1,0 +1,26 @@
+{
+  "name": "smooth-wave-shift",
+  "category": "bgs",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothWaveShiftShowcase.jsx",
+      "target": "SmoothWaveShiftShowcase.jsx"
+    },
+    {
+      "source": "src/components/ui/smooth-examples/demo-options.jsx",
+      "target": "smooth-examples/demo-options.jsx"
+    },
+    {
+      "source": "src/components/ui/smooth-examples/shared/gallery-art.js",
+      "target": "smooth-examples/shared/gallery-art.js"
+    },
+    {
+      "source": "src/components/ui/smooth-data/scenes.js",
+      "target": "smooth-data/scenes.js"
+    }
+  ]
+}

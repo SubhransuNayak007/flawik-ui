@@ -1,0 +1,12 @@
+{
+  "name": "animata-grid",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataGrid.jsx",
+      "target": "AnimataGrid.jsx"
+    }
+  ]
+}

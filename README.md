@@ -10,7 +10,7 @@
 [![React 19](https://img.shields.io/badge/React-19-0A0A0A.svg)](package.json)
 [![Vite 7](https://img.shields.io/badge/Vite-7-0A0A0A.svg)](vite.config.js)
 [![Tailwind CSS v4](https://img.shields.io/badge/Tailwind_CSS-v4-0A0A0A.svg)](src/index.css)
-[![MCP Server](https://img.shields.io/badge/MCP-14_tools_%7C_3_prompts-0A0A0A.svg)](mcp/)
+[![MCP Server](https://img.shields.io/badge/MCP-19_tools_%7C_3_prompts-0A0A0A.svg)](mcp/)
 [![CI](https://github.com/SubhransuNayak007/flawik-ui/actions/workflows/ci.yml/badge.svg)](https://github.com/SubhransuNayak007/flawik-ui/actions/workflows/ci.yml)
 
 [Workspaces](#workspaces) · [Liquid Glass](#featured-real-webgl2-liquid-glass) · [DESIGN.md Studio](#featured-designmd-studio) · [Icons](#icons-explorer) · [CLI](#cli-usage) · [MCP Server](#mcp-server-for-ai-agents) · [Architecture](#architecture) · [Contributing](CONTRIBUTING.md)
@@ -40,10 +40,10 @@ All numbers below are auto-generated directly from [`src/lib/catalogStats.js`](s
 
 | Catalog | Count | Scope | Route |
 | --- | ---: | --- | --- |
-| **Animated React Components** | **582** | 12 categories · Framer Motion, Canvas 2D, Three.js, WebGL2 | [`/components`](src/pages/ComponentsPage.jsx) |
+| **Animated React Components** | **2,100** | 12 categories · Framer Motion, Canvas 2D, Three.js, WebGL2 | [`/components`](src/pages/ComponentsPage.jsx) |
 | **Pure HTML & CSS Elements** | **3,144** | 11 categories · zero-JS sandboxed buttons, loaders, cards, forms | [`/components`](src/pages/ComponentsPage.jsx) |
-| **Total Live UI Elements** | **3,726** | Interactive previews, dark/light toggle, code & AI prompt | [`/components`](src/pages/ComponentsPage.jsx) |
-| **Icons** | **55,417** | 24 open-source sets · 48 styles · **1,969 animated icons** | [`/icons`](src/pages/IconsPage.jsx) |
+| **Total Live UI Elements** | **5,244** | Interactive previews, dark/light toggle, code & AI prompt | [`/components`](src/pages/ComponentsPage.jsx) |
+| **Icons** | **55,417** | 24 open-source sets · 48 styles · **1,969 animated pack icons + 10 Solar WAAPI motions** | [`/icons`](src/pages/IconsPage.jsx) |
 | **Measured Brand Styles** | **409** | 14 categories · real `DESIGN.md`, WCAG matrix, sandboxes & compare | [`/styles`](src/pages/StylesPage.jsx) |
 
 ---
@@ -54,7 +54,7 @@ All numbers below are auto-generated directly from [`src/lib/catalogStats.js`](s
   <tr>
     <td width="50%" valign="top">
       <img src="docs/assets/preview-components.png" alt="Flawik /components workspace showing live WebGL2 Liquid Glass lens and interactive cards" />
-      <p><strong><code>/components</code> — UI Elements</strong><br />Browse all 582 animated React components and 3,144 pure HTML/CSS elements with live interactive previews, light/dark themes, copy-paste usage, CLI commands, and build-from-scratch AI prompts.</p>
+      <p><strong><code>/components</code> — UI Elements</strong><br />Browse all 2,100 animated React components and 3,144 pure HTML/CSS elements with live interactive previews, light/dark themes, copy-paste usage, CLI commands, and build-from-scratch AI prompts.</p>
     </td>
     <td width="50%" valign="top">
       <img src="docs/assets/preview-icons.png" alt="Flawik /icons workspace displaying Solar icon set with size, stroke, and color controls" />
@@ -168,7 +168,7 @@ Every one of the **409 brand entries** in [`public/styles-data/`](public/styles-
 
 ## Icons Explorer
 
-Virtualized search over **55,417 icons** across **24 sets** and **48 styles**, including **1,969 animated icons** (1,969 pack animations + 10 Solar WAAPI motions). Every icon preview lets you adjust size, stroke width, and color live and copy sanitized SVG or platform-ready code.
+Virtualized search over **55,417 icons** across **24 sets** and **48 styles**, including **1,969 animated pack icons + 10 Solar WAAPI motions** (`1,979` total animated entries, `1,492` unique icon names). Every icon preview lets you adjust size, stroke width, and color live and copy sanitized SVG or platform-ready code.
 
 <details>
 <summary><strong>View all 24 icon sets, styles, animated counts, and licenses</strong></summary>

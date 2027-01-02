@@ -1,0 +1,12 @@
+{
+  "name": "rb-agent-relay",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbAgentRelay.jsx",
+      "target": "RbAgentRelay.jsx"
+    }
+  ]
+}

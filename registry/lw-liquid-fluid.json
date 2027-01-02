@@ -1,0 +1,12 @@
+{
+  "name": "lw-liquid-fluid",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwLiquidFluid.tsx",
+      "target": "LwLiquidFluid.tsx"
+    }
+  ]
+}

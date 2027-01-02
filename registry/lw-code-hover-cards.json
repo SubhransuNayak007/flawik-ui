@@ -1,0 +1,18 @@
+{
+  "name": "lw-code-hover-cards",
+  "category": "cards",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwCodeHoverCards.tsx",
+      "target": "LwCodeHoverCards.tsx"
+    },
+    {
+      "source": "src/components/ui/lw/cn.js",
+      "target": "lw/cn.js"
+    }
+  ]
+}

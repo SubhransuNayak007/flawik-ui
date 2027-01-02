@@ -1,0 +1,12 @@
+{
+  "name": "rb-dither-veil",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbDitherVeil.jsx",
+      "target": "RbDitherVeil.jsx"
+    }
+  ]
+}

@@ -1,21 +1,17 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
+import { motion } from 'framer-motion';
 import {
   ArrowRight,
-  Bot,
   Boxes,
   Check,
   Code2,
   Copy,
-  Github,
   Layers,
-  LayoutGrid,
-  Moon,
   Palette,
   Search,
   Shapes,
   Sparkles,
-  Sun,
 } from 'lucide-react';
 
 import '../styles/flawik-home.css';
@@ -23,8 +19,10 @@ import '../styles/flawik-home.css';
 import {
   CATEGORY_COUNT,
   CATEGORY_COUNTS,
+  CATEGORY_NAMES,
   COMPONENT_COUNT,
   HTML_ELEMENT_COUNT,
+  ICON_ANIMATED_COUNT,
   ICON_COUNT,
   ICON_SET_COUNT,
   ICON_STYLE_COUNT,
@@ -33,91 +31,68 @@ import {
 } from '../lib/catalogStats';
 import { prefetchComponentsWorkspace, prefetchIconsWorkspace } from '../components/icons/iconCache';
 import { prefetchStylesWorkspace } from '../components/styles/stylesCache';
+import RollNavBar from '../components/landing/RollNavBar';
 import MobileGlassNav from '../components/landing/MobileGlassNav';
+import HeroFluidFlanks from '../components/landing/HeroFluidFlanks';
 import HeroUiShowcase from '../components/landing/HeroUiShowcase';
 import LiveElementsPlayground from '../components/landing/LiveElementsPlayground';
 import AgentDemo from '../components/landing/AgentDemo';
 import { DitherFooter } from '../components/landing/DitherFooter';
-import { getSiteTheme, setSiteTheme, SITE_THEME_EVENT } from '../lib/siteTheme';
+import { buildFaq } from '../components/landing/faqData';
+import { getSiteTheme, SITE_THEME_EVENT } from '../lib/siteTheme';
+import { turnThemeWithSweep, warmThemeTurn } from '../lib/liquidThemeTurn';
 import { applyMeta, homeMeta } from '../lib/pageMeta';
 
 const TOTAL_UI_ELEMENTS = COMPONENT_COUNT + HTML_ELEMENT_COUNT;
 
 const catCount = (id) => CATEGORY_COUNTS[id] ?? 0;
 
-const MOCKUP_SIDEBARS = [
-  {
-    name: 'Flawik UI',
-    badgeIcon: LayoutGrid,
-    to: '/components',
-    search: 'Search UI',
-    items: [
-      { label: 'All elements', count: TOTAL_UI_ELEMENTS.toLocaleString(), active: true },
-      { label: 'Animated React', count: COMPONENT_COUNT },
-      { label: 'Liquid Glass', count: catCount('liquid-glass') },
-      { label: 'App Widgets', count: catCount('app-widgets') },
-      { label: 'Cards', count: catCount('cards') },
-      { label: 'Backgrounds', count: catCount('bgs') },
-      { label: 'Buttons', count: catCount('buttons') },
-      { label: 'Text Effects', count: catCount('text-effects') },
-      { label: 'UI for AI', count: catCount('ai-ui') },
-      { label: 'Navbars', count: catCount('navbars') },
-    ],
-  },
-  {
-    name: 'Icons',
-    badgeIcon: Shapes,
-    to: '/icons',
-    search: 'Search icons',
-    items: [
-      { label: 'Solar', count: '10,157', active: true },
-      { label: 'Phosphor', count: '9,072' },
-      { label: 'Tabler', count: '7,096' },
-      { label: 'Hugeicons', count: '6,143' },
-      { label: 'Simple Icons', count: '3,480' },
-      { label: 'Lucide', count: '2,215' },
-      { label: 'Bootstrap', count: '2,078' },
-      { label: 'Vadivam', count: '2,070' },
-      { label: 'Iconoir', count: '1,671' },
-      { label: 'Heroicons', count: '1,288' },
-    ],
-  },
-  {
-    name: 'HTML & CSS',
-    badgeIcon: Code2,
-    to: '/components?set=u-buttons',
-    search: 'Search CSS',
-    items: [
-      { label: 'Buttons', count: '1,030', active: true },
-      { label: 'Loaders', count: '668' },
-      { label: 'Cards', count: '540' },
-      { label: 'Toggle Switches', count: '223' },
-      { label: 'Inputs', count: '183' },
-      { label: 'Checkboxes', count: '149' },
-      { label: 'Forms', count: '119' },
-      { label: 'Patterns', count: '86' },
-      { label: 'Radio Buttons', count: '83' },
-      { label: 'Tooltips', count: '42' },
-    ],
-  },
-  {
-    name: 'Motion & AI',
-    badgeIcon: Bot,
-    to: '/components/marbled-fluid-orb',
-    search: 'Search AI UI',
-    items: [
-      { label: 'Marbled Fluid Orb', active: true },
-      { label: 'Particle Morph Orb' },
-      { label: 'Agent Thinking' },
-      { label: 'Composer Loader' },
-      { label: 'Agent Stream Log' },
-      { label: 'Liquid Message' },
-      { label: 'Dither Effort' },
-      { label: 'Liquid Effort' },
-      { label: 'Animated Beam' },
-      { label: 'Scramble Text' },
-    ],
-  },
+const QUICK_FIND_TABS = [
+  { id: 'react', label: 'React', count: COMPONENT_COUNT.toLocaleString() },
+  { id: 'html', label: 'HTML & CSS', count: HTML_ELEMENT_COUNT.toLocaleString() },
+  { id: 'featured', label: 'Featured', count: '10' },
+];
+
+const REACT_CATEGORIES = [
+  { id: 'app-widgets', label: 'App Widgets', desc: 'Dashboards, planners, toolbars', count: catCount('app-widgets'), to: '/components?cat=app-widgets' },
+  { id: 'bgs', label: 'Backgrounds', desc: 'WebGL shaders, auroras, meshes', count: catCount('bgs'), to: '/components?cat=bgs' },
+  { id: 'cards', label: 'Cards', desc: 'Tilt, glass, bento, stacked cards', count: catCount('cards'), to: '/components?cat=cards' },
+  { id: 'text-effects', label: 'Text Effects', desc: 'Scramble, kinetic, reveal type', count: catCount('text-effects'), to: '/components?cat=text-effects' },
+  { id: 'buttons', label: 'Buttons', desc: 'Specular, stateful, tactile actions', count: catCount('buttons'), to: '/components?cat=buttons' },
+  { id: 'navbars', label: 'Navbars', desc: 'Rails, docks, pills, sidebars', count: catCount('navbars'), to: '/components?cat=navbars' },
+  { id: 'liquid-glass', label: 'Liquid Glass', desc: 'Refractive lenses & optical bars', count: catCount('liquid-glass'), to: '/components?cat=liquid-glass' },
+  { id: 'charts', label: 'Charts', desc: 'Clean sparklines & data plots', count: catCount('charts'), to: '/components?cat=charts' },
+  { id: 'ai-ui', label: 'UI for AI', desc: 'Streaming chats, traces, orbs', count: catCount('ai-ui'), to: '/components?cat=ai-ui' },
+  { id: 'toggles', label: 'Toggles', desc: 'Switches, segments, sliders', count: catCount('toggles'), to: '/components?cat=toggles' },
+  { id: 'loaders', label: 'Loaders', desc: 'Minimal spinners & progress cues', count: catCount('loaders'), to: '/components?cat=loaders' },
+  { id: 'search-bars', label: 'Search Bars', desc: 'Command palettes & filter inputs', count: catCount('search-bars'), to: '/components?cat=search-bars' },
+];
+
+const HTML_CATEGORIES = [
+  { id: 'u-buttons', label: 'Buttons', desc: 'Zero-JS hover, press & glow styles', count: '1,030', to: '/components?set=u-buttons' },
+  { id: 'u-loaders', label: 'Loaders', desc: 'Pure CSS spinners & skeletons', count: '668', to: '/components?set=u-loaders' },
+  { id: 'u-cards', label: 'Cards', desc: 'Layouts, borders & hover frames', count: '540', to: '/components?set=u-cards' },
+  { id: 'u-toggles', label: 'Toggles', desc: 'Accessible CSS switch controls', count: '223', to: '/components?set=u-toggles' },
+  { id: 'u-inputs', label: 'Inputs', desc: 'Text fields & focus states', count: '183', to: '/components?set=u-inputs' },
+  { id: 'u-checkboxes', label: 'Checkboxes', desc: 'Custom tick & bounce styles', count: '149', to: '/components?set=u-checkboxes' },
+  { id: 'u-forms', label: 'Forms', desc: 'Sign-in & compact field groups', count: '119', to: '/components?set=u-forms' },
+  { id: 'u-patterns', label: 'Patterns', desc: 'Repeating CSS grid & dot surfaces', count: '86', to: '/components?set=u-patterns' },
+  { id: 'u-radios', label: 'Radio Buttons', desc: 'Grouped selector controls', count: '83', to: '/components?set=u-radios' },
+  { id: 'u-tooltips', label: 'Tooltips', desc: 'Lightweight CSS hover labels', count: '42', to: '/components?set=u-tooltips' },
+  { id: 'u-notifications', label: 'Notifications', desc: 'Toast & inline status banners', count: '21', to: '/components?set=u-notifications' },
+];
+
+const FEATURED_COMPONENTS = [
+  { slug: 'webgl2-glass-lens', label: 'WebGL2 Glass Lens', category: 'Liquid Glass' },
+  { slug: 'liquid-glass-dock-pro', label: 'Liquid Glass Dock Pro', category: 'Liquid Glass' },
+  { slug: 'liquid-glass-card', label: 'Liquid Glass Card', category: 'Liquid Glass' },
+  { slug: 'interactive-orb-canvas', label: 'Interactive Orb Canvas', category: 'Backgrounds' },
+  { slug: 'marbled-fluid-orb', label: 'Marbled Fluid Orb', category: 'AI & Motion' },
+  { slug: 'ai-streaming-chat-lab', label: 'AI Streaming Chat Lab', category: 'UI for AI' },
+  { slug: 'reasoning-trace-step', label: 'Reasoning Trace Step', category: 'UI for AI' },
+  { slug: 'specular-metal-button', label: 'Specular Metal Button', category: 'Buttons' },
+  { slug: 'line-indicator-sidebar', label: 'Line Indicator Sidebar', category: 'Navbars' },
+  { slug: 'collapsible-rail-nav', label: 'Collapsible Rail Nav', category: 'Navbars' },
 ];
 
 const FEATURES = [
@@ -129,7 +104,7 @@ const FEATURES = [
   {
     Icon: Layers,
     title: `${TOTAL_UI_ELEMENTS.toLocaleString()} live UI elements`,
-    desc: `${COMPONENT_COUNT} animated React components alongside ${HTML_ELEMENT_COUNT.toLocaleString()} curated pure HTML & CSS buttons, loaders, cards, and switches.`,
+    desc: `${COMPONENT_COUNT.toLocaleString()} animated React components alongside ${HTML_ELEMENT_COUNT.toLocaleString()} curated pure HTML & CSS buttons, loaders, cards, and switches.`,
   },
   {
     Icon: Shapes,
@@ -148,7 +123,7 @@ const CLI_TABS = [
   { id: 'pnpm', label: 'pnpm', cmd: 'pnpm dlx flawik add liquid-todo', note: 'Works seamlessly in pnpm workspaces with zero global install.' },
   { id: 'yarn', label: 'yarn', cmd: 'yarn dlx flawik add growth-chart', note: 'Drops source directly into src/components/ui/.' },
   { id: 'bun', label: 'bun', cmd: 'bunx flawik add soft-aurora', note: 'Fastest way to scaffold WebGL shaders and interactive demos.' },
-  { id: 'all', label: 'All', cmd: 'npx flawik add --all', note: `Pulls all ${COMPONENT_COUNT} React components into your project at once.` },
+  { id: 'all', label: 'All', cmd: 'npx flawik add --all', note: `Pulls all ${COMPONENT_COUNT.toLocaleString()} React components into your project at once.` },
 ];
 
 const SOLAR_STYLES_ORDER = [
@@ -163,8 +138,12 @@ const SOLAR_STYLES_ORDER = [
 
 const FOOTER_LINKS = [
   { label: 'UI Elements', to: '/components' },
+  { label: 'Liquid Glass', to: '/liquid-glass' },
   { label: 'Icons', to: '/icons' },
   { label: 'Styles', to: '/styles' },
+  { label: 'Mobile', to: '/mobile' },
+  { label: 'MCP', to: '/mcp' },
+  { label: 'Compare', to: '/compare' },
   { label: 'Docs', to: '/components/documentation' },
   { label: 'Attributions', to: '/attributions' },
   { label: 'GitHub', href: REPO_URL },
@@ -298,7 +277,7 @@ function LiveSolarShowcase() {
 
       {loadError ? (
         <div className="flw-icon-grid" role="alert">
-          <p style={{ gridColumn: '1 / -1', textAlign: 'center', opacity: 0.75, padding: '24px 0' }}>
+          <p className="flw-icon-err">
             {loadError} <Link to="/icons" className="underline">Open /icons</Link>
           </p>
         </div>
@@ -334,6 +313,135 @@ function LiveSolarShowcase() {
   );
 }
 
+function QuickBrowseHub() {
+  const [tab, setTab] = useState('react');
+  const [query, setQuery] = useState('');
+
+  const q = query.trim().toLowerCase();
+
+  const reactItems = REACT_CATEGORIES.filter(
+    (c) => !q || c.label.toLowerCase().includes(q) || c.desc.toLowerCase().includes(q),
+  );
+  const htmlItems = HTML_CATEGORIES.filter(
+    (c) => !q || c.label.toLowerCase().includes(q) || c.desc.toLowerCase().includes(q),
+  );
+  const featuredItems = FEATURED_COMPONENTS.filter(
+    (f) => !q || f.label.toLowerCase().includes(q) || f.category.toLowerCase().includes(q) || f.slug.includes(q),
+  );
+
+  const activeItems = tab === 'react' ? reactItems : tab === 'html' ? htmlItems : featuredItems;
+
+  return (
+    <section id="browse" aria-label="Jump to a component category" className="flw-hub">
+      <div className="flw-hub-head">
+        <div>
+          <h2 className="flw-hub-title">Find a component fast</h2>
+          <p className="flw-hub-sub">
+            Jump straight into any of {CATEGORY_COUNT} React categories, 11 pure HTML &amp; CSS sets, or featured demos.
+          </p>
+        </div>
+
+        <label className="flw-hub-search">
+          <Search size={15} className="flw-hub-search-ico" aria-hidden="true" />
+          <input
+            type="search"
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            placeholder="Filter categories or demos..."
+            aria-label="Filter categories or featured components"
+            className="flw-hub-input"
+          />
+        </label>
+      </div>
+
+      <div className="flw-hub-bar">
+        <div role="tablist" aria-label="Library section" className="flw-tab-well">
+          {QUICK_FIND_TABS.map((t) => {
+            const active = tab === t.id;
+            return (
+              <button
+                key={t.id}
+                type="button"
+                role="tab"
+                aria-selected={active}
+                onClick={() => setTab(t.id)}
+                onPointerEnter={prefetchComponentsWorkspace}
+                className="flw-tab-btn"
+                style={{ position: 'relative' }}
+              >
+                {active && (
+                  <motion.span
+                    layoutId="hub-tab-pill"
+                    transition={{ type: 'spring', stiffness: 460, damping: 36 }}
+                    aria-hidden="true"
+                    style={{
+                      position: 'absolute',
+                      inset: 0,
+                      borderRadius: 'inherit',
+                      background: 'var(--fh-control)',
+                      zIndex: 0,
+                    }}
+                  />
+                )}
+                <span style={{ position: 'relative', zIndex: 1 }}>
+                  {t.label} <span className="flw-hub-tab-count">{t.count}</span>
+                </span>
+              </button>
+            );
+          })}
+        </div>
+
+        <Link to="/components" onPointerEnter={prefetchComponentsWorkspace} className="flw-hub-all">
+          Open full library <ArrowRight size={14} aria-hidden="true" />
+        </Link>
+      </div>
+
+      {activeItems.length === 0 ? (
+        <div className="flw-hub-empty">
+          <p>No matches for &ldquo;{query.trim()}&rdquo; in this tab.</p>
+          <button type="button" onClick={() => setQuery('')} className="flw-tab-btn flw-hub-reset">
+            Clear filter
+          </button>
+        </div>
+      ) : tab === 'featured' ? (
+        <div className="flw-hub-grid flw-hub-grid--featured">
+          {featuredItems.map((item) => (
+            <Link
+              key={item.slug}
+              to={`/components/${item.slug}`}
+              onPointerEnter={prefetchComponentsWorkspace}
+              className="flw-hub-card"
+            >
+              <div className="flw-hub-card-top">
+                <span className="flw-hub-card-name">{item.label}</span>
+                <ArrowRight size={14} className="flw-hub-card-arrow" aria-hidden="true" />
+              </div>
+              <span className="flw-hub-card-meta">{item.category}</span>
+            </Link>
+          ))}
+        </div>
+      ) : (
+        <div className="flw-hub-grid">
+          {activeItems.map((cat) => (
+            <Link
+              key={cat.id}
+              to={cat.to}
+              onPointerEnter={prefetchComponentsWorkspace}
+              className="flw-hub-card"
+            >
+              <div className="flw-hub-card-top">
+                <span className="flw-hub-card-name">{cat.label}</span>
+                <span className="flw-hub-card-count">{cat.count}</span>
+              </div>
+              <span className="flw-hub-card-meta">{cat.desc}</span>
+            </Link>
+          ))}
+        </div>
+      )}
+    </section>
+  );
+}
+
 export function LandingPage() {
   const [theme, setTheme] = useState(() => getSiteTheme());
   const [cliId, setCliId] = useState(CLI_TABS[0].id);
@@ -357,147 +465,78 @@ export function LandingPage() {
     return () => window.removeEventListener(SITE_THEME_EVENT, onTheme);
   }, []);
 
-  const handleToggleTheme = () => {
+  // Pre-warm the optical sweep engine and hero shader chunks once the page is idle.
+  useEffect(() => {
+    const id =
+      typeof window.requestIdleCallback === 'function'
+        ? window.requestIdleCallback(() => warmThemeTurn(), { timeout: 2200 })
+        : window.setTimeout(() => warmThemeTurn(), 900);
+    return () => {
+      if (typeof window.cancelIdleCallback === 'function') window.cancelIdleCallback(id);
+      else window.clearTimeout(id);
+    };
+  }, []);
+
+  const handleToggleTheme = (control) => {
     const current = theme === 'light' || theme === 'dark' ? theme : getSiteTheme();
     const next = current === 'dark' ? 'light' : 'dark';
-    setTheme(next);
-    setSiteTheme(next);
+    turnThemeWithSweep(next, control instanceof Element ? control : null, setTheme);
   };
 
   const isLight = theme === 'light';
-  const logoSrc = isLight ? '/logos/flawik-mark.svg' : '/logos/flawik-mark-light.svg';
   const cli = CLI_TABS.find((t) => t.id === cliId) || CLI_TABS[0];
   const categoryCount = CATEGORY_COUNT;
 
   return (
     <div className="flw-home" data-theme={isLight ? 'light' : 'dark'}>
-      {/* Mobile-only floating frosted-glass pill navigation (< 768px) */}
-      <MobileGlassNav isLight={isLight} logoSrc={logoSrc} onToggleTheme={handleToggleTheme} />
+      {/* Mobile-only floating frosted-glass pill navigation (< 768px) with interactive metallic logo */}
+      <MobileGlassNav isLight={isLight} onToggleTheme={handleToggleTheme} />
 
-      {/* Desktop Top Header (>= 768px) */}
-      <header className="flw-nav">
-        <div className="flw-home-shell flw-nav-inner">
-          <Link to="/" className="flw-brand" aria-label="Flawik home">
-            <img src={logoSrc} alt="" className="flw-brand-mark" />
-            <span className="flw-brand-text">Flawik</span>
-          </Link>
+      {/* Desktop sticky glass-pill header (>= 768px) with interactive metallic logo & char-roll links */}
+      <RollNavBar isLight={isLight} onToggleTheme={handleToggleTheme} />
 
-          <nav aria-label="Primary" className="flw-nav-links">
-            <Link to="/components" onPointerEnter={prefetchComponentsWorkspace} className="flw-nav-link">
-              Elements
-            </Link>
-            <Link to="/icons" onPointerEnter={prefetchIconsWorkspace} className="flw-nav-link">
-              Icons
-            </Link>
-            <Link to="/styles" onPointerEnter={prefetchStylesWorkspace} className="flw-nav-link">
-              Styles
-            </Link>
-            <Link to="/icons/animated" onPointerEnter={prefetchIconsWorkspace} className="flw-nav-link">
-              Animated
-            </Link>
-            <Link to="/components/documentation" className="flw-nav-link">
-              Docs
-            </Link>
-            <Link to="/attributions" className="flw-nav-link">
-              License
-            </Link>
-          </nav>
+      {/* Cobalt WebGL fluid ambient glow flanking the hero band */}
+      <div className="flw-hero-band">
+        <HeroFluidFlanks isLight={isLight} />
 
-          <div className="flw-nav-right">
-            <button
-              type="button"
-              onClick={handleToggleTheme}
-              aria-label={`Switch to ${isLight ? 'dark' : 'light'} theme`}
-              title={`Switch to ${isLight ? 'dark' : 'light'} theme`}
-              className="flw-theme-btn"
-            >
-              {isLight ? <Moon size={15} /> : <Sun size={15} />}
-            </button>
-            <a
-              href={REPO_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flw-pill-split"
-              aria-label="Flawik source repository and MIT license"
-            >
-              <span className="flw-pill-seg">
-                <Github size={15} aria-hidden="true" />
-              </span>
-              <span className="flw-pill-div" aria-hidden="true" />
-              <span className="flw-pill-seg">MIT</span>
-            </a>
-          </div>
-        </div>
-      </header>
+        <div className="flw-home-shell flw-hero-band-inner">
+          {/* ── 1. Original Hero + Live Interactive UI Elements Showcase ── */}
+          <section className="flw-hero">
+            <h1 className="flw-h1 flw-h1--upgraded">
+              Open-source UI elements and icons,{' '}
+              <span className="flw-chrome-text">ready for every platform.</span>
+            </h1>
 
-      <main className="flw-home-shell flw-main">
-        {/* ── 1. Hero + Live Interactive UI Elements Showcase ── */}
-        <section className="flw-hero">
-          <h1 className="flw-h1">
-            Open-source UI elements and icons, ready for every platform.
-          </h1>
+            <p className="flw-subtitle">
+              {COMPONENT_COUNT.toLocaleString()} animated React components, {HTML_ELEMENT_COUNT.toLocaleString()} pure HTML &amp; CSS elements, and {ICON_COUNT.toLocaleString()} icons across {ICON_STYLE_COUNT} styles. Find one, copy the code.
+            </p>
 
-          <p className="flw-subtitle">
-            {COMPONENT_COUNT} animated React components, {HTML_ELEMENT_COUNT.toLocaleString()} pure HTML &amp; CSS elements, and {ICON_COUNT.toLocaleString()} icons across {ICON_STYLE_COUNT} styles. Find one, copy the code.
-          </p>
-
-          <div className="flw-cta-row">
-            <Link
-              to="/components"
-              onPointerEnter={prefetchComponentsWorkspace}
-              className="flw-btn flw-btn-primary"
-            >
-              <span>Browse UI elements</span>
-              <ArrowRight size={15} aria-hidden="true" />
-            </Link>
-            <Link
-              to="/icons"
-              onPointerEnter={prefetchIconsWorkspace}
-              className="flw-btn flw-btn-secondary"
-            >
-              Browse icons
-            </Link>
-          </div>
-
-          <HeroUiShowcase isLight={isLight} onToggleTheme={handleToggleTheme} />
-        </section>
-
-        {/* ── 2. Four Tall Sidebar Mockups ── */}
-        <section aria-label="Flawik workspaces" className="flw-sidebars-track">
-          {MOCKUP_SIDEBARS.map((sb) => {
-            const BadgeIcon = sb.badgeIcon;
-            return (
-              <Link key={sb.name} to={sb.to} className="flw-mockup">
-                <div className="flw-mockup-head">
-                  <span className="flw-mockup-badge" aria-hidden="true">
-                    <BadgeIcon size={15} />
-                  </span>
-                  <span className="flw-mockup-name">{sb.name}</span>
-                </div>
-                <div className="flw-mockup-search">
-                  <span className="flw-mockup-search-label">
-                    <Search size={12} aria-hidden="true" />
-                    {sb.search}
-                  </span>
-                  <span className="flw-mockup-kbd">⌘K</span>
-                </div>
-                <div className="flw-mockup-list">
-                  {sb.items.map((it) => (
-                    <div
-                      key={it.label}
-                      className={`flw-mockup-item ${it.active ? 'flw-mockup-item--active' : ''}`}
-                    >
-                      <span className="flw-mockup-item-label">{it.label}</span>
-                      {it.count !== undefined && (
-                        <span className="flw-mockup-count">{it.count}</span>
-                      )}
-                    </div>
-                  ))}
-                </div>
+            <div className="flw-cta-row">
+              <Link
+                to="/components"
+                onPointerEnter={prefetchComponentsWorkspace}
+                className="flw-metal-pill"
+              >
+                <span>Browse UI elements</span>
+                <ArrowRight size={15} aria-hidden="true" />
               </Link>
-            );
-          })}
-        </section>
+              <Link
+                to="/icons"
+                onPointerEnter={prefetchIconsWorkspace}
+                className="flw-glass-pill"
+              >
+                Browse icons
+              </Link>
+            </div>
+
+            <HeroUiShowcase isLight={isLight} onToggleTheme={handleToggleTheme} />
+          </section>
+        </div>
+      </div>
+
+      <main className="flw-home-shell flw-main flw-main--after-hero">
+        {/* ── 2. Quick Browse Hub (real, filterable 1-click links) ── */}
+        <QuickBrowseHub />
 
         {/* ── 3. In Numbers ── */}
         <dl aria-label="In numbers" className="flw-stats">
@@ -525,7 +564,7 @@ export function LandingPage() {
         {/* ── 5. Live Solar Style Showcase ── */}
         <LiveSolarShowcase />
 
-        {/* ── 5. Features 2x2 Grid ── */}
+        {/* ── 6. Features 2x2 Grid ── */}
         <section aria-label="Features" className="flw-features">
           {FEATURES.map(({ Icon, title, desc }) => (
             <div key={title} className="flw-feature">
@@ -540,10 +579,10 @@ export function LandingPage() {
           ))}
         </section>
 
-        {/* ── 6. Premium Interactive Coding Agent Demo ── */}
+        {/* ── 7. Premium Interactive Coding Agent Demo ── */}
         <AgentDemo />
 
-        {/* ── 7. Add With One Command ── */}
+        {/* ── 8. Add With One Command ── */}
         <section aria-label="Install via CLI" className="flw-cli-section">
           <div className="flw-section-head">
             <h2 className="flw-h2">Add components in one command</h2>
@@ -588,16 +627,16 @@ export function LandingPage() {
           </div>
 
           <div className="flw-cta-row">
-            <Link to="/components" className="flw-btn flw-btn-primary">
-              Open UI elements
+            <Link to="/components" className="flw-metal-pill">
+              <span>Open UI elements</span>
             </Link>
-            <Link to="/components/documentation" className="flw-btn flw-btn-secondary">
+            <Link to="/components/documentation" className="flw-glass-pill">
               Read the docs
             </Link>
           </div>
         </section>
 
-        {/* ── 8. Flanked Divider + 3-Up Workspace Cards ── */}
+        {/* ── 9. Flanked Divider + 3-Up Workspace Cards ── */}
         <section aria-label="Explore Flawik workspaces" className="flw-promo-section">
           <div className="flw-flanked">
             <span className="flw-flanked-line" aria-hidden="true" />
@@ -614,7 +653,7 @@ export function LandingPage() {
                 <h3>UI Elements</h3>
               </div>
               <p>
-                {COMPONENT_COUNT} animated React components across {categoryCount} categories, plus {HTML_ELEMENT_COUNT.toLocaleString()} pure HTML &amp; CSS buttons, loaders, cards, and switches.
+                {COMPONENT_COUNT.toLocaleString()} animated React components across {categoryCount} categories, plus {HTML_ELEMENT_COUNT.toLocaleString()} pure HTML &amp; CSS buttons, loaders, cards, and switches.
               </p>
               <span className="flw-promo-cta">
                 Explore /components <ArrowRight size={14} aria-hidden="true" />
@@ -650,6 +689,30 @@ export function LandingPage() {
                 Explore /styles <ArrowRight size={14} aria-hidden="true" />
               </span>
             </Link>
+          </div>
+        </section>
+
+        {/* ── 10. Visible FAQ (exact parity with vite-seo.mjs index.html) ── */}
+        <section id="faq" aria-labelledby="flw-faq-heading" className="flw-faq-section">
+          <div className="flw-section-head">
+            <h2 id="flw-faq-heading" className="flw-h2">Questions, answered</h2>
+            <p className="flw-section-sub">Common questions about licensing, frameworks, AI prompts, and icons.</p>
+          </div>
+          <div className="flw-faq-list">
+            {buildFaq({
+              count: COMPONENT_COUNT,
+              categories: CATEGORY_NAMES,
+              iconCount: ICON_COUNT,
+              iconSets: ICON_SET_COUNT,
+              iconStyles: ICON_STYLE_COUNT,
+              iconAnimatedCount: ICON_ANIMATED_COUNT,
+              elementCount: HTML_ELEMENT_COUNT,
+            }).map(({ q, a }) => (
+              <details key={q} className="flw-faq-item">
+                <summary className="flw-faq-q">{q}</summary>
+                <p className="flw-faq-a">{a}</p>
+              </details>
+            ))}
           </div>
         </section>
       </main>

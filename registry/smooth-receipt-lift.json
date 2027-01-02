@@ -1,0 +1,12 @@
+{
+  "name": "smooth-receipt-lift",
+  "category": "cards",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothReceiptLiftShowcase.jsx",
+      "target": "SmoothReceiptLiftShowcase.jsx"
+    }
+  ]
+}

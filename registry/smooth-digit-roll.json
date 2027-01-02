@@ -1,0 +1,12 @@
+{
+  "name": "smooth-digit-roll",
+  "category": "text-effects",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothDigitRollShowcase.jsx",
+      "target": "SmoothDigitRollShowcase.jsx"
+    }
+  ]
+}

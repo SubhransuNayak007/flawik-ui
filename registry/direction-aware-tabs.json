@@ -1,0 +1,14 @@
+{
+  "name": "direction-aware-tabs",
+  "category": "navbars",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/DirectionAwareTabs.tsx",
+      "target": "DirectionAwareTabs.tsx"
+    }
+  ]
+}

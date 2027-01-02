@@ -1,0 +1,18 @@
+{
+  "name": "smooth-silk-loom",
+  "category": "bgs",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothSilkLoomShowcase.jsx",
+      "target": "SmoothSilkLoomShowcase.jsx"
+    },
+    {
+      "source": "src/components/ui/smooth-examples/demo-options.jsx",
+      "target": "smooth-examples/demo-options.jsx"
+    }
+  ]
+}

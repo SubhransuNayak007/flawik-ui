@@ -1,0 +1,12 @@
+{
+  "name": "smooth-dot-morph-button",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothDotMorphButtonShowcase.jsx",
+      "target": "SmoothDotMorphButtonShowcase.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "rb-profile-card",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbProfileCard.jsx",
+      "target": "RbProfileCard.jsx"
+    }
+  ]
+}

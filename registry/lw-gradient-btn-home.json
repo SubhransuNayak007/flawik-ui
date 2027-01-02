@@ -1,0 +1,12 @@
+{
+  "name": "lw-gradient-btn-home",
+  "category": "buttons",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwGradientBtnHome.tsx",
+      "target": "LwGradientBtnHome.tsx"
+    }
+  ]
+}

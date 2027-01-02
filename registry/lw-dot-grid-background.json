@@ -1,0 +1,12 @@
+{
+  "name": "lw-dot-grid-background",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwDotGridBackground.tsx",
+      "target": "LwDotGridBackground.tsx"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "heroui-textarea",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiTextarea.jsx",
+      "target": "HeroUiTextarea.jsx"
+    },
+    {
+      "source": "src/components/ui/HeroUiTextField.jsx",
+      "target": "HeroUiTextField.jsx"
+    }
+  ]
+}

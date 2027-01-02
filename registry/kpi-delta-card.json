@@ -1,0 +1,14 @@
+{
+  "name": "kpi-delta-card",
+  "category": "charts",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KpiDeltaCard.tsx",
+      "target": "KpiDeltaCard.tsx"
+    }
+  ]
+}

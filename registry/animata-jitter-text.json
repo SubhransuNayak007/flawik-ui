@@ -1,0 +1,14 @@
+{
+  "name": "animata-jitter-text",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataJitterText.jsx",
+      "target": "AnimataJitterText.jsx"
+    }
+  ]
+}

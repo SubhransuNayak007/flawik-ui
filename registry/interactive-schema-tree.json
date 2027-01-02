@@ -1,0 +1,14 @@
+{
+  "name": "interactive-schema-tree",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/InteractiveSchemaTree.tsx",
+      "target": "InteractiveSchemaTree.tsx"
+    }
+  ]
+}

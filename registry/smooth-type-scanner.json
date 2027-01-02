@@ -1,0 +1,14 @@
+{
+  "name": "smooth-type-scanner",
+  "category": "text-effects",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothTypeScannerShowcase.jsx",
+      "target": "SmoothTypeScannerShowcase.jsx"
+    }
+  ]
+}

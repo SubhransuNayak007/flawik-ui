@@ -1,0 +1,12 @@
+{
+  "name": "heroui-chip",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiChip.jsx",
+      "target": "HeroUiChip.jsx"
+    }
+  ]
+}

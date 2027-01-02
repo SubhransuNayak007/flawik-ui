@@ -1,0 +1,18 @@
+{
+  "name": "lw-in-view-stagger",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwInViewStagger.tsx",
+      "target": "LwInViewStagger.tsx"
+    },
+    {
+      "source": "src/components/ui/lw/cn.js",
+      "target": "lw/cn.js"
+    }
+  ]
+}

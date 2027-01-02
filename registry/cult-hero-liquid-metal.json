@@ -1,0 +1,15 @@
+{
+  "name": "cult-hero-liquid-metal",
+  "category": "bgs",
+  "npmDependencies": [
+    "@paper-design/shaders-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultHeroLiquidMetal.jsx",
+      "target": "CultHeroLiquidMetal.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "animata-cycle-text",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataCycleText.jsx",
+      "target": "AnimataCycleText.jsx"
+    }
+  ]
+}

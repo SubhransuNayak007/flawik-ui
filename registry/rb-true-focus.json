@@ -1,0 +1,14 @@
+{
+  "name": "rb-true-focus",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbTrueFocus.jsx",
+      "target": "RbTrueFocus.jsx"
+    }
+  ]
+}

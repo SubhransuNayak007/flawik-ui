@@ -1,0 +1,14 @@
+{
+  "name": "heroui-range-calendar",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiRangeCalendar.jsx",
+      "target": "HeroUiRangeCalendar.jsx"
+    }
+  ]
+}

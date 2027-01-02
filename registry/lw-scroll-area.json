@@ -1,0 +1,16 @@
+{
+  "name": "lw-scroll-area",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwScrollArea.tsx",
+      "target": "LwScrollArea.tsx"
+    },
+    {
+      "source": "src/components/ui/lw/cn.js",
+      "target": "lw/cn.js"
+    }
+  ]
+}

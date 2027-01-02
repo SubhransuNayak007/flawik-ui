@@ -1,0 +1,14 @@
+{
+  "name": "accordion-strip-gallery",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AccordionStripGallery.tsx",
+      "target": "AccordionStripGallery.tsx"
+    }
+  ]
+}

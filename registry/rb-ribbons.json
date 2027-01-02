@@ -1,0 +1,18 @@
+{
+  "name": "rb-ribbons",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbRibbons.jsx",
+      "target": "RbRibbons.jsx"
+    },
+    {
+      "source": "src/components/ui/RbCanvasStage.jsx",
+      "target": "RbCanvasStage.jsx"
+    }
+  ]
+}

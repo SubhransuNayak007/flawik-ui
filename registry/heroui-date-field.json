@@ -1,0 +1,12 @@
+{
+  "name": "heroui-date-field",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiDateField.jsx",
+      "target": "HeroUiDateField.jsx"
+    }
+  ]
+}

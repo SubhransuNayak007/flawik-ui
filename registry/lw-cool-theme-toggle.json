@@ -1,0 +1,19 @@
+{
+  "name": "lw-cool-theme-toggle",
+  "category": "toggles",
+  "npmDependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwCoolThemeToggle.tsx",
+      "target": "LwCoolThemeToggle.tsx"
+    },
+    {
+      "source": "src/components/ui/lw/cn.js",
+      "target": "lw/cn.js"
+    }
+  ]
+}

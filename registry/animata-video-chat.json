@@ -1,0 +1,15 @@
+{
+  "name": "animata-video-chat",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataVideoChat.jsx",
+      "target": "AnimataVideoChat.jsx"
+    }
+  ]
+}

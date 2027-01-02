@@ -1,0 +1,14 @@
+{
+  "name": "empty-state-guide",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/EmptyStateGuide.tsx",
+      "target": "EmptyStateGuide.tsx"
+    }
+  ]
+}

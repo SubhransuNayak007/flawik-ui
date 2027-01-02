@@ -1,0 +1,12 @@
+{
+  "name": "lw-top-snow-background",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwTopSnowBackground.tsx",
+      "target": "LwTopSnowBackground.tsx"
+    }
+  ]
+}

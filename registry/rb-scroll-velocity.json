@@ -1,0 +1,14 @@
+{
+  "name": "rb-scroll-velocity",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbScrollVelocity.jsx",
+      "target": "RbScrollVelocity.jsx"
+    }
+  ]
+}

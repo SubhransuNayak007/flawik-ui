@@ -1,0 +1,14 @@
+{
+  "name": "rb-variable-proximity",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbVariableProximity.jsx",
+      "target": "RbVariableProximity.jsx"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "animata-bottom-up-letters",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataBottomUpLetters.jsx",
+      "target": "AnimataBottomUpLetters.jsx"
+    },
+    {
+      "source": "src/components/ui/AnimataTextAnimator.jsx",
+      "target": "AnimataTextAnimator.jsx"
+    }
+  ]
+}

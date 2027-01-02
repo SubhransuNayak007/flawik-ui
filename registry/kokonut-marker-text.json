@@ -1,0 +1,14 @@
+{
+  "name": "kokonut-marker-text",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutMarkerText.jsx",
+      "target": "KokonutMarkerText.jsx"
+    }
+  ]
+}

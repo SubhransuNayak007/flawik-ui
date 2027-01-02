@@ -1,0 +1,14 @@
+{
+  "name": "smooth-clip-corners-button",
+  "category": "buttons",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothClipCornersButtonShowcase.jsx",
+      "target": "SmoothClipCornersButtonShowcase.jsx"
+    }
+  ]
+}

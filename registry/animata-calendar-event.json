@@ -1,0 +1,12 @@
+{
+  "name": "animata-calendar-event",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataCalendarEvent.jsx",
+      "target": "AnimataCalendarEvent.jsx"
+    }
+  ]
+}

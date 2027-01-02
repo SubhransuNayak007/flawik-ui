@@ -1,0 +1,20 @@
+{
+  "name": "smooth-glyph-bloom",
+  "category": "text-effects",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothGlyphBloomShowcase.jsx",
+      "target": "SmoothGlyphBloomShowcase.jsx"
+    },
+    {
+      "source": "src/components/ui/smooth-examples/shared/gallery-art.js",
+      "target": "smooth-examples/shared/gallery-art.js"
+    },
+    {
+      "source": "src/components/ui/smooth-data/scenes.js",
+      "target": "smooth-data/scenes.js"
+    }
+  ]
+}

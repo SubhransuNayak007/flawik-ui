@@ -1,0 +1,12 @@
+{
+  "name": "heroui-popover",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiPopover.jsx",
+      "target": "HeroUiPopover.jsx"
+    }
+  ]
+}

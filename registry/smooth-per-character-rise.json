@@ -1,0 +1,12 @@
+{
+  "name": "smooth-per-character-rise",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothPerCharacterRiseShowcase.jsx",
+      "target": "SmoothPerCharacterRiseShowcase.jsx"
+    }
+  ]
+}

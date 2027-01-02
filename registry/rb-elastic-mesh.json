@@ -1,0 +1,12 @@
+{
+  "name": "rb-elastic-mesh",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbElasticMesh.jsx",
+      "target": "RbElasticMesh.jsx"
+    }
+  ]
+}

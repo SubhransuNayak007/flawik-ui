@@ -1,0 +1,14 @@
+{
+  "name": "animata-reminder",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataReminder.jsx",
+      "target": "AnimataReminder.jsx"
+    }
+  ]
+}

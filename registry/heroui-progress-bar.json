@@ -1,0 +1,12 @@
+{
+  "name": "heroui-progress-bar",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiProgressBar.jsx",
+      "target": "HeroUiProgressBar.jsx"
+    }
+  ]
+}

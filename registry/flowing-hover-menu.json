@@ -1,0 +1,14 @@
+{
+  "name": "flowing-hover-menu",
+  "category": "navbars",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/FlowingHoverMenu.tsx",
+      "target": "FlowingHoverMenu.tsx"
+    }
+  ]
+}

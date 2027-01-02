@@ -1,0 +1,12 @@
+{
+  "name": "lw-meteor-impact-border",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwMeteorImpactBorder.tsx",
+      "target": "LwMeteorImpactBorder.tsx"
+    }
+  ]
+}

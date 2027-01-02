@@ -1,0 +1,12 @@
+{
+  "name": "rb-glitch-text",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbGlitchText.jsx",
+      "target": "RbGlitchText.jsx"
+    }
+  ]
+}

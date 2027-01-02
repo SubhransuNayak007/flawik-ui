@@ -1,0 +1,12 @@
+{
+  "name": "smooth-route-matrix",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothRouteMatrixShowcase.jsx",
+      "target": "SmoothRouteMatrixShowcase.jsx"
+    }
+  ]
+}

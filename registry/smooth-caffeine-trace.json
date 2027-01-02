@@ -1,0 +1,12 @@
+{
+  "name": "smooth-caffeine-trace",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothCaffeineTraceShowcase.jsx",
+      "target": "SmoothCaffeineTraceShowcase.jsx"
+    }
+  ]
+}

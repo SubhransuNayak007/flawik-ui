@@ -1,0 +1,12 @@
+{
+  "name": "smooth-invoice-pleat",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothInvoicePleatShowcase.jsx",
+      "target": "SmoothInvoicePleatShowcase.jsx"
+    }
+  ]
+}

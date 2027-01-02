@@ -1,0 +1,15 @@
+{
+  "name": "smooth-ai-reasoning",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothAiReasoning.jsx",
+      "target": "SmoothAiReasoning.jsx"
+    }
+  ]
+}

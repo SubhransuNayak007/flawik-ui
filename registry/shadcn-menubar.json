@@ -1,0 +1,14 @@
+{
+  "name": "shadcn-menubar",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ShadcnMenubar.jsx",
+      "target": "ShadcnMenubar.jsx"
+    }
+  ]
+}

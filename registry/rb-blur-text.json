@@ -1,0 +1,14 @@
+{
+  "name": "rb-blur-text",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbBlurText.jsx",
+      "target": "RbBlurText.jsx"
+    }
+  ]
+}

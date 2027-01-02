@@ -1,0 +1,14 @@
+{
+  "name": "lw-scroll-rotate-gallery",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwScrollRotateGallery.tsx",
+      "target": "LwScrollRotateGallery.tsx"
+    }
+  ]
+}

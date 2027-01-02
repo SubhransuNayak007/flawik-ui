@@ -1,0 +1,14 @@
+{
+  "name": "lw-scroll-cards",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwScrollCards.tsx",
+      "target": "LwScrollCards.tsx"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "heroui-date-input-group",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiDateInputGroup.jsx",
+      "target": "HeroUiDateInputGroup.jsx"
+    }
+  ]
+}

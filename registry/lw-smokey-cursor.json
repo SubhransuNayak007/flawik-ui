@@ -1,0 +1,12 @@
+{
+  "name": "lw-smokey-cursor",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwSmokeyCursor.tsx",
+      "target": "LwSmokeyCursor.tsx"
+    }
+  ]
+}

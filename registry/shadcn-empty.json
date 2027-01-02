@@ -1,0 +1,12 @@
+{
+  "name": "shadcn-empty",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ShadcnEmpty.jsx",
+      "target": "ShadcnEmpty.jsx"
+    }
+  ]
+}

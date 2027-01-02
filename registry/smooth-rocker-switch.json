@@ -1,0 +1,12 @@
+{
+  "name": "smooth-rocker-switch",
+  "category": "toggles",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothRockerSwitchShowcase.jsx",
+      "target": "SmoothRockerSwitchShowcase.jsx"
+    }
+  ]
+}

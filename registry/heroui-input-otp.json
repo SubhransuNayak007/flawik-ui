@@ -1,0 +1,12 @@
+{
+  "name": "heroui-input-otp",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiInputOtp.jsx",
+      "target": "HeroUiInputOtp.jsx"
+    }
+  ]
+}

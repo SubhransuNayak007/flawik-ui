@@ -1,0 +1,14 @@
+{
+  "name": "cult-illustration-cursor",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultIllustrationCursor.jsx",
+      "target": "CultIllustrationCursor.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "cult-squiggle-arrow",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultSquiggleArrow.jsx",
+      "target": "CultSquiggleArrow.jsx"
+    }
+  ]
+}

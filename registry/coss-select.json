@@ -1,0 +1,14 @@
+{
+  "name": "coss-select",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CossSelect.jsx",
+      "target": "CossSelect.jsx"
+    }
+  ]
+}

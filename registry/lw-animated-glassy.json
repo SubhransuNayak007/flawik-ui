@@ -1,0 +1,14 @@
+{
+  "name": "lw-animated-glassy",
+  "category": "liquid-glass",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwAnimatedGlassy.tsx",
+      "target": "LwAnimatedGlassy.tsx"
+    }
+  ]
+}

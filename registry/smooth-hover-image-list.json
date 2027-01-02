@@ -1,0 +1,16 @@
+{
+  "name": "smooth-hover-image-list",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothHoverImageListShowcase.jsx",
+      "target": "SmoothHoverImageListShowcase.jsx"
+    },
+    {
+      "source": "src/components/ui/smooth-data/cast.js",
+      "target": "smooth-data/cast.js"
+    }
+  ]
+}

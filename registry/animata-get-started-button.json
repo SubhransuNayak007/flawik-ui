@@ -1,0 +1,14 @@
+{
+  "name": "animata-get-started-button",
+  "category": "bgs",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataGetStartedButton.jsx",
+      "target": "AnimataGetStartedButton.jsx"
+    }
+  ]
+}

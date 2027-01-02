@@ -1,0 +1,14 @@
+{
+  "name": "smart-search-bar",
+  "category": "search-bars",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmartSearchBar.tsx",
+      "target": "SmartSearchBar.tsx"
+    }
+  ]
+}

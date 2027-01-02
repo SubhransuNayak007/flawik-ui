@@ -1,0 +1,14 @@
+{
+  "name": "cult-mock-browser-window",
+  "category": "cards",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultMockBrowserWindow.jsx",
+      "target": "CultMockBrowserWindow.jsx"
+    }
+  ]
+}

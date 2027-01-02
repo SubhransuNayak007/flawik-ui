@@ -1,0 +1,14 @@
+{
+  "name": "fancy-letter-swap-pingpong-anim",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/FancyLetterSwapPingpongAnim.jsx",
+      "target": "FancyLetterSwapPingpongAnim.jsx"
+    }
+  ]
+}

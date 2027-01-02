@@ -1,0 +1,14 @@
+{
+  "name": "heroui-toast",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiToast.jsx",
+      "target": "HeroUiToast.jsx"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "shadcn-input-group",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ShadcnInputGroup.jsx",
+      "target": "ShadcnInputGroup.jsx"
+    }
+  ]
+}

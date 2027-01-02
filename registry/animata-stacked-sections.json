@@ -1,0 +1,14 @@
+{
+  "name": "animata-stacked-sections",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataStackedSections.jsx",
+      "target": "AnimataStackedSections.jsx"
+    }
+  ]
+}

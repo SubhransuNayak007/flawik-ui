@@ -1,0 +1,12 @@
+{
+  "name": "animata-avatar-list",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataAvatarList.jsx",
+      "target": "AnimataAvatarList.jsx"
+    }
+  ]
+}

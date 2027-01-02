@@ -1,0 +1,12 @@
+{
+  "name": "smooth-stream-funnel",
+  "category": "charts",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothStreamFunnelShowcase.jsx",
+      "target": "SmoothStreamFunnelShowcase.jsx"
+    }
+  ]
+}

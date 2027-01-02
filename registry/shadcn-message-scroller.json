@@ -1,0 +1,14 @@
+{
+  "name": "shadcn-message-scroller",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ShadcnMessageScroller.jsx",
+      "target": "ShadcnMessageScroller.jsx"
+    }
+  ]
+}

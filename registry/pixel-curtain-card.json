@@ -1,0 +1,14 @@
+{
+  "name": "pixel-curtain-card",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/PixelCurtainCard.tsx",
+      "target": "PixelCurtainCard.tsx"
+    }
+  ]
+}

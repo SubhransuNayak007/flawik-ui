@@ -1,0 +1,12 @@
+{
+  "name": "lw-scroll-para",
+  "category": "text-effects",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwScrollPara.tsx",
+      "target": "LwScrollPara.tsx"
+    }
+  ]
+}

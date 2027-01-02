@@ -1,0 +1,15 @@
+{
+  "name": "animata-orbiting-items3-d",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataOrbitingItems3D.jsx",
+      "target": "AnimataOrbitingItems3D.jsx"
+    }
+  ]
+}

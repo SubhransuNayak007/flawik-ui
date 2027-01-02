@@ -1,0 +1,14 @@
+{
+  "name": "rb-target-cursor",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbTargetCursor.jsx",
+      "target": "RbTargetCursor.jsx"
+    }
+  ]
+}

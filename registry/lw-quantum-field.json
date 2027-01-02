@@ -1,0 +1,14 @@
+{
+  "name": "lw-quantum-field",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwQuantumField.tsx",
+      "target": "LwQuantumField.tsx"
+    }
+  ]
+}

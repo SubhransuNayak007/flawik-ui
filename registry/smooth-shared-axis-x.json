@@ -1,0 +1,12 @@
+{
+  "name": "smooth-shared-axis-x",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothSharedAxisXShowcase.jsx",
+      "target": "SmoothSharedAxisXShowcase.jsx"
+    }
+  ]
+}

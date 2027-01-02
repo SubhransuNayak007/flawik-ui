@@ -1,0 +1,12 @@
+{
+  "name": "smooth-kinetic-center-build",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothKineticCenterBuildShowcase.jsx",
+      "target": "SmoothKineticCenterBuildShowcase.jsx"
+    }
+  ]
+}

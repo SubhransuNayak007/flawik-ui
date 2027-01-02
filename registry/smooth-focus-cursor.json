@@ -1,0 +1,14 @@
+{
+  "name": "smooth-focus-cursor",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothFocusCursor.jsx",
+      "target": "SmoothFocusCursor.jsx"
+    }
+  ]
+}

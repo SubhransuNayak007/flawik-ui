@@ -1,0 +1,12 @@
+{
+  "name": "rb-cursor-grid",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbCursorGrid.jsx",
+      "target": "RbCursorGrid.jsx"
+    }
+  ]
+}

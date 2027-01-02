@@ -1,0 +1,12 @@
+{
+  "name": "cult-shadow-card",
+  "category": "cards",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultShadowCard.jsx",
+      "target": "CultShadowCard.jsx"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "stat-ticker-strip",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/StatTickerStrip.tsx",
+      "target": "StatTickerStrip.tsx"
+    }
+  ]
+}

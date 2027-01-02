@@ -1,0 +1,12 @@
+{
+  "name": "lw-flying-bird-3d",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwFlyingBird3d.tsx",
+      "target": "LwFlyingBird3d.tsx"
+    }
+  ]
+}

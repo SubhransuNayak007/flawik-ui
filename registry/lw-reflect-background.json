@@ -1,0 +1,12 @@
+{
+  "name": "lw-reflect-background",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwReflectBackground.tsx",
+      "target": "LwReflectBackground.tsx"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "smooth-image-metadata-preview",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothImageMetadataPreviewShowcase.jsx",
+      "target": "SmoothImageMetadataPreviewShowcase.jsx"
+    },
+    {
+      "source": "src/components/ui/smooth-examples/shared/demo-fixtures.js",
+      "target": "smooth-examples/shared/demo-fixtures.js"
+    },
+    {
+      "source": "src/components/ui/smooth-data/people.js",
+      "target": "smooth-data/people.js"
+    },
+    {
+      "source": "src/components/ui/smooth-data/scenes.js",
+      "target": "smooth-data/scenes.js"
+    }
+  ]
+}

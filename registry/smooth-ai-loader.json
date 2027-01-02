@@ -1,0 +1,14 @@
+{
+  "name": "smooth-ai-loader",
+  "category": "loaders",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothAiLoader.jsx",
+      "target": "SmoothAiLoader.jsx"
+    }
+  ]
+}

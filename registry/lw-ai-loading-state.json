@@ -1,0 +1,12 @@
+{
+  "name": "lw-ai-loading-state",
+  "category": "ai-ui",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwAiLoadingState.tsx",
+      "target": "LwAiLoadingState.tsx"
+    }
+  ]
+}

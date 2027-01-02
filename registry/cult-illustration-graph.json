@@ -1,0 +1,12 @@
+{
+  "name": "cult-illustration-graph",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultIllustrationGraph.jsx",
+      "target": "CultIllustrationGraph.jsx"
+    }
+  ]
+}

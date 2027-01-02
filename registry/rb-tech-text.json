@@ -1,0 +1,12 @@
+{
+  "name": "rb-tech-text",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbTechText.jsx",
+      "target": "RbTechText.jsx"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "rb-strands",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbStrands.jsx",
+      "target": "RbStrands.jsx"
+    }
+  ]
+}

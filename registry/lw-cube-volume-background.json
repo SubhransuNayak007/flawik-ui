@@ -1,0 +1,12 @@
+{
+  "name": "lw-cube-volume-background",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwCubeVolumeBackground.tsx",
+      "target": "LwCubeVolumeBackground.tsx"
+    }
+  ]
+}

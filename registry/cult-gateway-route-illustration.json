@@ -1,0 +1,12 @@
+{
+  "name": "cult-gateway-route-illustration",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultGatewayRouteIllustration.jsx",
+      "target": "CultGatewayRouteIllustration.jsx"
+    }
+  ]
+}

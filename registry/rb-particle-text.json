@@ -1,0 +1,12 @@
+{
+  "name": "rb-particle-text",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbParticleText.jsx",
+      "target": "RbParticleText.jsx"
+    }
+  ]
+}

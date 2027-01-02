@@ -1,0 +1,14 @@
+{
+  "name": "shadcn-dropdown-menu",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ShadcnDropdownMenu.jsx",
+      "target": "ShadcnDropdownMenu.jsx"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "lw-dynamic-navigation",
+  "category": "navbars",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwDynamicNavigation.tsx",
+      "target": "LwDynamicNavigation.tsx"
+    },
+    {
+      "source": "src/components/ui/lw/cn.js",
+      "target": "lw/cn.js"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "lw-kinetic-flow-field",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwKineticFlowField.tsx",
+      "target": "LwKineticFlowField.tsx"
+    }
+  ]
+}

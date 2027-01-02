@@ -1,0 +1,12 @@
+{
+  "name": "coss-kbd",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CossKbd.jsx",
+      "target": "CossKbd.jsx"
+    }
+  ]
+}

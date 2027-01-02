@@ -1,0 +1,12 @@
+{
+  "name": "lw-tinted-frame-card",
+  "category": "cards",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwTintedFrameCard.tsx",
+      "target": "LwTintedFrameCard.tsx"
+    }
+  ]
+}

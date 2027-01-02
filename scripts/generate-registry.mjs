@@ -178,7 +178,12 @@ function main() {
         ...(ownCss ? [{ source: `src/components/ui/${uiRelative(ownCss)}`, target: uiRelative(ownCss) }] : []),
         ...localFiles
           .filter((f) => f !== targetName && !(ownCss && f === uiRelative(ownCss)))
-          .map((f) => ({ source: `src/components/ui/${f}`, target: f })),
+          .map((f) => {
+            const abs = path.resolve(UI_DIR, f);
+            const repoRel = path.relative(ROOT, abs).split(path.sep).join('/');
+            const safeTarget = f.startsWith('..') ? path.basename(abs) : f;
+            return { source: repoRel, target: safeTarget };
+          }),
       ],
     };
 

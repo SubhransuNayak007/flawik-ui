@@ -1,0 +1,15 @@
+{
+  "name": "kokonut-tear-button",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutTearButton.jsx",
+      "target": "KokonutTearButton.jsx"
+    }
+  ]
+}

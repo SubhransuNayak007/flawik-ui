@@ -1,0 +1,14 @@
+{
+  "name": "decrypted-reveal-line",
+  "category": "text-effects",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/DecryptedRevealLine.tsx",
+      "target": "DecryptedRevealLine.tsx"
+    }
+  ]
+}

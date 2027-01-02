@@ -1,0 +1,14 @@
+{
+  "name": "rb-fade-content",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbFadeContent.jsx",
+      "target": "RbFadeContent.jsx"
+    }
+  ]
+}

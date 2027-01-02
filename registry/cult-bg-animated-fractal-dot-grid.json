@@ -1,0 +1,14 @@
+{
+  "name": "cult-bg-animated-fractal-dot-grid",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultBgAnimatedFractalDotGrid.jsx",
+      "target": "CultBgAnimatedFractalDotGrid.jsx"
+    }
+  ]
+}

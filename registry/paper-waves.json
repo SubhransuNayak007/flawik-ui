@@ -1,0 +1,14 @@
+{
+  "name": "paper-waves",
+  "category": "bgs",
+  "npmDependencies": [
+    "@paper-design/shaders-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/PaperWaves.jsx",
+      "target": "PaperWaves.jsx"
+    }
+  ]
+}

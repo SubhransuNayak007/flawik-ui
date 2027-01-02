@@ -1,0 +1,12 @@
+{
+  "name": "resizable-split-pane",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ResizableSplitPane.tsx",
+      "target": "ResizableSplitPane.tsx"
+    }
+  ]
+}

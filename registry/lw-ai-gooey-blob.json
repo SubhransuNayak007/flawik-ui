@@ -1,0 +1,14 @@
+{
+  "name": "lw-ai-gooey-blob",
+  "category": "ai-ui",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwAiGooeyBlob.tsx",
+      "target": "LwAiGooeyBlob.tsx"
+    }
+  ]
+}

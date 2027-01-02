@@ -1,0 +1,14 @@
+{
+  "name": "fancy-circling-elements",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/FancyCirclingElements.jsx",
+      "target": "FancyCirclingElements.jsx"
+    }
+  ]
+}

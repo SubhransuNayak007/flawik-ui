@@ -1,0 +1,12 @@
+{
+  "name": "heroui-color-area",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiColorArea.jsx",
+      "target": "HeroUiColorArea.jsx"
+    }
+  ]
+}

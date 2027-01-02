@@ -1,0 +1,14 @@
+{
+  "name": "fancy-float",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/FancyFloat.jsx",
+      "target": "FancyFloat.jsx"
+    }
+  ]
+}

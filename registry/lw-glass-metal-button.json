@@ -1,0 +1,15 @@
+{
+  "name": "lw-glass-metal-button",
+  "category": "liquid-glass",
+  "npmDependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwGlassMetalButton.tsx",
+      "target": "LwGlassMetalButton.tsx"
+    }
+  ]
+}

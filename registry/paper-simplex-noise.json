@@ -1,0 +1,15 @@
+{
+  "name": "paper-simplex-noise",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion",
+    "@paper-design/shaders-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/PaperSimplexNoise.jsx",
+      "target": "PaperSimplexNoise.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "lw-ai-prompt-bar",
+  "category": "ai-ui",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwAiPromptBar.tsx",
+      "target": "LwAiPromptBar.tsx"
+    }
+  ]
+}

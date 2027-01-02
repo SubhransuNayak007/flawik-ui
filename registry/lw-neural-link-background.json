@@ -1,0 +1,14 @@
+{
+  "name": "lw-neural-link-background",
+  "category": "ai-ui",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwNeuralLinkBackground.tsx",
+      "target": "LwNeuralLinkBackground.tsx"
+    }
+  ]
+}

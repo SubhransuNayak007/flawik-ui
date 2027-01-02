@@ -1,0 +1,14 @@
+{
+  "name": "lw-nebula-flow",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwNebulaFlow.tsx",
+      "target": "LwNebulaFlow.tsx"
+    }
+  ]
+}

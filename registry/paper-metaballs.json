@@ -1,0 +1,15 @@
+{
+  "name": "paper-metaballs",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion",
+    "@paper-design/shaders-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/PaperMetaballs.jsx",
+      "target": "PaperMetaballs.jsx"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "rb-ghost-cursor",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbGhostCursor.jsx",
+      "target": "RbGhostCursor.jsx"
+    }
+  ]
+}

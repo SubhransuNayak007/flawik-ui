@@ -1,0 +1,14 @@
+{
+  "name": "smooth-figma-comment",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothFigmaComment.jsx",
+      "target": "SmoothFigmaComment.jsx"
+    }
+  ]
+}

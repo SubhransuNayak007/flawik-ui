@@ -1,0 +1,12 @@
+{
+  "name": "smooth-liquid-grip",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothLiquidGripShowcase.jsx",
+      "target": "SmoothLiquidGripShowcase.jsx"
+    }
+  ]
+}

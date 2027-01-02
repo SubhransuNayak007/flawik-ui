@@ -1,0 +1,14 @@
+{
+  "name": "rb-falling-text",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbFallingText.jsx",
+      "target": "RbFallingText.jsx"
+    }
+  ]
+}

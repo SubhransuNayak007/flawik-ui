@@ -1,0 +1,26 @@
+{
+  "name": "smooth-reed-cursor",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothReedCursorShowcase.jsx",
+      "target": "SmoothReedCursorShowcase.jsx"
+    },
+    {
+      "source": "src/components/ui/smooth-examples/demo-options.jsx",
+      "target": "smooth-examples/demo-options.jsx"
+    },
+    {
+      "source": "src/components/ui/smooth-examples/shared/gallery-art.js",
+      "target": "smooth-examples/shared/gallery-art.js"
+    },
+    {
+      "source": "src/components/ui/smooth-data/scenes.js",
+      "target": "smooth-data/scenes.js"
+    }
+  ]
+}

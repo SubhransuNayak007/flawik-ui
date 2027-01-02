@@ -1,0 +1,14 @@
+{
+  "name": "animata-nav-tabs",
+  "category": "navbars",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataNavTabs.jsx",
+      "target": "AnimataNavTabs.jsx"
+    }
+  ]
+}

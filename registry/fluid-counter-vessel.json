@@ -1,0 +1,15 @@
+{
+  "name": "fluid-counter-vessel",
+  "category": "loaders",
+  "npmDependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/FluidCounterVessel.tsx",
+      "target": "FluidCounterVessel.tsx"
+    }
+  ]
+}

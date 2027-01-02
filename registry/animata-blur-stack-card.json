@@ -1,0 +1,14 @@
+{
+  "name": "animata-blur-stack-card",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataBlurStackCard.jsx",
+      "target": "AnimataBlurStackCard.jsx"
+    }
+  ]
+}

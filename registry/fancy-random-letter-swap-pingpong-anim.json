@@ -1,0 +1,14 @@
+{
+  "name": "fancy-random-letter-swap-pingpong-anim",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/FancyRandomLetterSwapPingpongAnim.jsx",
+      "target": "FancyRandomLetterSwapPingpongAnim.jsx"
+    }
+  ]
+}

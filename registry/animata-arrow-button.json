@@ -1,0 +1,14 @@
+{
+  "name": "animata-arrow-button",
+  "category": "buttons",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataArrowButton.jsx",
+      "target": "AnimataArrowButton.jsx"
+    }
+  ]
+}

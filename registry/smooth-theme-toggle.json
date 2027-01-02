@@ -1,0 +1,20 @@
+{
+  "name": "smooth-theme-toggle",
+  "category": "toggles",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothThemeToggleShowcase.jsx",
+      "target": "SmoothThemeToggleShowcase.jsx"
+    },
+    {
+      "source": "src/components/ui/smooth-lib/next-themes.js",
+      "target": "smooth-lib/next-themes.js"
+    },
+    {
+      "source": "src/lib/siteTheme.js",
+      "target": "siteTheme.js"
+    }
+  ]
+}

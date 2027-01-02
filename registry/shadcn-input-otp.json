@@ -1,0 +1,14 @@
+{
+  "name": "shadcn-input-otp",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ShadcnInputOtp.jsx",
+      "target": "ShadcnInputOtp.jsx"
+    }
+  ]
+}

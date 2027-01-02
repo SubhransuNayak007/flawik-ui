@@ -1,0 +1,12 @@
+{
+  "name": "shadcn-alert-dialog",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ShadcnAlertDialog.jsx",
+      "target": "ShadcnAlertDialog.jsx"
+    }
+  ]
+}

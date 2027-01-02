@@ -1,0 +1,14 @@
+{
+  "name": "fancy-screensaver",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/FancyScreensaver.jsx",
+      "target": "FancyScreensaver.jsx"
+    }
+  ]
+}

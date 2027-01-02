@@ -1,0 +1,12 @@
+{
+  "name": "lw-tech-stack-convergence",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwTechStackConvergence.tsx",
+      "target": "LwTechStackConvergence.tsx"
+    }
+  ]
+}

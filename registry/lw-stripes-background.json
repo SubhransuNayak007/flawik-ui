@@ -1,0 +1,16 @@
+{
+  "name": "lw-stripes-background",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwStripesBackground.tsx",
+      "target": "LwStripesBackground.tsx"
+    },
+    {
+      "source": "src/components/ui/lw/cn.js",
+      "target": "lw/cn.js"
+    }
+  ]
+}

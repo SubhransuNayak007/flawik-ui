@@ -1,0 +1,14 @@
+{
+  "name": "animata-music-widget",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataMusicWidget.jsx",
+      "target": "AnimataMusicWidget.jsx"
+    }
+  ]
+}

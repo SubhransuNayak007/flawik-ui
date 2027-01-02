@@ -1,0 +1,12 @@
+{
+  "name": "animata-algolia-white-button",
+  "category": "buttons",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataAlgoliaWhiteButton.jsx",
+      "target": "AnimataAlgoliaWhiteButton.jsx"
+    }
+  ]
+}

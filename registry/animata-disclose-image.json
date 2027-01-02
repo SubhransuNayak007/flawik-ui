@@ -1,0 +1,14 @@
+{
+  "name": "animata-disclose-image",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataDiscloseImage.jsx",
+      "target": "AnimataDiscloseImage.jsx"
+    }
+  ]
+}

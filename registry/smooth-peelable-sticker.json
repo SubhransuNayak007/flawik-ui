@@ -1,0 +1,30 @@
+{
+  "name": "smooth-peelable-sticker",
+  "category": "text-effects",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothPeelableStickerShowcase.jsx",
+      "target": "SmoothPeelableStickerShowcase.jsx"
+    },
+    {
+      "source": "src/components/ui/smooth-examples/experiment-canvas.jsx",
+      "target": "smooth-examples/experiment-canvas.jsx"
+    },
+    {
+      "source": "src/components/ui/smooth-examples/experiment-controls.jsx",
+      "target": "smooth-examples/experiment-controls.jsx"
+    },
+    {
+      "source": "src/components/ui/smooth-examples/shared/demo-cast.js",
+      "target": "smooth-examples/shared/demo-cast.js"
+    },
+    {
+      "source": "src/components/ui/smooth-data/cast.js",
+      "target": "smooth-data/cast.js"
+    }
+  ]
+}

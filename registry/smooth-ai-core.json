@@ -1,0 +1,14 @@
+{
+  "name": "smooth-ai-core",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothAiCore.jsx",
+      "target": "SmoothAiCore.jsx"
+    }
+  ]
+}

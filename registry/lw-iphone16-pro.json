@@ -1,0 +1,14 @@
+{
+  "name": "lw-iphone16-pro",
+  "category": "cards",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwIphone16Pro.tsx",
+      "target": "LwIphone16Pro.tsx"
+    }
+  ]
+}

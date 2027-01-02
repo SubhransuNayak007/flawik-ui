@@ -1,0 +1,14 @@
+{
+  "name": "animata-menu-animation",
+  "category": "navbars",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataMenuAnimation.jsx",
+      "target": "AnimataMenuAnimation.jsx"
+    }
+  ]
+}

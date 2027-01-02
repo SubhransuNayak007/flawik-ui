@@ -1,0 +1,12 @@
+{
+  "name": "lw-fancy-cards",
+  "category": "cards",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwFancyCards.tsx",
+      "target": "LwFancyCards.tsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "ac-3d-pin",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/Ac3dPin.jsx",
+      "target": "Ac3dPin.jsx"
+    }
+  ]
+}

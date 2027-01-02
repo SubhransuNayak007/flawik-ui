@@ -1,0 +1,18 @@
+{
+  "name": "lw-sliding-logo-marquee",
+  "category": "text-effects",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwSlidingLogoMarquee.tsx",
+      "target": "LwSlidingLogoMarquee.tsx"
+    },
+    {
+      "source": "src/components/ui/lw/cn.js",
+      "target": "lw/cn.js"
+    }
+  ]
+}

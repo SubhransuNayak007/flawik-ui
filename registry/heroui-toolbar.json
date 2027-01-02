@@ -1,0 +1,12 @@
+{
+  "name": "heroui-toolbar",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiToolbar.jsx",
+      "target": "HeroUiToolbar.jsx"
+    }
+  ]
+}

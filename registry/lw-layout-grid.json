@@ -1,0 +1,12 @@
+{
+  "name": "lw-layout-grid",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwLayoutGrid.tsx",
+      "target": "LwLayoutGrid.tsx"
+    }
+  ]
+}

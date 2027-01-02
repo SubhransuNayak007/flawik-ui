@@ -1,0 +1,14 @@
+{
+  "name": "lw-sharingan-anime-eye",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwSharinganAnimeEye.tsx",
+      "target": "LwSharinganAnimeEye.tsx"
+    }
+  ]
+}

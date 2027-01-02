@@ -1,0 +1,15 @@
+{
+  "name": "lw-fluid-chrome-background",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion",
+    "three"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwFluidChromeBackground.tsx",
+      "target": "LwFluidChromeBackground.tsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "smooth-filament-timer",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothFilamentTimer.jsx",
+      "target": "SmoothFilamentTimer.jsx"
+    }
+  ]
+}

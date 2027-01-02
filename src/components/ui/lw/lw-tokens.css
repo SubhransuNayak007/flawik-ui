@@ -1,0 +1,134 @@
+/* Bridge Lightswind semantic Tailwind v4 tokens onto Flawik's pure monochrome
+ * + single blue accent ramp (see src/index.css and AGENTS.md).
+ */
+@theme inline {
+  --color-background: var(--bg);
+  --color-foreground: var(--text-primary);
+  --color-card: var(--surface);
+  --color-card-foreground: var(--text-primary);
+  --color-popover: var(--elevated);
+  --color-popover-foreground: var(--text-primary);
+  --color-primary: var(--component-accent-fill);
+  --color-primary-foreground: var(--neutral-0);
+  --color-secondary: var(--sunken);
+  --color-secondary-foreground: var(--text-primary);
+  --color-muted: var(--sunken);
+  --color-muted-foreground: var(--text-secondary);
+  --color-accent: var(--accent-soft);
+  --color-accent-foreground: var(--text-primary);
+  --color-destructive: var(--neutral-900);
+  --color-destructive-foreground: var(--neutral-0);
+  --color-border: var(--border);
+  --color-input: var(--border-strong);
+  --color-ring: var(--component-accent);
+  --color-primarylw: var(--component-accent);
+  --color-primarylw-2: var(--component-accent-fill);
+  --color-darklw: var(--neutral-950);
+  --color-darklw-2: var(--neutral-900);
+}
+
+@layer base {
+  :root {
+    --primarylw: var(--component-accent);
+    --primarylw-2: var(--component-accent-fill);
+    --darklw: var(--neutral-950);
+    --darklw-2: var(--neutral-900);
+  }
+}
+
+@keyframes lw-marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+@keyframes lw-marquee-reverse {
+  0% { transform: translateX(-50%); }
+  100% { transform: translateX(0%); }
+}
+
+@keyframes lw-marquee-y {
+  0% { transform: translateY(0%); }
+  100% { transform: translateY(-50%); }
+}
+
+@keyframes lw-shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+@keyframes lw-shine {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes lw-float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
+
+@keyframes lw-beam-fall {
+  0% { transform: translateY(-100%); opacity: 0; }
+  15% { opacity: 1; }
+  85% { opacity: 1; }
+  100% { transform: translateY(200%); opacity: 0; }
+}
+
+@keyframes lw-orbit {
+  0% { transform: rotate(0deg) translateX(var(--lw-radius, 72px)) rotate(0deg); }
+  100% { transform: rotate(360deg) translateX(var(--lw-radius, 72px)) rotate(-360deg); }
+}
+
+@keyframes lw-glitch {
+  0%, 100% { transform: translate(0); }
+  20% { transform: translate(-2px, 1px); }
+  40% { transform: translate(2px, -1px); }
+  60% { transform: translate(-1px, -1px); }
+  80% { transform: translate(1px, 2px); }
+}
+
+@keyframes lw-scan {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(100%); }
+}
+
+.lw-animate-marquee {
+  animation: lw-marquee 24s linear infinite;
+}
+
+.lw-animate-marquee-reverse {
+  animation: lw-marquee-reverse 24s linear infinite;
+}
+
+.lw-animate-shimmer {
+  background-size: 200% 100%;
+  animation: lw-shimmer 2.6s linear infinite;
+}
+
+.lw-animate-float {
+  animation: lw-float 4s ease-in-out infinite;
+}
+
+.lw-animate-beam-fall {
+  animation: lw-beam-fall 4s linear infinite;
+}
+
+.lw-animate-orbit {
+  animation: lw-orbit 12s linear infinite;
+}
+
+.lw-animate-glitch {
+  animation: lw-glitch 0.3s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lw-animate-marquee,
+  .lw-animate-marquee-reverse,
+  .lw-animate-shimmer,
+  .lw-animate-float,
+  .lw-animate-beam-fall,
+  .lw-animate-orbit,
+  .lw-animate-glitch {
+    animation: none !important;
+  }
+}

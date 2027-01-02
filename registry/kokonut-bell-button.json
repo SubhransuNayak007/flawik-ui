@@ -1,0 +1,14 @@
+{
+  "name": "kokonut-bell-button",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutBellButton.jsx",
+      "target": "KokonutBellButton.jsx"
+    }
+  ]
+}

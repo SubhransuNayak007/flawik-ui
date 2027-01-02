@@ -1,0 +1,15 @@
+{
+  "name": "kokonut-break-glass-button",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutBreakGlassButton.jsx",
+      "target": "KokonutBreakGlassButton.jsx"
+    }
+  ]
+}

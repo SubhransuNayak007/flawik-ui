@@ -1,0 +1,12 @@
+{
+  "name": "smooth-week-rail",
+  "category": "navbars",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothWeekRailShowcase.jsx",
+      "target": "SmoothWeekRailShowcase.jsx"
+    }
+  ]
+}

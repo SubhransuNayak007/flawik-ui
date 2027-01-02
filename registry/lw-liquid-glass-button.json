@@ -1,0 +1,12 @@
+{
+  "name": "lw-liquid-glass-button",
+  "category": "buttons",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwLiquidGlassButton.tsx",
+      "target": "LwLiquidGlassButton.tsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "ac-beams-collision",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AcBeamsCollision.jsx",
+      "target": "AcBeamsCollision.jsx"
+    }
+  ]
+}

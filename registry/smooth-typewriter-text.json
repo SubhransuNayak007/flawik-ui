@@ -1,0 +1,12 @@
+{
+  "name": "smooth-typewriter-text",
+  "category": "text-effects",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothTypewriterTextShowcase.jsx",
+      "target": "SmoothTypewriterTextShowcase.jsx"
+    }
+  ]
+}

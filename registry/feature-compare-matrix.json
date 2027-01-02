@@ -1,0 +1,14 @@
+{
+  "name": "feature-compare-matrix",
+  "category": "cards",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/FeatureCompareMatrix.tsx",
+      "target": "FeatureCompareMatrix.tsx"
+    }
+  ]
+}

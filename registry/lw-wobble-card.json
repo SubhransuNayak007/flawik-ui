@@ -1,0 +1,12 @@
+{
+  "name": "lw-wobble-card",
+  "category": "cards",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwWobbleCard.tsx",
+      "target": "LwWobbleCard.tsx"
+    }
+  ]
+}

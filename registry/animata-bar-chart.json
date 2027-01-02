@@ -1,0 +1,14 @@
+{
+  "name": "animata-bar-chart",
+  "category": "charts",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataBarChart.jsx",
+      "target": "AnimataBarChart.jsx"
+    }
+  ]
+}

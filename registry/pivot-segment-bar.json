@@ -1,0 +1,14 @@
+{
+  "name": "pivot-segment-bar",
+  "category": "charts",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/PivotSegmentBar.tsx",
+      "target": "PivotSegmentBar.tsx"
+    }
+  ]
+}

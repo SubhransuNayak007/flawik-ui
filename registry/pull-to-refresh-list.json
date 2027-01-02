@@ -1,0 +1,15 @@
+{
+  "name": "pull-to-refresh-list",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/PullToRefreshList.tsx",
+      "target": "PullToRefreshList.tsx"
+    }
+  ]
+}

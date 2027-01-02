@@ -1,0 +1,14 @@
+{
+  "name": "rb-crosshair",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbCrosshair.jsx",
+      "target": "RbCrosshair.jsx"
+    }
+  ]
+}

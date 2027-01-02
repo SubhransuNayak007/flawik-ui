@@ -1,0 +1,12 @@
+{
+  "name": "animata-eleven",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataEleven.jsx",
+      "target": "AnimataEleven.jsx"
+    }
+  ]
+}

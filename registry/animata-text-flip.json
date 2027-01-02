@@ -1,0 +1,12 @@
+{
+  "name": "animata-text-flip",
+  "category": "text-effects",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataTextFlip.jsx",
+      "target": "AnimataTextFlip.jsx"
+    }
+  ]
+}

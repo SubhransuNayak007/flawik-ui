@@ -1,0 +1,14 @@
+{
+  "name": "ac-background-beams",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AcBackgroundBeams.jsx",
+      "target": "AcBackgroundBeams.jsx"
+    }
+  ]
+}

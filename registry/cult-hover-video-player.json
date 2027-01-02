@@ -1,0 +1,14 @@
+{
+  "name": "cult-hover-video-player",
+  "category": "cards",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultHoverVideoPlayer.jsx",
+      "target": "CultHoverVideoPlayer.jsx"
+    }
+  ]
+}

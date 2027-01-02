@@ -1,0 +1,26 @@
+{
+  "name": "lw-3d-carousel",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/Lw3dCarousel.tsx",
+      "target": "Lw3dCarousel.tsx"
+    },
+    {
+      "source": "src/components/ui/LwCard.tsx",
+      "target": "LwCard.tsx"
+    },
+    {
+      "source": "src/components/ui/lw/cn.js",
+      "target": "lw/cn.js"
+    },
+    {
+      "source": "src/components/ui/lw/useMobile.js",
+      "target": "lw/useMobile.js"
+    }
+  ]
+}

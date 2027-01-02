@@ -1,0 +1,14 @@
+{
+  "name": "rb-scrambled-text",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbScrambledText.jsx",
+      "target": "RbScrambledText.jsx"
+    }
+  ]
+}

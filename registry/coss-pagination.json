@@ -1,0 +1,14 @@
+{
+  "name": "coss-pagination",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CossPagination.jsx",
+      "target": "CossPagination.jsx"
+    }
+  ]
+}

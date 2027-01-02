@@ -1,0 +1,12 @@
+{
+  "name": "lw-scroll-star-effect",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwScrollStarEffect.tsx",
+      "target": "LwScrollStarEffect.tsx"
+    }
+  ]
+}

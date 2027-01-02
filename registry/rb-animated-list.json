@@ -1,0 +1,14 @@
+{
+  "name": "rb-animated-list",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbAnimatedList.jsx",
+      "target": "RbAnimatedList.jsx"
+    }
+  ]
+}

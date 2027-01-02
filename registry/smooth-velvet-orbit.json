@@ -1,0 +1,18 @@
+{
+  "name": "smooth-velvet-orbit",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothVelvetOrbitShowcase.jsx",
+      "target": "SmoothVelvetOrbitShowcase.jsx"
+    },
+    {
+      "source": "src/components/ui/smooth-examples/demo-options.jsx",
+      "target": "smooth-examples/demo-options.jsx"
+    }
+  ]
+}

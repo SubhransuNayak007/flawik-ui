@@ -1,0 +1,14 @@
+{
+  "name": "heroui-accordion",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiAccordion.jsx",
+      "target": "HeroUiAccordion.jsx"
+    }
+  ]
+}

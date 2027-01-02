@@ -1,0 +1,14 @@
+{
+  "name": "cult-halo-select",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultHaloSelect.jsx",
+      "target": "CultHaloSelect.jsx"
+    }
+  ]
+}

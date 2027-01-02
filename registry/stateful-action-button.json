@@ -1,0 +1,15 @@
+{
+  "name": "stateful-action-button",
+  "category": "buttons",
+  "npmDependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/StatefulActionButton.tsx",
+      "target": "StatefulActionButton.tsx"
+    }
+  ]
+}

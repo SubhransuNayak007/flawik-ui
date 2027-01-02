@@ -1,0 +1,12 @@
+{
+  "name": "smooth-field",
+  "category": "search-bars",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothField.jsx",
+      "target": "SmoothField.jsx"
+    }
+  ]
+}

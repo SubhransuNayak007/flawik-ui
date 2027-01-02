@@ -1,0 +1,14 @@
+{
+  "name": "kokonut-card-field",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutCardField.jsx",
+      "target": "KokonutCardField.jsx"
+    }
+  ]
+}

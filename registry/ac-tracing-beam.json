@@ -1,0 +1,14 @@
+{
+  "name": "ac-tracing-beam",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AcTracingBeam.jsx",
+      "target": "AcTracingBeam.jsx"
+    }
+  ]
+}

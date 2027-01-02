@@ -1,0 +1,14 @@
+{
+  "name": "heroui-modal",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiModal.jsx",
+      "target": "HeroUiModal.jsx"
+    }
+  ]
+}

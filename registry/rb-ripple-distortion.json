@@ -1,0 +1,12 @@
+{
+  "name": "rb-ripple-distortion",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbRippleDistortion.jsx",
+      "target": "RbRippleDistortion.jsx"
+    }
+  ]
+}

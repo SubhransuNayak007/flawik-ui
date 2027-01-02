@@ -1,0 +1,12 @@
+{
+  "name": "heroui-color-picker",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiColorPicker.jsx",
+      "target": "HeroUiColorPicker.jsx"
+    }
+  ]
+}

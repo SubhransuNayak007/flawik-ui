@@ -1,0 +1,12 @@
+{
+  "name": "animata-ten",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataTen.jsx",
+      "target": "AnimataTen.jsx"
+    }
+  ]
+}

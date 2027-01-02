@@ -1,0 +1,12 @@
+{
+  "name": "cult-mac-screen",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultMacScreen.jsx",
+      "target": "CultMacScreen.jsx"
+    }
+  ]
+}

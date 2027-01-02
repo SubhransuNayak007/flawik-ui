@@ -1,0 +1,14 @@
+{
+  "name": "rb-circular-text",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbCircularText.jsx",
+      "target": "RbCircularText.jsx"
+    }
+  ]
+}

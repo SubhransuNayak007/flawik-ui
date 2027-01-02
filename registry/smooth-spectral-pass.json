@@ -1,0 +1,20 @@
+{
+  "name": "smooth-spectral-pass",
+  "category": "cards",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothSpectralPassShowcase.jsx",
+      "target": "SmoothSpectralPassShowcase.jsx"
+    },
+    {
+      "source": "src/components/ui/smooth-examples/shared/demo-cast.js",
+      "target": "smooth-examples/shared/demo-cast.js"
+    },
+    {
+      "source": "src/components/ui/smooth-data/cast.js",
+      "target": "smooth-data/cast.js"
+    }
+  ]
+}

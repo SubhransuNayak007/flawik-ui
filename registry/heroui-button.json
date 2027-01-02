@@ -1,0 +1,12 @@
+{
+  "name": "heroui-button",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiButton.jsx",
+      "target": "HeroUiButton.jsx"
+    }
+  ]
+}

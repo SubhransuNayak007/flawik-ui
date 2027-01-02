@@ -1,0 +1,14 @@
+{
+  "name": "animata-storage-status",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataStorageStatus.jsx",
+      "target": "AnimataStorageStatus.jsx"
+    }
+  ]
+}

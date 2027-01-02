@@ -1,0 +1,14 @@
+{
+  "name": "rb-decay-card",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbDecayCard.jsx",
+      "target": "RbDecayCard.jsx"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "smooth-dimension-frame",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothDimensionFrameShowcase.jsx",
+      "target": "SmoothDimensionFrameShowcase.jsx"
+    }
+  ]
+}

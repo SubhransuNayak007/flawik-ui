@@ -1,0 +1,12 @@
+{
+  "name": "heroui-text-field",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiTextField.jsx",
+      "target": "HeroUiTextField.jsx"
+    }
+  ]
+}

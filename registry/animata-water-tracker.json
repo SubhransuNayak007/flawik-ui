@@ -1,0 +1,14 @@
+{
+  "name": "animata-water-tracker",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataWaterTracker.jsx",
+      "target": "AnimataWaterTracker.jsx"
+    }
+  ]
+}

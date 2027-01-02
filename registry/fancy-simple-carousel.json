@@ -1,0 +1,14 @@
+{
+  "name": "fancy-simple-carousel",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/FancySimpleCarousel.jsx",
+      "target": "FancySimpleCarousel.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "lw-3d-model-viewer",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "three"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/Lw3dModelViewer.tsx",
+      "target": "Lw3dModelViewer.tsx"
+    }
+  ]
+}

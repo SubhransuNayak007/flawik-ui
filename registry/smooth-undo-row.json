@@ -1,0 +1,14 @@
+{
+  "name": "smooth-undo-row",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothUndoRowShowcase.jsx",
+      "target": "SmoothUndoRowShowcase.jsx"
+    }
+  ]
+}

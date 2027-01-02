@@ -1,0 +1,12 @@
+{
+  "name": "cult-tabs-illustration-vercel",
+  "category": "navbars",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultTabsIllustrationVercel.jsx",
+      "target": "CultTabsIllustrationVercel.jsx"
+    }
+  ]
+}

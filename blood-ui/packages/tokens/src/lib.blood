@@ -1,0 +1,113 @@
+/// Flawik UI design tokens & thin reusable primitives for Blood `pkg/ui` (`v0.0.30`).
+/// Mirrors `d:\ui\src\index.css` and `AGENTS.md` strictly:
+/// - Chrome is pure monochrome (R = G = B grey ramp).
+/// - Component accent is one blue: `#007AFF` (light), `#4DA3FF` (dark), `#0071EB` (fill under white text).
+namespace flawik.tokens
+
+@derive(Copy, Eq, Show)
+pub enum ThemeMode { Light, Dark }
+
+@derive(Copy)
+pub struct Palette {
+    bg: ui.Color,
+    surface: ui.Color,
+    elevated: ui.Color,
+    sunken: ui.Color,
+    border: ui.Color,
+    border_strong: ui.Color,
+    text_primary: ui.Color,
+    text_secondary: ui.Color,
+    text_subtle: ui.Color,
+    text_inverse: ui.Color,
+    accent: ui.Color,
+    accent_contrast: ui.Color,
+    component_accent: ui.Color,
+    component_accent_fill: ui.Color,
+}
+
+pub fn light_palette() -> Palette {
+    Palette {
+        bg: ui.Color.srgb(255u8, 255u8, 255u8, 1.0),
+        surface: ui.Color.srgb(255u8, 255u8, 255u8, 1.0),
+        elevated: ui.Color.srgb(250u8, 250u8, 250u8, 1.0),
+        sunken: ui.Color.srgb(245u8, 245u8, 245u8, 1.0),
+        border: ui.Color.srgb(229u8, 229u8, 229u8, 1.0),
+        border_strong: ui.Color.srgb(212u8, 212u8, 212u8, 1.0),
+        text_primary: ui.Color.srgb(10u8, 10u8, 10u8, 1.0),
+        text_secondary: ui.Color.srgb(82u8, 82u8, 82u8, 1.0),
+        text_subtle: ui.Color.srgb(115u8, 115u8, 115u8, 1.0),
+        text_inverse: ui.Color.srgb(255u8, 255u8, 255u8, 1.0),
+        accent: ui.Color.srgb(10u8, 10u8, 10u8, 1.0),
+        accent_contrast: ui.Color.srgb(255u8, 255u8, 255u8, 1.0),
+        component_accent: ui.Color.srgb(0u8, 122u8, 255u8, 1.0),
+        component_accent_fill: ui.Color.srgb(0u8, 113u8, 235u8, 1.0),
+    }
+}
+
+pub fn dark_palette() -> Palette {
+    Palette {
+        bg: ui.Color.srgb(10u8, 10u8, 10u8, 1.0),
+        surface: ui.Color.srgb(18u8, 18u8, 18u8, 1.0),
+        elevated: ui.Color.srgb(26u8, 26u8, 26u8, 1.0),
+        sunken: ui.Color.srgb(0u8, 0u8, 0u8, 1.0),
+        border: ui.Color.srgb(38u8, 38u8, 38u8, 1.0),
+        border_strong: ui.Color.srgb(64u8, 64u8, 64u8, 1.0),
+        text_primary: ui.Color.srgb(250u8, 250u8, 250u8, 1.0),
+        text_secondary: ui.Color.srgb(163u8, 163u8, 163u8, 1.0),
+        text_subtle: ui.Color.srgb(115u8, 115u8, 115u8, 1.0),
+        text_inverse: ui.Color.srgb(10u8, 10u8, 10u8, 1.0),
+        accent: ui.Color.srgb(250u8, 250u8, 250u8, 1.0),
+        accent_contrast: ui.Color.srgb(10u8, 10u8, 10u8, 1.0),
+        component_accent: ui.Color.srgb(77u8, 163u8, 255u8, 1.0),
+        component_accent_fill: ui.Color.srgb(0u8, 113u8, 235u8, 1.0),
+    }
+}
+
+pub fn palette_for(mode: ThemeMode) -> Palette {
+    match mode {
+        .Light => light_palette(),
+        .Dark => dark_palette(),
+    }
+}
+
+pub const RADIUS_SM: f32 = 8.0
+pub const RADIUS_MD: f32 = 12.0
+pub const RADIUS_LG: f32 = 16.0
+pub const RADIUS_PILL: f32 = 999.0
+
+pub const SPACE_1: f32 = 4.0
+pub const SPACE_2: f32 = 8.0
+pub const SPACE_3: f32 = 12.0
+pub const SPACE_4: f32 = 16.0
+pub const SPACE_6: f32 = 24.0
+
+pub fn card_style(p: Palette) -> ui.Style {
+    ui.Style {
+        bg: .Some(p.surface),
+        border: .Some(p.border),
+        border_w: 1.0,
+        radius: RADIUS_LG,
+        squircle: true,
+        pad: ui.Insets.all(SPACE_4),
+    }
+}
+
+pub fn badge_style(p: Palette) -> ui.Style {
+    ui.Style {
+        bg: .Some(p.sunken),
+        border: .Some(p.border),
+        border_w: 1.0,
+        radius: RADIUS_PILL,
+        pad: ui.Insets.xy(SPACE_2, SPACE_1),
+    }
+}
+
+pub fn button_style(p: Palette, active: bool) -> ui.Style {
+    ui.Style {
+        bg: .Some(if active { p.component_accent_fill } else { p.accent }),
+        color: .Some(if active { p.text_inverse } else { p.accent_contrast }),
+        radius: RADIUS_MD,
+        squircle: true,
+        pad: ui.Insets.xy(SPACE_4, SPACE_2),
+    }
+}

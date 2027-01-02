@@ -1,0 +1,12 @@
+{
+  "name": "cult-text-gif",
+  "category": "text-effects",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultTextGif.jsx",
+      "target": "CultTextGif.jsx"
+    }
+  ]
+}

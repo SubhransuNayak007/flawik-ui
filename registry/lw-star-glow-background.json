@@ -1,0 +1,12 @@
+{
+  "name": "lw-star-glow-background",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwStarGlowBackground.tsx",
+      "target": "LwStarGlowBackground.tsx"
+    }
+  ]
+}

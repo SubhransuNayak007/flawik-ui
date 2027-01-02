@@ -1,0 +1,12 @@
+{
+  "name": "animata-metis-text",
+  "category": "text-effects",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataMetisText.jsx",
+      "target": "AnimataMetisText.jsx"
+    }
+  ]
+}

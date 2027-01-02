@@ -1,0 +1,18 @@
+{
+  "name": "rb-fuzzy-text",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbFuzzyText.jsx",
+      "target": "RbFuzzyText.jsx"
+    },
+    {
+      "source": "src/components/ui/RbCanvasStage.jsx",
+      "target": "RbCanvasStage.jsx"
+    }
+  ]
+}

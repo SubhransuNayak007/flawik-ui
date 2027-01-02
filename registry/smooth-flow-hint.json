@@ -1,0 +1,15 @@
+{
+  "name": "smooth-flow-hint",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothFlowHint.jsx",
+      "target": "SmoothFlowHint.jsx"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "lw-navigation-menu",
+  "category": "navbars",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwNavigationMenu.tsx",
+      "target": "LwNavigationMenu.tsx"
+    },
+    {
+      "source": "src/components/ui/lw/cn.js",
+      "target": "lw/cn.js"
+    }
+  ]
+}

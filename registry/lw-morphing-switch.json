@@ -1,0 +1,14 @@
+{
+  "name": "lw-morphing-switch",
+  "category": "toggles",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwMorphingSwitch.tsx",
+      "target": "LwMorphingSwitch.tsx"
+    }
+  ]
+}

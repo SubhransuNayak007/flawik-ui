@@ -1,0 +1,14 @@
+{
+  "name": "smooth-book",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothBook.jsx",
+      "target": "SmoothBook.jsx"
+    }
+  ]
+}

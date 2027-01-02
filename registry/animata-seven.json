@@ -1,0 +1,12 @@
+{
+  "name": "animata-seven",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataSeven.jsx",
+      "target": "AnimataSeven.jsx"
+    }
+  ]
+}

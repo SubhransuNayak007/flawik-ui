@@ -1,0 +1,12 @@
+{
+  "name": "smooth-reveal-text",
+  "category": "text-effects",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothRevealTextShowcase.jsx",
+      "target": "SmoothRevealTextShowcase.jsx"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "rb-prompt-bar",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbPromptBar.jsx",
+      "target": "RbPromptBar.jsx"
+    }
+  ]
+}

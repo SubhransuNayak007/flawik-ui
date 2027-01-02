@@ -1,0 +1,14 @@
+{
+  "name": "animata-light-burst",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataLightBurst.jsx",
+      "target": "AnimataLightBurst.jsx"
+    }
+  ]
+}

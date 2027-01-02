@@ -1,0 +1,14 @@
+{
+  "name": "fancy-text-rotate",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/FancyTextRotate.jsx",
+      "target": "FancyTextRotate.jsx"
+    }
+  ]
+}

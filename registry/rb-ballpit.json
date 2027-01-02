@@ -1,0 +1,18 @@
+{
+  "name": "rb-ballpit",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbBallpit.jsx",
+      "target": "RbBallpit.jsx"
+    },
+    {
+      "source": "src/components/ui/RbCanvasStage.jsx",
+      "target": "RbCanvasStage.jsx"
+    }
+  ]
+}

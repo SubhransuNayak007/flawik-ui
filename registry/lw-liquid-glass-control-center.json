@@ -1,0 +1,14 @@
+{
+  "name": "lw-liquid-glass-control-center",
+  "category": "liquid-glass",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwLiquidGlassControlCenter.tsx",
+      "target": "LwLiquidGlassControlCenter.tsx"
+    }
+  ]
+}

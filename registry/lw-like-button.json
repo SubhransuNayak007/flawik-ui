@@ -1,0 +1,15 @@
+{
+  "name": "lw-like-button",
+  "category": "buttons",
+  "npmDependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwLikeButton.tsx",
+      "target": "LwLikeButton.tsx"
+    }
+  ]
+}

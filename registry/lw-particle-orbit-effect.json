@@ -1,0 +1,16 @@
+{
+  "name": "lw-particle-orbit-effect",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwParticleOrbitEffect.tsx",
+      "target": "LwParticleOrbitEffect.tsx"
+    },
+    {
+      "source": "src/components/ui/lw/cn.js",
+      "target": "lw/cn.js"
+    }
+  ]
+}

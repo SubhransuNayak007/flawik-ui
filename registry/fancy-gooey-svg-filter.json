@@ -1,0 +1,12 @@
+{
+  "name": "fancy-gooey-svg-filter",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/FancyGooeySvgFilter.jsx",
+      "target": "FancyGooeySvgFilter.jsx"
+    }
+  ]
+}

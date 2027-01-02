@@ -1,0 +1,12 @@
+{
+  "name": "lw-shader-card",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwShaderCard.tsx",
+      "target": "LwShaderCard.tsx"
+    }
+  ]
+}

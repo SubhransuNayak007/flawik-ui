@@ -1,0 +1,15 @@
+{
+  "name": "lw-download-button",
+  "category": "buttons",
+  "npmDependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwDownloadButton.tsx",
+      "target": "LwDownloadButton.tsx"
+    }
+  ]
+}

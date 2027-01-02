@@ -1,0 +1,12 @@
+{
+  "name": "kokonut-v0-button",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutV0Button.jsx",
+      "target": "KokonutV0Button.jsx"
+    }
+  ]
+}

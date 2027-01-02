@@ -1,0 +1,14 @@
+{
+  "name": "natural-language-filter",
+  "category": "search-bars",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/NaturalLanguageFilter.tsx",
+      "target": "NaturalLanguageFilter.tsx"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "animata-case-study-card",
+  "category": "cards",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataCaseStudyCard.jsx",
+      "target": "AnimataCaseStudyCard.jsx"
+    }
+  ]
+}

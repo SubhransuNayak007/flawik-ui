@@ -22,14 +22,16 @@ export { SITE_URL } from '../../lib/pageMeta.js';
 export function buildFaq({
   count,
   categories,
-  iconCount = 53448,
-  iconSets = 21,
-  iconStyles = 45,
+  iconCount = 55417,
+  iconSets = 24,
+  iconStyles = 48,
+  iconAnimatedCount = 1969,
   elementCount = 3144,
 }) {
   const cats = categories.join(', ');
   const iconsLabel = iconCount.toLocaleString();
   const elementsLabel = elementCount.toLocaleString();
+  const animatedLabel = iconAnimatedCount.toLocaleString();
 
   return [
     {
@@ -38,7 +40,7 @@ export function buildFaq({
     },
     {
       q: 'What icon sets and platforms are included?',
-      a: `Flawik ships ${iconsLabel} icons across ${iconSets} sets and ${iconStyles} styles, plus 10 Web Animations API animated icons. Copy ready-to-paste snippets for SVG, React, Vue, Svelte, Angular, React Native, Astro, SwiftUI, Flutter, Android Compose, HTML sprites, or Markdown.`,
+      a: `Flawik ships ${iconsLabel} icons across ${iconSets} sets and ${iconStyles} styles, plus ${animatedLabel} animated pack icons and 10 Solar Web Animations API motions. Copy ready-to-paste snippets for SVG, React, Vue, Svelte, Angular, React Native, Astro, SwiftUI, Flutter, Android Compose, HTML sprites, or Markdown.`,
     },
     {
       q: 'Is Flawik free for commercial projects?',

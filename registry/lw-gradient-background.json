@@ -1,0 +1,12 @@
+{
+  "name": "lw-gradient-background",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwGradientBackground.tsx",
+      "target": "LwGradientBackground.tsx"
+    }
+  ]
+}

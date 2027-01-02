@@ -1,0 +1,12 @@
+{
+  "name": "cult-halo-field",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultHaloField.jsx",
+      "target": "CultHaloField.jsx"
+    }
+  ]
+}

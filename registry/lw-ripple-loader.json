@@ -1,0 +1,14 @@
+{
+  "name": "lw-ripple-loader",
+  "category": "loaders",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwRippleLoader.tsx",
+      "target": "LwRippleLoader.tsx"
+    }
+  ]
+}

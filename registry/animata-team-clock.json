@@ -1,0 +1,14 @@
+{
+  "name": "animata-team-clock",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataTeamClock.jsx",
+      "target": "AnimataTeamClock.jsx"
+    }
+  ]
+}

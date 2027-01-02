@@ -1,0 +1,14 @@
+{
+  "name": "kokonut-shadow-text",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutShadowText.jsx",
+      "target": "KokonutShadowText.jsx"
+    }
+  ]
+}

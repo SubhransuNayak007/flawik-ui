@@ -1,0 +1,12 @@
+{
+  "name": "rb-glare-hover",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbGlareHover.jsx",
+      "target": "RbGlareHover.jsx"
+    }
+  ]
+}

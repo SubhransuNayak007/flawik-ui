@@ -1,0 +1,14 @@
+{
+  "name": "cult-youtube-video-player",
+  "category": "cards",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultYoutubeVideoPlayer.jsx",
+      "target": "CultYoutubeVideoPlayer.jsx"
+    }
+  ]
+}

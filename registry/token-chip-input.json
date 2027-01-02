@@ -1,0 +1,14 @@
+{
+  "name": "token-chip-input",
+  "category": "search-bars",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/TokenChipInput.tsx",
+      "target": "TokenChipInput.tsx"
+    }
+  ]
+}

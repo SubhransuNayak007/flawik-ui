@@ -1,0 +1,15 @@
+{
+  "name": "smooth-auth-form",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothAuthForm.jsx",
+      "target": "SmoothAuthForm.jsx"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "lw-magnifying-zoom",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwMagnifyingZoom.tsx",
+      "target": "LwMagnifyingZoom.tsx"
+    }
+  ]
+}

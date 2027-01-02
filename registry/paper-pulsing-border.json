@@ -1,0 +1,15 @@
+{
+  "name": "paper-pulsing-border",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion",
+    "@paper-design/shaders-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/PaperPulsingBorder.jsx",
+      "target": "PaperPulsingBorder.jsx"
+    }
+  ]
+}

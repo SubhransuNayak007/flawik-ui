@@ -1,0 +1,14 @@
+{
+  "name": "animata-product-features",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataProductFeatures.jsx",
+      "target": "AnimataProductFeatures.jsx"
+    }
+  ]
+}

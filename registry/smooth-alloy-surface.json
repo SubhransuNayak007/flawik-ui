@@ -1,0 +1,14 @@
+{
+  "name": "smooth-alloy-surface",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothAlloySurface.jsx",
+      "target": "SmoothAlloySurface.jsx"
+    }
+  ]
+}

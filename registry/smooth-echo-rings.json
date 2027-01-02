@@ -1,0 +1,20 @@
+{
+  "name": "smooth-echo-rings",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothEchoRingsShowcase.jsx",
+      "target": "SmoothEchoRingsShowcase.jsx"
+    },
+    {
+      "source": "src/components/ui/smooth-examples/shared/gallery-art.js",
+      "target": "smooth-examples/shared/gallery-art.js"
+    },
+    {
+      "source": "src/components/ui/smooth-data/scenes.js",
+      "target": "smooth-data/scenes.js"
+    }
+  ]
+}

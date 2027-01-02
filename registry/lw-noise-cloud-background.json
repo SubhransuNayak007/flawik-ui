@@ -1,0 +1,12 @@
+{
+  "name": "lw-noise-cloud-background",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwNoiseCloudBackground.tsx",
+      "target": "LwNoiseCloudBackground.tsx"
+    }
+  ]
+}

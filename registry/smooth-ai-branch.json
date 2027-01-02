@@ -1,0 +1,15 @@
+{
+  "name": "smooth-ai-branch",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothAiBranch.jsx",
+      "target": "SmoothAiBranch.jsx"
+    }
+  ]
+}

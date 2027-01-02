@@ -1,0 +1,12 @@
+{
+  "name": "smooth-scale-down-fade",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothScaleDownFadeShowcase.jsx",
+      "target": "SmoothScaleDownFadeShowcase.jsx"
+    }
+  ]
+}

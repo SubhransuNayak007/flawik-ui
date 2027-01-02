@@ -1,0 +1,14 @@
+{
+  "name": "rb-bounce-cards",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbBounceCards.jsx",
+      "target": "RbBounceCards.jsx"
+    }
+  ]
+}

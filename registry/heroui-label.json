@@ -1,0 +1,12 @@
+{
+  "name": "heroui-label",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiLabel.jsx",
+      "target": "HeroUiLabel.jsx"
+    }
+  ]
+}

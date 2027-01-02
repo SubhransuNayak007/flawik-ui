@@ -1,0 +1,12 @@
+{
+  "name": "heroui-tooltip",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiTooltip.jsx",
+      "target": "HeroUiTooltip.jsx"
+    }
+  ]
+}

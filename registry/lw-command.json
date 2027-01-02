@@ -1,0 +1,23 @@
+{
+  "name": "lw-command",
+  "category": "search-bars",
+  "npmDependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwCommand.tsx",
+      "target": "LwCommand.tsx"
+    },
+    {
+      "source": "src/components/ui/lw/cn.js",
+      "target": "lw/cn.js"
+    },
+    {
+      "source": "src/components/ui/LwDialog.tsx",
+      "target": "LwDialog.tsx"
+    }
+  ]
+}

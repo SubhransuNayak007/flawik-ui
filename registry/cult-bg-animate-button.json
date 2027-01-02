@@ -1,0 +1,14 @@
+{
+  "name": "cult-bg-animate-button",
+  "category": "buttons",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultBgAnimateButton.jsx",
+      "target": "CultBgAnimateButton.jsx"
+    }
+  ]
+}

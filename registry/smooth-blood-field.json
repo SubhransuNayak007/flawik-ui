@@ -1,0 +1,12 @@
+{
+  "name": "smooth-blood-field",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothBloodFieldShowcase.jsx",
+      "target": "SmoothBloodFieldShowcase.jsx"
+    }
+  ]
+}

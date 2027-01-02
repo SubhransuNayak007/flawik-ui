@@ -1,0 +1,14 @@
+{
+  "name": "smooth-expandable-navbar",
+  "category": "navbars",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothExpandableNavbar.jsx",
+      "target": "SmoothExpandableNavbar.jsx"
+    }
+  ]
+}

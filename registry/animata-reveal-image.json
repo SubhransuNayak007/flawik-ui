@@ -1,0 +1,12 @@
+{
+  "name": "animata-reveal-image",
+  "category": "text-effects",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataRevealImage.jsx",
+      "target": "AnimataRevealImage.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "kokonut-halftone-background",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutHalftoneBackground.jsx",
+      "target": "KokonutHalftoneBackground.jsx"
+    }
+  ]
+}

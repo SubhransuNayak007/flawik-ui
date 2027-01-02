@@ -1,0 +1,14 @@
+{
+  "name": "lw-ai-fluid-blob",
+  "category": "ai-ui",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwAiFluidBlob.tsx",
+      "target": "LwAiFluidBlob.tsx"
+    }
+  ]
+}

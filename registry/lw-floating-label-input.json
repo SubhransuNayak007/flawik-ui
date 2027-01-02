@@ -1,0 +1,12 @@
+{
+  "name": "lw-floating-label-input",
+  "category": "toggles",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwFloatingLabelInput.tsx",
+      "target": "LwFloatingLabelInput.tsx"
+    }
+  ]
+}

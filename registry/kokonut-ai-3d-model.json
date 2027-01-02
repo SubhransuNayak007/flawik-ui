@@ -1,0 +1,14 @@
+{
+  "name": "kokonut-ai-3d-model",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutAi3dModel.jsx",
+      "target": "KokonutAi3dModel.jsx"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+/// Flawik UI component: Fuzzy Scan Text
+/// Category: text-effects | Tier: 2 (interactive-react-svg, stateful)
+/// Source: src/components/ui/FuzzyScanText.tsx
+/// Detected React states: 1 | SVG: false | Canvas: true
+namespace flawik.text_effects.fuzzy_scan_text
+
+@derive(Copy, Eq, Show)
+pub enum Msg { Toggle, StepNext, Reset }
+
+@derive(Copy)
+pub struct State {
+    dark: bool = false,
+    active: bool = false,
+    step: u64 = 0u64,
+}
+
+pub fn draw(s: State, mut v: ui.View<Msg>) {
+    let p = flawik.tokens.palette_for(if s.dark { .Dark } else { .Light })
+    let frame = ui.Style {
+        bg: .Some(p.surface),
+        border: .Some(if s.active { p.component_accent } else { p.border }),
+        border_w: 1.0,
+        radius: 16.0,
+        squircle: true,
+        pad: ui.Insets.all(16.0),
+    }
+    v.col("fuzzy-scan-text", ui.Box { style: v.style(frame), gap: 12.0 }) { v =>
+        v.row("fuzzy-scan-text-head", ui.Box { h: .Hug, gap: 8.0 }) { v =>
+            v.text("fuzzy-scan-text-title", "Fuzzy Scan Text", v.style(ui.Style {
+                color: .Some(p.text_primary),
+                font: ui.Font { scale: 1.15, face: ui.FACE_USER },
+            }))
+            v.text("fuzzy-scan-text-state", if s.active { "Active" } else { "Idle" }, v.style(ui.Style {
+                color: .Some(if s.active { p.component_accent } else { p.text_subtle }),
+            }))
+        }
+        v.text("fuzzy-scan-text-desc", "Stateful Elm-architecture view via pkg/ui", v.style(ui.Style {
+            color: .Some(p.text_secondary),
+        }))
+        v.canvas("fuzzy-scan-text-stage", ui.Size { w: 280.0, h: 72.0 }) { mut c, _ =>
+            let stroke = ui.canvas.StrokeStyle {
+                width: 2.0,
+                ink: if s.active { p.component_accent } else { p.border_strong },
+                caps: ui.CAP_ROUND,
+                drift: ui.canvas.Drift.Fill { period_ns: 1200000000u64 },
+            }
+            let ratio = if s.active { 1.0 } else { 0.35 }
+            c.ring(ui.canvas.Pt.new(36.0, 36.0), 22.0, -1.57, 4.71, ratio, stroke)
+        }
+        v.row("fuzzy-scan-text-actions", ui.Box { h: .Hug, gap: 8.0 }) { v =>
+            v.rect("fuzzy-scan-text-btn", ui.Box {
+                style: v.style(flawik.tokens.button_style(p, s.active)),
+                h: .Hug,
+            })
+            v.text("fuzzy-scan-text-btn-label", "Toggle", v.style(ui.Style {
+                color: .Some(if s.active { p.text_inverse } else { p.accent_contrast }),
+            }))
+        }
+    }
+}
+
+pub fn on(mut s: State, move msg: Msg, move cmds: ui.Cmds<Msg>) -> ui.Cmds<Msg> {
+    match msg {
+        .Toggle => { s.active = !s.active }
+        .StepNext => { s.step += 1u64 }
+        .Reset => {
+            s.active = false
+            s.step = 0u64
+        }
+    }
+    cmds
+}
+
+test "fuzzy_scan_text_transitions" {
+    let s = State {}
+    let _ = on(mut s, move Msg.Toggle, move ui.Cmds.new())
+    assert(s.active == true)
+    let _ = on(mut s, move Msg.StepNext, move ui.Cmds.new())
+    assert(s.step == 1u64)
+    let _ = on(mut s, move Msg.Reset, move ui.Cmds.new())
+    assert(s.active == false && s.step == 0u64)
+}

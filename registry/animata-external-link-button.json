@@ -1,0 +1,14 @@
+{
+  "name": "animata-external-link-button",
+  "category": "buttons",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataExternalLinkButton.jsx",
+      "target": "AnimataExternalLinkButton.jsx"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "lw-3d-hover-gallery",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/Lw3dHoverGallery.tsx",
+      "target": "Lw3dHoverGallery.tsx"
+    }
+  ]
+}

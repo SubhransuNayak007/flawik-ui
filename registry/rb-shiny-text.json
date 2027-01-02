@@ -1,0 +1,12 @@
+{
+  "name": "rb-shiny-text",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbShinyText.jsx",
+      "target": "RbShinyText.jsx"
+    }
+  ]
+}

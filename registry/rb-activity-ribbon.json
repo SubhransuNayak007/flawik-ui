@@ -1,0 +1,12 @@
+{
+  "name": "rb-activity-ribbon",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbActivityRibbon.jsx",
+      "target": "RbActivityRibbon.jsx"
+    }
+  ]
+}

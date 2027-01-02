@@ -1,0 +1,12 @@
+{
+  "name": "cult-fluid-ai-workloads",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultFluidAiWorkloads.jsx",
+      "target": "CultFluidAiWorkloads.jsx"
+    }
+  ]
+}

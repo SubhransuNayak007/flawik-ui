@@ -1,0 +1,14 @@
+{
+  "name": "animata-github-card-shiny",
+  "category": "cards",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataGithubCardShiny.jsx",
+      "target": "AnimataGithubCardShiny.jsx"
+    }
+  ]
+}

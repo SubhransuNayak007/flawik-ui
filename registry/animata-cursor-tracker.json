@@ -1,0 +1,12 @@
+{
+  "name": "animata-cursor-tracker",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataCursorTracker.jsx",
+      "target": "AnimataCursorTracker.jsx"
+    }
+  ]
+}

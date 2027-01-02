@@ -1,0 +1,14 @@
+{
+  "name": "lw-ai-code-block",
+  "category": "ai-ui",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwAiCodeBlock.tsx",
+      "target": "LwAiCodeBlock.tsx"
+    }
+  ]
+}

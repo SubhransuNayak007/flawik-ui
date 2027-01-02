@@ -1,0 +1,14 @@
+{
+  "name": "smooth-measure-lens",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothMeasureLensShowcase.jsx",
+      "target": "SmoothMeasureLensShowcase.jsx"
+    }
+  ]
+}

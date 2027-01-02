@@ -1,0 +1,15 @@
+{
+  "name": "smooth-folder-cascade",
+  "category": "cards",
+  "npmDependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothFolderCascade.jsx",
+      "target": "SmoothFolderCascade.jsx"
+    }
+  ]
+}

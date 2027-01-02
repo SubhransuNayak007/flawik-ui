@@ -1,0 +1,14 @@
+{
+  "name": "shadcn-accordion",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ShadcnAccordion.jsx",
+      "target": "ShadcnAccordion.jsx"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "paper-color-panels",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion",
+    "@paper-design/shaders-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/PaperColorPanels.jsx",
+      "target": "PaperColorPanels.jsx"
+    }
+  ]
+}

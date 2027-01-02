@@ -1,0 +1,14 @@
+{
+  "name": "cult-pixel-heading-word",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultPixelHeadingWord.jsx",
+      "target": "CultPixelHeadingWord.jsx"
+    }
+  ]
+}

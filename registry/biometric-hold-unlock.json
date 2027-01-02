@@ -1,0 +1,14 @@
+{
+  "name": "biometric-hold-unlock",
+  "category": "toggles",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/BiometricHoldUnlock.tsx",
+      "target": "BiometricHoldUnlock.tsx"
+    }
+  ]
+}

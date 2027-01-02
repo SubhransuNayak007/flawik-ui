@@ -1,0 +1,12 @@
+{
+  "name": "smooth-responsive-combobox",
+  "category": "search-bars",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothResponsiveComboboxShowcase.jsx",
+      "target": "SmoothResponsiveComboboxShowcase.jsx"
+    }
+  ]
+}

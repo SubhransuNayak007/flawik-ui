@@ -1,0 +1,14 @@
+{
+  "name": "rb-grid-motion",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbGridMotion.jsx",
+      "target": "RbGridMotion.jsx"
+    }
+  ]
+}

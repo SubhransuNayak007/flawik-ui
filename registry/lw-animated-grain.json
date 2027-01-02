@@ -1,0 +1,12 @@
+{
+  "name": "lw-animated-grain",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwAnimatedGrain.tsx",
+      "target": "LwAnimatedGrain.tsx"
+    }
+  ]
+}

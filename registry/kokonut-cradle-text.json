@@ -1,0 +1,14 @@
+{
+  "name": "kokonut-cradle-text",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutCradleText.jsx",
+      "target": "KokonutCradleText.jsx"
+    }
+  ]
+}

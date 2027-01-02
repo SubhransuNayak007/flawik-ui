@@ -1,0 +1,14 @@
+{
+  "name": "smooth-field-trace",
+  "category": "search-bars",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothFieldTrace.jsx",
+      "target": "SmoothFieldTrace.jsx"
+    }
+  ]
+}

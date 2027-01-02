@@ -1,17 +1,19 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, Boxes, FileText, Github, Menu, Moon, Palette, Scale, Shapes, Sparkles, Sun, X } from 'lucide-react';
+import { ArrowRight, Boxes, Droplet, FileText, Github, Menu, Moon, Palette, Scale, Shapes, Sparkles, Sun, X } from 'lucide-react';
 
-import { COMPONENT_COUNT, ICON_COUNT, ICON_SET_COUNT, REPO_URL } from '../../lib/catalogStats';
+import { COMPONENT_COUNT, HTML_ELEMENT_COUNT, ICON_COUNT, ICON_SET_COUNT, REPO_URL, STYLE_BRAND_COUNT } from '../../lib/catalogStats';
 import { prefetchComponentsWorkspace, prefetchIconsWorkspace } from '../icons/iconCache';
 import { prefetchStylesWorkspace } from '../styles/stylesCache';
-
-const HTML_ELEMENT_COUNT = 3144;
+import { prefetchBloodWorkspace } from '../blood/bloodCache';
+import { warmThemeTurn } from '../../lib/liquidThemeTurn';
+import InteractiveFlawikLogo from './InteractiveFlawikLogo';
 
 const SHEET_LINKS = [
   { label: 'UI Elements', desc: `${COMPONENT_COUNT} React + ${HTML_ELEMENT_COUNT.toLocaleString()} HTML & CSS`, to: '/components', Icon: Boxes, prefetch: prefetchComponentsWorkspace },
   { label: 'Icons', desc: `${ICON_COUNT.toLocaleString()} icons across ${ICON_SET_COUNT} sets`, to: '/icons', Icon: Shapes, prefetch: prefetchIconsWorkspace },
-  { label: 'Styles', desc: '409 design systems & DESIGN.md', to: '/styles', Icon: Palette, prefetch: prefetchStylesWorkspace },
+  { label: 'Styles', desc: `${STYLE_BRAND_COUNT} design systems & DESIGN.md`, to: '/styles', Icon: Palette, prefetch: prefetchStylesWorkspace },
+  { label: 'Blood', desc: '1,041 Blood UI language modules', to: '/blood', Icon: Droplet, prefetch: prefetchBloodWorkspace },
   { label: 'Animated icons', desc: 'Motion-ready icon set', to: '/icons/animated', Icon: Sparkles, prefetch: prefetchIconsWorkspace },
   { label: 'Documentation', desc: 'Usage, CLI & prompts', to: '/components/documentation', Icon: FileText, prefetch: prefetchComponentsWorkspace },
   { label: 'License', desc: 'MIT & attributions', to: '/attributions', Icon: Scale },
@@ -22,7 +24,7 @@ const SHEET_LINKS = [
  * viewports (< 768px). Uses backdrop blur, specular inner hairlines,
  * 44px touch targets, Escape/tap-outside dismissal, and safe-area insets.
  */
-export default function MobileGlassNav({ isLight, logoSrc, onToggleTheme }) {
+export default function MobileGlassNav({ isLight, onToggleTheme }) {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const toggleRef = useRef(null);
@@ -77,8 +79,7 @@ export default function MobileGlassNav({ isLight, logoSrc, onToggleTheme }) {
           className="flw-mnav-brand"
           aria-label="Flawik home"
         >
-          <img src={logoSrc} alt="" className="flw-mnav-logo" />
-          <span>Flawik</span>
+          <InteractiveFlawikLogo size={20} isLight={isLight} />
         </Link>
 
         <div className="flw-mnav-quick">
@@ -103,7 +104,9 @@ export default function MobileGlassNav({ isLight, logoSrc, onToggleTheme }) {
         <div className="flw-mnav-actions">
           <button
             type="button"
-            onClick={onToggleTheme}
+            onClick={(e) => onToggleTheme(e.currentTarget)}
+            onPointerEnter={warmThemeTurn}
+            onFocus={warmThemeTurn}
             aria-label={`Switch to ${isLight ? 'dark' : 'light'} theme`}
             className="flw-mnav-theme"
           >

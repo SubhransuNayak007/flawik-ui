@@ -1,0 +1,12 @@
+{
+  "name": "rb-border-glow",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbBorderGlow.jsx",
+      "target": "RbBorderGlow.jsx"
+    }
+  ]
+}

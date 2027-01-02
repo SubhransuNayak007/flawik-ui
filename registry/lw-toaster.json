@@ -1,0 +1,27 @@
+{
+  "name": "lw-toaster",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwToaster.tsx",
+      "target": "LwToaster.tsx"
+    },
+    {
+      "source": "src/components/ui/lw/useToast.js",
+      "target": "lw/useToast.js"
+    },
+    {
+      "source": "src/components/ui/LwToast.tsx",
+      "target": "LwToast.tsx"
+    },
+    {
+      "source": "src/components/ui/lw/cn.js",
+      "target": "lw/cn.js"
+    }
+  ]
+}

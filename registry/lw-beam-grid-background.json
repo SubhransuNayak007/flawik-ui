@@ -1,0 +1,12 @@
+{
+  "name": "lw-beam-grid-background",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwBeamGridBackground.tsx",
+      "target": "LwBeamGridBackground.tsx"
+    }
+  ]
+}

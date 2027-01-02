@@ -1,0 +1,14 @@
+{
+  "name": "heroui-close-button",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiCloseButton.jsx",
+      "target": "HeroUiCloseButton.jsx"
+    }
+  ]
+}

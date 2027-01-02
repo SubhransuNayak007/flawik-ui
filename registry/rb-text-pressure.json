@@ -1,0 +1,14 @@
+{
+  "name": "rb-text-pressure",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbTextPressure.jsx",
+      "target": "RbTextPressure.jsx"
+    }
+  ]
+}

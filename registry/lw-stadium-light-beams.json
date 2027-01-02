@@ -1,0 +1,12 @@
+{
+  "name": "lw-stadium-light-beams",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwStadiumLightBeams.tsx",
+      "target": "LwStadiumLightBeams.tsx"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "animata-swap-text",
+  "category": "text-effects",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataSwapText.jsx",
+      "target": "AnimataSwapText.jsx"
+    }
+  ]
+}

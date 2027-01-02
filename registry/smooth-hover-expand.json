@@ -1,0 +1,16 @@
+{
+  "name": "smooth-hover-expand",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothHoverExpandShowcase.jsx",
+      "target": "SmoothHoverExpandShowcase.jsx"
+    },
+    {
+      "source": "src/components/ui/smooth-data/cast.js",
+      "target": "smooth-data/cast.js"
+    }
+  ]
+}

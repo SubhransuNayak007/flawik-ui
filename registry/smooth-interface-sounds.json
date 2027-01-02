@@ -1,0 +1,14 @@
+{
+  "name": "smooth-interface-sounds",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothInterfaceSoundsShowcase.jsx",
+      "target": "SmoothInterfaceSoundsShowcase.jsx"
+    }
+  ]
+}

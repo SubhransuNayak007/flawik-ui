@@ -1052,6 +1052,5095 @@ export const componentRecipes = {
     'Draw a crisp SVG arrow using --text-primary, --surface stroke, and optional --component-accent tip; optionally attach a live tabular degree pill (000°-359°).',
     'Support both container-scoped tracking and global viewport tracking, and bail out cleanly on (pointer: coarse) and prefers-reduced-motion: reduce.',
   ], 'Never spin 359 degrees backwards when crossing north, and keep the cursor layer aria-hidden with pointer-events: none.'),
+  'lw-3d-animated-pin': ui(['framer-motion', 'lucide-react'], ['Build 3D Animated Pin inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-3d-arc-carousel': ui(['framer-motion', 'lucide-react'], ['Build 3D Arc Carousel inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-3d-bend-carousel': ui(['framer-motion', 'lucide-react'], ['Build 3D Bend Carousel inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-3d-cards-carousel': ui(['framer-motion', 'lucide-react'], ['Build 3D Cards Carousel inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-3d-carousel': ui(['framer-motion', 'lucide-react'], ['Build 3D Carousel inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-3d-holographic-deck': ui(['framer-motion', 'lucide-react'], ['Build 3D Holographic Deck inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-3d-hover-gallery': ui(['framer-motion', 'lucide-react'], ['Build 3D Hover Gallery inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-3d-image-carousel': ui(['framer-motion', 'lucide-react'], ['Build 3D Image Carousel inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-3d-image-gallery': ui(['framer-motion', 'lucide-react'], ['Build 3D Image Gallery inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-3d-image-pageflip': ui(['framer-motion', 'lucide-react'], ['Build 3D Image Pageflip inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-3d-image-ring': ui(['framer-motion', 'lucide-react'], ['Build 3D Image Ring inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-3d-image-slider': ui(['framer-motion', 'lucide-react'], ['Build 3D Image Slider inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-3d-marquee': ui(['framer-motion', 'lucide-react'], ['Build 3D Marquee inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-3d-marquee-with-custom-components': ui(['framer-motion', 'lucide-react'], ['Build 3D Marquee With Custom Components inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-3d-model-viewer': ui(['framer-motion', 'lucide-react'], ['Build 3D Model Viewer inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-3d-perspective-card': ui(['framer-motion', 'lucide-react'], ['Build 3D Perspective Card inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-3d-rotating-carousel': ui(['framer-motion', 'lucide-react'], ['Build 3D Rotating Carousel inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-3d-scroll-trigger': ui(['framer-motion', 'lucide-react'], ['Build 3D Scroll Trigger inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-3d-showcase-carousel': ui(['framer-motion', 'lucide-react'], ['Build 3D Showcase Carousel inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-3d-slider': ui(['framer-motion', 'lucide-react'], ['Build 3D Slider inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-3d-smokey-frame': ui(['framer-motion', 'lucide-react'], ['Build 3D Smokey Frame inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-3d-twisting-gallery': ui(['framer-motion', 'lucide-react'], ['Build 3D Twisting Gallery inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-accordion': ui(['framer-motion', 'lucide-react'], ['Build Accordion inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-add-to-cart-button': ui(['framer-motion', 'lucide-react'], ['Build Add To Cart Button inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-ai-aurora-blob': ui(['framer-motion', 'lucide-react'], ['Build AI Aurora Blob inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-ai-code-block': ui(['framer-motion', 'lucide-react'], ['Build AI Code Block inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-ai-fluid-blob': ui(['framer-motion', 'lucide-react'], ['Build AI Fluid Blob inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-ai-gooey-blob': ui(['framer-motion', 'lucide-react'], ['Build AI Gooey Blob inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-ai-loading-state': ui(['framer-motion', 'lucide-react'], ['Build AI Loading State inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-ai-prompt': ui(['framer-motion', 'lucide-react'], ['Build AI Prompt inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-ai-prompt-bar': ui(['framer-motion', 'lucide-react'], ['Build AI Prompt Bar inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-ai-sidebar': ui(['framer-motion', 'lucide-react'], ['Build AI Sidebar inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-ai-usage-chart': ui(['framer-motion', 'lucide-react'], ['Build AI Usage Chart inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-alert': ui(['framer-motion', 'lucide-react'], ['Build Alert inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-alert-dialog': ui(['framer-motion', 'lucide-react'], ['Build Alert Dialog inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-angled-slider': ui(['framer-motion', 'lucide-react'], ['Build Angled Slider inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-animated-blob-background': ui(['framer-motion', 'lucide-react'], ['Build Animated Blob Background inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-animated-bubble-particles': ui(['framer-motion', 'lucide-react'], ['Build Animated Bubble Particles inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-animated-cart-button': ui(['framer-motion', 'lucide-react'], ['Build Animated Cart Button inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-animated-copy-button': ui(['framer-motion', 'lucide-react'], ['Build Animated Copy Button inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-animated-fire-glow': ui(['framer-motion', 'lucide-react'], ['Build Animated Fire Glow inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-animated-flow': ui(['framer-motion', 'lucide-react'], ['Build Animated Flow inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-animated-glassy': ui(['framer-motion', 'lucide-react'], ['Build Animated Glassy inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-animated-grain': ui(['framer-motion', 'lucide-react'], ['Build Animated Grain inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-animated-meteors-link': ui(['framer-motion', 'lucide-react'], ['Build Animated Meteors Link inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-animated-notification': ui(['framer-motion', 'lucide-react'], ['Build Animated Notification inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-animated-ocean-waves': ui(['framer-motion', 'lucide-react'], ['Build Animated Ocean Waves inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-animated-particles': ui(['framer-motion', 'lucide-react'], ['Build Animated Particles inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-animated-prism': ui(['framer-motion', 'lucide-react'], ['Build Animated Prism inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-animated-range-input': ui(['framer-motion', 'lucide-react'], ['Build Animated Range Input inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-animated-tooltip': ui(['framer-motion', 'lucide-react'], ['Build Animated Tooltip inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-animated-veil': ui(['framer-motion', 'lucide-react'], ['Build Animated Veil inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-animated-wave': ui(['framer-motion', 'lucide-react'], ['Build Animated Wave inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-antigravity-background': ui(['framer-motion', 'lucide-react'], ['Build Antigravity Background inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-apple-dock': ui(['framer-motion', 'lucide-react'], ['Build Apple Dock inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-ascii-wave': ui(['framer-motion', 'lucide-react'], ['Build ASCII Wave inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-aspect-ratio': ui(['framer-motion', 'lucide-react'], ['Build Aspect Ratio inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-aurora-background': ui(['framer-motion', 'lucide-react'], ['Build Aurora Background inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-aurora-shader': ui(['framer-motion', 'lucide-react'], ['Build Aurora Shader inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-aurora-text-effect': ui(['framer-motion', 'lucide-react'], ['Build Aurora Text Effect inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-avatar': ui(['framer-motion', 'lucide-react'], ['Build Avatar inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-badge': ui(['framer-motion', 'lucide-react'], ['Build Badge inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-badge-burst': ui(['framer-motion', 'lucide-react'], ['Build Badge Burst inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-beam-circle': ui(['framer-motion', 'lucide-react'], ['Build Beam Circle inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-beam-flow': ui(['framer-motion', 'lucide-react'], ['Build Beam Flow inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-beam-grid-background': ui(['framer-motion', 'lucide-react'], ['Build Beam Grid Background inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-bend-wall': ui(['framer-motion', 'lucide-react'], ['Build Bend Wall inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-bento-grid': ui(['framer-motion', 'lucide-react'], ['Build Bento Grid inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-bookmark-button': ui(['framer-motion', 'lucide-react'], ['Build Bookmark Button inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-border-beam': ui(['framer-motion', 'lucide-react'], ['Build Border Beam inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-breadcrumb': ui(['framer-motion', 'lucide-react'], ['Build Breadcrumb inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-button': ui(['framer-motion', 'lucide-react'], ['Build Button inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-calendar': ui(['framer-motion', 'lucide-react'], ['Build Calendar inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-canvas-confetti-cursor': ui(['framer-motion', 'lucide-react'], ['Build Canvas Confetti Cursor inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-card': ui(['framer-motion', 'lucide-react'], ['Build Card inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-card-stack': ui(['framer-motion', 'lucide-react'], ['Build Card Stack inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-carousel': ui(['framer-motion', 'lucide-react'], ['Build Carousel inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-celestial-rays': ui(['framer-motion', 'lucide-react'], ['Build Celestial Rays inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-chain-carousel': ui(['framer-motion', 'lucide-react'], ['Build Chain Carousel inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-chart': ui(['framer-motion', 'lucide-react'], ['Build Chart inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-checkbox': ui(['framer-motion', 'lucide-react'], ['Build Checkbox inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-cinematic-scroll': ui(['framer-motion', 'lucide-react'], ['Build Cinematic Scroll inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-circular-carousel': ui(['framer-motion', 'lucide-react'], ['Build Circular Carousel inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-code-hover-cards': ui(['framer-motion', 'lucide-react'], ['Build Code Hover Cards inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-collapsible': ui(['framer-motion', 'lucide-react'], ['Build Collapsible inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-command': ui(['framer-motion', 'lucide-react'], ['Build Command inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-component-showcase': ui(['framer-motion', 'lucide-react'], ['Build Component Showcase inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-confetti-button': ui(['framer-motion', 'lucide-react'], ['Build Confetti Button inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-connection-graph': ui(['framer-motion', 'lucide-react'], ['Build Connection Graph inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-contact-card-stack': ui(['framer-motion', 'lucide-react'], ['Build Contact Card Stack inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-container-scroll': ui(['framer-motion', 'lucide-react'], ['Build Container Scroll inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-context-menu': ui(['framer-motion', 'lucide-react'], ['Build Context Menu inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-cool-bento-effect': ui(['framer-motion', 'lucide-react'], ['Build Cool Bento Effect inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-cool-slide-gallery': ui(['framer-motion', 'lucide-react'], ['Build Cool Slide Gallery inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-cool-theme-toggle': ui(['framer-motion', 'lucide-react'], ['Build Cool Theme Toggle inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-copy-button': ui(['framer-motion', 'lucide-react'], ['Build Copy Button inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-cosmic-dust': ui(['framer-motion', 'lucide-react'], ['Build Cosmic Dust inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-cosmic-singularity-background': ui(['framer-motion', 'lucide-react'], ['Build Cosmic Singularity Background inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-count-up': ui(['framer-motion', 'lucide-react'], ['Build Count Up inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-cube-volume-background': ui(['framer-motion', 'lucide-react'], ['Build Cube Volume Background inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-cyber-hive-background': ui(['framer-motion', 'lucide-react'], ['Build Cyber Hive Background inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-delete-button': ui(['framer-motion', 'lucide-react'], ['Build Delete Button inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-dialog': ui(['framer-motion', 'lucide-react'], ['Build Dialog inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-direction-aware-hover': ui(['framer-motion', 'lucide-react'], ['Build Direction Aware Hover inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-dock': ui(['framer-motion', 'lucide-react'], ['Build Dock inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-dot-grid-background': ui(['framer-motion', 'lucide-react'], ['Build Dot Grid Background inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-dot-pattern': ui(['framer-motion', 'lucide-react'], ['Build Dot Pattern inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-download-button': ui(['framer-motion', 'lucide-react'], ['Build Download Button inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-drag-order-list': ui(['framer-motion', 'lucide-react'], ['Build Drag Order List inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-draggable-reorder-list': ui(['framer-motion', 'lucide-react'], ['Build Draggable Reorder List inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-drawer': ui(['framer-motion', 'lucide-react'], ['Build Drawer inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-dropdown-menu': ui(['framer-motion', 'lucide-react'], ['Build Dropdown Menu inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-dynamic-island': ui(['framer-motion', 'lucide-react'], ['Build Dynamic Island inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-dynamic-navigation': ui(['framer-motion', 'lucide-react'], ['Build Dynamic Navigation inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-electro-background': ui(['framer-motion', 'lucide-react'], ['Build Electro Background inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-electro-border': ui(['framer-motion', 'lucide-react'], ['Build Electro Border inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-ether-waves-background': ui(['framer-motion', 'lucide-react'], ['Build Ether Waves Background inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-evervault-card': ui(['framer-motion', 'lucide-react'], ['Build Evervault Card inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-exclusive-tab': ui(['framer-motion', 'lucide-react'], ['Build Exclusive Tab inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-expandable-search': ui(['framer-motion', 'lucide-react'], ['Build Expandable Search inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-expandable-search-bar': ui(['framer-motion', 'lucide-react'], ['Build Expandable Search Bar inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-expandable-speed-dial': ui(['framer-motion', 'lucide-react'], ['Build Expandable Speed Dial inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-fall-beam-background': ui(['framer-motion', 'lucide-react'], ['Build Fall Beam Background inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-falling-sections': ui(['framer-motion', 'lucide-react'], ['Build Falling Sections inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-fancy-cards': ui(['framer-motion', 'lucide-react'], ['Build Fancy Cards inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-feature-folders': ui(['framer-motion', 'lucide-react'], ['Build Feature Folders inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-feedback-widget': ui(['framer-motion', 'lucide-react'], ['Build Feedback Widget inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-file-upload': ui(['framer-motion', 'lucide-react'], ['Build File Upload inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-fire-shader': ui(['framer-motion', 'lucide-react'], ['Build Fire Shader inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-flip-words': ui(['framer-motion', 'lucide-react'], ['Build Flip Words inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-floating-label-input': ui(['framer-motion', 'lucide-react'], ['Build Floating Label Input inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-fluid-action-panel': ui(['framer-motion', 'lucide-react'], ['Build Fluid Action Panel inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-fluid-button': ui(['framer-motion', 'lucide-react'], ['Build Fluid Button inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-fluid-chrome-background': ui(['framer-motion', 'lucide-react'], ['Build Fluid Chrome Background inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-fly-through-tunnel': ui(['framer-motion', 'lucide-react'], ['Build Fly Through Tunnel inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-flying-bird-3d': ui(['framer-motion', 'lucide-react'], ['Build Flying Bird 3D inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-focus-cards': ui(['framer-motion', 'lucide-react'], ['Build Focus Cards inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-focused-3d-marquee': ui(['framer-motion', 'lucide-react'], ['Build Focused 3D Marquee inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-forge-text': ui(['framer-motion', 'lucide-react'], ['Build Forge Text inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-form': ui(['framer-motion', 'lucide-react'], ['Build Form inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-glass-coin-carousel': ui(['framer-motion', 'lucide-react'], ['Build Glass Coin Carousel inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-glass-folder': ui(['framer-motion', 'lucide-react'], ['Build Glass Folder inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-glass-metal-button': ui(['framer-motion', 'lucide-react'], ['Build Glass Metal Button inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-glitch-button': ui(['framer-motion', 'lucide-react'], ['Build Glitch Button inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-globe': ui(['framer-motion', 'lucide-react'], ['Build Globe inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-glowing-background': ui(['framer-motion', 'lucide-react'], ['Build Glowing Background inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-glowing-cards': ui(['framer-motion', 'lucide-react'], ['Build Glowing Cards inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-glowing-lights': ui(['framer-motion', 'lucide-react'], ['Build Glowing Lights inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-glowing-lines': ui(['framer-motion', 'lucide-react'], ['Build Glowing Lines inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-gooey-cursor': ui(['framer-motion', 'lucide-react'], ['Build Gooey Cursor inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-gooey-text': ui(['framer-motion', 'lucide-react'], ['Build Gooey Text inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-gradient-background': ui(['framer-motion', 'lucide-react'], ['Build Gradient Background inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-gradient-bars': ui(['framer-motion', 'lucide-react'], ['Build Gradient Bars inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-gradient-btn-home': ui(['framer-motion', 'lucide-react'], ['Build Gradient Btn Home inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-gradient-button': ui(['framer-motion', 'lucide-react'], ['Build Gradient Button inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-grain-carousel': ui(['framer-motion', 'lucide-react'], ['Build Grain Carousel inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-grain-cursor': ui(['framer-motion', 'lucide-react'], ['Build Grain Cursor inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-grid-dot-backgrounds': ui(['framer-motion', 'lucide-react'], ['Build Grid Dot Backgrounds inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-halo-gallery': ui(['framer-motion', 'lucide-react'], ['Build Halo Gallery inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-hamburger-menu-overlay': ui(['framer-motion', 'lucide-react'], ['Build Hamburger Menu Overlay inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-hanging-id-card': ui(['framer-motion', 'lucide-react'], ['Build Hanging ID Card inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-helix-carousel': ui(['framer-motion', 'lucide-react'], ['Build Helix Carousel inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-hell-background': ui(['framer-motion', 'lucide-react'], ['Build Hell Background inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-hero-parallax': ui(['framer-motion', 'lucide-react'], ['Build Hero Parallax inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-holo-button': ui(['framer-motion', 'lucide-react'], ['Build Holo Button inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-holographic-wave': ui(['framer-motion', 'lucide-react'], ['Build Holographic Wave inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-horizontal-scroll': ui(['framer-motion', 'lucide-react'], ['Build Horizontal Scroll inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-hover-card': ui(['framer-motion', 'lucide-react'], ['Build Hover Card inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-image-reveal': ui(['framer-motion', 'lucide-react'], ['Build Image Reveal inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-image-sliding-marquee': ui(['framer-motion', 'lucide-react'], ['Build Image Sliding Marquee inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-image-trail-effect': ui(['framer-motion', 'lucide-react'], ['Build Image Trail Effect inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-in-view-stagger': ui(['framer-motion', 'lucide-react'], ['Build In View Stagger inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-infinite-drift': ui(['framer-motion', 'lucide-react'], ['Build Infinite Drift inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-infinite-drift-2': ui(['framer-motion', 'lucide-react'], ['Build Infinite Drift 2 inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-infinite-webgl-scroll': ui(['framer-motion', 'lucide-react'], ['Build Infinite WebGL Scroll inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-input': ui(['framer-motion', 'lucide-react'], ['Build Input inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-input-otp': ui(['framer-motion', 'lucide-react'], ['Build Input OTP inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-interactive-card': ui(['framer-motion', 'lucide-react'], ['Build Interactive Card inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-interactive-card-gallery': ui(['framer-motion', 'lucide-react'], ['Build Interactive Card Gallery inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-interactive-gradient-card': ui(['framer-motion', 'lucide-react'], ['Build Interactive Gradient Card inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-interactive-grid-background': ui(['framer-motion', 'lucide-react'], ['Build Interactive Grid Background inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-invoice-printer': ui(['framer-motion', 'lucide-react'], ['Build Invoice Printer inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-iphone16-pro': ui(['framer-motion', 'lucide-react'], ['Build Iphone16 Pro inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-kinetic-flow-field': ui(['framer-motion', 'lucide-react'], ['Build Kinetic Flow Field inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-knowledge-convergence': ui(['framer-motion', 'lucide-react'], ['Build Knowledge Convergence inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-label': ui(['framer-motion', 'lucide-react'], ['Build Label inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-layout-grid': ui(['framer-motion', 'lucide-react'], ['Build Layout Grid inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-lens': ui(['framer-motion', 'lucide-react'], ['Build Lens inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-like-button': ui(['framer-motion', 'lucide-react'], ['Build Like Button inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-liquid-fluid': ui(['framer-motion', 'lucide-react'], ['Build Liquid Fluid inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-liquid-glass-alert': ui(['framer-motion', 'lucide-react'], ['Build Liquid Glass Alert inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-liquid-glass-alert-dialog': ui(['framer-motion', 'lucide-react'], ['Build Liquid Glass Alert Dialog inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-liquid-glass-avatar': ui(['framer-motion', 'lucide-react'], ['Build Liquid Glass Avatar inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-liquid-glass-background': ui(['framer-motion', 'lucide-react'], ['Build Liquid Glass Background inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-liquid-glass-badge': ui(['framer-motion', 'lucide-react'], ['Build Liquid Glass Badge inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-liquid-glass-button': ui(['framer-motion', 'lucide-react'], ['Build Liquid Glass Button inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-liquid-glass-card': ui(['framer-motion', 'lucide-react'], ['Build Liquid Glass Card inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-liquid-glass-chart': ui(['framer-motion', 'lucide-react'], ['Build Liquid Glass Chart inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-liquid-glass-checkbox': ui(['framer-motion', 'lucide-react'], ['Build Liquid Glass Checkbox inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-liquid-glass-collapsible': ui(['framer-motion', 'lucide-react'], ['Build Liquid Glass Collapsible inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-liquid-glass-control-center': ui(['framer-motion', 'lucide-react'], ['Build Liquid Glass Control Center inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-liquid-glass-date-picker': ui(['framer-motion', 'lucide-react'], ['Build Liquid Glass Date Picker inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-liquid-glass-dialog': ui(['framer-motion', 'lucide-react'], ['Build Liquid Glass Dialog inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-liquid-glass-input': ui(['framer-motion', 'lucide-react'], ['Build Liquid Glass Input inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-liquid-glass-input-otp': ui(['framer-motion', 'lucide-react'], ['Build Liquid Glass Input OTP inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-liquid-glass-menu': ui(['framer-motion', 'lucide-react'], ['Build Liquid Glass Menu inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-liquid-glass-navbar': ui(['framer-motion', 'lucide-react'], ['Build Liquid Glass Navbar inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-liquid-glass-panel': ui(['framer-motion', 'lucide-react'], ['Build Liquid Glass Panel inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-liquid-glass-segmented-control': ui(['framer-motion', 'lucide-react'], ['Build Liquid Glass Segmented Control inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-liquid-glass-select': ui(['framer-motion', 'lucide-react'], ['Build Liquid Glass Select inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-liquid-glass-slider': ui(['framer-motion', 'lucide-react'], ['Build Liquid Glass Slider inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-liquid-glass-slider-panel': ui(['framer-motion', 'lucide-react'], ['Build Liquid Glass Slider Panel inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-liquid-glass-switch': ui(['framer-motion', 'lucide-react'], ['Build Liquid Glass Switch inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-liquid-glass-tab-bar': ui(['framer-motion', 'lucide-react'], ['Build Liquid Glass Tab Bar inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-liquid-glass-weather-widget': ui(['framer-motion', 'lucide-react'], ['Build Liquid Glass Weather Widget inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-liquid-surface': ui(['framer-motion', 'lucide-react'], ['Build Liquid Surface inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-looping-words': ui(['framer-motion', 'lucide-react'], ['Build Looping Words inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-magic-card': ui(['framer-motion', 'lucide-react'], ['Build Magic Card inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-magic-loader': ui(['framer-motion', 'lucide-react'], ['Build Magic Loader inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-magnetic-button': ui(['framer-motion', 'lucide-react'], ['Build Magnetic Button inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-magnetic-cursor': ui(['framer-motion', 'lucide-react'], ['Build Magnetic Cursor inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-magnetic-field-background': ui(['framer-motion', 'lucide-react'], ['Build Magnetic Field Background inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-magnifying-zoom': ui(['framer-motion', 'lucide-react'], ['Build Magnifying Zoom inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-marquee-menu': ui(['framer-motion', 'lucide-react'], ['Build Marquee Menu inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-menubar': ui(['framer-motion', 'lucide-react'], ['Build Menubar inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-meteor-impact-border': ui(['framer-motion', 'lucide-react'], ['Build Meteor Impact Border inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-meteor-impact-effect': ui(['framer-motion', 'lucide-react'], ['Build Meteor Impact Effect inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-meteors': ui(['framer-motion', 'lucide-react'], ['Build Meteors inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-meteors-flow': ui(['framer-motion', 'lucide-react'], ['Build Meteors Flow inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-morph-carousel': ui(['framer-motion', 'lucide-react'], ['Build Morph Carousel inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-morphing-navigation': ui(['framer-motion', 'lucide-react'], ['Build Morphing Navigation inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-morphing-switch': ui(['framer-motion', 'lucide-react'], ['Build Morphing Switch inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-nav-effect': ui(['framer-motion', 'lucide-react'], ['Build Nav Effect inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-navigation-menu': ui(['framer-motion', 'lucide-react'], ['Build Navigation Menu inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-nebula-flow': ui(['framer-motion', 'lucide-react'], ['Build Nebula Flow inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-neural-link-background': ui(['framer-motion', 'lucide-react'], ['Build Neural Link Background inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-noise-cloud-background': ui(['framer-motion', 'lucide-react'], ['Build Noise Cloud Background inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-orbit-card': ui(['framer-motion', 'lucide-react'], ['Build Orbit Card inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-orbit-trails-background': ui(['framer-motion', 'lucide-react'], ['Build Orbit Trails Background inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-otp-input': ui(['framer-motion', 'lucide-react'], ['Build OTP Input inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-pagination': ui(['framer-motion', 'lucide-react'], ['Build Pagination inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-parallax-scroll': ui(['framer-motion', 'lucide-react'], ['Build Parallax Scroll inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-particle-orbit-effect': ui(['framer-motion', 'lucide-react'], ['Build Particle Orbit Effect inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-particles-background': ui(['framer-motion', 'lucide-react'], ['Build Particles Background inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-particles-cursor': ui(['framer-motion', 'lucide-react'], ['Build Particles Cursor inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-password-strength-indicator': ui(['framer-motion', 'lucide-react'], ['Build Password Strength Indicator inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-pixel-wake': ui(['framer-motion', 'lucide-react'], ['Build Pixel Wake inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-planet-system': ui(['framer-motion', 'lucide-react'], ['Build Planet System inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-plasma-globe': ui(['framer-motion', 'lucide-react'], ['Build Plasma Globe inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-popover': ui(['framer-motion', 'lucide-react'], ['Build Popover inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-progress': ui(['framer-motion', 'lucide-react'], ['Build Progress inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-quantum-field': ui(['framer-motion', 'lucide-react'], ['Build Quantum Field inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-radio-group': ui(['framer-motion', 'lucide-react'], ['Build Radio Group inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-range-slider': ui(['framer-motion', 'lucide-react'], ['Build Range Slider inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-rays-background': ui(['framer-motion', 'lucide-react'], ['Build Rays Background inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-reaction-bar': ui(['framer-motion', 'lucide-react'], ['Build Reaction Bar inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-reactive-pixel-field': ui(['framer-motion', 'lucide-react'], ['Build Reactive Pixel Field inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-reel-carousel': ui(['framer-motion', 'lucide-react'], ['Build Reel Carousel inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-reflect-background': ui(['framer-motion', 'lucide-react'], ['Build Reflect Background inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-resizable': ui(['framer-motion', 'lucide-react'], ['Build Resizable inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-ripple-button': ui(['framer-motion', 'lucide-react'], ['Build Ripple Button inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-ripple-loader': ui(['framer-motion', 'lucide-react'], ['Build Ripple Loader inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-rolling-text3d': ui(['framer-motion', 'lucide-react'], ['Build Rolling Text3d inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-satin-flow': ui(['framer-motion', 'lucide-react'], ['Build Satin Flow inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-scroll-area': ui(['framer-motion', 'lucide-react'], ['Build Scroll Area inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-scroll-cards': ui(['framer-motion', 'lucide-react'], ['Build Scroll Cards inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-scroll-carousel': ui(['framer-motion', 'lucide-react'], ['Build Scroll Carousel inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-scroll-list': ui(['framer-motion', 'lucide-react'], ['Build Scroll List inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-scroll-para': ui(['framer-motion', 'lucide-react'], ['Build Scroll Para inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-scroll-para3d': ui(['framer-motion', 'lucide-react'], ['Build Scroll Para3d inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-scroll-reveal': ui(['framer-motion', 'lucide-react'], ['Build Scroll Reveal inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-scroll-ring-text': ui(['framer-motion', 'lucide-react'], ['Build Scroll Ring Text inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-scroll-rotate-gallery': ui(['framer-motion', 'lucide-react'], ['Build Scroll Rotate Gallery inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-scroll-snap-carousel-pin': ui(['framer-motion', 'lucide-react'], ['Build Scroll Snap Carousel Pin inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-scroll-stack': ui(['framer-motion', 'lucide-react'], ['Build Scroll Stack inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-scroll-star-effect': ui(['framer-motion', 'lucide-react'], ['Build Scroll Star Effect inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-scroll-timeline': ui(['framer-motion', 'lucide-react'], ['Build Scroll Timeline inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-scroll-trigger-carousel': ui(['framer-motion', 'lucide-react'], ['Build Scroll Trigger Carousel inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-scroll-velocity-container': ui(['framer-motion', 'lucide-react'], ['Build Scroll Velocity Container inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-scroll-video-player': ui(['framer-motion', 'lucide-react'], ['Build Scroll Video Player inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-seasonal-hover-cards': ui(['framer-motion', 'lucide-react'], ['Build Seasonal Hover Cards inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-select': ui(['framer-motion', 'lucide-react'], ['Build Select inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-send-button': ui(['framer-motion', 'lucide-react'], ['Build Send Button inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-separator': ui(['framer-motion', 'lucide-react'], ['Build Separator inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-shader-background': ui(['framer-motion', 'lucide-react'], ['Build Shader Background inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-shader-card': ui(['framer-motion', 'lucide-react'], ['Build Shader Card inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-shader-card-2': ui(['framer-motion', 'lucide-react'], ['Build Shader Card 2 inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-sharingan-anime-eye': ui(['framer-motion', 'lucide-react'], ['Build Sharingan Anime Eye inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-sheet': ui(['framer-motion', 'lucide-react'], ['Build Sheet inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-shimmer-accordion': ui(['framer-motion', 'lucide-react'], ['Build Shimmer Accordion inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-shine-button': ui(['framer-motion', 'lucide-react'], ['Build Shine Button inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-shiny-text': ui(['framer-motion', 'lucide-react'], ['Build Shiny Text inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-sidebar': ui(['framer-motion', 'lucide-react'], ['Build Sidebar inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-signal-convergence': ui(['framer-motion', 'lucide-react'], ['Build Signal Convergence inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-skeleton': ui(['framer-motion', 'lucide-react'], ['Build Skeleton inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-slice-cursor': ui(['framer-motion', 'lucide-react'], ['Build Slice Cursor inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-slide-to-confirm': ui(['framer-motion', 'lucide-react'], ['Build Slide To Confirm inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-slider': ui(['framer-motion', 'lucide-react'], ['Build Slider inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-sliding-cards': ui(['framer-motion', 'lucide-react'], ['Build Sliding Cards inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-sliding-logo-marquee': ui(['framer-motion', 'lucide-react'], ['Build Sliding Logo Marquee inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-smart-radio-group': ui(['framer-motion', 'lucide-react'], ['Build Smart Radio Group inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-smoke-fire-background': ui(['framer-motion', 'lucide-react'], ['Build Smoke Fire Background inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-smokey-background': ui(['framer-motion', 'lucide-react'], ['Build Smokey Background inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-smokey-cursor': ui(['framer-motion', 'lucide-react'], ['Build Smokey Cursor inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-smokey-cursor-hero': ui(['framer-motion', 'lucide-react'], ['Build Smokey Cursor Hero inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-smooth-cursor': ui(['framer-motion', 'lucide-react'], ['Build Smooth Cursor inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-sparkle-cursor': ui(['framer-motion', 'lucide-react'], ['Build Sparkle Cursor inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-sparkle-navbar': ui(['framer-motion', 'lucide-react'], ['Build Sparkle Navbar inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-sparkle-particles': ui(['framer-motion', 'lucide-react'], ['Build Sparkle Particles inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-spatial-gallery': ui(['framer-motion', 'lucide-react'], ['Build Spatial Gallery inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-spectrum-loader': ui(['framer-motion', 'lucide-react'], ['Build Spectrum Loader inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-split-image-grid': ui(['framer-motion', 'lucide-react'], ['Build Split Image Grid inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-stack-list': ui(['framer-motion', 'lucide-react'], ['Build Stack List inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-stacking-cards': ui(['framer-motion', 'lucide-react'], ['Build Stacking Cards inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-stadium-light-beams': ui(['framer-motion', 'lucide-react'], ['Build Stadium Light Beams inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-star-glow-background': ui(['framer-motion', 'lucide-react'], ['Build Star Glow Background inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-stardust-button': ui(['framer-motion', 'lucide-react'], ['Build Stardust Button inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-stellar-vortex-background': ui(['framer-motion', 'lucide-react'], ['Build Stellar Vortex Background inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-stepper': ui(['framer-motion', 'lucide-react'], ['Build Stepper inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-sticky-scroll-layout': ui(['framer-motion', 'lucide-react'], ['Build Sticky Scroll Layout inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-stripes-background': ui(['framer-motion', 'lucide-react'], ['Build Stripes Background inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-stylish-carousel': ui(['framer-motion', 'lucide-react'], ['Build Stylish Carousel inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-switch': ui(['framer-motion', 'lucide-react'], ['Build Switch inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-table': ui(['framer-motion', 'lucide-react'], ['Build Table inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-tabs': ui(['framer-motion', 'lucide-react'], ['Build Tabs inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-tag-input': ui(['framer-motion', 'lucide-react'], ['Build Tag Input inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-team-carousel': ui(['framer-motion', 'lucide-react'], ['Build Team Carousel inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-tech-stack-convergence': ui(['framer-motion', 'lucide-react'], ['Build Tech Stack Convergence inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-terminal-card': ui(['framer-motion', 'lucide-react'], ['Build Terminal Card inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-text-generate-effect': ui(['framer-motion', 'lucide-react'], ['Build Text Generate Effect inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-text-morph': ui(['framer-motion', 'lucide-react'], ['Build Text Morph inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-text-particle-animation': ui(['framer-motion', 'lucide-react'], ['Build Text Particle Animation inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-text-reveal-card': ui(['framer-motion', 'lucide-react'], ['Build Text Reveal Card inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-text-scroll-marquee': ui(['framer-motion', 'lucide-react'], ['Build Text Scroll Marquee inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-text-trail-cursor': ui(['framer-motion', 'lucide-react'], ['Build Text Trail Cursor inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-textarea': ui(['framer-motion', 'lucide-react'], ['Build Textarea inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-three-d-image-carousel': ui(['framer-motion', 'lucide-react'], ['Build Three D Image Carousel inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-timeline-layout': ui(['framer-motion', 'lucide-react'], ['Build Timeline Layout inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-tinted-frame-card': ui(['framer-motion', 'lucide-react'], ['Build Tinted Frame Card inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-toast': ui(['framer-motion', 'lucide-react'], ['Build Toast inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-toaster': ui(['framer-motion', 'lucide-react'], ['Build Toaster inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-toggle': ui(['framer-motion', 'lucide-react'], ['Build Toggle inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-toggle-group': ui(['framer-motion', 'lucide-react'], ['Build Toggle Group inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-toggle-theme': ui(['framer-motion', 'lucide-react'], ['Build Toggle Theme inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-tooltip': ui(['framer-motion', 'lucide-react'], ['Build Tooltip inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-top-loader': ui(['framer-motion', 'lucide-react'], ['Build Top Loader inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-top-snow-background': ui(['framer-motion', 'lucide-react'], ['Build Top Snow Background inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-top-sticky-bar': ui(['framer-motion', 'lucide-react'], ['Build Top Sticky Bar inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-trial-button': ui(['framer-motion', 'lucide-react'], ['Build Trial Button inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-trusted-users': ui(['framer-motion', 'lucide-react'], ['Build Trusted Users inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-tubelight-navbar': ui(['framer-motion', 'lucide-react'], ['Build Tubelight Navbar inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-typewriter-input': ui(['framer-motion', 'lucide-react'], ['Build Typewriter Input inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-typing-text': ui(['framer-motion', 'lucide-react'], ['Build Typing Text inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-users-circle': ui(['framer-motion', 'lucide-react'], ['Build Users Circle inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-vector-flow': ui(['framer-motion', 'lucide-react'], ['Build Vector Flow inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-video-modal': ui(['framer-motion', 'lucide-react'], ['Build Video Modal inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-video-text': ui(['framer-motion', 'lucide-react'], ['Build Video Text inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-volt-rating': ui(['framer-motion', 'lucide-react'], ['Build Volt Rating inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-wave-background': ui(['framer-motion', 'lucide-react'], ['Build Wave Background inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-wave-marquee': ui(['framer-motion', 'lucide-react'], ['Build Wave Marquee inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-wavy-ripple-background': ui(['framer-motion', 'lucide-react'], ['Build Wavy Ripple Background inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-wheel-gallery': ui(['framer-motion', 'lucide-react'], ['Build Wheel Gallery inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-wind-fire': ui(['framer-motion', 'lucide-react'], ['Build Wind Fire inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-wisp-logo-morph': ui(['framer-motion', 'lucide-react'], ['Build Wisp Logo Morph inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-wisp-mascot': ui(['framer-motion', 'lucide-react'], ['Build Wisp Mascot inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-wobble-card': ui(['framer-motion', 'lucide-react'], ['Build Wobble Card inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-woofy-hover-image': ui(['framer-motion', 'lucide-react'], ['Build Woofy Hover Image inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+  'lw-world-map': ui(['framer-motion', 'lucide-react'], ['Build World Map inside a rounded container using Flawik monochrome surface, border, and text tokens with the single blue accent (--component-accent) reserved for active states and focus rings.', 'Keep animations on transform and opacity only and respect prefers-reduced-motion.'], 'Verify contrast in both light and dark modes and keep keyboard focus rings visible.'),
+
+  'proximity-pressure-text': ui([], [
+    "Measure each character span with getBoundingClientRect inside a rAF loop, compute smoothstep proximity against radius, and apply translate3d, scale, fontWeight, and accent color directly to refs.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'true-focus-headline': ui(["framer-motion"], [
+    "Render each word as a button, measure the active word relative to the wrapper with useLayoutEffect, and animate a four-corner-bracket overlay using Framer Motion springs.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'curved-marquee-text': ui([], [
+    "Attach a repeating string to an SVG textPath, advance startOffset in requestAnimationFrame with velocity damping, and update velocity directly on pointer drag.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'letter-glitch-matrix': ui([], [
+    "Maintain a cols-by-rows grid of character cells on a DPR-scaled canvas, randomly mutate a small fraction per interval, and tint cells within cursor radius.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'fuzzy-scan-text': ui([], [
+    "Render text to an offscreen canvas once per theme change, then copy 2px horizontal bands with random x displacement each frame.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'decrypted-reveal-line': ui(["lucide-react"], [
+    "Increment a step cursor on an interval, comparing each character distance from the sweep origin against step to reveal true letters while shuffling the rest.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'depth-scroll-text': ui(["framer-motion"], [
+    "Bind Framer Motion useScroll to the scrollable container ref and map staggered scroll ranges to per-character y, scaleX, scaleY, and opacity transforms.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'ascii-field-heading': ui([], [
+    "Draw bold text on a 64x18 offscreen canvas, convert pixel luminance plus a subtle sine wave into characters from a density ramp, and tilt the pre element on pointermove.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'click-spark-stage': ui(["lucide-react"], [
+    "Overlay a pointer-events-none DPR canvas above children, push click coordinates into a spark array, and draw decelerating radial strokes until expired.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'electric-border-button': ui(["lucide-react"], [
+    "Layer a crisp SVG rounded rect filtered with animated feTurbulence and feDisplacementMap around a solid monochrome button.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'star-orbit-button': ui(["lucide-react"], [
+    "Place an oversized spinning conic-gradient span behind an inner rounded pill with a hairline ring, respecting motion-reduce.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'stateful-action-button': ui(["framer-motion","lucide-react"], [
+    "Use motion.button with layout prop and AnimatePresence mode=\"wait\" to swap icon and label cleanly between states.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'split-action-button': ui(["framer-motion","lucide-react"], [
+    "Join two adjacent buttons inside a rounded container, manage open state with click-outside and Escape handlers, and render role=\"menuitemradio\" options.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'shortcut-recorder-pill': ui(["lucide-react"], [
+    "Attach a capturing keydown listener while recording, normalize modifier keys, block reserved browser shortcuts, and emit the combo array.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'biometric-hold-unlock': ui(["lucide-react"], [
+    "Track hold duration with performance.now in requestAnimationFrame, mapping completion to SVG circle strokeDashoffset.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'gooey-mode-switch': ui(["framer-motion","lucide-react"], [
+    "Filter two spring-animated pill spans behind an SVG feGaussianBlur and feColorMatrix threshold alpha ramp.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'flowing-hover-menu': ui(["framer-motion"], [
+    "Compare pointer Y against row midpoint on mouseEnter, setting the hidden overlay offscreen offset to -100% or +100% before animating to 0%.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'bubble-cluster-menu': ui(["framer-motion","lucide-react"], [
+    "Animate pill buttons inside AnimatePresence with per-index spring delays and slight resting rotations that straighten on hover.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'staggered-drawer-nav': ui(["framer-motion","lucide-react"], [
+    "Slide a leading accent backdrop panel slightly ahead of the surface drawer panel, then stagger link items in x and opacity.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'card-deck-navbar': ui(["framer-motion","lucide-react"], [
+    "Wrap a 3-column card grid below the header bar inside AnimatePresence with vertical translate and opacity transitions.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'direction-aware-tabs': ui(["framer-motion"], [
+    "Store [activeIndex, direction] state and feed direction into Framer Motion custom enter/exit horizontal offsets.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'smart-search-bar': ui(["lucide-react"], [
+    "Memoize filtered items by category and query, highlight matched substring spans, and manage active index through keydown handlers.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'breadcrumb-collapse': ui(["lucide-react"], [
+    "Keep the root and last two segments visible while slicing middle segments into a dismissible popover dropdown.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'radial-action-menu': ui(["framer-motion","lucide-react"], [
+    "Compute polar coordinates along PI to 2*PI for each item index and animate x, y, scale, and opacity from the origin button.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'tilted-depth-card': ui(["framer-motion","lucide-react"], [
+    "Feed normalized pointer offsets into Framer Motion springs mapped to rotateX, rotateY, and radial gloss position with translateZ on inner content.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'direction-hover-card': ui(["framer-motion"], [
+    "Calculate pointer entry angle with Math.atan2 relative to the card aspect ratio, map to one of four edges, and animate overlay translate accordingly.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'reflective-sheen-card': ui(["lucide-react"], [
+    "Compose a radial highlight gradient and angled linear sheen whose coordinates track percentage pointer position.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'comet-trail-card': ui(["framer-motion","lucide-react"], [
+    "Wrap an opaque inner card inside a 1.5px padded outer motion container whose radial-gradient background tracks pointer percentage.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'interactive-folder': ui(["framer-motion"], [
+    "Rotate the front folder cover on X from bottom origin while animating three sibling sheet cards to fanned x/y/rotate targets.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'pixel-curtain-card': ui(["framer-motion"], [
+    "Overlay an absolute CSS grid of cells animated with deterministic pseudo-random delays, then fade the revealed text layer in after the wipe.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'expandable-gallery-card': ui(["framer-motion","lucide-react"], [
+    "Share matching layoutId keys between list button and dialog surface inside AnimatePresence.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'interactive-lens-card': ui([], [
+    "Render a duplicate content layer inside a circular clipped div scaled by zoom and translated negatively by pointer position.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'circular-deck-carousel': ui(["framer-motion","lucide-react"], [
+    "Wrap slide offsets modularly around activeIndex, mapping offset magnitude to arc x, y, rotate, scale, and zIndex.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'magnetic-lines-field': ui([], [
+    "Measure each needle center on pointermove, compute Math.atan2 angle to the cursor, and apply CSS rotate plus distance-based accent color.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'ripple-grid-canvas': ui([], [
+    "Store click timestamps in a ref array, computing ring distance for each dot on every frame to boost radius and swap color to accent blue.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'interactive-boxes-grid': ui([], [
+    "Apply skewX/skewY transforms to a responsive grid of buttons and store per-tile color state on pointerenter.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'lamp-spotlight-stage': ui(["framer-motion"], [
+    "Combine a scaling horizontal accent hairline with a blurred conic-gradient cone animating opacity and horizontal scale.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'moving-dot-field': ui([], [
+    "Integrate home-position spring attraction, cursor repulsion, and damping per dot inside requestAnimationFrame.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'snap-bottom-sheet': ui(["framer-motion"], [
+    "Project vertical offset plus velocity on dragEnd and snap to the nearest predefined detent Y coordinate with a spring.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'swipe-action-row': ui(["framer-motion","lucide-react"], [
+    "Place action buttons behind a draggable motion surface constrained between -124px and 0, snapping open past threshold.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'pull-to-refresh-list': ui(["framer-motion","lucide-react"], [
+    "Bind vertical drag offset to icon rotation and trigger a timed refreshing state when released past threshold.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'diff-patch-viewer': ui(["lucide-react"], [
+    "Render a four-column monospace grid for old number, new number, marker, and code using monochrome plus subtle blue additions.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'resizable-split-pane': ui([], [
+    "Use pointer capture on a role=\"separator\" handle, computing percentage width clamped between 25% and 75%.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'notification-inbox': ui(["lucide-react"], [
+    "Track unread booleans in state, derive the filtered slice and count badge, and render an empty state when zero unread items remain.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'changelog-timeline': ui(["lucide-react"], [
+    "Render a left-bordered timeline stack where each entry toggles disclosure state and highlights its marker dot in blue.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'inline-editable-title': ui(["lucide-react"], [
+    "Swap between button text and auto-focused input with commit/cancel handlers and a timed saved confirmation label.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'tree-select-view': ui(["lucide-react"], [
+    "Derive parent checked and mixed states from child membership inside a flat selected-ID array.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'presence-avatar-stack': ui([], [
+    "Use negative horizontal space with elevated zIndex on hover and a toggleable popover card listing all members.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'voice-recorder-pill': ui(["lucide-react"], [
+    "Drive 14 scaled vertical bars from a sine oscillator interval while incrementing a mm:ss tabular timer.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'sparkline-metric-tile': ui(["lucide-react"], [
+    "Normalize series points into SVG path coordinates, compute nearest index from pointer X ratio, and sync the readout value and marker circle.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+
+  'agent-memory-chip-bar': ui(["framer-motion","lucide-react"], [
+    "Render removable pill buttons inside AnimatePresence with an inline form input to append new memory rules.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'reasoning-trace-step': ui(["framer-motion","lucide-react"], [
+    "Track expanded state and active step ID, displaying tabular duration readouts beside hairline step rows.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'branch-thread-switch': ui(["framer-motion","lucide-react"], [
+    "Store branch index modularly and swap response text inside AnimatePresence mode=\"wait\".",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'streaming-json-panel': ui(["lucide-react"], [
+    "Reveal formatted lines on a timed effect counter inside a numbered monospace pre block.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'curved-pill-input': ui(["lucide-react"], [
+    "Wrap an input and circular submit button inside a rounded-[28px] form with dynamic focus box-shadow.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'natural-language-filter': ui(["lucide-react"], [
+    "Split the query on whitespace and match all terms against both item names and assigned token arrays.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'token-chip-input': ui(["lucide-react"], [
+    "Keep tags in a deduplicated state array rendered inline inside a flex-wrap container ahead of the input.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'secret-strength-meter': ui(["lucide-react"], [
+    "Evaluate four memoized regex checks, summing score to drive bar colors and the accessible status label.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'specular-metal-button': ui(["lucide-react"], [
+    "Track pointer percentage on pointermove to position a radial white highlight over a dark pill with inner ring border.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'chrome-pill-cta': ui(["lucide-react"], [
+    "Place a circular accent-fill icon span inside a rounded-full bordered button with group-hover translate.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'slide-confirm-rail': ui(["framer-motion","lucide-react"], [
+    "Constrain a draggable Framer Motion button horizontally inside a pill rail, snapping to confirmed state past 165px.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'dual-confirm-button': ui(["framer-motion","lucide-react"], [
+    "Swap idle, confirm, and done views smoothly inside AnimatePresence mode=\"wait\" within a fixed-height pill.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'lanyard-badge-card': ui(["framer-motion","lucide-react"], [
+    "Suspend a draggable motion card below a centered strap bar using elastic constraints and low-damping spring return.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'accordion-strip-gallery': ui(["framer-motion"], [
+    "Animate flexGrow between 4 for the active panel and 1 for resting strips with Framer Motion springs.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'depth-focus-carousel': ui(["framer-motion","lucide-react"], [
+    "Compute wrapped modular index offsets and drive x, scale, opacity, zIndex, and blur filter per card.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'drift-wall-mosaic': ui(["framer-motion"], [
+    "Duplicate each tile row and translate horizontally in opposite directions with linear infinite repeat, pausing on hover.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'magic-bento-spotlight': ui(["lucide-react"], [
+    "Track container-relative pointer coordinates once at the grid parent and pass them to each tile radial gradient overlay.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'feature-compare-matrix': ui(["lucide-react"], [
+    "Align header and rows on an identical CSS grid template, toggling a low-alpha accent fill on the featured column.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'pricing-tier-slider': ui([], [
+    "Bind an accessible range input (0–3) and clickable stop buttons to a single tier index state.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'editorial-faq-accordion': ui(["framer-motion","lucide-react"], [
+    "Store a single open index, rotate the Plus icon 45 degrees when open, and reveal answer copy inside AnimatePresence.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'line-indicator-sidebar': ui(["framer-motion"], [
+    "Anchor a 2px vertical accent bar with layoutId inside the active button over a neutral left border rail.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'infinite-orbit-menu': ui(["framer-motion"], [
+    "Position buttons on polar coordinates inside a rotating parent, applying the negated rotation angle to each button.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'collapsible-rail-nav': ui(["lucide-react"], [
+    "Transition aside flex-basis between 176px and 56px while conditionally rendering text labels and native title tooltips.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'context-dock-strip': ui(["lucide-react"], [
+    "Group a tabular selection counter pill, hairline divider, and action buttons inside a dark rounded-full floating bar.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'faceted-filter-bar': ui(["lucide-react"], [
+    "Render popover checklists beneath each facet key button, computing active counts from one selected-values array.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'kpi-delta-card': ui(["lucide-react"], [
+    "Map each time window key to value, delta, direction, and caption rendered with tabular-nums.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'sparkline-bar-hybrid': ui([], [
+    "Render seven flex-column buttons sized by percentage height, updating the active index on hover, focus, or click.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'pivot-segment-bar': ui(["framer-motion"], [
+    "Share a scoped layoutId across tab buttons inside a sunken neutral container.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'mcp-tool-card': ui(["lucide-react"], [
+    "Pair a monospace header button and rotating chevron with a bordered JSON pre block.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'interactive-schema-tree': ui(["lucide-react"], [
+    "Render top-level fields on a divided stack with nested child rows indented beside a hairline border.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'prompt-diff-compare': ui([], [
+    "Switch CSS grid columns between two-column compare and single-column final view.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'terminal-stream-panel': ui(["lucide-react"], [
+    "Increment a visible line counter on a timed effect inside a dark neutral card with monospace output.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'editorial-quote-rail': ui(["framer-motion","lucide-react"], [
+    "Crossfade blockquote items inside AnimatePresence mode=\"wait\" paired with accessible dot and arrow controls.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'activity-pulse-feed': ui(["framer-motion","lucide-react"], [
+    "Prepend timestamped items into a capped array rendered with Framer Motion layout animations.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'release-notes-card': ui(["lucide-react"], [
+    "Compose a hairline card with version pill, concise heading/body, tabular count footer, and toggle button.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'stat-ticker-strip': ui([], [
+    "Use responsive grid columns with divide-y/divide-x neutral borders and tabular-nums values.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'fluid-counter-vessel': ui(["framer-motion","lucide-react"], [
+    "Pass direction (+1/-1) into AnimatePresence popLayout vertical entry/exit offsets on the keyed numeral.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'empty-state-guide': ui(["lucide-react"], [
+    "Center an icon badge, concise headline, short helper copy, and single primary button inside a dashed container.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'undo-toast-stack': ui(["framer-motion","lucide-react"], [
+    "Render up to three toast objects inside AnimatePresence with layout spring reflow and accessible aria-live region.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'pulse-progress-ring': ui(["framer-motion"], [
+    "Animate SVG circle strokeDashoffset with a spring tied directly to percentage state.",
+    'Source every surface, hairline, and label from semantic neutral tokens and reserve var(--component-accent, #007aff) for one focal highlight.',
+  ], 'Respect prefers-reduced-motion and keep keyboard focus rings instant with :focus-visible.'),
+  'ac-3d-pin': ui(["framer-motion","lucide-react"], [
+    "Wrap the anchor in a 1000px perspective container and apply rotateX(36deg) scale(0.92) on hover.",
+    "Mount an aria-hidden tether overlay above the card that animates opacity and translateY.",
+    "Draw the vertical stem with a linear gradient from --component-accent to transparent and pulse an anchor ring when motion is enabled.",
+  ], "Hovering and keyboard-focusing both raise the pin without shifting surrounding layout."),
+  'ac-gemini-effect': ui(["framer-motion"], [
+    "Define five cubic Bezier paths in a 640x220 viewBox converging at (320, 110).",
+    "Render base neutral tracks with --border-strong, then overlay animated motion.path strokes driven by pathLength.",
+    "Highlight the center ribbon and central convergence node using --component-accent.",
+  ], "Scrubbing from 0 to 1 draws all five paths smoothly into the center node."),
+  'ac-macbook-scroll': ui(["lucide-react"], [
+    "Wrap the laptop assembly in a 1200px perspective container with origin-bottom on the lid.",
+    "Map progress [0..1] to rotateX(-78deg..0deg) on the screen lid.",
+    "Pair the lid with a monochrome base bar using --elevated and --border-strong tokens.",
+  ], "Lid hinges cleanly from the bottom edge without clipping the screen preview."),
+  'ac-background-beams': ui(["framer-motion"], [
+    "Place a full-bleed aria-hidden SVG behind the content slot with 5 quadratic Bezier tracks.",
+    "Animate strokeDashoffset on overlaid motion.path elements, using --component-accent on the center beam.",
+    "Skip dash animation entirely when useReducedMotion returns true.",
+  ], "Beams drift continuously without triggering layout or exceeding the monochrome + single-blue palette."),
+  'ac-beams-collision': ui(["framer-motion"], [
+    "Animate vertical 1px gradient streaks along translateY from -90px to 240px.",
+    "Schedule impact spark state entries matching each beam's cycle duration and clean up timers on unmount.",
+    "Scale and fade radial spark rings along the bottom border bar using transform and opacity only.",
+  ], "Sparks fire at the bottom rail and clean up cleanly on unmount with zero timer leaks."),
+  'ac-background-boxes': ui(["framer-motion"], [
+    "Render a 10x14 CSS grid transformed with skewX(-48deg) skewY(14deg) scale(1.25).",
+    "Track the active tile index on pointer enter/leave and animate backgroundColor back to transparent.",
+    "Alternate active fills between --component-accent and --border-strong.",
+  ], "Hovered tiles light up crisply and fade out smoothly when the pointer moves away."),
+  'ac-background-gradient': ui(["framer-motion"], [
+    "Layer a blurred radial-gradient backdrop behind a 2px gradient border wrapper.",
+    "Animate opacity and subtle scale on the halo layer while keeping the inner card crisp on --surface.",
+    "Disable animation automatically when useReducedMotion is active.",
+  ], "Halo breathes smoothly using only opacity and transform."),
+  'ac-wavy-background': ui(["framer-motion"], [
+    "Size a DPR-aware 2D canvas to its container and read --component-accent and --text-primary from computed styles.",
+    "Draw three overlapping sine/cosine ribbons with rounded caps and CSS blur.",
+    "Stop the requestAnimationFrame loop after the initial frame when reduced motion is preferred.",
+  ], "Canvas resizes crisply and switches speed without visual flicker."),
+  'ac-card-hover-effect': ui(["framer-motion"], [
+    "Render a responsive 1/2/3-column grid of anchor cards with a unique useId-scoped layoutId.",
+    "Conditionally mount a motion.span pill inside AnimatePresence on the active card index.",
+    "Use spring physics for layout glide and instant focus-visible outlines for keyboard users.",
+  ], "Moving between cards glides a single shared pill with zero layout shift."),
+  'ac-glowing-stars': ui(["framer-motion"], [
+    "Render a 12-column grid of 60 dot spans inside a sunken container.",
+    "Advance a modulo wave tick on an interval when reduced motion is off.",
+    "Compute Manhattan distance <= 1 from the hovered dot to highlight neighbors in --component-accent.",
+  ], "Hovering lights up a 5-dot cross in blue while the background wave continues calmly."),
+  'ac-infinite-moving': ui(["framer-motion"], [
+    "Duplicate the items array into a w-max flex track masked with a horizontal alpha gradient.",
+    "Animate translateX between 0% and -50% (or reversed) with linear infinite easing.",
+    "Pause animation when hovered or when useReducedMotion is enabled.",
+  ], "Loop resets seamlessly at 50% width with no visible jump."),
+  'ac-hero-highlight': ui(["framer-motion"], [
+    "Render a radial-gradient dot grid background on --surface using --border-strong.",
+    "Place an aria-hidden motion.span behind AcHighlight text with origin-left.",
+    "Animate scaleX from 0 to 1 instead of width so no layout reflow occurs.",
+  ], "Highlight sweeps cleanly from left to right and starts fully revealed under reduced motion."),
+  'ac-floating-dock': ui(["framer-motion","lucide-react"], [
+    "Track pointer clientX in a Framer Motion useMotionValue on the desktop nav.",
+    "Use useTransform + useSpring per icon to map horizontal distance [-130..130] to scale [1..1.45..1].",
+    "Provide a compact toggleable mobile drawer below the sm breakpoint.",
+  ], "Icons scale smoothly via GPU transform without shifting sibling icon positions."),
+  'ac-floating-navbar': ui(["framer-motion"], [
+    "Listen to passive scroll events on scrollContainerRef.current or window and compare against lastYRef.",
+    "Show the pill near the top (<16px) or on upward deltas (<-6px), and hide on downward deltas (>6px).",
+    "Render inside AnimatePresence with opacity and translateY transitions.",
+  ], "Scrolling down hides the pill cleanly and scrolling up brings it back immediately."),
+  'ac-navbar-menu': ui(["framer-motion"], [
+    "Maintain activeId state triggered by hover, focus, or click on each top button.",
+    "Render a shared AnimatePresence popover card with spring entrance/exit.",
+    "Use a useId-scoped layoutId on the inner link grid to crossfade cleanly between categories.",
+  ], "Switching between top links transitions the popover smoothly with full keyboard support."),
+  'ac-moving-border': ui(["framer-motion"], [
+    "Overlay an SVG rounded rect matching the pill silhouette behind the inner button surface.",
+    "Sample coordinates along the rect with getTotalLength() and getPointAtLength() in requestAnimationFrame.",
+    "Render a 4.5px --component-accent circle at the sampled point when reduced motion is off.",
+  ], "Dot orbits the pill border smoothly without jitter or layout shift."),
+  'ac-vanish-input': ui(["framer-motion","lucide-react"], [
+    "Cycle placeholders with AnimatePresence when the input is empty.",
+    "On submit, draw the input text onto an overlaid 2D canvas using the input's computed font and color.",
+    "Sample opaque pixels into particles and animate them outward with fading alpha before clearing.",
+  ], "Submitting text scatters pixels smoothly and clears immediately when reduced motion is active."),
+  'ac-tracing-beam': ui(["framer-motion"], [
+    "Render a narrow vertical rail beside the content column topped with an accented anchor dot.",
+    "Compute normalized scroll progress [0..1] on scroll and resize events.",
+    "Animate scaleY with origin-top on the inner gradient fill bar.",
+  ], "Scrolling updates the beam smoothly via transform: scaleY."),
+  'ac-cloud-shader': ui(["framer-motion"], [
+    "Compile a WebGL2 full-screen quad program running a 4-octave fBm noise shader in pure greyscale.",
+    "Read data-theme='dark' or .dark class to invert the cloud luminance range automatically.",
+    "Fall back to soft radial gradients on a 2D canvas if WebGL2 is unavailable.",
+  ], "Shader adapts to light and dark themes and pauses cleanly under reduced motion."),
+  'ac-ribbon-shader': ui(["framer-motion"], [
+    "Compile a WebGL2 fragment shader blending sine/cosine silk ribbons in pure greyscale with a single #007aff crest.",
+    "Adapt background luminance to light and dark themes via the u_dark uniform.",
+    "Provide a lightweight 2D canvas sine-wave fallback when WebGL2 is unavailable.",
+  ], "Renders crisp monochrome ribbons with a single blue crest and zero off-palette hues."),
+  'fancy-animated-gradient-with-svg': ui(["framer-motion"], [
+    "Measure container dimensions on resize to scale SVG circles proportionally.",
+    "Animate each circle along seeded multi-point x/y/scale keyframes with Framer Motion.",
+    "Apply a single backdrop blur wrapper and disable motion when reduced motion is preferred.",
+  ], "Circles drift smoothly inside the clipped container without overflow or layout shifts."),
+  'fancy-pixel-trail': ui(["framer-motion"], [
+    "Compute grid rows and columns from container dimensions divided by pixelSize.",
+    "Map pointer coordinates to cell IDs and trigger per-cell Framer Motion opacity controls.",
+    "Avoid re-rendering the entire grid on pointer move by invoking cell animation callbacks directly.",
+  ], "Cells flash immediately under the pointer and fade out cleanly."),
+  'fancy-circling-elements': ui(["framer-motion"], [
+    "Distribute children evenly across 360 degrees by index.",
+    "Advance each item angle in useAnimationFrame and derive x/y transforms via cosine and sine.",
+    "Halt updates on hover when pauseOnHover is enabled or when reduced motion is active.",
+  ], "Items orbit smoothly around the center without jitter."),
+  'fancy-css-box': ui(["framer-motion"], [
+    "Position six faces in 3D space using rotateX/rotateY and translateZ.",
+    "Drive container rotation with spring-smoothed motion values updated by pointer deltas.",
+    "Expose showFront/showBack/showLeft/showRight/showTop/showBottom via ref.",
+  ], "Dragging rotates smoothly in 3D and face buttons orient the exact face."),
+  'fancy-drag-elements': ui(["framer-motion"], [
+    "Wrap each child in a Framer Motion draggable container constrained to the parent ref.",
+    "Maintain an index order array and move the active item to the end on drag start.",
+    "Disable momentum when reduced motion is preferred.",
+  ], "Cards drag smoothly inside the frame and stack in interaction order."),
+  'fancy-element-along-svg-path': ui(["framer-motion"], [
+    "Render an SVG guide path and provide path/direction/scroll progress via context.",
+    "Bind offsetPath and animate offsetDistance from 0% to 100% on child items.",
+    "Respect reduced motion by pinning items to their startOffset.",
+  ], "Element follows the exact SVG curve continuously."),
+  'fancy-float': ui(["framer-motion"], [
+    "Accumulate phase in useAnimationFrame and compute multi-frequency sine waves for x, y, z, and rotations.",
+    "Write directly to Framer Motion values for zero-re-render 60fps updates.",
+    "Freeze motion when prefers-reduced-motion is enabled.",
+  ], "Children drift gently in 3D space without layout shifts."),
+  'fancy-marquee-along-svg-path': ui(["framer-motion"], [
+    "Drive a shared baseOffset motion value in useAnimationFrame with hover spring damping and drag inertia.",
+    "Extract a child item component that wraps offsetDistance between 0% and 100%.",
+    "Optionally derive rolling z-index from each item's current path progress.",
+  ], "Items wrap seamlessly along the SVG curve and respond to hover and drag."),
+  'fancy-media-between-text': ui(["framer-motion"], [
+    "Wrap the media slot in a CSS grid container animating gridTemplateColumns between 0fr and 1fr.",
+    "Support hover, intersection-observer inView, and imperative ref triggers.",
+    "Avoid animating width directly to keep layout transitions smooth.",
+  ], "Text parts part smoothly to reveal the embedded media."),
+  'fancy-screensaver': ui(["framer-motion"], [
+    "Measure container and child bounds on mount and resize.",
+    "Advance x and y motion values in useAnimationFrame and reflect the angle on wall contact.",
+    "Pause movement when prefers-reduced-motion is enabled.",
+  ], "Element bounces cleanly off all four container walls."),
+  'fancy-simple-carousel': ui(["framer-motion"], [
+    "Duplicate children across repeat tracks and wrap translation between 0% and -100%.",
+    "Accumulate frame delta, scroll velocity, and decaying pointer drag velocity.",
+    "Apply transform-only x/y motion values.",
+  ], "Cards loop seamlessly with zero seam jump and respond to drag."),
+  'fancy-simple-marquee': ui(["framer-motion"], [
+    "Wrap baseX/baseY motion values modulo -100% across repeated flex tracks.",
+    "Blend hover slowdown spring with pointer drag velocity decay.",
+    "Stop automatic motion when reduced motion is preferred.",
+  ], "Ticker glides continuously without gaps."),
+  'fancy-box-carousel': ui(["framer-motion","lucide-react"], [
+    "Render four cube faces in 3D space and recycle the back face index after each 90-degree turn.",
+    "Snap drag gestures to the nearest 90-degree increment using spring animation.",
+    "Expose next, prev, and getCurrentItemIndex via forwardRef.",
+  ], "Cube rotates smoothly in 90-degree steps and cycles through all items."),
+  'fancy-gooey-svg-filter': ui(["framer-motion"], [
+    "Render a hidden SVG with feGaussianBlur, alpha-threshold feColorMatrix, and feComposite.",
+    "Apply filter: url(#id) to a parent wrapper containing moving shapes.",
+  ], "Approaching shapes form a smooth liquid bridge as they overlap."),
+  'fancy-pixelate-svg-filter': ui([], [
+    "Combine feConvolveMatrix, feFlood, feTile, feComposite, and feMorphology dilate inside an SVG filter.",
+    "Apply the filter id via inline style on any image or container.",
+  ], "Image crisply pixelates at the chosen block size."),
+  'fancy-image-trail': ui(["framer-motion"], [
+    "Pool repeated FancyImageTrailItem elements inside the container.",
+    "Track pointer distance from the last spawn and animate the next pooled element with useAnimate.",
+    "Update z-index ring buffer on each spawn.",
+  ], "Images appear smoothly along the pointer path and fade out."),
+  'fancy-parallax-floating': ui(["framer-motion"], [
+    "Track pointer offset relative to container center in a ref.",
+    "Register child FancyParallaxFloatingElement nodes with depth values via context.",
+    "Interpolate translate3d transforms in useAnimationFrame without React re-renders.",
+  ], "Layers with higher depth shift further than background layers."),
+  'fancy-cursor-attractor-and-gravity': ui(["framer-motion"], [
+    "Register DOM elements with positions, velocities, and bounds in a physics map.",
+    "Run a requestAnimationFrame loop applying central attraction, cursor repulsion, wall bounce, and pairwise separation.",
+    "Support pointer dragging with throw velocity and ref-based reset.",
+  ], "Pills cluster near center, scatter away from the cursor, and bounce off walls."),
+  'fancy-elastic-line': ui(["framer-motion"], [
+    "Draw a quadratic Bezier path whose control point tracks the pointer when within grabThreshold.",
+    "Release and animate the control point back to center with a spring transition.",
+    "Update the SVG d attribute in useAnimationFrame.",
+  ], "String bends smoothly with the cursor and twangs back on release."),
+  'fancy-gravity': ui(["framer-motion"], [
+    "Integrate velocity and position per registered body in requestAnimationFrame.",
+    "Resolve container wall bounces with restitution and pairwise AABB overlap separation.",
+    "Allow pointer grab and throw with velocity inheritance.",
+  ], "Bodies drop, settle at the bottom without overlapping, and can be thrown."),
+  'fancy-basic-number-ticker': ui(["framer-motion"], [
+    "Animate a Framer Motion value from start to target.",
+    "Derive a rounded integer motion value with useTransform and render inside tabular-nums span.",
+    "Expose startAnimation via forwardRef.",
+  ], "Counter increments smoothly without horizontal digit jitter."),
+  'fancy-breathing-text': ui(["framer-motion"], [
+    "Split text into character spans with screen-reader fallback.",
+    "Animate fontVariationSettings with repeat: Infinity and repeatType: mirror.",
+    "Compute per-character delay from staggerFrom.",
+  ], "Letters pulse smoothly in a wave without layout jumps."),
+  'fancy-letter-3d-swap': ui(["framer-motion"], [
+    "Wrap each grapheme in a preserve-3d box with front and perpendicular second faces.",
+    "Animate all boxes 90 degrees on hover with staggered delays via useAnimate.",
+    "Reset rotation cleanly after completion.",
+  ], "Characters flip crisp 90-degree 3D faces on hover."),
+  'fancy-letter-swap-forward-anim': ui(["framer-motion"], [
+    "Render primary and duplicate secondary spans per character inside an overflow-hidden slot.",
+    "Animate y transforms in staggered sequence using useAnimate and reset instantaneously.",
+  ], "Letters roll cleanly in sequence on hover."),
+  'fancy-letter-swap-pingpong-anim': ui(["framer-motion"], [
+    "Animate primary and secondary letter spans between 0% and ±100% y on hover start and end.",
+    "Keep animations GPU-only using transform y.",
+  ], "Letters swap on hover enter and reverse smoothly on leave."),
+  'fancy-random-letter-swap-forward-anim': ui(["framer-motion"], [
+    "Shuffle character indices inside the hover handler so renders stay pure.",
+    "Trigger staggered y-axis animations per character class and reset after completion.",
+  ], "Letters roll in a fresh random order on each hover."),
+  'fancy-random-letter-swap-pingpong-anim': ui(["framer-motion"], [
+    "Store shuffled index order in a ref on hover start and reuse it on hover end.",
+    "Animate y transforms for primary and secondary letter layers.",
+  ], "Letters swap in random order on enter and unwind on leave."),
+  'fancy-scramble-hover': ui(["framer-motion"], [
+    "Run an interval while hovered that replaces unrevealed glyphs with random characters.",
+    "Support sequential reveal from start, end, or center, and reset cleanly on pointer leave.",
+  ], "Characters scramble smoothly and settle back to the exact string."),
+  'fancy-scramble-in': ui(["framer-motion"], [
+    "Increment revealed character count on an interval while appending random trailing glyphs.",
+    "Expose start and reset methods via forwardRef.",
+  ], "Text decodes left-to-right with leading scramble glyphs."),
+  'fancy-scroll-and-swap-text': ui(["framer-motion"], [
+    "Track scrollYProgress on the container and smooth it with useSpring.",
+    "Transform progress into y percentages for primary and replacement spans inside an overflow-hidden box.",
+  ], "Text swaps smoothly in sync with scroll position."),
+  'fancy-text-along-path': ui(["framer-motion"], [
+    "Render an SVG path with an id and two offset textPath elements for seamless wrapping.",
+    "Use SVG animate on startOffset in auto mode or bind scroll progress in scroll mode.",
+  ], "Text flows seamlessly along the curve without clipping."),
+  'fancy-text-cursor-proximity': ui(["framer-motion"], [
+    "Measure each letter span center against pointer coordinates in useAnimationFrame.",
+    "Apply falloff interpolation directly to transform and opacity without React re-renders.",
+  ], "Letters smoothly lift and brighten near the cursor."),
+  'fancy-text-highlighter': ui(["framer-motion"], [
+    "Animate CSS backgroundSize on a linear-gradient highlight with boxDecorationBreak: clone.",
+    "Set backgroundPosition from direction so the wipe originates from the chosen edge.",
+  ], "Highlight sweeps cleanly across inline text."),
+  'fancy-text-rotate': ui(["framer-motion"], [
+    "Wrap the active phrase in AnimatePresence mode=\"wait\" and split into grapheme spans.",
+    "Expose next, previous, jumpTo, and reset via forwardRef.",
+  ], "Phrases transition cleanly without layout jumps."),
+  'fancy-underline-center': ui(["framer-motion"], [
+    "Position a full-width underline bar at the bottom with transformOrigin: center.",
+    "Animate scaleX from 0 to 1 on hover.",
+  ], "Underline grows smoothly from center to both edges."),
+  'fancy-underline-comes-in-goes-out': ui(["framer-motion"], [
+    "Animate scaleX to 1 from the entry origin, then flip transformOrigin to the opposite edge and animate scaleX to 0.",
+  ], "Underline enters from one side and exits cleanly out the opposite side."),
+  'fancy-underline-goes-out-comes-in': ui(["framer-motion"], [
+    "Start with scaleX: 1; on hover flip transformOrigin to exit edge, animate scaleX to 0, then flip back and animate to 1.",
+  ], "Underline wipes away and returns smoothly on hover."),
+  'fancy-underline-to-background': ui(["framer-motion"], [
+    "Animate scaleY from underlineScale to 1 with transformOrigin: bottom.",
+    "Simultaneously transition foreground text color to targetTextColor.",
+  ], "Underline expands upward into a solid badge with legible inverted text."),
+  'fancy-variable-font-and-cursor': ui(["framer-motion"], [
+    "Normalize cursor x/y inside containerRef in useAnimationFrame.",
+    "Interpolate axis values and write fontVariationSettings directly to the text element.",
+  ], "Font weight responds smoothly to cursor position."),
+  'fancy-variable-font-cursor-proximity': ui(["framer-motion"], [
+    "Parse axis pairs from from/to variation strings.",
+    "In useAnimationFrame, compute falloff per letter and update fontVariationSettings.",
+  ], "Characters thicken smoothly as the pointer approaches."),
+  'fancy-variable-font-hover-by-letter': ui(["framer-motion"], [
+    "Split label into letter spans and animate fontVariationSettings with Framer Motion stagger on hover.",
+  ], "Weight wave travels cleanly across letters on hover in and out."),
+  'fancy-variable-font-hover-by-random-letter': ui(["framer-motion"], [
+    "Generate a deterministic shuffled index permutation for character delays.",
+    "Drive hover and initial variants per letter with staggered delays.",
+  ], "Letters thicken in scattered order on hover."),
+  'fancy-vertical-cut-reveal': ui(["framer-motion"], [
+    "Wrap each segment in an overflow-hidden mask and animate y from ±100% to 0.",
+    "Expose startAnimation and reset via forwardRef.",
+  ], "Words or characters slice cleanly into view from their masked baseline."),
+  'paper-mesh-gradient': ui(["@paper-design/shaders-react"], [
+    "Mount MeshGradient from @paper-design/shaders-react inside a full-bleed relative container.",
+    "Supply a 4-stop monochrome + #007AFF palette and tune distortion and swirl.",
+    "Force speed={0} when useReducedMotion() returns true.",
+  ], "Shader fills container without clipping and pauses cleanly when reduced motion is active."),
+  'paper-smoke-ring': ui(["@paper-design/shaders-react"], [
+    "Mount SmokeRing from @paper-design/shaders-react with explicit colorBack and colors.",
+    "Adjust noiseScale and thickness for crisp silhouette contrast.",
+    "Disable animation via speed={0} under prefers-reduced-motion.",
+  ], "Smoke ring stays centered with high contrast in both Dark and Light modes."),
+  'paper-neuro-noise': ui(["@paper-design/shaders-react"], [
+    "Render NeuroNoise with colorFront, colorMid (#007AFF), and colorBack.",
+    "Tune brightness and contrast so filaments read clearly without blowing out.",
+    "Respect useReducedMotion() by passing speed={0}.",
+  ], "Neural filaments render smoothly at 60fps and freeze on reduced motion."),
+  'paper-dot-orbit': ui(["@paper-design/shaders-react"], [
+    "Mount DotOrbit with a 4-color monochrome + blue array.",
+    "Configure size and spreading for balanced density.",
+    "Set speed={0} when useReducedMotion() is true.",
+  ], "Orbiting dots maintain crisp edges across DPRs and pause cleanly."),
+  'paper-dot-grid': ui(["@paper-design/shaders-react"], [
+    "Mount DotGrid from @paper-design/shaders-react.",
+    "Configure gapX, gapY, and size for a crisp architectural grid.",
+    "Expose colorBack, colorFill, and colorStroke for theme switching.",
+  ], "Grid dots align without aliasing at 1x and 2x device pixel ratios."),
+  'paper-simplex-noise': ui(["@paper-design/shaders-react"], [
+    "Mount SimplexNoise with a 5-step monochrome + blue ramp.",
+    "Set stepsPerColor={2} and softness={0} for crisp contour lines.",
+    "Gate speed to 0 when useReducedMotion() is active.",
+  ], "Contour bands render cleanly without banding artifacts."),
+  'paper-metaballs': ui(["@paper-design/shaders-react"], [
+    "Mount Metaballs with monochrome + #007AFF colors.",
+    "Set count={10} and size={0.83} for balanced negative space.",
+    "Respect useReducedMotion() by passing speed={0}.",
+  ], "Metaballs merge smoothly without clipped edges inside the container."),
+  'paper-waves': ui(["@paper-design/shaders-react"], [
+    "Mount Waves from @paper-design/shaders-react.",
+    "Use #007AFF for colorFront against neutral-950 or neutral-50.",
+    "Keep frequency, amplitude, and spacing configurable via props.",
+  ], "Wave bands render sharply across container aspect ratios."),
+  'paper-perlin-noise': ui(["@paper-design/shaders-react"], [
+    "Mount PerlinNoise with a high-contrast monochrome + blue pair.",
+    "Tune proportion and softness for subtle cloud-like structure.",
+    "Set speed={0} when useReducedMotion() is true.",
+  ], "Noise evolves smoothly without visible tiling seams."),
+  'paper-voronoi': ui(["@paper-design/shaders-react"], [
+    "Mount Voronoi with #007AFF and monochrome cell/gap colors.",
+    "Set distortion={0.4} and gap={0.04} for crisp cellular facets.",
+    "Respect useReducedMotion() via speed={0}.",
+  ], "Voronoi cells animate smoothly with clean anti-aliased gaps."),
+  'paper-warp': ui(["@paper-design/shaders-react"], [
+    "Mount Warp with a 4-stop neutral + blue palette.",
+    "Configure swirl={0.8} and distortion={0.25} for fluid motion.",
+    "Pause when useReducedMotion() is true.",
+  ], "Warp shader renders fluidly with zero color bleeding outside the palette."),
+  'paper-god-rays': ui(["@paper-design/shaders-react"], [
+    "Mount GodRays with #007AFF bloom and monochrome/blue rays.",
+    "Tune density and intensity for balanced contrast.",
+    "Set speed={0} under reduced motion.",
+  ], "Light shafts radiate cleanly without harsh banding."),
+  'paper-spiral': ui(["@paper-design/shaders-react"], [
+    "Mount Spiral with high-contrast #007AFF/#4DA3FF on neutral.",
+    "Configure density={1} and strokeWidth={0.5}.",
+    "Pass speed={0} when useReducedMotion() returns true.",
+  ], "Spiral curves remain crisp at the center and edges."),
+  'paper-swirl': ui(["@paper-design/shaders-react"], [
+    "Mount Swirl with 3 monochrome + blue band colors.",
+    "Set bandCount={4} and twist={0.1}.",
+    "Respect useReducedMotion() with speed={0}.",
+  ], "Vortex bands animate smoothly without moire."),
+  'paper-dithering': ui(["@paper-design/shaders-react"], [
+    "Mount Dithering with type=\"4x4\" and shape=\"sphere\".",
+    "Use #007AFF for colorFront against neutral-950 or neutral-50.",
+    "Disable animation when useReducedMotion() is true.",
+  ], "Ordered dither pixels stay razor-sharp without blur."),
+  'paper-grain-gradient': ui(["@paper-design/shaders-react"], [
+    "Mount GrainGradient with monochrome + blue stops and noise={0.25}.",
+    "Use shape=\"corners\" for balanced corner washes.",
+    "Set speed={0} under reduced motion.",
+  ], "Grain texture reads crisply without muddying the gradient."),
+  'paper-pulsing-border': ui(["@paper-design/shaders-react"], [
+    "Mount PulsingBorder with #007AFF, #4DA3FF, and neutral contrast.",
+    "Set roundness={0.25} and thickness={0.1}.",
+    "Respect useReducedMotion() via speed={0}.",
+  ], "Pulsing border centers cleanly inside the frame."),
+  'paper-color-panels': ui(["@paper-design/shaders-react"], [
+    "Mount ColorPanels with a 5-stop monochrome + blue palette.",
+    "Configure density={3} for clean architectural rhythm.",
+    "Pause animation when useReducedMotion() is true.",
+  ], "Panels glide smoothly without z-fighting or clipped edges."),
+  'paper-static-mesh-gradient': ui(["@paper-design/shaders-react"], [
+    "Mount StaticMeshGradient for a zero-CPU-overhead static background.",
+    "Pass a 4-stop monochrome + #007AFF palette.",
+    "Expose Dark/Light presets cleanly.",
+  ], "Static mesh renders immediately with zero ongoing frame loop."),
+  'paper-static-radial-gradient': ui(["@paper-design/shaders-react"], [
+    "Mount StaticRadialGradient with #007AFF and monochrome stops.",
+    "Configure radius={0.8} and focalDistance={0.99}.",
+    "Toggle colorBack between Dark and Light.",
+  ], "Radial glow renders smoothly without 8-bit color banding."),
+  'paper-paper-texture': ui(["@paper-design/shaders-react"], [
+    "Mount PaperTexture with neutral paper, shadow, and backdrop tokens.",
+    "Tune roughness, fiber, folds, and wrinkles for realistic stock.",
+    "Provide Light and Dark paper stock presets.",
+  ], "Paper creases and fibers read crisply at native resolution."),
+  'paper-fluted-glass': ui(["@paper-design/shaders-react"], [
+    "Mount FlutedGlass with image=\"/images/arch/vase.jpg\".",
+    "Configure prism distortionShape and lines rib pattern.",
+    "Use pure neutral shadow and highlight colors.",
+  ], "Image loads and refracts cleanly across vertical flutes."),
+  'paper-water': ui(["@paper-design/shaders-react"], [
+    "Mount Water with image=\"/images/arch/vase.jpg\".",
+    "Configure waves={0.3} and caustic={0.1} for gentle ripples.",
+    "Respect useReducedMotion() via speed={0}.",
+  ], "Caustic highlights shimmer smoothly over the image."),
+  'paper-image-dithering': ui(["@paper-design/shaders-react"], [
+    "Mount ImageDithering with image=\"/images/cats/moon-cat.jpg\".",
+    "Map shadows, midtones, and highlights to monochrome + #007AFF.",
+    "Use type=\"8x8\" and size={2} for crisp retro-digital texture.",
+  ], "Cat portrait renders with sharp ordered dither pixels."),
+  'paper-lens-distortion': ui(["@paper-design/shaders-react"], [
+    "Mount LensDistortion with image=\"/images/arch/vase.jpg\".",
+    "Tune spread, count, dispersion, and swirl for optical depth.",
+    "Wrap in a responsive container with overflow-hidden.",
+  ], "Optical lens rings distort the image cleanly without edge clipping."),
+  'paper-heatmap': ui(["@paper-design/shaders-react"], [
+    "Mount Heatmap with image=\"/images/cats/moon-cat.jpg\".",
+    "Map the 7-stop thermal ramp to pure greys and #007AFF/#4DA3FF.",
+    "Respect useReducedMotion() via speed={0}.",
+  ], "Thermal contours animate smoothly around the subject."),
+  'paper-liquid-metal': ui(["@paper-design/shaders-react"], [
+    "Mount LiquidMetal with shape=\"diamond\" and monochrome metallic contrast.",
+    "Tune distortion={0.07} and repetition={2}.",
+    "Set speed={0} when useReducedMotion() is true.",
+  ], "Chrome highlights flow smoothly across the diamond silhouette."),
+  'paper-halftone-dots': ui(["@paper-design/shaders-react"], [
+    "Mount HalftoneDots with image=\"/images/cats/moon-cat.jpg\".",
+    "Use neutral ink and paper colors with hex grid and gooey dots.",
+    "Expose Light/Dark print presets.",
+  ], "Halftone dots clearly resolve the cat portrait at container size."),
+  'paper-halftone-cmyk': ui(["@paper-design/shaders-react"], [
+    "Mount HalftoneCmyk with image=\"/images/cats/moon-cat.jpg\".",
+    "Map C/M/Y/K plates to #007AFF and pure greyscale inks.",
+    "Use type=\"ink\" and size={0.2} for crisp print texture.",
+  ], "Halftone ink rosettes render cleanly without off-palette hues."),
+  'paper-gem-smoke': ui(["@paper-design/shaders-react"], [
+    "Mount GemSmoke with shape=\"diamond\" and monochrome + blue smoke.",
+    "Set size={0.8} for balanced framing.",
+    "Respect useReducedMotion() via speed={0}.",
+  ], "Faceted gem and smoke aura render smoothly without clipping."),
+  'rb-split-text': ui(["framer-motion"], [
+    "Split the input string into words or characters and wrap each in an overflow-hidden inline-block mask.",
+    "Animate each inner span from yOffset and opacity 0 to y 0 and opacity 1 with staggered delays.",
+    "Preserve screen-reader text in an sr-only span and skip motion when useReducedMotion is true.",
+  ], "Characters rise cleanly without clipping descenders or shifting layout."),
+  'rb-blur-text': ui(["framer-motion"], [
+    "Split the string into units and animate filter blur(10px) -> blur(0px) alongside opacity and y.",
+    "Respect useReducedMotion by starting directly in the sharp resting state.",
+  ], "Text sharpens smoothly with zero layout jump."),
+  'rb-circular-text': ui(["framer-motion"], [
+    "Position each character around the center using rotate(i * step) and translateY(-radius).",
+    "Rotate the parent container continuously with Framer Motion and adjust duration or pause on hover.",
+  ], "Ring spins smoothly around the center dot and responds to hover mode."),
+  'rb-text-type': ui(["framer-motion"], [
+    "Drive character count and deleting state with a timeout effect.",
+    "Render a 2px accent caret beside the active slice and show the first phrase statically under reduced motion.",
+  ], "Phrases type, pause, delete, and advance cleanly."),
+  'rb-shuffle': ui(["framer-motion"], [
+    "Run an interval that locks one character every three ticks while cycling unrevealed indices through a glyph pool.",
+    "Preserve spaces and use tabular-nums to prevent horizontal jitter.",
+  ], "Characters lock sequentially without width jitter."),
+  'rb-text-pressure': ui(["framer-motion"], [
+    "Measure pointer X relative to container width and compute normalized distance to each letter center.",
+    "Interpolate scaleX, scaleY, and accent color highlight per character.",
+  ], "Letters smoothly stretch and tint blue near the pointer."),
+  'rb-curved-loop': ui(["framer-motion"], [
+    "Define an SVG quadratic Bezier path in defs and bind a textPath to it.",
+    "Animate startOffset from 0% to -33.33% for a seamless infinite loop.",
+  ], "Text flows smoothly along the curve with no seam jump."),
+  'rb-fuzzy-text': ui(["framer-motion"], [
+    "Draw crisp text into an offscreen canvas when text or size changes.",
+    "Copy 2px horizontal slices onto the stage canvas with sinusoidal X offsets each frame.",
+  ], "Scanlines shimmer smoothly and pause offscreen via RbCanvasStage."),
+  'rb-falling-text': ui(["framer-motion"], [
+    "Split the sentence into word spans and assign deterministic dropY, driftX, and rotation.",
+    "Animate each word with a spring transition when activated.",
+  ], "Words tumble to the floor and reset cleanly."),
+  'rb-text-cursor': ui(["framer-motion"], [
+    "Track pointer distance from the last stamp and append a new point when minDistance is exceeded.",
+    "Animate each stamp's opacity and scale out with AnimatePresence.",
+  ], "Stamps follow movement direction and fade without clutter."),
+  'rb-decrypted-text': ui(["framer-motion"], [
+    "Increment a revealed index on an interval while rendering unrevealed characters from a symbol set.",
+    "Tint unrevealed glyphs with --component-accent.",
+  ], "Cipher resolves left to right into crisp monospace text."),
+  'rb-variable-proximity': ui(["framer-motion"], [
+    "Compute distance from the pointer to each character's estimated center.",
+    "Map proximity to fontWeight (400..800), scale, translateY, and accent color.",
+  ], "Letters swell and lift smoothly near the pointer."),
+  'rb-scrambled-text': ui(["framer-motion"], [
+    "Track pointer coordinates and advance a tick counter on move.",
+    "Replace characters inside the radius with deterministic symbols in accent blue.",
+  ], "Only characters near the pointer scramble and restore on leave."),
+  'rb-rotating-text': ui(["framer-motion"], [
+    "Cycle an active index on an interval and render the current word inside AnimatePresence mode=\"wait\".",
+    "Clip vertical entry/exit inside an overflow-hidden accent pill.",
+  ], "Phrases swap smoothly without clipping descenders."),
+  'rb-animated-content': ui(["framer-motion"], [
+    "Use Framer Motion whileInView with viewport={{ once: true }} to animate x/y, scale, and opacity.",
+    "Bypass initial offsets when useReducedMotion is active.",
+  ], "Content settles smoothly along the chosen axis."),
+  'rb-fade-content': ui(["framer-motion"], [
+    "Animate opacity and filter blur on whileInView with once: true.",
+    "Skip blur and delay when reduced motion is preferred.",
+  ], "Surface fades in cleanly without layout shift."),
+  'rb-pixel-transition': ui(["framer-motion"], [
+    "Overlay a CSS grid of cells with deterministic pseudo-random delays.",
+    "Pulse cell opacity [0, 1, 0] when toggling between firstContent and secondContent.",
+  ], "Pixel tiles sweep across the card on hover or click."),
+  'rb-magnet-lines': ui(["framer-motion"], [
+    "Compute atan2(dy, dx) from each cell center to the pointer coordinates.",
+    "Rotate each 2px needle via transform and tint needles within 85px in --component-accent.",
+  ], "Needles point smoothly toward the cursor."),
+  'rb-star-border': ui(["framer-motion"], [
+    "Place a rotating conic-gradient span behind a 1.5px-inset surface cap.",
+    "Pause the orbit automatically when reduced motion is enabled.",
+  ], "Accent arc orbits smoothly around the button perimeter."),
+  'rb-logo-loop': ui(["framer-motion"], [
+    "Duplicate the item list and animate x from 0% to -50% in a linear infinite loop.",
+    "Apply a horizontal linear-gradient maskImage for soft edge fading.",
+  ], "Marquee loops seamlessly and pauses on hover."),
+  'rb-target-cursor': ui(["framer-motion"], [
+    "Measure the active button's bounding box relative to the stage container.",
+    "Animate an absolutely positioned reticle frame to match x, y, width, and height.",
+  ], "Reticle snaps cleanly on both hover and keyboard focus."),
+  'rb-metallic-paint': ui(["framer-motion"], [
+    "Create a multi-stop greyscale linear gradient angled by pointer position.",
+    "Fill and stroke the centered display wordmark inside RbCanvasStage.",
+  ], "Specular highlight glides smoothly across the letters."),
+  'rb-crosshair': ui(["framer-motion"], [
+    "Track local pointer x/y and position 1px horizontal and vertical lines using translateX/translateY.",
+    "Render a small ring at the intersection and hide lines on pointer leave.",
+  ], "Guides track the pointer with zero layout reflow."),
+  'rb-ribbons': ui(["framer-motion"], [
+    "Maintain a capped ring of recent pointer coordinates.",
+    "Stroke offset paths in #007AFF and neutral grey each frame, trimming tail points when idle.",
+  ], "Ribbons glide smoothly and taper off when the pointer stops."),
+  'rb-splash-cursor': ui(["framer-motion"], [
+    "Spawn particles proportional to pointer velocity and down state.",
+    "Integrate velocity with damping, expand radius, and fade alpha over time.",
+  ], "Droplets expand and fade smoothly without exceeding the particle cap."),
+  'rb-cubes': ui(["framer-motion"], [
+    "Track the active cell index and compute Manhattan distance to all other cells.",
+    "Spring-animate rotateX, rotateY, and scale on cells within distance 1.",
+  ], "Hovered cube highlights in blue and tilts adjacent neighbors."),
+  'rb-shape-blur': ui(["framer-motion"], [
+    "Translate a blurred accent ring proportionally to pointer offset from center.",
+    "Pair with a sharp inner hairline border of matching border-radius.",
+  ], "Halo glides smoothly behind the crisp outline."),
+  'rb-pixel-trail': ui(["framer-motion"], [
+    "Quantize pointer coordinates into grid keys and store alpha in a Map.",
+    "Decay alpha each frame and draw filled rectangles for active cells.",
+  ], "Cells illuminate instantaneously and fade smoothly."),
+  'rb-meta-balls': ui(["framer-motion"], [
+    "Sum inverse-square distance fields for 5 orbiting centers plus the pointer in a fragment shader.",
+    "Threshold the field with smoothstep and tint the rim using uAccent.",
+  ], "Droplets coalesce smoothly at 60fps and respect dark/light themes."),
+  'rb-blob-cursor': ui(["framer-motion"], [
+    "Apply an SVG feGaussianBlur + feColorMatrix alpha-threshold filter to a container.",
+    "Animate three staggered spring circles inside the filtered layer.",
+  ], "Trailing circles fuse organically without clipping."),
+  'rb-flying-posters': ui(["framer-motion"], [
+    "Render cards in a perspective container and compute offset from the active index.",
+    "Spring-animate rotateY, y, scale, and zIndex per card.",
+  ], "Side posters angle inward and the active card pops forward."),
+  'rb-profile-card': ui(["framer-motion"], [
+    "Compute normalized pointer coordinates inside the card to drive perspective rotateX/rotateY.",
+    "Position a subtle radial-gradient accent sheen at the pointer.",
+  ], "Card tilts smoothly and resets on pointer leave."),
+  'rb-decay-card': ui(["framer-motion"], [
+    "Define an SVG feTurbulence + feDisplacementMap filter.",
+    "Toggle displacement scale on hover while keeping foreground typography sharp.",
+  ], "Inner frame warps organically while text remains legible."),
+  'rb-pixel-card': ui(["framer-motion"], [
+    "Precompute radial distance delays for a cols x rows overlay grid.",
+    "Animate cell opacity and scale on hover.",
+  ], "Pixel grid radiates cleanly behind the card copy."),
+  'rb-reflective-card': ui(["framer-motion"], [
+    "Track normalized pointer percentage coordinates on move.",
+    "Apply a 240px white radial-gradient specular highlight at the pointer.",
+  ], "Specular highlight tracks smoothly and disappears on leave."),
+  'rb-fluid-glass': ui(["framer-motion"], [
+    "Track pointer coordinates inside the stage and spring-animate a backdrop-blur-md pill.",
+    "Keep the lens pointer-events-none so hover remains uninterrupted.",
+  ], "Glass lens blurs the underlying text smoothly as it moves."),
+  'rb-masonry': ui(["framer-motion"], [
+    "Use CSS columns-2 sm:columns-3 with break-inside-avoid cards.",
+    "Stagger card fade/rise animations on mount.",
+  ], "Cards pack cleanly into columns without breaking across gaps."),
+  'rb-bounce-cards': ui(["framer-motion"], [
+    "Lay out overlapping cards with negative horizontal spacing and fanned base rotation.",
+    "Push cards left/right of the hovered index and lift the active card.",
+  ], "Neighbors part cleanly and the focused card pops forward."),
+  'rb-chroma-grid': ui(["framer-motion"], [
+    "Track pixel pointer coordinates relative to the grid container.",
+    "Paint a 220px radial-gradient accent glow behind the surface cards.",
+  ], "Spotlight illuminates card borders and gutters smoothly."),
+  'rb-bubble-menu': ui(["framer-motion"], [
+    "Toggle an AnimatePresence container of pill buttons with staggered spring scale.",
+    "Mark the active item with --component-accent.",
+  ], "Bubbles spring in/out cleanly and update the active label."),
+  'rb-card-nav': ui(["framer-motion"], [
+    "Render a compact header bar with an aria-expanded toggle button.",
+    "Animate the three-column card drawer with AnimatePresence.",
+  ], "Drawer expands/collapses cleanly and highlights the active item."),
+  'rb-pill-nav': ui(["framer-motion"], [
+    "Render tab buttons inside a sunken pill track.",
+    "Use a unique useId() layoutId on the active accent pill background.",
+  ], "Active pill glides smoothly between tabs with spring physics."),
+  'rb-staggered-menu': ui(["framer-motion"], [
+    "Animate list items sequentially with delay: i * 0.05 inside AnimatePresence.",
+    "Highlight the selected row in --component-accent.",
+  ], "Rows stagger in smoothly and respond to keyboard/mouse selection."),
+  'rb-flowing-menu': ui(["framer-motion"], [
+    "Crossfade the static row label to an accent-filled infinite marquee strip on hover/focus.",
+  ], "Marquee activates cleanly on both hover and keyboard focus."),
+  'rb-infinite-menu': ui(["framer-motion"], [
+    "Compute modular shortest-path offset for each item around the active index.",
+    "Spring-animate x, scale, and opacity.",
+  ], "Carousel wraps seamlessly in both directions."),
+  'rb-gooey-nav': ui(["framer-motion"], [
+    "Attach an SVG feGaussianBlur + feColorMatrix filter to the shared-layout active span.",
+    "Disable the filter when reduced motion is preferred.",
+  ], "Active capsule stretches cleanly between items."),
+  'rb-circular-gallery': ui(["framer-motion"], [
+    "Place cards at rotateY(i * step) translateZ(145px) inside a preserve-3d stage.",
+    "Spring-animate the stage's rotateY angle.",
+  ], "Cards orbit smoothly in 3D space."),
+  'rb-card-swap': ui(["framer-motion"], [
+    "Maintain an order index array and rotate the front index to the end on click.",
+    "Animate each card's stack offset, scale, and zIndex with springs.",
+  ], "Top card cycles cleanly to the back of the stack."),
+  'rb-tilted-card': ui(["framer-motion"], [
+    "Map pointer position relative to card bounds into rotateX and rotateY.",
+    "Reset to 0 degrees and scale 1 on pointer leave.",
+  ], "Card tilts smoothly and rests flat on leave."),
+  'rb-liquid-chrome': ui(["framer-motion"], [
+    "Iteratively warp UV coordinates with sin/cos waves in a WebGL fragment shader.",
+    "Mix greyscale chrome folds with uAccent specular highlights.",
+  ], "Shader runs smoothly and pauses offscreen via RbShaderStage."),
+  'rb-iridescence': ui(["framer-motion"], [
+    "Combine directional sine waves with radial distance rings from uPointer.",
+    "Blend neutral luminance with uAccent.",
+  ], "Interference rings respond to pointer movement."),
+  'rb-liquid-ether': ui(["framer-motion"], [
+    "Compute exponential falloff around uPointer combined with low-frequency swirl.",
+    "Blend from dark or light background using uDark.",
+  ], "Plume tracks pointer and adapts to light/dark themes."),
+  'rb-color-bends': ui(["framer-motion"], [
+    "Modulate vertical UV bands with sinusoidal bends over time.",
+    "Mix neutral ramp steps with uAccent highlights.",
+  ], "Bands flow smoothly without harsh aliasing."),
+  'rb-faulty-terminal': ui(["framer-motion"], [
+    "Step a quantized time hash across a 14x18px character grid.",
+    "Highlight sparse cells in #4DA3FF against #0A0A0A.",
+  ], "Glyphs flicker cleanly and freeze under reduced motion."),
+  'rb-floating-lines': ui(["framer-motion"], [
+    "Sample sinusoidal waves across the canvas width and add pointer-Y deflection.",
+    "Highlight the center line in #007AFF.",
+  ], "Lines undulate smoothly and bow on hover."),
+  'rb-light-pillar': ui(["framer-motion"], [
+    "Compute exponential falloff from a gently swaying vertical axis.",
+    "Layer a tight white core over a wider uAccent glow.",
+  ], "Beam glows cleanly on dark surfaces."),
+  'rb-grainient': ui(["framer-motion"], [
+    "Blend a slow-moving trigonometric gradient with a per-pixel hash grain.",
+    "Adapt base luminance with uDark.",
+  ], "Film grain stays subtle and theme-aware."),
+  'rb-dark-veil': ui(["framer-motion"], [
+    "Evaluate smooth trigonometric waves in a dark luminance range (0.08..0.18).",
+    "Add subtle uAccent tint on wave crests.",
+  ], "Mist stays low-contrast and unobtrusive."),
+  'rb-galaxy': ui(["framer-motion"], [
+    "Precompute golden-angle star orbits and advance angles by elapsed time.",
+    "Offset the orbit center slightly toward the pointer.",
+  ], "Stars orbit smoothly with accent-blue highlights."),
+  'rb-lightning': ui(["framer-motion"], [
+    "Displace a vertical axis with high-frequency sine harmonics.",
+    "Shade inverse distance to the arc with uAccent and a bright core.",
+  ], "Arc crackles smoothly without harsh clipping."),
+  'rb-ballpit': ui(["framer-motion"], [
+    "Simulate gravity, wall bounces, and radial pointer repulsion on each frame.",
+    "Render spheres in neutral grey with every fifth sphere in #007AFF.",
+  ], "Spheres bounce naturally and scatter on pointer contact."),
+  'rb-squares': ui(["framer-motion"], [
+    "Scroll grid origin diagonally modulo squareSize.",
+    "Fill the cell under the pointer with translucent #007AFF.",
+  ], "Grid scrolls seamlessly and highlights the hovered cell."),
+  'rb-grid-distortion': ui(["framer-motion"], [
+    "Displace grid vertices radially using an exponential falloff from pointer coordinates.",
+    "Stroke horizontal and vertical polylines.",
+  ], "Grid bends smoothly around the cursor."),
+  'rb-balatro': ui(["framer-motion"], [
+    "Compute polar angle twisted by radius and time.",
+    "Mix charcoal tones with uAccent along spiral crests.",
+  ], "Spiral rotates smoothly at 60fps."),
+  'rb-threads': ui(["framer-motion"], [
+    "Envelope sine waves with sin(nx * PI) so endpoints stay anchored.",
+    "Add pointer-Y deflection and highlight every fourth thread in #007AFF.",
+  ], "Threads stay pinned at edges and flex smoothly."),
+  'rb-grid-motion': ui(["framer-motion"], [
+    "Animate each row's x position in alternating directions with easeInOut.",
+    "Freeze motion when useReducedMotion is active.",
+  ], "Rows drift smoothly without clipping tile borders."),
+  'rb-laser-flow': ui(["framer-motion"], [
+    "Combine a sharp central exponential beam with a flowing sinusoidal mist.",
+    "Tint the mist with uAccent.",
+  ], "Laser beam glows crisply across the stage."),
+  'rb-line-waves': ui(["framer-motion"], [
+    "Draw stacked sine curves with progressively increasing amplitude and phase offset.",
+    "Stroke the outermost wave in #007AFF.",
+  ], "Waves ripple smoothly across the canvas."),
+  'rb-shape-grid': ui(["framer-motion"], [
+    "Iterate grid cells and check distance to pointer.",
+    "Increase radius and switch fill to #007AFF within 85px.",
+  ], "Shapes pop cleanly near the cursor."),
+  'rb-grid-scan': ui(["framer-motion"], [
+    "Draw a 28px hairline grid over #0A0A0A.",
+    "Sweep a vertical linear-gradient beam and #4DA3FF hairline across the height.",
+  ], "Scanner beam sweeps smoothly and pauses offscreen."),
+  'cult-bg-animate-button': ui(["framer-motion","lucide-react"], [
+    "Create CultBgAnimateButton using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-bg-media': ui(["framer-motion","lucide-react"], [
+    "Create CultBgMedia using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-bg-animated-fractal-dot-grid': ui(["framer-motion","lucide-react"], [
+    "Create CultBgAnimatedFractalDotGrid using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-bg-animated-gradient': ui(["framer-motion","lucide-react"], [
+    "Create CultBgAnimatedGradient using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-bg-image-texture': ui(["framer-motion","lucide-react"], [
+    "Create CultBgImageTexture using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-stripe-bg-guides': ui(["framer-motion","lucide-react"], [
+    "Create CultStripeBgGuides using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-texture-overlay': ui(["framer-motion","lucide-react"], [
+    "Create CultTextureOverlay using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-shader-lens-blur': ui(["framer-motion","lucide-react","three"], [
+    "Create CultShaderLensBlur using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-hero-dithering': ui(["framer-motion","lucide-react","@paper-design/shaders-react"], [
+    "Create CultHeroDithering using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-hero-color-panel': ui(["framer-motion","lucide-react","@paper-design/shaders-react"], [
+    "Create CultHeroColorPanel using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-hero-static-radial-gradient': ui(["framer-motion","lucide-react","@paper-design/shaders-react"], [
+    "Create CultHeroStaticRadialGradient using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-hero-liquid-metal': ui(["framer-motion","lucide-react","@paper-design/shaders-react"], [
+    "Create CultHeroLiquidMetal using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-gradient-heading': ui(["framer-motion","lucide-react"], [
+    "Create CultGradientHeading using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-text-gif': ui(["framer-motion","lucide-react"], [
+    "Create CultTextGif using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-pixel-heading-character': ui(["framer-motion","lucide-react"], [
+    "Create CultPixelHeadingCharacter using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-pixel-heading-word': ui(["framer-motion","lucide-react"], [
+    "Create CultPixelHeadingWord using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-pixel-paragraph-words': ui(["framer-motion","lucide-react"], [
+    "Create CultPixelParagraphWords using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-pixel-paragraph-words-inverse': ui(["framer-motion","lucide-react"], [
+    "Create CultPixelParagraphWordsInverse using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-neumorph-eyebrow': ui(["framer-motion","lucide-react"], [
+    "Create CultNeumorphEyebrow using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-gradient-button-group': ui(["framer-motion","lucide-react"], [
+    "Create CultGradientButtonGroup using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-organic-button': ui(["framer-motion","lucide-react"], [
+    "Create CultOrganicButton using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-base-select': ui(["framer-motion","lucide-react"], [
+    "Create CultBaseSelect using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-base-tooltip': ui(["framer-motion","lucide-react"], [
+    "Create CultBaseTooltip using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-color-picker': ui(["framer-motion","lucide-react"], [
+    "Create CultColorPicker using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-file-icons': ui(["framer-motion","lucide-react"], [
+    "Create CultFileIcons using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-halo-search': ui(["framer-motion","lucide-react"], [
+    "Create CultHaloSearch using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-halo-button': ui(["framer-motion","lucide-react"], [
+    "Create CultHaloButton using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-halo-card': ui(["framer-motion","lucide-react"], [
+    "Create CultHaloCard using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-halo-tabs': ui(["framer-motion","lucide-react"], [
+    "Create CultHaloTabs using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-halo-toggle-group': ui(["framer-motion","lucide-react"], [
+    "Create CultHaloToggleGroup using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-halo-input': ui(["framer-motion","lucide-react"], [
+    "Create CultHaloInput using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-halo-field': ui(["framer-motion","lucide-react"], [
+    "Create CultHaloField using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-halo-badge': ui(["framer-motion","lucide-react"], [
+    "Create CultHaloBadge using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-halo-select': ui(["framer-motion","lucide-react"], [
+    "Create CultHaloSelect using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-tweet-grid': ui(["framer-motion","lucide-react"], [
+    "Create CultTweetGrid using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-dither-image': ui(["framer-motion","lucide-react"], [
+    "Create CultDitherImage using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-expandable': ui(["framer-motion","lucide-react"], [
+    "Create CultExpandable using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-hover-video-player': ui(["framer-motion","lucide-react"], [
+    "Create CultHoverVideoPlayer using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-youtube-video-player': ui(["framer-motion","lucide-react"], [
+    "Create CultYoutubeVideoPlayer using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-ai-instructions': ui(["framer-motion","lucide-react"], [
+    "Create CultAiInstructions using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-intro-disclosure': ui(["framer-motion","lucide-react"], [
+    "Create CultIntroDisclosure using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-onboarding': ui(["framer-motion","lucide-react"], [
+    "Create CultOnboarding using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-mock-browser-window': ui(["framer-motion","lucide-react"], [
+    "Create CultMockBrowserWindow using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-shadow-card': ui(["framer-motion","lucide-react"], [
+    "Create CultShadowCard using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-organic-card': ui(["framer-motion","lucide-react"], [
+    "Create CultOrganicCard using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-organic-card-small': ui(["framer-motion","lucide-react"], [
+    "Create CultOrganicCardSmall using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-apple-iphone-17-pro': ui(["framer-motion","lucide-react"], [
+    "Create CultAppleIphone17Pro using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-apple-watch-ultra': ui(["framer-motion","lucide-react"], [
+    "Create CultAppleWatchUltra using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-mac-screen': ui(["framer-motion","lucide-react"], [
+    "Create CultMacScreen using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-apple-pro-display-xdr': ui(["framer-motion","lucide-react"], [
+    "Create CultAppleProDisplayXdr using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-marketing-hero-analytics': ui(["framer-motion","lucide-react"], [
+    "Create CultMarketingHeroAnalytics using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-marketing-feature-code': ui(["framer-motion","lucide-react"], [
+    "Create CultMarketingFeatureCode using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-feature-sticky-section': ui(["framer-motion","lucide-react"], [
+    "Create CultFeatureStickySection using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-svg-shapes': ui(["framer-motion","lucide-react"], [
+    "Create CultSvgShapes using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-svg-shapes-animated': ui(["framer-motion","lucide-react"], [
+    "Create CultSvgShapesAnimated using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-svg-bands': ui(["framer-motion","lucide-react"], [
+    "Create CultSvgBands using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-squiggle-arrow': ui(["framer-motion","lucide-react"], [
+    "Create CultSquiggleArrow using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-gateway-endpoint-illustration': ui(["framer-motion","lucide-react"], [
+    "Create CultGatewayEndpointIllustration using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-gateway-route-illustration': ui(["framer-motion","lucide-react"], [
+    "Create CultGatewayRouteIllustration using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-gateway-svg-illustration': ui(["framer-motion","lucide-react"], [
+    "Create CultGatewaySvgIllustration using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-illustration-card-grid': ui(["framer-motion","lucide-react"], [
+    "Create CultIllustrationCardGrid using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-illustration-cursor': ui(["framer-motion","lucide-react"], [
+    "Create CultIllustrationCursor using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-illustration-comment-bubble': ui(["framer-motion","lucide-react"], [
+    "Create CultIllustrationCommentBubble using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-illustration-fluid-rendering': ui(["framer-motion","lucide-react"], [
+    "Create CultIllustrationFluidRendering using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-illustration-globe-vercel': ui(["framer-motion","lucide-react"], [
+    "Create CultIllustrationGlobeVercel using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-illustration-graph': ui(["framer-motion","lucide-react"], [
+    "Create CultIllustrationGraph using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-tabs-illustration-vercel': ui(["framer-motion","lucide-react"], [
+    "Create CultTabsIllustrationVercel using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'cult-fluid-ai-workloads': ui(["framer-motion","lucide-react"], [
+    "Create CultFluidAiWorkloads using monochrome neutral tokens (--bg, --surface, --border, --text-primary) and #007AFF single-blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings on all interactive elements.",
+  ], "Renders cleanly in light and dark modes with zero off-palette hues and 0 ESLint errors."),
+  'kokonut-command-button': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-halftone-background': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-shape-hero': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-carousel-cards': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-ai-input-search': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-cradle-text': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-background-paths': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-dot-field': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-topo-background': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-drape-background': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-smooth-tab': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-liquid-slider': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-switch-button': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-tear-button': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-bell-button': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-v0-button': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-ai-loading': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-spending-ring': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-extruded-text': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-scroll-index': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-plucked-text': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-dynamic-text': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-particle-button': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-profile-dropdown': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-loader': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-slide-text-button': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-lightbox-grid': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-stack-panel': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-page-flip': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-ai-vision': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-ai-sketch': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-ai-3d-model': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-ai-chat': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-ai-reasoning': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-ai-checkout': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-ai-connect': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-ai-order-status': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-ai-upload': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-stacked-empty-state': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-platform-picker': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-ai-post': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-ai-composer': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-marker-text': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-ink-background': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-rain-glass-background': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-shadow-text': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-cart-button': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-card-field': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-stay-picker': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-location-picker': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-promise-toast': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-inline-alert': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-balloon-text': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-break-glass-button': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'kokonut-lenticular-card': ui(["framer-motion","lucide-react"], [
+    "Use CSS custom properties (--bg, --surface, --sunken, --border, --text-primary, --component-accent) for monochrome + single blue accent.",
+    "Respect useReducedMotion() and provide instant :focus-visible rings.",
+    "Keep interactions self-contained with clean cleanup on unmount.",
+  ], "Verify keyboard focus, reduced-motion fallback, and monochrome compliance."),
+  'animata-alarm-clock': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-algolia-blue-button': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-algolia-white-button': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-animated-border-trail': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-animated-dock': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-animatedtimeline': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-announcement-ribbon': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-aperture-reveal': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-arrow-button': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-ascii-image': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-avatar-list': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-bar-chart': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-battery-level': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-battery': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-blur-out-up': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-blur-stack-card': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-bold-copy': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-bottom-up-letters': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-calendar-event': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-calendar-widget': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-calorie-counter': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-card-comment': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-card-stack-profile': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-case-study-card': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-category-glyphs': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-category-skeleton': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-circular-text': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-clock-with-photo': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-code': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-collab-card': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-confirmation-message': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-cookie-banner': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-counter': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-crt-screen': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-cursor-tracker': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-cycle-text': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-cycling': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-delivery-card': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-diagonal-lines': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-direction-card': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-disclose-image': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-dither-image': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-dot': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-double-underline': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-duolingo': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-eight': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-eleven': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-email-feature-card': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-expandable': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-expense-tracker': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-external-link-button': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-fade-through': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-faq': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-fibonacci-lines': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-five': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-flight-widget': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-flipping-cards': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-flower-menu': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-fluid-tabs': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-focus-blur-resolve': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-four': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-fund-widget': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-get-started-button': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-gibberish-text': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-github-card-shiny': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-glass-bubble': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-glass-image': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-glowing-card': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-gooey-tabs': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-gradient': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-grid': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-halftone-image': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-hero-section': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-hero-section-text-hover': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-hover-interaction': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-icon-ripple': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-image-box-shadow': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-image-carousel': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-images-reveal': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-integration-pills': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-interactive-grid': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-jitter-text': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-jumping-text-instagram': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-kinetic-center-build': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-light-burst': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-line-by-line-slide': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-live-score': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-mask-reveal-up': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-mask-text': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-menu-animation': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-metis-text': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-micro-scale-fade': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-mirror-text': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-mobile-detail': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-modal': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-moving-gradient': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-music-stack-interaction': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-music-widget': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-nav-tabs': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-nine': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-notes': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-notice-card': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-notification-card': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-notify-user-info': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-orbiting-items3-d': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-orbiting-items': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-per-character-rise': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-per-word-crossfade': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-photo-booth': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-pricing': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-product-features': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-profile': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-receipt': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-reminder': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-reminder-widget': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-report': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-reveal-image': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-riso-print': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-roll-text': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-scale-down-fade': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-scatter-image': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-score-board': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-score-card': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-security-alert': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-seven': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-shader-surface': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-shape-shifter': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-shared-axis-y': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-shared-axis-z': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-shattered-glass': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-shift-tabs': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-shimmer-sweep': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-shining-button': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-shopping-list': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-short-slide-down': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-short-slide-right': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-sibling-focus-nav': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-six': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-skew-image': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-slack-intro': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-sleep-tracker': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-smear-image': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-soft-blur-in': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-speed-dial': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-split-reveal': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-split-text': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-spring-scale-in': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-stacked-sections': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-staggered-card': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-staggered-letter': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-storage-status': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-storage-widget': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-study-timer': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-survey-card': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-swap-card': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-swap-text': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-team-clock': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-ten': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-text-animator': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-text-border-animation': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-text-explode-imessage': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-text-flip': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-three': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-tilted-card': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-tilted-cover': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-toggle-switch': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-top-down-letters': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-trailing-image': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-transaction-list': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-transition-list': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-underline-hover-text': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-vertical-tiles': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-vhs-tape': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-video-chat': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-vpn-widget': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-water-tracker': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-weather-card': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-web-hooks-card': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-weekly-progress': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-wide-card': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-work-button': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-zigzag': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'animata-zoom-image': ui(["framer-motion","lucide-react"], [
+    "Adapted from codse/animata (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-ai-orb-face': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/ai-orb-face/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-bar-chart': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/bar-chart/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-blood-field': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/blood-field/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-blood-flow': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/blood-flow/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-blood-hold-button': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/blood-hold-button/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-blood-progress': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/blood-progress/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-blood-splatter': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/blood-splatter/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-blood-transition': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/blood-transition/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-blood-type': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/blood-type/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-bow-slider': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/bow-slider/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-caffeine-trace': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/caffeine-trace/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-card-swipe-deck': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/card-swipe-deck/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-ceramic-tide': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/ceramic-tide/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-certificate-stack': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/certificate-stack/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-chart-dither-pattern': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/chart-dither-pattern/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-chart-shader-reveal': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/chart-shader-reveal/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-choropleth-chart': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/choropleth-chart/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-chroma-blur-transition': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/chroma-blur-transition/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-chroma-vault': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/chroma-vault/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-cinder-card': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/cinder-card/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-cite-deck': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/cite-deck/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-clip-corners-button': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/clip-corners-button/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-cloth-drape': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/cloth-drape/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-colour-window': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/colour-window/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-combobox': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/combobox/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-composed-chart': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/composed-chart/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-contact-cursor': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/contact-cursor/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-contact-proof': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/contact-proof/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-content-skeleton': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/content-skeleton/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-contour-nav': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/contour-nav/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-corner-tabs': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/corner-tabs/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-count-badge': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/count-badge/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-country-picker': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/country-picker/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-crystal-lettering': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/crystal-lettering/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-crystal-loupe': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/crystal-loupe/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-current-card': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/current-card/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-cursor-follow': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/cursor-follow/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-cursor-image-trail': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/cursor-image-trail/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-depth-parallax-words': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/depth-parallax-words/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-digit-roll': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/digit-roll/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-dimension-frame': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/dimension-frame/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-dither-image': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/dither-image/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-dock-ledger': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/dock-ledger/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-dot-current': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/dot-current/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-dot-morph-button': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/dot-morph-button/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-download-fold': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/download-fold/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-drawing-cursor': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/drawing-cursor/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-drift-pool': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/drift-pool/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-dust-away': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/dust-away/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-echo-basin': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/echo-basin/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-echo-rings': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/echo-rings/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-element-flow': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/element-flow/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-ember-coast': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/ember-coast/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-ember-wave': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/ember-wave/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-emboss-surface': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/emboss-surface/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-funnel-chart': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/funnel-chart/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-gantt-chart': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/gantt-chart/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-gauge': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/gauge/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-gel-type': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/gel-type/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-github-stars-animation': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/github-stars-animation/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-glass-card': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/glass-card/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-glow-hover-card': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/glow-hover-card/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-glyph-bloom': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/glyph-bloom/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-gooey-filter': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/gooey-filter/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-gooey-popover': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/gooey-popover/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-gravity-letters': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/gravity-letters/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-gravity-stars': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/gravity-stars/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-grid-loader': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/grid-loader/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-halftone-upload': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/halftone-upload/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-heatmap-chart': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/heatmap-chart/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-helpful-pulse': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/helpful-pulse/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-hinged-photo': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/hinged-photo/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-hold-ring-button': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/hold-ring-button/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-holographic-foil': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/holographic-foil/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-hover-expand': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/hover-expand/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-hover-image-list': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/hover-image-list/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-image-generation-panel': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/image-generation-panel/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-image-metadata-preview': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/image-metadata-preview/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-ink-filters': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/ink-filters/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-ink-invert-cursor': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/ink-invert-cursor/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-ink-studio': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/ink-studio/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-inline-testimonials': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/inline-testimonials/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-interactive-image-selector': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/interactive-image-selector/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-interface-sounds': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/interface-sounds/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-invoice-pleat': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/invoice-pleat/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-ion-tunnel': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/ion-tunnel/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-iris-folds': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/iris-folds/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-jade-core': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/jade-core/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-job-listing-component': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/job-listing-component/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-kbd': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/kbd/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-kinetic-center-build': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/kinetic-center-build/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-kinetic-echo': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/kinetic-echo/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-kinetic-type-scroll': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/kinetic-type-scroll/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-lagoon-floor': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/lagoon-floor/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-latch-key': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/latch-key/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-lens-archive': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/lens-archive/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-lens-line': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/lens-line/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-lenticular-print': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/lenticular-print/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-letter-silt': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/letter-silt/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-line-by-line-slide': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/line-by-line-slide/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-line-chart': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/line-chart/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-linked-columns': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/linked-columns/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-liquid-cluster': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/liquid-cluster/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-liquid-grip': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/liquid-grip/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-liquid-metal': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/liquid-metal/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-live-line-chart': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/live-line-chart/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-loupe-caption': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/loupe-caption/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-lunar-transit': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/lunar-transit/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-mac-terminal': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/mac-terminal/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-magnetic-field': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/magnetic-field/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-mail-pocket': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/mail-pocket/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-marker-swipe': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/marker-swipe/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-mask-reveal-up': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/mask-reveal-up/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-meadow-type': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/meadow-type/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-measure-lens': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/measure-lens/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-mercury-knot': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/mercury-knot/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-micro-scale-fade': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/micro-scale-fade/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-mist-pines': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/mist-pines/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-mixing-rail': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/mixing-rail/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-morph-icon': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/morph-icon/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-morph-toggle': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/morph-toggle/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-motion-loader': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/motion-loader/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-motion-switch': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/motion-switch/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-music-toggle': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/music-toggle/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-notched-option': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/notched-option/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-number-flow': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/number-flow/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-orb': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/orb/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-orbit-type-cursor': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/orbit-type-cursor/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-orbital-image-wheel': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/orbital-image-wheel/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-orbital-prints': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/orbital-prints/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-organic-merge-transition': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/organic-merge-transition/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-otp-slots': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/otp-slots/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-page-preloader': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/page-preloader/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-paper-fan': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/paper-fan/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-paper-fans': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/paper-fans/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-paper-toss': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/paper-toss/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-parallax-layers': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/parallax-layers/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-parcel-stack': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/parcel-stack/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-particle-atlas': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/particle-atlas/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-particle-line': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/particle-line/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-peak-halo': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/peak-halo/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-pearl-press': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/pearl-press/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-peelable-sticker': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/peelable-sticker/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-pendulum-badge': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/pendulum-badge/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-per-character-rise': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/per-character-rise/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-per-word-crossfade': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/per-word-crossfade/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-perforated-pass': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/perforated-pass/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-perspective-text-3d': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/perspective-text-3d/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-phase-ledger': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/phase-ledger/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-photo-reflow': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/photo-reflow/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-photo-stack': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/photo-stack/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-phototab': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/phototab/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-pie-chart': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/pie-chart/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-pin-gallery': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/pin-gallery/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-pinned-list': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/pinned-list/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-pixel-brush-canvas': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/pixel-brush-canvas/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-pixel-cascade': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/pixel-cascade/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-pixel-delta': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/pixel-delta/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-pixel-flow-field': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/pixel-flow-field/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-pixel-loupe': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/pixel-loupe/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-pocket-cards': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/pocket-cards/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-polar-chart': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/polar-chart/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-porcelain-hills': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/porcelain-hills/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-power-off-slide': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/power-off-slide/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-preview-trail': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/preview-trail/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-price-flow': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/price-flow/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-print-drum': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/print-drum/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-print-stack': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/print-stack/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-prism-beam': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/prism-beam/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-prism-cursor': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/prism-cursor/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-prism-index': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/prism-index/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-prism-mosaic': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/prism-mosaic/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-prism-reel': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/prism-reel/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-prism-sweep-transition': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/prism-sweep-transition/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-product-card': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/product-card/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-profit-loss-line': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/profit-loss-line/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-proof-cursor': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/proof-cursor/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-pulse-seed': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/pulse-seed/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-radar-chart': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/radar-chart/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-radar-terrain': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/radar-terrain/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-radial-chart': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/radial-chart/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-radial-circles-transition': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/radial-circles-transition/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-rail-drawer': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/rail-drawer/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-rain-cursor': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/rain-cursor/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-ransom-note': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/ransom-note/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-raster-swell': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/raster-swell/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-ratio-frame': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/ratio-frame/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-reaction-picker': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/reaction-picker/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-receipt-lift': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/receipt-lift/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-reed-cursor': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/reed-cursor/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-refracted-compare': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/refracted-compare/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-refraction-controls': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/refraction-controls/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-relay-code': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/relay-code/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-responsive-combobox': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/responsive-combobox/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-reveal-text': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/reveal-text/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-reviews-carousel': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/reviews-carousel/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-rich-popover': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/rich-popover/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-rime-pane': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/rime-pane/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-ripple-mark': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/ripple-mark/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-ripple-mesh': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/ripple-mesh/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-rocker-switch': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/rocker-switch/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-rolling-text': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/rolling-text/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-route-matrix': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/route-matrix/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-sankey-chart': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/sankey-chart/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-scale-down-fade': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/scale-down-fade/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-scatter-chart': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/scatter-chart/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-scramble-hover': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/scramble-hover/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-scroll-image-reveal': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/scroll-image-reveal/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-scroll-progress': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/scroll-progress/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-scroll-reveal-paragraph': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/scroll-reveal-paragraph/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-scrollable-card-stack': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/scrollable-card-stack/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-scrub-value': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/scrub-value/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-scrubber': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/scrubber/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-sdf-blob-transition': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/sdf-blob-transition/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-sdf-circle-transition': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/sdf-circle-transition/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-seat-sightline': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/seat-sightline/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-sector-scan': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/sector-scan/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-shader-reveal-circle-transition': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/shader-reveal-circle-transition/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-shader-reveal-luma-transition': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/shader-reveal-luma-transition/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-shader-reveal-noise-transition': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/shader-reveal-noise-transition/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-shader-reveal-planetary-transition': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/shader-reveal-planetary-transition/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-shader-reveal-push-transition': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/shader-reveal-push-transition/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-shader-reveal-stripes-transition': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/shader-reveal-stripes-transition/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-shader-reveal-transition': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/shader-reveal-transition/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-shader-reveal-wipe-transition': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/shader-reveal-wipe-transition/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-shader-reveal-zoom-transition': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/shader-reveal-zoom-transition/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-shader-tint': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/shader-tint/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-shared-axis-x': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/shared-axis-x/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-shared-axis-y': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/shared-axis-y/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-shared-axis-z': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/shared-axis-z/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-shimmer-sweep': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/shimmer-sweep/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-shine-text': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/shine-text/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-short-slide-down': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/short-slide-down/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-short-slide-right': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/short-slide-right/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-shutter-print': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/shutter-print/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-signal-dunes': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/signal-dunes/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-signal-wires': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/signal-wires/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-silk-loom': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/silk-loom/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-siri-orb': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/siri-orb/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-slide-vault': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/slide-vault/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-smooth-button': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/smooth-button/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-social-hover-card': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/social-hover-card/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-social-selector': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/social-selector/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-soft-blur-in': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/soft-blur-in/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-soft-dock': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/soft-dock/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-solar-blinds': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/solar-blinds/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-sparkline': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/sparkline/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-spectral-pass': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/spectral-pass/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-spectrum-link': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/spectrum-link/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-spin-bloom': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/spin-bloom/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-spring-scale-in': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/spring-scale-in/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-squircle': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/squircle/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-stagger-from-center': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/stagger-from-center/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-stagger-from-edges': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/stagger-from-edges/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-step-layers': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/step-layers/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-stream-funnel': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/stream-funnel/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-stretch-stepper': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/stretch-stepper/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-studio-dial': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/studio-dial/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-sunburst-chart': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/sunburst-chart/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-survey-cursor': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/survey-cursor/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-svg-clip-mask': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/svg-clip-mask/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-svg-draw-on-scroll': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/svg-draw-on-scroll/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-swap-panel': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/swap-panel/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-switchboard-card': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/switchboard-card/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-tab-folders': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/tab-folders/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-theme-toggle': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/theme-toggle/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-thermal-print': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/thermal-print/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-ticker-drop': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/ticker-drop/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-tidal-gauge': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/tidal-gauge/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-time-machine-stack': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/time-machine-stack/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-top-down-letters': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/top-down-letters/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-tracking-stub': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/tracking-stub/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-transfer-dial': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/transfer-dial/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-type-scanner': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/type-scanner/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-typewriter-text': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/typewriter-text/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-undo-row': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/undo-row/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-unlock-face-id': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/unlock-face-id/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-user-account-avatar': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/user-account-avatar/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-vector-editor-toolbar': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/vector-editor-toolbar/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-velocity-prints': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/velocity-prints/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-velvet-orbit': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/velvet-orbit/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-video-ambient': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/video-ambient/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-voucher-drift': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/voucher-drift/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-wallet-card': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/wallet-card/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-warped-circle-transition': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/warped-circle-transition/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-waterfall-chart': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/waterfall-chart/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-wave-shift': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/wave-shift/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-wave-text': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/wave-text/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-week-rail': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/week-rail/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-width-switch': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/width-switch/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-window-light': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/window-light/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-word-relay': ui(["framer-motion","lucide-react"], [
+    "Adapted verbatim from packages/smoothui/components/word-relay/ in educlopez/smoothui (MIT).",
+    "Map motion/react imports to framer-motion and style surfaces with Flawik neutral tokens and --component-accent.",
+  ], "Respect prefers-reduced-motion and maintain crisp :focus-visible outlines on interactive controls."),
+  'smooth-action-lift': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-agent-avatar': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-ai-artifact': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-ai-branch': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-ai-citation': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-ai-conversation': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-ai-core': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-ai-diff': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-ai-loader': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-ai-message': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-ai-prompt-input': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-ai-reasoning': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-ai-response': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-ai-tool-call': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-allocation-halo': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-alloy-surface': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-anatomy-deck': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-animated-file-upload': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-apple-invites': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-apricot-veil': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-arcade-pixel': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-ascii-render': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-ascii-wake': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-attachment-fill': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-aurora-curtain': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-auth-form': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-blur-out-up': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-bokeh-flight': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-book': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-bottom-up-letters': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-breakpoint-indicator': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-button-copy': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-emoji-reaction': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-empty': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-expandable-cards': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-expandable-navbar': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-exposure-slider': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-facet-drift': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-fade-through': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-fanned-prints': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-favicon-search': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-field-passport': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-field': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-field-trace': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-figma-comment': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-filament-timer': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-flex-reel': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-floating-navbar': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-float-input': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-flow-chart': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-flow-hint': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-fluid-hover-highlight': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-focus-blur-resolve': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-focus-cursor': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-focus-image': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-folder-cascade': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-folder-reveal': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-folding-atlas': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'smooth-fold-tunnel': ui(["framer-motion","lucide-react"], [
+    "Adapted from educlopez/smoothui (MIT) with standalone React 19, Framer Motion, and Lucide icons.",
+    "Uses Flawik semantic neutral tokens, --component-accent, and prefers-reduced-motion support.",
+  ], "Respect prefers-reduced-motion and preserve crisp :focus-visible outlines."),
+  'cult-glow-button': ui([], [
+    "Adapted from Cult UI (MIT) as a standalone animated interactive UI component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'cult-type-animate': ui([], [
+    "Adapted from Cult UI (MIT) as a standalone animated interactive UI component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-accordion-gallery': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-activity-ribbon': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-agent-gate': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-agent-relay': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-animated-list': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-ascii-text': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-bell-toggle': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-border-glow': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-branched-menu': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-carousel': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-circular-carousel': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-click-spark': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-counter': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-count-up': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-cursor-grid': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-depth-text': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-echo-text': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-electric-border': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-fold-text': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-glare-hover': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-glitch-text': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-gradient-text': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-gradual-blur': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-halftone-reveal': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-image-trail': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-magnet': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-masked-heading': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-neon-text': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-noise': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-particle-text': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-pin-cluster': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-pixel-swap': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-prompt-bar': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-pulse-heart': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-refine-frame': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-rewrite-diff': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-scroll-expand': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-crystalized-ball': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-dither-veil': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-elastic-mesh': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-electric-logo': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-ghost-cursor': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-glow-cursor': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-neon-logo': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-orbit-images': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-ripple-distortion': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-sticker-peel': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-swarm-cursor': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-scroll-float': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-scroll-reveal': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-scroll-velocity': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-shiny-text': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-split-flap-text': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-stroke-text': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-tech-text': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-text-loop': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-true-focus': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-warp-text': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'rb-strands': ui([], [
+    "Adapted from React Bits (MIT) as a standalone animated React component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-accordion': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-alert': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-alert-dialog': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-autocomplete': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-avatar': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-avatar-group': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-badge': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-breadcrumbs': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-button': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-button-group': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-calendar': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-calendar-year-picker': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-card': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-checkbox': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-checkbox-group': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-chip': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-close-button': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-color-area': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-color-field': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-color-input-group': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-color-picker': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-color-slider': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-color-swatch': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-color-swatch-picker': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-combo-box': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-date-field': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-date-input-group': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-date-picker': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-date-range-picker': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-description': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-disclosure': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-disclosure-group': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-drawer': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-dropdown': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-empty-state': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-error-message': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-field-error': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-fieldset': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-form': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-header': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-input': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-input-group': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-input-otp': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-kbd': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-label': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-link': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-list-box': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-list-box-item': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-list-box-section': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-menu': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-menu-item': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-menu-section': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-meter': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-modal': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-number-field': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-pagination': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-popover': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-progress-bar': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-progress-circle': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-radio': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-radio-group': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-range-calendar': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-scroll-shadow': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-search-field': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-select': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-separator': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-sheet': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-skeleton': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-slider': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-spinner': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-surface': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-switch': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-switch-group': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-table': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-tabs': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-tag': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-tag-group': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-textarea': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-text-field': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-time-field': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-toast': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-toggle-button': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-toggle-button-group': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-toolbar': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-tooltip': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'heroui-typography': ui([], [
+    "Adapted from HeroUI v3 (Apache-2.0) as a standalone accessible application component in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-accordion': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-alert-dialog': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-alert': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-aspect-ratio': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-attachment': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-avatar': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-badge': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-breadcrumb': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-bubble': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-button-group': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-button': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-calendar': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-card': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-carousel': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-chart': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-checkbox': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-collapsible': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-combobox': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-command': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-context-menu': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-dialog': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-direction': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-drawer': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-dropdown-menu': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-empty': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-field': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-form': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-hover-card': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-input-group': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-input-otp': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-input': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-item': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-kbd': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-label': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-marker': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-menubar': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-message-scroller': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-message': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-native-select': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-navigation-menu': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-pagination': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-popover': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-progress': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-radio-group': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-resizable': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-scroll-area': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-select': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-separator': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-sheet': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-sidebar': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-skeleton': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-slider': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-sonner': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-spinner': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-switch': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-table': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-tabs': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-textarea': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-toggle-group': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-toggle': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'shadcn-tooltip': ui([], [
+    "Adapted from shadcn/ui (MIT) as a standalone accessible UI primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'coss-accordion': ui([], [
+    "Adapted from coss ui (MIT) as a standalone dense Base UI-inspired primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'coss-avatar': ui([], [
+    "Adapted from coss ui (MIT) as a standalone dense Base UI-inspired primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'coss-badge': ui([], [
+    "Adapted from coss ui (MIT) as a standalone dense Base UI-inspired primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'coss-button': ui([], [
+    "Adapted from coss ui (MIT) as a standalone dense Base UI-inspired primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'coss-calendar': ui([], [
+    "Adapted from coss ui (MIT) as a standalone dense Base UI-inspired primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'coss-card': ui([], [
+    "Adapted from coss ui (MIT) as a standalone dense Base UI-inspired primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'coss-checkbox': ui([], [
+    "Adapted from coss ui (MIT) as a standalone dense Base UI-inspired primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'coss-combobox': ui([], [
+    "Adapted from coss ui (MIT) as a standalone dense Base UI-inspired primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'coss-command': ui([], [
+    "Adapted from coss ui (MIT) as a standalone dense Base UI-inspired primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'coss-dialog': ui([], [
+    "Adapted from coss ui (MIT) as a standalone dense Base UI-inspired primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'coss-drawer': ui([], [
+    "Adapted from coss ui (MIT) as a standalone dense Base UI-inspired primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'coss-empty': ui([], [
+    "Adapted from coss ui (MIT) as a standalone dense Base UI-inspired primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'coss-field': ui([], [
+    "Adapted from coss ui (MIT) as a standalone dense Base UI-inspired primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'coss-group': ui([], [
+    "Adapted from coss ui (MIT) as a standalone dense Base UI-inspired primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'coss-input': ui([], [
+    "Adapted from coss ui (MIT) as a standalone dense Base UI-inspired primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'coss-kbd': ui([], [
+    "Adapted from coss ui (MIT) as a standalone dense Base UI-inspired primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'coss-pagination': ui([], [
+    "Adapted from coss ui (MIT) as a standalone dense Base UI-inspired primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'coss-popover': ui([], [
+    "Adapted from coss ui (MIT) as a standalone dense Base UI-inspired primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'coss-progress': ui([], [
+    "Adapted from coss ui (MIT) as a standalone dense Base UI-inspired primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'coss-segmented-control': ui([], [
+    "Adapted from coss ui (MIT) as a standalone dense Base UI-inspired primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'coss-select': ui([], [
+    "Adapted from coss ui (MIT) as a standalone dense Base UI-inspired primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'coss-skeleton': ui([], [
+    "Adapted from coss ui (MIT) as a standalone dense Base UI-inspired primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'coss-slider': ui([], [
+    "Adapted from coss ui (MIT) as a standalone dense Base UI-inspired primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'coss-spinner': ui([], [
+    "Adapted from coss ui (MIT) as a standalone dense Base UI-inspired primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'coss-switch': ui([], [
+    "Adapted from coss ui (MIT) as a standalone dense Base UI-inspired primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'coss-table': ui([], [
+    "Adapted from coss ui (MIT) as a standalone dense Base UI-inspired primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'coss-tabs': ui([], [
+    "Adapted from coss ui (MIT) as a standalone dense Base UI-inspired primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'coss-textarea': ui([], [
+    "Adapted from coss ui (MIT) as a standalone dense Base UI-inspired primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'coss-toast': ui([], [
+    "Adapted from coss ui (MIT) as a standalone dense Base UI-inspired primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'coss-toggle': ui([], [
+    "Adapted from coss ui (MIT) as a standalone dense Base UI-inspired primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
+  'coss-tooltip': ui([], [
+    "Adapted from coss ui (MIT) as a standalone dense Base UI-inspired primitive in React 19 with Flawik semantic neutral tokens and --component-accent.",
+    "Preserves ARIA roles, keyboard navigation, and crisp :focus-visible outlines without transition: all.",
+  ], "Respect prefers-reduced-motion and keep all colours sourced from monochrome tokens plus --component-accent."),
 };
 
 export const getComponentRecipe = (slug) => componentRecipes[slug] || null;

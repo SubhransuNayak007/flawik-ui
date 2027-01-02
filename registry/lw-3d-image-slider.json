@@ -1,0 +1,14 @@
+{
+  "name": "lw-3d-image-slider",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/Lw3dImageSlider.tsx",
+      "target": "Lw3dImageSlider.tsx"
+    }
+  ]
+}

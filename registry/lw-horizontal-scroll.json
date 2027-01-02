@@ -1,0 +1,12 @@
+{
+  "name": "lw-horizontal-scroll",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwHorizontalScroll.tsx",
+      "target": "LwHorizontalScroll.tsx"
+    }
+  ]
+}

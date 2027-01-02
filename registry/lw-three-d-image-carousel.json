@@ -1,0 +1,14 @@
+{
+  "name": "lw-three-d-image-carousel",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwThreeDImageCarousel.tsx",
+      "target": "LwThreeDImageCarousel.tsx"
+    }
+  ]
+}

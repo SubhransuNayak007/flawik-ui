@@ -1,0 +1,14 @@
+{
+  "name": "true-focus-headline",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/TrueFocusHeadline.tsx",
+      "target": "TrueFocusHeadline.tsx"
+    }
+  ]
+}

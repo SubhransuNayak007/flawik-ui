@@ -1,0 +1,12 @@
+{
+  "name": "rb-electric-logo",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbElectricLogo.jsx",
+      "target": "RbElectricLogo.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "lw-3d-cards-carousel",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/Lw3dCardsCarousel.tsx",
+      "target": "Lw3dCardsCarousel.tsx"
+    }
+  ]
+}

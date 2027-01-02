@@ -1,0 +1,12 @@
+{
+  "name": "smooth-spring-scale-in",
+  "category": "charts",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothSpringScaleInShowcase.jsx",
+      "target": "SmoothSpringScaleInShowcase.jsx"
+    }
+  ]
+}

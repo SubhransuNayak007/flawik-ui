@@ -1,0 +1,14 @@
+{
+  "name": "coss-spinner",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CossSpinner.jsx",
+      "target": "CossSpinner.jsx"
+    }
+  ]
+}

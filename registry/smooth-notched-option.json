@@ -1,0 +1,12 @@
+{
+  "name": "smooth-notched-option",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothNotchedOptionShowcase.jsx",
+      "target": "SmoothNotchedOptionShowcase.jsx"
+    }
+  ]
+}

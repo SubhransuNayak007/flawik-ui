@@ -1,0 +1,14 @@
+{
+  "name": "heroui-link",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiLink.jsx",
+      "target": "HeroUiLink.jsx"
+    }
+  ]
+}

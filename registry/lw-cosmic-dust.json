@@ -1,0 +1,12 @@
+{
+  "name": "lw-cosmic-dust",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwCosmicDust.tsx",
+      "target": "LwCosmicDust.tsx"
+    }
+  ]
+}

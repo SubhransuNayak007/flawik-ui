@@ -1,0 +1,12 @@
+{
+  "name": "smooth-mac-terminal",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothMacTerminalShowcase.jsx",
+      "target": "SmoothMacTerminalShowcase.jsx"
+    }
+  ]
+}

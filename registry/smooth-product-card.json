@@ -1,0 +1,16 @@
+{
+  "name": "smooth-product-card",
+  "category": "cards",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothProductCardShowcase.jsx",
+      "target": "SmoothProductCardShowcase.jsx"
+    },
+    {
+      "source": "src/components/ui/smooth-data/products.js",
+      "target": "smooth-data/products.js"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "smooth-stagger-from-center",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothStaggerFromCenterShowcase.jsx",
+      "target": "SmoothStaggerFromCenterShowcase.jsx"
+    }
+  ]
+}

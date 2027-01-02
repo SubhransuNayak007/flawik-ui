@@ -1,0 +1,12 @@
+{
+  "name": "lw-liquid-glass-menu",
+  "category": "liquid-glass",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwLiquidGlassMenu.tsx",
+      "target": "LwLiquidGlassMenu.tsx"
+    }
+  ]
+}

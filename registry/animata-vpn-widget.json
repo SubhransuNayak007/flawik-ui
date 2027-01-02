@@ -1,0 +1,14 @@
+{
+  "name": "animata-vpn-widget",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataVpnWidget.jsx",
+      "target": "AnimataVpnWidget.jsx"
+    }
+  ]
+}

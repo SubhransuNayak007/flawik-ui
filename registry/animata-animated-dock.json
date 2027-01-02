@@ -1,0 +1,15 @@
+{
+  "name": "animata-animated-dock",
+  "category": "navbars",
+  "npmDependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataAnimatedDock.jsx",
+      "target": "AnimataAnimatedDock.jsx"
+    }
+  ]
+}

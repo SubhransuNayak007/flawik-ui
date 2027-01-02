@@ -1,0 +1,12 @@
+{
+  "name": "lw-smokey-background",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwSmokeyBackground.tsx",
+      "target": "LwSmokeyBackground.tsx"
+    }
+  ]
+}

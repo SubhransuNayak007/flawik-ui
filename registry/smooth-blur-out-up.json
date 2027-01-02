@@ -1,0 +1,14 @@
+{
+  "name": "smooth-blur-out-up",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothBlurOutUp.jsx",
+      "target": "SmoothBlurOutUp.jsx"
+    }
+  ]
+}

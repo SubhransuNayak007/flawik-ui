@@ -1,0 +1,12 @@
+{
+  "name": "ascii-field-heading",
+  "category": "text-effects",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AsciiFieldHeading.tsx",
+      "target": "AsciiFieldHeading.tsx"
+    }
+  ]
+}

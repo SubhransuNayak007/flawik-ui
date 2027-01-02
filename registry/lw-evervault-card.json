@@ -1,0 +1,12 @@
+{
+  "name": "lw-evervault-card",
+  "category": "cards",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwEvervaultCard.tsx",
+      "target": "LwEvervaultCard.tsx"
+    }
+  ]
+}

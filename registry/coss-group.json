@@ -1,0 +1,12 @@
+{
+  "name": "coss-group",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CossGroup.jsx",
+      "target": "CossGroup.jsx"
+    }
+  ]
+}

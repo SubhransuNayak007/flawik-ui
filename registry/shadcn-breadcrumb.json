@@ -1,0 +1,14 @@
+{
+  "name": "shadcn-breadcrumb",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ShadcnBreadcrumb.jsx",
+      "target": "ShadcnBreadcrumb.jsx"
+    }
+  ]
+}

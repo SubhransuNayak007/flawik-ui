@@ -15,6 +15,9 @@ import {
   getElementsManifest,
   getIconMeta,
   getIconsManifest,
+  getMobileGuideDetail,
+  getMobileManifest,
+  getMobilePatternDetail,
   getStyleDetail,
   getStylesManifest,
   resolveIconSet,
@@ -160,6 +163,7 @@ export function createServer(): McpServer {
       const comps = getComponentsBundle();
       const elems = getElementsManifest();
       const styles = getStylesManifest();
+      const mobile = getMobileManifest();
       const icons = getIconsManifest();
       const meta = getIconMeta();
       return jsonResult({
@@ -176,6 +180,14 @@ export function createServer(): McpServer {
           categories: styles.categories.map((c) => ({ name: c.name, count: c.count })),
           license: styles.license,
           credit: styles.credit,
+        },
+        mobile: {
+          patterns: mobile.counts.patterns,
+          snippets: mobile.counts.snippets,
+          tokenSets: mobile.counts.tokenSets,
+          guides: mobile.counts.guides,
+          guideFiles: mobile.counts.guideFiles,
+          guideCategories: mobile.guideCategories,
         },
         icons: {
           total: icons.totalIcons,
@@ -1346,6 +1358,197 @@ export function createServer(): McpServer {
         },
       ],
     }),
+  );
+
+  // ── Mobile Design Systems ──────────────────────────────────────────────────
+  server.registerTool(
+    'flawik_list_mobile_patterns',
+    {
+      title: 'List mobile design system patterns',
+      description:
+        'Lists interactive iOS Liquid Glass and Android Material 3 Expressive mobile patterns paired with native SwiftUI, Jetpack Compose, React Native, and Flutter source excerpts.',
+      inputSchema: z.strictObject({
+        category: z.string().optional().describe('Optional pattern category filter.'),
+        response_format: z.enum(ResponseFormat).default(ResponseFormat.MARKDOWN),
+      }),
+      annotations: READ_ONLY_ANNOTATIONS,
+    },
+    async ({ category, response_format }) => {
+      const mobile = getMobileManifest();
+      let list = mobile.patterns;
+      if (category) {
+        const c = category.trim().toLowerCase();
+        list = list.filter((p) => p.category.toLowerCase().includes(c));
+      }
+      if (response_format === ResponseFormat.JSON) {
+        return jsonResult({ total: list.length, patterns: list });
+      }
+      const lines = [
+        `# Flawik Mobile Patterns (${list.length})`,
+        '',
+        ...list.map(
+          (p) =>
+            `- **${p.title}** (\`${p.slug}\`) — ${p.category} | ${p.snippetCount} excerpts (${p.platforms.join(', ')})\n  ${p.summary}`,
+        ),
+      ];
+      return textResult(lines.join('\n'));
+    },
+  );
+
+  server.registerTool(
+    'flawik_get_mobile_pattern',
+    {
+      title: 'Get mobile pattern & native code excerpts',
+      description:
+        'Returns full verified upstream SwiftUI, Jetpack Compose, React Native, and Flutter source excerpts with repo, file path, URL, and SPDX license for one mobile pattern.',
+      inputSchema: z.strictObject({
+        slug: z.string().min(1).describe('Pattern slug from flawik_list_mobile_patterns, e.g. "liquid-glass-sheet".'),
+        response_format: z.enum(ResponseFormat).default(ResponseFormat.MARKDOWN),
+      }),
+      annotations: READ_ONLY_ANNOTATIONS,
+    },
+    async ({ slug, response_format }) => {
+      const pattern = getMobilePatternDetail(slug);
+      if (!pattern) {
+        return errorResult(`No mobile pattern found for "${slug}". Call flawik_list_mobile_patterns to browse available slugs.`);
+      }
+      if (response_format === ResponseFormat.JSON) {
+        return jsonResult({ ...pattern });
+      }
+      const lines = [
+        `# ${pattern.title} (\`${pattern.slug}\`)`,
+        `- Category: ${pattern.category}`,
+        `- Default platform: ${pattern.defaultPlatform}`,
+        '',
+        pattern.summary,
+        '',
+      ];
+      for (const s of pattern.snippets) {
+        lines.push(`## ${s.platform} — ${s.repo} (${s.license})`, `File: \`${s.filePath}\``, s.url, '', '```', s.code, '```', '');
+      }
+      return textResult(lines.join('\n'));
+    },
+  );
+
+  server.registerTool(
+    'flawik_get_mobile_tokens',
+    {
+      title: 'Get mobile W3C DTCG token sets',
+      description:
+        'Returns mobile W3C DTCG design token sets (iOS 27 Liquid Glass, Material 3 Expressive, Cross-Platform Core, Radix Colors Gray) including light/dark colors, typography, radii, spacing, and spring physics.',
+      inputSchema: z.strictObject({
+        id: z.string().optional().describe('Optional token set ID (e.g. "ios-liquid-glass", "material-3-expressive"). Omit to list all sets.'),
+      }),
+      annotations: READ_ONLY_ANNOTATIONS,
+    },
+    async ({ id }) => {
+      const mobile = getMobileManifest();
+      if (!id) {
+        return jsonResult({ tokenSets: mobile.tokens });
+      }
+      const match = mobile.tokens.find((t) => t.id === id.trim().toLowerCase());
+      if (!match) {
+        return errorResult(`Unknown token set "${id}". Available: ${mobile.tokens.map((t) => t.id).join(', ')}.`);
+      }
+      return jsonResult({ ...match });
+    },
+  );
+
+  server.registerTool(
+    'flawik_search_mobile_guides',
+    {
+      title: 'Search 200 mobile app DESIGN.md guides',
+      description:
+        'Searches 200 mobile app DESIGN.md guides (Overview, SwiftUI, Android, Expo) with extracted theme, primary typeface, palette swatches, bottom tabs, and preview image path.',
+      inputSchema: z.strictObject({
+        query: z.string().max(200).default('').describe('App name, category, or font keyword (e.g. "revolut", "finance", "aeonik").'),
+        category: z.string().optional().describe('Optional category filter.'),
+        theme: z.enum(['light', 'dark']).optional().describe('Optional canvas theme filter.'),
+        limit: z.number().int().min(1).max(100).default(20),
+        offset: z.number().int().min(0).default(0),
+        response_format: z.enum(ResponseFormat).default(ResponseFormat.MARKDOWN),
+      }),
+      annotations: READ_ONLY_ANNOTATIONS,
+    },
+    async ({ query, category, theme, limit, offset, response_format }) => {
+      const mobile = getMobileManifest();
+      const q = query.trim().toLowerCase();
+      let list = mobile.guides;
+      if (category) {
+        const c = category.trim().toLowerCase();
+        list = list.filter((g) => g.category.toLowerCase().includes(c));
+      }
+      if (theme) {
+        list = list.filter((g) => (g.theme || 'light') === theme);
+      }
+      if (q) {
+        list = list.filter((g) =>
+          `${g.name} ${g.slug} ${g.category} ${g.font || ''} ${g.summary || ''}`.toLowerCase().includes(q),
+        );
+      }
+      if (response_format === ResponseFormat.JSON) {
+        return buildCappedPage(list, offset, limit, ResponseFormat.JSON, () => '', { query });
+      }
+      return buildCappedPage(
+        list,
+        offset,
+        limit,
+        ResponseFormat.MARKDOWN,
+        (page) => [
+          `# Mobile DESIGN.md Guides${query ? `: "${query}"` : ''}`,
+          `Showing ${page.count} of ${page.total} apps.`,
+          '',
+          ...page.items.map(
+            (g) =>
+              `- **${g.name}** (\`${g.slug}\`) — ${g.category} | ${g.theme || 'light'} | font: ${g.font || 'SF Pro'} | variants: ${g.variants.join(', ')}${g.summary ? `\n  ${g.summary}` : ''}`,
+          ),
+        ].join('\n'),
+        { query },
+      );
+    },
+  );
+
+  server.registerTool(
+    'flawik_get_mobile_guide',
+    {
+      title: 'Get mobile app DESIGN.md guide',
+      description:
+        'Returns extracted tokens, palette swatches, preview image path, and full DESIGN.md markdown for one mobile app guide and variant (overview, swiftui, android, expo).',
+      inputSchema: z.strictObject({
+        slug: z.string().min(1).describe('Guide slug from flawik_search_mobile_guides, e.g. "finance-revolut".'),
+        variant: z.enum(['overview', 'swiftui', 'android', 'expo']).default('overview'),
+        response_format: z.enum(ResponseFormat).default(ResponseFormat.MARKDOWN),
+      }),
+      annotations: READ_ONLY_ANNOTATIONS,
+    },
+    async ({ slug, variant, response_format }) => {
+      const guide = getMobileGuideDetail(slug);
+      if (!guide) {
+        return errorResult(`No mobile guide found for "${slug}". Call flawik_search_mobile_guides to discover slugs.`);
+      }
+      const md = guide.contents[variant] ?? guide.contents[guide.variants[0]] ?? '';
+      if (response_format === ResponseFormat.JSON) {
+        return jsonResult({
+          slug: guide.slug,
+          name: guide.name,
+          category: guide.category,
+          theme: guide.theme,
+          font: guide.font,
+          tabs: guide.tabs,
+          palette: guide.palette,
+          swatches: guide.swatches,
+          image: guide.image,
+          repo: guide.repo,
+          license: guide.license,
+          sourceUrl: guide.sourceUrl,
+          variant,
+          markdown: md,
+        });
+      }
+      return textResult(
+        `# ${guide.name} (${variant})\nSource: ${guide.sourceUrl} (${guide.license})\nPreview image: ${guide.image ?? 'none'}\n\n${md}`,
+      );
+    },
   );
 
   return server;

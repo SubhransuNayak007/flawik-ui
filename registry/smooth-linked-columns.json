@@ -1,0 +1,12 @@
+{
+  "name": "smooth-linked-columns",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothLinkedColumnsShowcase.jsx",
+      "target": "SmoothLinkedColumnsShowcase.jsx"
+    }
+  ]
+}

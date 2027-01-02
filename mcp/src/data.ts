@@ -11,6 +11,9 @@ import type {
   IconSetMeta,
   IconStyleMeta,
   IconsManifest,
+  MobileGuideDetail,
+  MobileManifest,
+  MobilePatternDetail,
   RawIconTuple,
   StyleDetail,
   StylesManifest,
@@ -253,6 +256,53 @@ export function getStyleDetail(query: string): StyleDetail | undefined {
       `Missing style detail shard ${summary.file}.`,
     );
     styleDetailCache.set(summary.host, loaded);
+    return loaded.value;
+  }
+  return cached.value;
+}
+
+let mobileManifestCache: TimedEntry<MobileManifest> | null = null;
+const mobilePatternCache = new Map<string, TimedEntry<MobilePatternDetail>>();
+const mobileGuideCache = new Map<string, TimedEntry<MobileGuideDetail>>();
+
+export function getMobileManifest(): MobileManifest {
+  const filePath = resolvePublicDir('mobile-data', 'manifest.json');
+  if (!mobileManifestCache || !isFresh(filePath, mobileManifestCache.mtimeMs)) {
+    mobileManifestCache = readJson<MobileManifest>(
+      filePath,
+      'Run `node scripts/generate-mobile-data.mjs` at repo root or set FLAWIK_DATA_ROOT.',
+    );
+    mobilePatternCache.clear();
+    mobileGuideCache.clear();
+  }
+  return mobileManifestCache.value;
+}
+
+export function getMobilePatternDetail(slug: string): MobilePatternDetail | undefined {
+  const safe = slug.trim().toLowerCase().replace(/[^a-z0-9-]/g, '');
+  if (!safe) return undefined;
+  const manifest = getMobileManifest();
+  if (!manifest.patterns.some((p) => p.slug === safe)) return undefined;
+  const filePath = resolvePublicDir('mobile-data', 'patterns', `${safe}.json`);
+  const cached = mobilePatternCache.get(safe);
+  if (!cached || !isFresh(filePath, cached.mtimeMs)) {
+    const loaded = readJson<MobilePatternDetail>(filePath, `Missing mobile pattern ${safe}.json.`);
+    mobilePatternCache.set(safe, loaded);
+    return loaded.value;
+  }
+  return cached.value;
+}
+
+export function getMobileGuideDetail(slug: string): MobileGuideDetail | undefined {
+  const safe = slug.trim().toLowerCase().replace(/[^a-z0-9-]/g, '');
+  if (!safe) return undefined;
+  const manifest = getMobileManifest();
+  if (!manifest.guides.some((g) => g.slug === safe)) return undefined;
+  const filePath = resolvePublicDir('mobile-data', 'guides', `${safe}.json`);
+  const cached = mobileGuideCache.get(safe);
+  if (!cached || !isFresh(filePath, cached.mtimeMs)) {
+    const loaded = readJson<MobileGuideDetail>(filePath, `Missing mobile guide ${safe}.json.`);
+    mobileGuideCache.set(safe, loaded);
     return loaded.value;
   }
   return cached.value;

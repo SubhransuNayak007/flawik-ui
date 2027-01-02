@@ -1,0 +1,14 @@
+{
+  "name": "cult-bg-animated-gradient",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultBgAnimatedGradient.jsx",
+      "target": "CultBgAnimatedGradient.jsx"
+    }
+  ]
+}

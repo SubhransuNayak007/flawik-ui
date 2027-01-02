@@ -1,0 +1,24 @@
+{
+  "name": "smooth-scrollable-card-stack",
+  "category": "cards",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothScrollableCardStackShowcase.jsx",
+      "target": "SmoothScrollableCardStackShowcase.jsx"
+    },
+    {
+      "source": "src/components/ui/smooth-examples/shared/demo-fixtures.js",
+      "target": "smooth-examples/shared/demo-fixtures.js"
+    },
+    {
+      "source": "src/components/ui/smooth-data/people.js",
+      "target": "smooth-data/people.js"
+    },
+    {
+      "source": "src/components/ui/smooth-data/scenes.js",
+      "target": "smooth-data/scenes.js"
+    }
+  ]
+}

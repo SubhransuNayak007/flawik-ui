@@ -1,0 +1,14 @@
+{
+  "name": "animata-battery-level",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataBatteryLevel.jsx",
+      "target": "AnimataBatteryLevel.jsx"
+    }
+  ]
+}

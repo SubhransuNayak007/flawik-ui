@@ -1,0 +1,14 @@
+{
+  "name": "lw-grain-carousel",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwGrainCarousel.tsx",
+      "target": "LwGrainCarousel.tsx"
+    }
+  ]
+}

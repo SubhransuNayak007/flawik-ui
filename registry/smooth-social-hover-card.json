@@ -1,0 +1,26 @@
+{
+  "name": "smooth-social-hover-card",
+  "category": "cards",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothSocialHoverCardShowcase.jsx",
+      "target": "SmoothSocialHoverCardShowcase.jsx"
+    },
+    {
+      "source": "src/components/ui/smooth-data/people.js",
+      "target": "smooth-data/people.js"
+    },
+    {
+      "source": "src/components/ui/smooth-data/cast.js",
+      "target": "smooth-data/cast.js"
+    },
+    {
+      "source": "src/components/ui/smooth-examples/demo-options.jsx",
+      "target": "smooth-examples/demo-options.jsx"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "card-deck-navbar",
+  "category": "navbars",
+  "npmDependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CardDeckNavbar.tsx",
+      "target": "CardDeckNavbar.tsx"
+    }
+  ]
+}

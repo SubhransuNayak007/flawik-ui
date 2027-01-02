@@ -1,0 +1,14 @@
+{
+  "name": "smooth-halftone-upload",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothHalftoneUploadShowcase.jsx",
+      "target": "SmoothHalftoneUploadShowcase.jsx"
+    }
+  ]
+}

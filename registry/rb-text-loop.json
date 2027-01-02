@@ -1,0 +1,14 @@
+{
+  "name": "rb-text-loop",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "gsap"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbTextLoop.jsx",
+      "target": "RbTextLoop.jsx"
+    }
+  ]
+}

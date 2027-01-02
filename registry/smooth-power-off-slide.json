@@ -1,0 +1,12 @@
+{
+  "name": "smooth-power-off-slide",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothPowerOffSlideShowcase.jsx",
+      "target": "SmoothPowerOffSlideShowcase.jsx"
+    }
+  ]
+}

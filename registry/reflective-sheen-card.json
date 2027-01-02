@@ -1,0 +1,14 @@
+{
+  "name": "reflective-sheen-card",
+  "category": "cards",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ReflectiveSheenCard.tsx",
+      "target": "ReflectiveSheenCard.tsx"
+    }
+  ]
+}

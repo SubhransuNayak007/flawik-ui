@@ -1,0 +1,14 @@
+{
+  "name": "lw-3d-rotating-carousel",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/Lw3dRotatingCarousel.tsx",
+      "target": "Lw3dRotatingCarousel.tsx"
+    }
+  ]
+}

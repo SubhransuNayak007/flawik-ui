@@ -1,0 +1,15 @@
+{
+  "name": "radial-action-menu",
+  "category": "navbars",
+  "npmDependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RadialActionMenu.tsx",
+      "target": "RadialActionMenu.tsx"
+    }
+  ]
+}

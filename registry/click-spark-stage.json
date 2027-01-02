@@ -1,0 +1,12 @@
+{
+  "name": "click-spark-stage",
+  "category": "buttons",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ClickSparkStage.tsx",
+      "target": "ClickSparkStage.tsx"
+    }
+  ]
+}

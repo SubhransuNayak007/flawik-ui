@@ -1,0 +1,12 @@
+{
+  "name": "animata-shift-tabs",
+  "category": "navbars",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataShiftTabs.jsx",
+      "target": "AnimataShiftTabs.jsx"
+    }
+  ]
+}

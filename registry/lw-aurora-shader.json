@@ -1,0 +1,20 @@
+{
+  "name": "lw-aurora-shader",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwAuroraShader.tsx",
+      "target": "LwAuroraShader.tsx"
+    },
+    {
+      "source": "src/components/ui/lw/oglShim.js",
+      "target": "lw/oglShim.js"
+    },
+    {
+      "source": "src/components/ui/lw/useThemeShim.js",
+      "target": "lw/useThemeShim.js"
+    }
+  ]
+}

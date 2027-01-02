@@ -1,0 +1,14 @@
+{
+  "name": "lw-liquid-glass-weather-widget",
+  "category": "liquid-glass",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwLiquidGlassWeatherWidget.tsx",
+      "target": "LwLiquidGlassWeatherWidget.tsx"
+    }
+  ]
+}

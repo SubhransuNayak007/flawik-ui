@@ -1,0 +1,14 @@
+{
+  "name": "smooth-smooth-button",
+  "category": "buttons",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothSmoothButtonShowcase.jsx",
+      "target": "SmoothSmoothButtonShowcase.jsx"
+    }
+  ]
+}

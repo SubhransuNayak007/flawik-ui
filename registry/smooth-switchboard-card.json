@@ -1,0 +1,12 @@
+{
+  "name": "smooth-switchboard-card",
+  "category": "toggles",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothSwitchboardCardShowcase.jsx",
+      "target": "SmoothSwitchboardCardShowcase.jsx"
+    }
+  ]
+}

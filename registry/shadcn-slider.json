@@ -1,0 +1,12 @@
+{
+  "name": "shadcn-slider",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ShadcnSlider.jsx",
+      "target": "ShadcnSlider.jsx"
+    }
+  ]
+}

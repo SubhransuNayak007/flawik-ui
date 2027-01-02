@@ -1,0 +1,14 @@
+{
+  "name": "fancy-random-letter-swap-forward-anim",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/FancyRandomLetterSwapForwardAnim.jsx",
+      "target": "FancyRandomLetterSwapForwardAnim.jsx"
+    }
+  ]
+}

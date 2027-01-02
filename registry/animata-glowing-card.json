@@ -1,0 +1,12 @@
+{
+  "name": "animata-glowing-card",
+  "category": "cards",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataGlowingCard.jsx",
+      "target": "AnimataGlowingCard.jsx"
+    }
+  ]
+}

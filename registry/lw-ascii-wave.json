@@ -1,0 +1,16 @@
+{
+  "name": "lw-ascii-wave",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwAsciiWave.tsx",
+      "target": "LwAsciiWave.tsx"
+    },
+    {
+      "source": "src/components/ui/lw/useThemeShim.js",
+      "target": "lw/useThemeShim.js"
+    }
+  ]
+}

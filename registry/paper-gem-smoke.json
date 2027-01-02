@@ -1,0 +1,15 @@
+{
+  "name": "paper-gem-smoke",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion",
+    "@paper-design/shaders-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/PaperGemSmoke.jsx",
+      "target": "PaperGemSmoke.jsx"
+    }
+  ]
+}

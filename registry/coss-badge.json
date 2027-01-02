@@ -1,0 +1,14 @@
+{
+  "name": "coss-badge",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CossBadge.jsx",
+      "target": "CossBadge.jsx"
+    }
+  ]
+}

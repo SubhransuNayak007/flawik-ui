@@ -1,0 +1,14 @@
+{
+  "name": "kokonut-ai-sketch",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutAiSketch.jsx",
+      "target": "KokonutAiSketch.jsx"
+    }
+  ]
+}

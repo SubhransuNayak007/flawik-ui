@@ -1,0 +1,14 @@
+{
+  "name": "rb-flying-posters",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbFlyingPosters.jsx",
+      "target": "RbFlyingPosters.jsx"
+    }
+  ]
+}

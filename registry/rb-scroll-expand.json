@@ -1,0 +1,12 @@
+{
+  "name": "rb-scroll-expand",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbScrollExpand.jsx",
+      "target": "RbScrollExpand.jsx"
+    }
+  ]
+}

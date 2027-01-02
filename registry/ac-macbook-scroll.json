@@ -1,0 +1,14 @@
+{
+  "name": "ac-macbook-scroll",
+  "category": "cards",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AcMacbookScroll.jsx",
+      "target": "AcMacbookScroll.jsx"
+    }
+  ]
+}

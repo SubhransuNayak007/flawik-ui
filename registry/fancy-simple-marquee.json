@@ -1,0 +1,14 @@
+{
+  "name": "fancy-simple-marquee",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/FancySimpleMarquee.jsx",
+      "target": "FancySimpleMarquee.jsx"
+    }
+  ]
+}

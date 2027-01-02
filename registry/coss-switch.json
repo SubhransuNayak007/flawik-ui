@@ -1,0 +1,12 @@
+{
+  "name": "coss-switch",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CossSwitch.jsx",
+      "target": "CossSwitch.jsx"
+    }
+  ]
+}

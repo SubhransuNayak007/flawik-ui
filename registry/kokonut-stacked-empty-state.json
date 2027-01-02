@@ -1,0 +1,14 @@
+{
+  "name": "kokonut-stacked-empty-state",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutStackedEmptyState.jsx",
+      "target": "KokonutStackedEmptyState.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "animata-study-timer",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataStudyTimer.jsx",
+      "target": "AnimataStudyTimer.jsx"
+    }
+  ]
+}

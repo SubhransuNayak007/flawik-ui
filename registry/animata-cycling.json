@@ -1,0 +1,14 @@
+{
+  "name": "animata-cycling",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataCycling.jsx",
+      "target": "AnimataCycling.jsx"
+    }
+  ]
+}

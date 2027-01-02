@@ -1,0 +1,14 @@
+{
+  "name": "coss-toggle",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CossToggle.jsx",
+      "target": "CossToggle.jsx"
+    }
+  ]
+}

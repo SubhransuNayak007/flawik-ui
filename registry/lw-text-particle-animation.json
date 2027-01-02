@@ -1,0 +1,12 @@
+{
+  "name": "lw-text-particle-animation",
+  "category": "text-effects",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwTextParticleAnimation.tsx",
+      "target": "LwTextParticleAnimation.tsx"
+    }
+  ]
+}

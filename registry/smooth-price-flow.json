@@ -1,0 +1,12 @@
+{
+  "name": "smooth-price-flow",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothPriceFlowShowcase.jsx",
+      "target": "SmoothPriceFlowShowcase.jsx"
+    }
+  ]
+}

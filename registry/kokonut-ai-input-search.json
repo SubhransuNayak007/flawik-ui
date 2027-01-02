@@ -1,0 +1,14 @@
+{
+  "name": "kokonut-ai-input-search",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutAiInputSearch.jsx",
+      "target": "KokonutAiInputSearch.jsx"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "lw-liquid-surface",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwLiquidSurface.tsx",
+      "target": "LwLiquidSurface.tsx"
+    },
+    {
+      "source": "src/components/ui/lw/cn.js",
+      "target": "lw/cn.js"
+    }
+  ]
+}

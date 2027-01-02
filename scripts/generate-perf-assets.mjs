@@ -117,6 +117,14 @@ export const STYLE_BRAND_COUNT = ${stMan.totalBrands};
     `Generated catalogStats.js (${reg.total} components, ${iconsMan.totalIcons} icons, ${htmlCount} elements, ${stMan.totalBrands} styles) ` +
     `and per-style previews: ${sizes.join(', ')}`
   );
+
+  // Keep public/site.webmanifest description synced with live manifest counts.
+  const manifestPath = path.join(ROOT, 'public/site.webmanifest');
+  if (fs.existsSync(manifestPath)) {
+    const webManifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
+    webManifest.description = `${reg.total.toLocaleString()} animated React components, ${htmlCount.toLocaleString()} pure-MIT HTML & CSS elements, and ${iconsMan.totalIcons.toLocaleString()} icons across ${iconsMan.sets.length} open-source sets.`;
+    fs.writeFileSync(manifestPath, `${JSON.stringify(webManifest, null, 2)}\n`, 'utf8');
+  }
 }
 
 main();

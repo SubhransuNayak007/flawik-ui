@@ -1,0 +1,14 @@
+{
+  "name": "cult-halo-toggle-group",
+  "category": "buttons",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultHaloToggleGroup.jsx",
+      "target": "CultHaloToggleGroup.jsx"
+    }
+  ]
+}

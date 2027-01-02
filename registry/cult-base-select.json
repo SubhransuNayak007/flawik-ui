@@ -1,0 +1,14 @@
+{
+  "name": "cult-base-select",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultBaseSelect.jsx",
+      "target": "CultBaseSelect.jsx"
+    }
+  ]
+}

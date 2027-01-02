@@ -1,0 +1,6 @@
+// Flawik UI Blood workspace (pinned pre-alpha compiler: v0.0.30)
+Package {
+    name: "flawik_blood_ui"
+    version: "0.0.0"
+    deps: [Dep { name: "ui", source: .Blood, allow_ffi: true, allow_callbacks: ["blood_ui_live_relayout_cb"] }]
+}

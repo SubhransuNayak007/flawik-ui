@@ -1,0 +1,12 @@
+{
+  "name": "smooth-rich-popover",
+  "category": "cards",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothRichPopoverShowcase.jsx",
+      "target": "SmoothRichPopoverShowcase.jsx"
+    }
+  ]
+}

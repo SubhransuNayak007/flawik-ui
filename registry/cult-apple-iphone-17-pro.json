@@ -1,0 +1,12 @@
+{
+  "name": "cult-apple-iphone-17-pro",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultAppleIphone17Pro.jsx",
+      "target": "CultAppleIphone17Pro.jsx"
+    }
+  ]
+}

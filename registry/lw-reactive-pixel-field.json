@@ -1,0 +1,12 @@
+{
+  "name": "lw-reactive-pixel-field",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwReactivePixelField.tsx",
+      "target": "LwReactivePixelField.tsx"
+    }
+  ]
+}

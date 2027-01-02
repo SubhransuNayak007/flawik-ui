@@ -1,0 +1,12 @@
+{
+  "name": "lw-3d-perspective-card",
+  "category": "cards",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/Lw3dPerspectiveCard.tsx",
+      "target": "Lw3dPerspectiveCard.tsx"
+    }
+  ]
+}

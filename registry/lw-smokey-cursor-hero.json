@@ -1,0 +1,14 @@
+{
+  "name": "lw-smokey-cursor-hero",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwSmokeyCursorHero.tsx",
+      "target": "LwSmokeyCursorHero.tsx"
+    }
+  ]
+}

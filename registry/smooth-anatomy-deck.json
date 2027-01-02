@@ -1,0 +1,14 @@
+{
+  "name": "smooth-anatomy-deck",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothAnatomyDeck.jsx",
+      "target": "SmoothAnatomyDeck.jsx"
+    }
+  ]
+}

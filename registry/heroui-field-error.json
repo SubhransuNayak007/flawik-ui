@@ -1,0 +1,12 @@
+{
+  "name": "heroui-field-error",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiFieldError.jsx",
+      "target": "HeroUiFieldError.jsx"
+    }
+  ]
+}

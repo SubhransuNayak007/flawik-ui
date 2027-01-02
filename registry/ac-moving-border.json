@@ -1,0 +1,14 @@
+{
+  "name": "ac-moving-border",
+  "category": "buttons",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AcMovingBorder.jsx",
+      "target": "AcMovingBorder.jsx"
+    }
+  ]
+}

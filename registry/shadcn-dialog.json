@@ -1,0 +1,14 @@
+{
+  "name": "shadcn-dialog",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ShadcnDialog.jsx",
+      "target": "ShadcnDialog.jsx"
+    }
+  ]
+}

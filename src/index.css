@@ -1,6 +1,7 @@
 /* Fonts: loaded via a single combined <link> + preconnect in index.html
    (see comment there) instead of 5 serial render-blocking @import calls. */
 @import "tailwindcss" source("./");
+@import "./components/ui/lw/lw-tokens.css";
 @source "../index.html";
 
 @custom-variant dark (&:where(.dark, .dark *, [data-theme="dark"], [data-theme="dark"] *));

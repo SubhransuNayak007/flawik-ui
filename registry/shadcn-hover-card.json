@@ -1,0 +1,12 @@
+{
+  "name": "shadcn-hover-card",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ShadcnHoverCard.jsx",
+      "target": "ShadcnHoverCard.jsx"
+    }
+  ]
+}

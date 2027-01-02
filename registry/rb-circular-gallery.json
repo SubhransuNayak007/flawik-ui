@@ -1,0 +1,14 @@
+{
+  "name": "rb-circular-gallery",
+  "category": "cards",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbCircularGallery.jsx",
+      "target": "RbCircularGallery.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "heroui-sheet",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiSheet.jsx",
+      "target": "HeroUiSheet.jsx"
+    }
+  ]
+}

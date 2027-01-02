@@ -1,0 +1,12 @@
+{
+  "name": "cult-pixel-paragraph-words",
+  "category": "text-effects",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultPixelParagraphWords.jsx",
+      "target": "CultPixelParagraphWords.jsx"
+    }
+  ]
+}

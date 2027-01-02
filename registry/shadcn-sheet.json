@@ -1,0 +1,14 @@
+{
+  "name": "shadcn-sheet",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ShadcnSheet.jsx",
+      "target": "ShadcnSheet.jsx"
+    }
+  ]
+}

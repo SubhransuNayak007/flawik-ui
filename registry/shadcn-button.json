@@ -1,0 +1,12 @@
+{
+  "name": "shadcn-button",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/ShadcnButton.jsx",
+      "target": "ShadcnButton.jsx"
+    }
+  ]
+}

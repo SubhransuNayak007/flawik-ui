@@ -1,0 +1,12 @@
+{
+  "name": "kokonut-stay-picker",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutStayPicker.jsx",
+      "target": "KokonutStayPicker.jsx"
+    }
+  ]
+}

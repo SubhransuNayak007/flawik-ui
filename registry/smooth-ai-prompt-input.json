@@ -1,0 +1,19 @@
+{
+  "name": "smooth-ai-prompt-input",
+  "category": "search-bars",
+  "npmDependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothAiPromptInput.jsx",
+      "target": "SmoothAiPromptInput.jsx"
+    },
+    {
+      "source": "src/components/ui/SmoothAiCore.jsx",
+      "target": "SmoothAiCore.jsx"
+    }
+  ]
+}

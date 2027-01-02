@@ -1,0 +1,15 @@
+{
+  "name": "animata-delivery-card",
+  "category": "cards",
+  "npmDependencies": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataDeliveryCard.jsx",
+      "target": "AnimataDeliveryCard.jsx"
+    }
+  ]
+}

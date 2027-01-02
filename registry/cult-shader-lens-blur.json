@@ -1,0 +1,15 @@
+{
+  "name": "cult-shader-lens-blur",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion",
+    "three"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultShaderLensBlur.jsx",
+      "target": "CultShaderLensBlur.jsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "specular-metal-button",
+  "category": "buttons",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SpecularMetalButton.tsx",
+      "target": "SpecularMetalButton.tsx"
+    }
+  ]
+}

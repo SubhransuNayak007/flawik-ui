@@ -1,0 +1,12 @@
+{
+  "name": "lw-range-slider",
+  "category": "toggles",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwRangeSlider.tsx",
+      "target": "LwRangeSlider.tsx"
+    }
+  ]
+}

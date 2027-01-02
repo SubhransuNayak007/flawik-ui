@@ -1,0 +1,15 @@
+{
+  "name": "kokonut-promise-toast",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutPromiseToast.jsx",
+      "target": "KokonutPromiseToast.jsx"
+    }
+  ]
+}

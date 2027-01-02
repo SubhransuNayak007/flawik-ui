@@ -1,0 +1,14 @@
+{
+  "name": "ac-gemini-effect",
+  "category": "bgs",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AcGeminiEffect.jsx",
+      "target": "AcGeminiEffect.jsx"
+    }
+  ]
+}

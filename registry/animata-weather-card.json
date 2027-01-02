@@ -1,0 +1,14 @@
+{
+  "name": "animata-weather-card",
+  "category": "cards",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/AnimataWeatherCard.jsx",
+      "target": "AnimataWeatherCard.jsx"
+    }
+  ]
+}

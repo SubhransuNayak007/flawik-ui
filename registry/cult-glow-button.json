@@ -1,0 +1,14 @@
+{
+  "name": "cult-glow-button",
+  "category": "buttons",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CultGlowButton.jsx",
+      "target": "CultGlowButton.jsx"
+    }
+  ]
+}

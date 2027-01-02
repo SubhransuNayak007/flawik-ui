@@ -1,0 +1,14 @@
+{
+  "name": "coss-drawer",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/CossDrawer.jsx",
+      "target": "CossDrawer.jsx"
+    }
+  ]
+}

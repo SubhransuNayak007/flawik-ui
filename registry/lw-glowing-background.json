@@ -1,0 +1,12 @@
+{
+  "name": "lw-glowing-background",
+  "category": "bgs",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwGlowingBackground.tsx",
+      "target": "LwGlowingBackground.tsx"
+    }
+  ]
+}

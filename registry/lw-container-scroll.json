@@ -1,0 +1,12 @@
+{
+  "name": "lw-container-scroll",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwContainerScroll.tsx",
+      "target": "LwContainerScroll.tsx"
+    }
+  ]
+}

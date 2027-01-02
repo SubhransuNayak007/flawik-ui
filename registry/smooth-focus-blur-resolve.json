@@ -1,0 +1,14 @@
+{
+  "name": "smooth-focus-blur-resolve",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/SmoothFocusBlurResolve.jsx",
+      "target": "SmoothFocusBlurResolve.jsx"
+    }
+  ]
+}

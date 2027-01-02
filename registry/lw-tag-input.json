@@ -1,0 +1,12 @@
+{
+  "name": "lw-tag-input",
+  "category": "toggles",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/LwTagInput.tsx",
+      "target": "LwTagInput.tsx"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "rb-split-text",
+  "category": "text-effects",
+  "npmDependencies": [
+    "framer-motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/RbSplitText.jsx",
+      "target": "RbSplitText.jsx"
+    }
+  ]
+}

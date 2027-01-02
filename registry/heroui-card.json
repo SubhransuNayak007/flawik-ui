@@ -1,0 +1,12 @@
+{
+  "name": "heroui-card",
+  "category": "app-widgets",
+  "npmDependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/HeroUiCard.jsx",
+      "target": "HeroUiCard.jsx"
+    }
+  ]
+}

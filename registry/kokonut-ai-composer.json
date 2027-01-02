@@ -1,0 +1,14 @@
+{
+  "name": "kokonut-ai-composer",
+  "category": "app-widgets",
+  "npmDependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "source": "src/components/ui/KokonutAiComposer.jsx",
+      "target": "KokonutAiComposer.jsx"
+    }
+  ]
+}
