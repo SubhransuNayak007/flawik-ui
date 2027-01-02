@@ -172,6 +172,65 @@ function sourcePrefixTag(slug) {
   return map[m[1]] || m[1].charAt(0).toUpperCase() + m[1].slice(1);
 }
 
+const ICON_GUIDES = [
+  {
+    slug: 'react',
+    name: 'React',
+    title: 'React Icons - Copy SVG & JSX (24 Sets) | Flawik',
+    desc: 'Copy tree-shakeable React JSX icons from 24 open-source sets (Solar, Lucide, Heroicons, Tabler, Phosphor, Hugeicons, SVGL) with live size, stroke, and color controls.',
+    example: `export function HeartIcon({ size = 24, className }: { size?: number; className?: string }) {\n  return (\n    <svg xmlns="http://www.w3.org/2000/svg" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.5} className={className} aria-hidden="true">\n      {/* Paste any sanitized icon path copied from /icons */}\n    </svg>\n  );\n}`,
+    notes: 'For sets with official upstream npm packages (such as lucide-react, @tabler/icons-react, or @hugeicons/react), Flawik also generates ready-to-paste upstream import snippets.',
+  },
+  {
+    slug: 'vue',
+    name: 'Vue',
+    title: 'Vue Icons - Copy SFC & SVG (24 Sets) | Flawik',
+    desc: 'Use 55,417 open-source icons in Vue 3 single-file components with reactive size, color, and stroke-width attributes copied straight from Flawik.',
+    example: `<script setup lang="ts">\ndefineProps<{ size?: number }>();\n</script>\n\n<template>\n  <svg xmlns="http://www.w3.org/2000/svg" :width="size ?? 24" :height="size ?? 24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">\n    <!-- Paste icon SVG body from /icons -->\n  </svg>\n</template>`,
+    notes: 'Toggle Vue in the Flawik Icon Inspector to copy escaped attributes and currentColor-ready markup.',
+  },
+  {
+    slug: 'svelte',
+    name: 'Svelte',
+    title: 'Svelte Icons - Copy Components & SVG | Flawik',
+    desc: 'Drop sanitized SVG icons from Solar, Lucide, Tabler, Phosphor, and 20 more open-source sets directly into Svelte components with zero runtime overhead.',
+    example: `<script lang="ts">\n  export let size = 24;\n</script>\n\n<svg xmlns="http://www.w3.org/2000/svg" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">\n  <!-- Paste icon SVG body from /icons -->\n</svg>`,
+    notes: 'Works cleanly in SvelteKit SSR and static builds without extra icon bundle weight.',
+  },
+  {
+    slug: 'angular',
+    name: 'Angular',
+    title: 'Angular Icons - Standalone SVG Templates | Flawik',
+    desc: 'Copy Angular-escaped inline SVG icon snippets across 24 open-source icon sets with safe attribute bindings and consistent stroke sizing.',
+    example: `import { Component, Input } from '@angular/core';\n\n@Component({\n  standalone: true,\n  selector: 'app-icon-sample',\n  template: \`<svg xmlns="http://www.w3.org/2000/svg" [attr.width]="size" [attr.height]="size" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"></svg>\`,\n})\nexport class IconSampleComponent {\n  @Input() size = 24;\n}`,
+    notes: 'Flawik escapes curly braces and Angular template tokens automatically in exported snippets.',
+  },
+  {
+    slug: 'swiftui',
+    name: 'SwiftUI',
+    title: 'SwiftUI Icons - Native iOS Vector Code | Flawik',
+    desc: 'Browse 55,417 icons and export SwiftUI-ready vector snippets across Solar, Pixelarticons, Vadivam, and 21 additional open-source sets.',
+    example: `import SwiftUI\n\nstruct SampleIcon: View {\n    var size: CGFloat = 24\n    var body: some View {\n        Image("sample-icon")\n            .renderingMode(.template)\n            .resizable()\n            .scaledToFit()\n            .frame(width: size, height: size)\n    }\n}`,
+    notes: 'Download clean SVG assets from /icons into Xcode Asset Catalogs with Preserve Vector Data enabled.',
+  },
+  {
+    slug: 'flutter',
+    name: 'Flutter',
+    title: 'Flutter Icons - SVG & Dart Snippets | Flawik',
+    desc: 'Export clean vector icons from 24 open-source sets into Flutter and Dart projects with live stroke and sizing previews.',
+    example: `import 'package:flutter/widgets.dart';\n\n// Use flutter_svg with assets exported from https://flawik-ui.vercel.app/icons\n// SvgPicture.asset('assets/icons/sample.svg', width: 24, height: 24);`,
+    notes: 'Prefer SVG asset bundles for multicolor sets such as Flag Icons, SVGL Brands, and Sticker Icons.',
+  },
+  {
+    slug: 'android-compose',
+    name: 'Android Compose',
+    title: 'Android Compose Icons - Vector Drawables | Flawik',
+    desc: 'Use Flawik multi-platform icons in Jetpack Compose via Android Vector Drawables and Kotlin snippets across 24 open-source icon sets.',
+    example: `import androidx.compose.foundation.layout.size\nimport androidx.compose.material3.Icon\nimport androidx.compose.runtime.Composable\nimport androidx.compose.ui.Modifier\nimport androidx.compose.ui.res.painterResource\nimport androidx.compose.ui.unit.dp\n\n@Composable\nfun SampleIcon() {\n    Icon(painter = painterResource(id = R.drawable.ic_sample), contentDescription = null, modifier = Modifier.size(24.dp))\n}`,
+    notes: 'Import downloaded SVGs using Android Studio Vector Asset Studio or the vendored icons-d2 drawables.',
+  },
+];
+
 function buildUniqueComponentTitles(all) {
   const base = all.map((c) => componentMeta({ ...c, categoryLabel: c.category }).title);
   const counts = new Map();
@@ -485,9 +544,15 @@ function buildPages(root, reg, elements, icons, stylesMan, mobileMan, bloodCount
     const prompt = buildComponentPrompt(c);
     const usage = componentUsage[c.slug];
     if (!prompt || !c.doc) throw new Error(`vite-seo: ${c.slug} has no ${c.doc ? 'recipe' : 'docs'}`);
+    const baseMeta = componentMeta({ ...c, categoryLabel: c.category });
+    const enrichedDesc =
+      baseMeta.description.length < 75
+        ? `${baseMeta.description} Free MIT-licensed ${c.category} React component with live preview and AI build prompt.`
+        : baseMeta.description;
     return {
-      ...componentMeta({ ...c, categoryLabel: c.category }),
+      ...baseMeta,
       title: uniqueTitles[idx],
+      description: enrichedDesc.slice(0, 160),
       component: c,
       prompt,
       file: `components/${c.slug}.html`,
@@ -572,6 +637,7 @@ function buildPages(root, reg, elements, icons, stylesMan, mobileMan, bloodCount
         'Copy clean, ready-to-paste snippets for SVG, React, Vue, Svelte, Angular, React Native, Astro, SwiftUI, Flutter, Android Compose, HTML sprites, or Markdown.',
       ),
       iconSetsDirectory(icons),
+      `<h2>Framework guides</h2><ul>${ICON_GUIDES.map((g) => `<li><a href="/icons/guides/${g.slug}">${esc(g.name)} icon guide</a></li>`).join('')}</ul>`,
       `</main>`,
       `<footer>${siteFooterNav}</footer>`,
     ].join(''),
@@ -605,6 +671,7 @@ function buildPages(root, reg, elements, icons, stylesMan, mobileMan, bloodCount
         .join('')}<li><a href="/icons">Solar Icons</a>: ${anim.solarMotions} native WAAPI motions</li></ul>`,
       `<h2>Sample animated icon names</h2><ul>${icons.animatedNames.slice(0, 120).map((n) => `<li><code>${esc(n)}</code></li>`).join('')}</ul>`,
       iconSetsDirectory(icons),
+      `<h2>Framework guides</h2><ul>${ICON_GUIDES.map((g) => `<li><a href="/icons/guides/${g.slug}">${esc(g.name)} icon guide</a></li>`).join('')}</ul>`,
       `</main>`,
       `<footer>${siteFooterNav}</footer>`,
     ].join(''),
@@ -660,6 +727,44 @@ function buildPages(root, reg, elements, icons, stylesMan, mobileMan, bloodCount
         ].join(''),
       };
     });
+
+  const iconGuidePages = ICON_GUIDES.map((g) => {
+    const p = `/icons/guides/${g.slug}`;
+    return {
+      path: p,
+      ogType: 'article',
+      title: g.title,
+      description: g.desc.slice(0, 160),
+      file: `icons/guides/${g.slug}.html`,
+      entry: 'src/pages/IconsPage.jsx',
+      demo: 'src/components/icons/iconSnippets.js',
+      image: homeImg.url,
+      imageUnique: false,
+      imageAlt: `${g.name} icons guide - Flawik`,
+      markdown: '/icons.md',
+      ld: graph(crumbs(['Flawik', '/'], ['Icons', '/icons'], [`${g.name} Guide`, p]), {
+        '@type': 'TechArticle',
+        headline: g.title.replace(/ \| Flawik$/, ''),
+        description: g.desc,
+        url: abs(p),
+        isPartOf: { '@id': WEBSITE['@id'] },
+        author: { '@id': AUTHOR['@id'] },
+      }),
+      content: [
+        `<nav aria-label="Breadcrumb"><a href="/">Flawik</a> / <a href="/icons">Icons</a> / ${esc(g.name)} Guide</nav>`,
+        `<main><article>`,
+        `<h1>Using Flawik Icons in ${esc(g.name)}</h1>`,
+        paragraphs(g.desc, g.notes),
+        `<h2>Quick copy-paste example</h2><pre><code>${esc(g.example)}</code></pre>`,
+        `<p><a href="/icons">Open the interactive Icon Explorer (${icons.totalIcons.toLocaleString()} icons across ${icons.sets.length} sets)</a>.</p>`,
+        `<h2>Other framework guides</h2><ul>${ICON_GUIDES.filter((x) => x.slug !== g.slug)
+          .map((x) => `<li><a href="/icons/guides/${x.slug}">${esc(x.name)}</a></li>`)
+          .join('')}</ul>`,
+        `</article></main>`,
+        `<footer>${siteFooterNav}</footer>`,
+      ].join(''),
+    };
+  });
 
   const stylesCount = stylesMan.totalBrands || 409;
   const stylesPage = {
@@ -1022,6 +1127,7 @@ function buildPages(root, reg, elements, icons, stylesMan, mobileMan, bloodCount
     iconsIndex,
     animatedIcons,
     ...iconSetPages,
+    ...iconGuidePages,
     stylesPage,
     ...brandPages,
     mobilePage,
